@@ -20,7 +20,10 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Set your TMDB key for the session. Never commit it to the repository.
+You need a free TMDB API key (themoviedb.org, then Settings > API). You don't
+have to set it up in advance: the first command that needs it asks for it,
+with hidden input, and offers to save it in a local `.env` file. That file is
+git-ignored, so the key is never committed. To set it yourself instead:
 
 ```bash
 # macOS / Linux:

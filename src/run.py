@@ -16,6 +16,7 @@ from pathlib import Path
 import yaml
 
 from . import loc, tmdb, wikidata
+from .credentials import tmdb_key
 from .http import Client
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -42,6 +43,9 @@ def main():
     ap.add_argument("--snapshot", required=True, help="snapshot date, YYYY-MM-DD")
     ap.add_argument("--steps", nargs="+", choices=STEPS, default=list(STEPS))
     args = ap.parse_args()
+
+    if "tmdb" in args.steps:
+        tmdb_key()  # ask up front, not partway through a long run
 
     cfg = yaml.safe_load(open(ROOT / "config" / "audit.yaml"))
     snap = ROOT / "data" / "raw" / args.snapshot

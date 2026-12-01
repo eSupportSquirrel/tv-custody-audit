@@ -1,19 +1,17 @@
 """Streaming and purchase availability from TMDB's watch-provider data.
 
-TMDB's provider data is supplied by JustWatch. Requires TMDB_API_KEY.
+TMDB's provider data is supplied by JustWatch. The key comes from
+credentials.tmdb_key(), which prompts for it if it isn't set.
 This product uses the TMDB API but is not endorsed or certified by TMDB.
 """
 
-import os
+from .credentials import tmdb_key
 
 API = "https://api.themoviedb.org/3"
 
 
 def _key():
-    key = os.environ.get("TMDB_API_KEY")
-    if not key:
-        raise SystemExit("TMDB_API_KEY is not set; see README.")
-    return key
+    return tmdb_key()
 
 
 def find_tv_id(client, title, premiere_year):
