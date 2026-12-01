@@ -1,0 +1,3806 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>209</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Foster, Ronnie,</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">audio producer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">arranger of music</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">instrumentalist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Jazz.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <copyrightDate encoding="marc">2022</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Hollywood, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Blue Note Records,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2022]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">zxx</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Reboot -- Sultry song II -- Swingin' -- J's dream -- Isn't she lovely -- Carlos -- Hey good lookin' woman -- After Chicago -- After conversation with Nadia.</tableOfContents>
+  <note type="statement of responsibility">Ronnie Foster.</note>
+  <note>Title from disc label.</note>
+  <note>Written and arranged by Ronnie Foster.</note>
+  <note>Notes by A. Scott Galloway on container insert.</note>
+  <note type="creation/production credits">Produced by Ronnie Foster.</note>
+  <note type="performers">Ronnie Foster, organ, piano ; with accompanying musicians.</note>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>2021-2030</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Organ music (Jazz)</topic>
+  </subject>
+  <classification authority="lcc">SDD 60667</classification>
+  <classification authority="ddc" edition="23/eng/20220617">785.065</classification>
+  <identifier type="lccn">2023617535</identifier>
+  <identifier type="issue number">B003520902 Blue Note Records</identifier>
+  <identifier type="oclc">1330538849</identifier>
+  <identifier type="upc">602445494590</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">TEFMT</recordContentSource>
+    <recordCreationDate encoding="marc">230112</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607120338.9</recordChangeDate>
+    <recordIdentifier>22927869</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Ghost network</title>
+    <subTitle>reboot</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Davidson, I. I.,</namePart>
+    <namePart type="date">1964-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mou</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Kansas City, Missouri :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Andrew McMeel Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2019]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>183 pages ; 24 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">John and the other members of the Ghost Network travel to a top secret center in the Sahara desert and prepare for battle, hoping to wrestle back control from evil tech icon Roy Lykos.</abstract>
+  <targetAudience displayLabel="Interest age level">10-12 years.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">I. I. Davidson.</note>
+  <subject authority="lcshac">
+    <topic>Hackers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Programming (Computers)</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Computer games</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Artificial intelligence</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.1.D33677 Reb 2019</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The Ghost Network</title>
+      <partNumber>book two</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781524852375</identifier>
+  <identifier type="isbn">1524852376</identifier>
+  <identifier type="isbn">9781449497316</identifier>
+  <identifier type="isbn">1449497314</identifier>
+  <identifier type="lccn">2019457768</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">191218</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607100314.3</recordChangeDate>
+    <recordIdentifier>21340349</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Taylor, Justin,</namePart>
+    <namePart type="date">1982-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Satirical literature.</genre>
+  <genre authority="lcgft">Humorous fiction.</genre>
+  <genre authority="lcgft">Novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pantheon Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2024]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xviii, 284 pages ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A raucous and wickedly smart satire of Hollywood, toxic fandom, and our chronically online culture, following a washed-up actor on his quest to revive the cult TV drama that catapulted him to teenage fame David Crader is a has-been. A former child actor from the hit 90s teen drama Rev Beach, he now rotates between his new roles as deadbeat dad, part-time alcoholic, and occasional videogame voice actor. But when David is summoned to Los Angeles by Grace, his ex-wife and former co-star, he suddenly sees an opportunity for a reboot-not just of the show that made him famous, but also of his listless existence. Hollywood, the Internet, and a fractured nation have other plans, however, and David soon drinks himself to a realization: This seemingly innocuous revival of an old Buffy rip-off could be the spark that sets ablaze a nation gripped by far-right conspiracies, toxic fandoms, and mass violence. Reboot is a madcap and eerily prescient speculative comedy for our era of glass-eyed doomscrolling and 90s nostalgia-a tale of former teen heartthrobs, online edge lords, and fish-faced cryptids, perfect for anyone who still agonizes over Angel versus Spike, lives in fear of the QAnon mom next door, or has run afoul of a rabid "stan" and lived to tell"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Justin Taylor.</note>
+  <classification authority="lcc">PS3620.A9466 R43 2024</classification>
+  <classification authority="ddc" edition="23/eng/20230731">813/.6</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Reboot</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Pantheon Books, 2024</publisher>
+      <edition>First edition</edition>
+    </originInfo>
+    <identifier type="isbn">9780553387636</identifier>
+    <identifier type="local">(DLC) 2023033449</identifier>
+    <name>
+      <namePart>Taylor, Justin, 1982-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780553387629</identifier>
+  <identifier type="isbn" invalid="yes">9780553387636</identifier>
+  <identifier type="lccn">2023033448</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230731</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607122829.9</recordChangeDate>
+    <recordIdentifier>23253454</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/no2007069047">
+    <namePart>Taylor, Justin,</namePart>
+    <namePart type="date">1982-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2007069047</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026339">Fiction</genre>
+  <genre authority="lcgft">Satirical literature.</genre>
+  <genre authority="lcgft">Humorous fiction.</genre>
+  <genre authority="lcgft">Novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <copyrightDate encoding="marc">2024</copyrightDate>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+    <edition>First Vintage Books edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Vintage Books, a division of Penguin Random House LLC,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <extent>xviii, 284 pages 21 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Justin Taylor.</note>
+  <classification authority="lcc">PS3620.A9466 R43 2026</classification>
+  <identifier type="isbn">9780593471050</identifier>
+  <identifier type="isbn">0593471059</identifier>
+  <identifier type="isbn" invalid="yes">9780553387636</identifier>
+  <identifier type="lccn">2026368237</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">261028</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20261028144845.3</recordChangeDate>
+    <recordIdentifier>in01260007441</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Brooks &amp; Dunn (Musical group),</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Combs, Luke,</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Young, Brett,</namePart>
+    <namePart type="date">1981-</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Pardi, Jon,</namePart>
+    <namePart type="date">1985-</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Musgraves, Kacey,</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Booth, Tyler,</namePart>
+    <namePart type="date">1996-</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>McBryde, Ashley,</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Rhett, Thomas,</namePart>
+    <namePart type="date">1990-</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Johnson, Cody,</namePart>
+    <namePart type="date">1987-</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Brown, Kane,</namePart>
+    <namePart type="date">1993-</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Brothers Osborne (Musical group),</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Midland (Musical group),</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Lanco (Musical group),</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="fast">Country music.</genre>
+  <genre authority="lcgft">Country music.</genre>
+  <genre authority="rvmgf">Country.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">tnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <copyrightDate encoding="marc">2019</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Nashville, Tennessee] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Arista Nashville,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2019]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc (47 min.) ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">1.4 m/s</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <abstract type="Summary">For their first new album in eleven years, Brooks and Dunn team up with some of today's hottest country music stars to record new versions of their biggest hits. Included are duets with Kacey Musgraves, Luke Combs, Kane Brown, and more.</abstract>
+  <tableOfContents type="Contents">Brand new man (with Luke Combs) (3:11) -- Ain't nothing 'bout you (with Brett Young) (4:01) -- My next broken heart (with Jon Pardi) (3:06) -- Neon moon (with Kacey Musgraves) (4:38) -- Lost and found (with Tyler Booth) (3:55) -- Hard workin' man (with Brothers Osborne) (3:59) -- You're gonna miss me when I'm gone (with Ashley McBryde) (4:19) -- My Maria (with Thomas Rhett) (3:30) -- Red dirt road (with Cody Johnson) (3:56) -- Boot scootin' boogie (with Midland) (3:23) -- Mama don't get dressed up for nothing (with LANCO) (4:12) -- Believe (with Kane Brown) (5:11).</tableOfContents>
+  <note type="statement of responsibility">Brooks &amp; Dunn.</note>
+  <note>Title from disc label.</note>
+  <note>Song lyrics printed on container insert.</note>
+  <note>Most songs written or co-written by Kix Brooks, Ronnie Dunn.</note>
+  <note type="creation/production credits">Produced by Dann Huff.</note>
+  <note type="performers">Performed by Brooks &amp; Dunn ; with various musicians.</note>
+  <note type="venue">Recorded Blackbird Studios, Nashville, TN ; The Hideout, Las Vegas, NV.</note>
+  <subject authority="fast">
+    <temporal>2011-2020</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Country music</topic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <subject authority="rvm">
+    <topic>Country (Musique)</topic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00881424">
+    <topic>Country music</topic>
+  </subject>
+  <classification authority="lcc">SDD 66911</classification>
+  <classification authority="ddc" edition="23">782.421642</classification>
+  <identifier type="lccn">2023626084</identifier>
+  <identifier type="issue number">19075903112 Arista Nashville</identifier>
+  <identifier type="oclc">1088729223</identifier>
+  <identifier type="upc">190759031124</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">TEFMT</recordContentSource>
+    <recordCreationDate encoding="marc">230615</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607122338.2</recordChangeDate>
+    <recordIdentifier>23187415</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Tintera, Amy.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2013</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>HarperTeen, an imprint of HarperCollinsPublishers,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2013]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>365 pages ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Seventeen-year-old Wren rises from the dead as a Reboot and is trained as an elite crime-fighting soldier until she is given an order she refuses to follow"-- Provided by publisher.</abstract>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">Amy Tintera.</note>
+  <note>Sequel: Rebel.</note>
+  <subject authority="lcshac">
+    <topic>Adventure and adventurers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Soldiers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Dead</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Science fiction</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Action &amp; Adventure / General</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Science Fiction</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Love &amp; Romance</topic>
+  </subject>
+  <classification authority="lcc">PZ7.T493 Reb 2013</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <classification authority="bisacsh">JUV001000 JUV053000 JUV026000</classification>
+  <identifier type="isbn">9780062217073</identifier>
+  <identifier type="isbn">9780062287458</identifier>
+  <identifier type="lccn">2012051741</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">130114</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607052729.8</recordChangeDate>
+    <recordIdentifier>17590203</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Cold reboot</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>MacNiven, Robbie,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Science fiction.</genre>
+  <genre authority="lcgft">Novels.</genre>
+  <genre authority="Library of Congress Subject Headings">Science fiction.</genre>
+  <genre authority="fast">Science fiction</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Nottingham, UK</placeTerm>
+    </place>
+    <agent>
+      <namePart>Aconyte</namePart>
+    </agent>
+    <dateIssued>2023</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>346 pages ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Robbie MacNiven.</note>
+  <note>"Based on a ubisoft original"</note>
+  <classification authority="lcc">PR6113.A274 C65 2023</classification>
+  <classification authority="ddc" edition="23">823.92</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Watch dogs legion</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781839082238</identifier>
+  <identifier type="isbn">1839082232</identifier>
+  <identifier type="isbn" invalid="yes">9781839082245</identifier>
+  <identifier type="lccn">2024404157</identifier>
+  <identifier type="oclc">1355620929</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">240506</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607130024.5</recordChangeDate>
+    <recordIdentifier>23677381</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Hard reboot</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wexler, Django,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <nameIdentifier>https://id.oclc.org/worldcat/entity/E39PCjGqTDrGGWpgPRpqjVFTd3</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">novel</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Science fiction.</genre>
+  <genre authority="aat">novellas.</genre>
+  <genre authority="fast">Fiction</genre>
+  <genre authority="fast">Novellas</genre>
+  <genre authority="fast">Science fiction</genre>
+  <genre authority="gsafd">Science fiction.</genre>
+  <genre authority="lcgft">Science fiction.</genre>
+  <genre authority="lcgft">Novellas.</genre>
+  <genre authority="rvmgf">Novellas.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Tordotcom,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2021.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>149 pages ; 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Kas is a junior researcher on a fact-finding mission to old Earth. But when a con-artist tricks her into wagering a large sum of money belonging to her university on the outcome of a manned robot arena battle she becomes drawn into the seedy underworld of old Earth politics and state-sponsored battle-droid prizefights"-- Provided by publisher</abstract>
+  <note type="statement of responsibility">Django Wexler.</note>
+  <note>"A Tom Doherty Associates book."</note>
+  <subject authority="lcsh">
+    <topic>Robots</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Wagers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Paris (Jeux de hasard)</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="fast">
+    <topic>Robots</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Wagers</topic>
+  </subject>
+  <classification authority="ddc" edition="23">813/.6</classification>
+  <identifier type="isbn">9781250790262</identifier>
+  <identifier type="isbn">1250790263</identifier>
+  <identifier type="lccn">2026394418</identifier>
+  <identifier type="oclc">1251801767</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">IMmBT</recordContentSource>
+    <recordCreationDate encoding="marc">210519</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260917151355.0</recordChangeDate>
+    <recordIdentifier>in00024899417</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rrevoluc&#x327;a&#x303;o</title>
+    <subTitle>rosta reboot</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Cole&#x301;gio das Artes (Coimbra, Portugal),</namePart>
+    <role>
+      <roleTerm type="text">host institution</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">issuing body</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">catalog</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Exhibition catalogs.</genre>
+  <genre authority="fast">History.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">po</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Coimbra :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Cole&#x301;gio das Artes da Universidade de Coimbra ;</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">[Lisbon] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Stolen Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2017.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">por</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : illustrations (chiefly color) ; 42 cm</extent>
+  </physicalDescription>
+  <note>Catalog of an exhibition held at the Cole&#x301;gio das Artes da Universidade de Coimbra, Coimbra, Portugal, June 21-October 31, 2017.</note>
+  <note>Cover title.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-ur---</geographicCode>
+  </subject>
+  <subject authority="fast">
+    <temporal>1917-2099</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Portuguese</topic>
+    <temporal>21st century</temporal>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Art portugais</topic>
+    <temporal>21e sie&#x300;cle</temporal>
+    <genre>Expositions</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00816749">
+    <topic>Art, Portuguese</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00972484">
+    <topic>Influence (Literary, artistic, etc.)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Soviet Union</geographic>
+    <topic>History</topic>
+    <temporal>Revolution, 1917-1921</temporal>
+    <topic>Influence</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="rvm">
+    <geographic>URSS</geographic>
+    <topic>Histoire</topic>
+    <temporal>1917-1921 (Re&#x301;volution)</temporal>
+    <topic>Influence</topic>
+    <genre>Expositions</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01210281">
+    <geographic>Soviet Union</geographic>
+  </subject>
+  <classification authority="lcc">N7128.6 .R74 2017</classification>
+  <identifier type="isbn">9789899981652</identifier>
+  <identifier type="isbn">9899981656</identifier>
+  <identifier type="lccn">2019448479</identifier>
+  <identifier type="oclc">1023646120</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">C3L</recordContentSource>
+    <recordCreationDate encoding="marc">191004</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607095907.6</recordChangeDate>
+    <recordIdentifier>21286211</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot</title>
+    <partName>The tearing</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Tearing</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="mim">Animation.</genre>
+  <genre authority="mim">Television.</genre>
+  <genre authority="mim">Series.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette of 1(VHS) : sd., col. ; 1/2 in. viewing copy.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">directed by Zondag Entertainment and co-produced by BLT Productions, Ltd. and Alliance.</note>
+  <note>Copyright: ATFL (1991) III, LP. NM: dramatization. DCR 1994; PUB 7Sep94; REG 28Dec94; PA735-834.</note>
+  <note>Number 9402.</note>
+  <note>Sources used: copyright data base, copyright data sheet.</note>
+  <note type="acquisition">Received: 2/10/95; viewing copy; copyright deposit--no agreement; Copyright Collection.</note>
+  <classification authority="lcc">VAD 7963 (viewing copy)</classification>
+  <identifier type="lccn">96522396</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">961025</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175303.3</recordChangeDate>
+    <recordIdentifier>11685717</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot your brain</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Shoemaker, Tim.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Baumann, Marty.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2015026057">Devotional literature.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2015026049">Prayers.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2004</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Grand Rapids, MI</placeTerm>
+    </place>
+    <agent>
+      <namePart>Zonderkidz</namePart>
+    </agent>
+    <dateIssued>c2004</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>148 p. : col. ill. ; 22 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Tim Shoemake ; illustrated by Marty Baumann.</note>
+  <subject authority="lcsh">
+    <topic>Boys</topic>
+    <genre>Prayers and devotions</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Prayer books and devotions</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Christian life</topic>
+  </subject>
+  <classification authority="lcc">BV283.B7 S48 2004</classification>
+  <classification authority="ddc" edition="22">242/.62</classification>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/toc/ecip0414/2003025492.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0633/2003025492-d.html</url>
+  </location>
+  <location>
+    <url displayLabel="Sample text">http://www.loc.gov/catdir/enhancements/fy0642/2003025492-s.html</url>
+  </location>
+  <identifier type="isbn">0310707196</identifier>
+  <identifier type="isbn">9780310707196</identifier>
+  <identifier type="lccn">2003025492</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0633/2003025492-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">031120</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606203703.2</recordChangeDate>
+    <recordIdentifier>13410444</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot</title>
+    <subTitle>a novel</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Taylor, Justin,</namePart>
+    <namePart type="date">1982-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Satirical literature.</genre>
+  <genre authority="lcgft">Humorous fiction.</genre>
+  <genre authority="lcgft">Novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pantheon Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2024.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A raucous and wickedly smart satire of Hollywood, toxic fandom, and our chronically online culture, following a washed-up actor on his quest to revive the cult TV drama that catapulted him to teenage fame David Crader is a has-been. A former child actor from the hit 90s teen drama Rev Beach, he now rotates between his new roles as deadbeat dad, part-time alcoholic, and occasional videogame voice actor. But when David is summoned to Los Angeles by Grace, his ex-wife and former co-star, he suddenly sees an opportunity for a reboot-not just of the show that made him famous, but also of his listless existence. Hollywood, the Internet, and a fractured nation have other plans, however, and David soon drinks himself to a realization: This seemingly innocuous revival of an old Buffy rip-off could be the spark that sets ablaze a nation gripped by far-right conspiracies, toxic fandoms, and mass violence. Reboot is a madcap and eerily prescient speculative comedy for our era of glass-eyed doomscrolling and 90s nostalgia-a tale of former teen heartthrobs, online edge lords, and fish-faced cryptids, perfect for anyone who still agonizes over Angel versus Spike, lives in fear of the QAnon mom next door, or has run afoul of a rabid "stan" and lived to tell"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Justin Taylor.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <classification authority="lcc">PS3620.A9466</classification>
+  <classification authority="ddc" edition="23/eng/20230731">813/.6</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Reboot</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Pantheon Books, 2024</publisher>
+      <edition>First edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9780553387629</identifier>
+    <identifier type="local">(DLC) 2023033448</identifier>
+    <name>
+      <namePart>Taylor, Justin, 1982-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780553387636</identifier>
+  <identifier type="isbn" invalid="yes">9780553387629</identifier>
+  <identifier type="lccn">2023033449</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230731</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607122840.0</recordChangeDate>
+    <recordIdentifier>23254262</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Green Lantern: the animated series</title>
+    <partName>Reboot</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Reboot</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Computer animation television programs.</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>2012-06-12</dateIssued>
+    <dateCaptured>20120612</dateCaptured>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy 1 videocassette of 1 (Betacam SP) (30 min.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Hal and his crew fight for their lives when they encounter the Anti-Monitor, a godlike creature who's reprogrammed the Manhunters to help him consume the universe.</abstract>
+  <note type="statement of responsibility">Cartoon Network. Written by Mark Hoffmeier.</note>
+  <note>Episode no. 15.</note>
+  <note>Production no. 345785.</note>
+  <note>Sources used: video container; Copyright catalog online; Copyright description.</note>
+  <classification authority="lcc">VAQ 2137 (viewing copy)</classification>
+  <identifier type="lccn">2014603463</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140508</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260123205615.0</recordChangeDate>
+    <recordIdentifier>18143938</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot</title>
+    <partName>The tiff</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Tiff</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="mim">Animation.</genre>
+  <genre authority="mim">Television.</genre>
+  <genre authority="mim">Series.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette of 1(VHS) : sd., col. ; 1/2 in. viewing copy.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">directed by Zondag Entertainment and co-produced by BLT Productions, Ltd. and Alliance.</note>
+  <note>Copyright: ATFL (1991) III, LP. NM: dramatization. DCR 1994; PUB 18Nov94; REG 28Dec94; PA735-829.</note>
+  <note>Number 9404.</note>
+  <note>Sources used: copyright data base, copyright data sheet.</note>
+  <note type="acquisition">Received: 2/10/95; viewing copy; copyright deposit--no agreement; Copyright Collection.</note>
+  <classification authority="lcc">VAD 8004 (viewing copy)</classification>
+  <identifier type="lccn">96522400</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">961025</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175303.5</recordChangeDate>
+    <recordIdentifier>11685721</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Deep V</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Reboot</namePart>
+    <namePart type="termsOfAddress">(Musician)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">gw</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2013</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Weilmu&#x308;nster, Germany]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Deep Vibes</namePart>
+    </agent>
+    <dateIssued>[2013]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Tortoise (11:58) -- Harsh time for kids (11:12) -- Che meloni (11:58) -- Banging ear drums (11:16) -- Tantric behaviours (8:52) -- How province saved the funk (11:03).</tableOfContents>
+  <note type="statement of responsibility">Reboot.</note>
+  <note>Compact disc.</note>
+  <note type="performers">Reboot.</note>
+  <subject authority="lcsh">
+    <topic>House music</topic>
+  </subject>
+  <classification authority="lcc">SDC 66968</classification>
+  <identifier type="lccn">2016620840</identifier>
+  <identifier type="issue number">DVR023CD Deep Vibes</identifier>
+  <identifier type="issue number">023 Deep Vibes</identifier>
+  <identifier type="oclc">870340811</identifier>
+  <identifier type="upc">827170131927</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">TDF</recordContentSource>
+    <recordCreationDate encoding="marc">160526</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607071405.9</recordChangeDate>
+    <recordIdentifier>19110412</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot!</title>
+    <partName>Talent night</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Talent night</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Copyright application title:">
+    <title>Reboot!</title>
+    <partNumber>No. 11</partNumber>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="mim">Animation.</genre>
+  <genre authority="mim">Television.</genre>
+  <genre authority="mim">Series.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxc</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Canada</placeTerm>
+    </place>
+    <agent>
+      <namePart>[s.n.]</namePart>
+    </agent>
+    <dateIssued>1995</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette of 1 : sd., col. ; 3/4 in.  viewing copy.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">directed by Zondag Entertainment and co-produced by BLT Productions, Ltd. and Alliance.</note>
+  <note>Copyright: ATFL (1991) III, LP. DCR 1994; PUB 5May95; REG 5Jul95; PA722-914.</note>
+  <note>Number 9416.</note>
+  <note>Sources used: copyright data base, copyright data sheet and TV guide (Washington-Baltimore edition), 2/25/95, p. 73</note>
+  <note type="acquisition">Received: 8/10/95; viewing copy; copyright deposit--no agreement; Copyright Collection.</note>
+  <classification authority="lcc">VBM 7380 (viewing copy)</classification>
+  <identifier type="lccn">96514401</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960724</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175221.0</recordChangeDate>
+    <recordIdentifier>11678634</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot</title>
+    <partName>Medusa bug</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Medusa bug</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Copyright application title:">
+    <title>The Medusa bug (without bug)</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="mim">Animation.</genre>
+  <genre authority="mim">Television.</genre>
+  <genre authority="mim">Series.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette of 1(VHS) : sd., col. ; 1/2 in. viewing copy.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">directed by Zondag Entertainment and co-produced by BLT Productions, Ltd. and Alliance.</note>
+  <note>Copyright: ATFL (1991) III, LP. NM: dramatization. DCR 1994; PUB 7Oct94; REG 28Dec94; PA735-832.</note>
+  <note>Number 9405.</note>
+  <note>Sources used: copyright data base, copyright data sheet.</note>
+  <note type="acquisition">Received: 2/10/95; viewing copy; copyright deposit--no agreement; Copyright Collection.</note>
+  <classification authority="lcc">VAD 7959 (viewing copy)</classification>
+  <identifier type="lccn">96522401</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">961025</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175303.4</recordChangeDate>
+    <recordIdentifier>11685722</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot</title>
+    <partName>Medusa bug</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Medusa bug</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="mim">Computer animation.</genre>
+  <genre authority="mim">Television.</genre>
+  <genre authority="mim">Series.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>1 videocassette of 1(VHS) : sd., col. ; 1/2 in. viewing copy.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">directed by Zondag Entertainment and co-produced by BLT Productions, Ltd. and Alliance.</note>
+  <note>Copyright: ATFL (1991) III, LP. NM: footage. DCR 1994; PUB 8Oct94; REG 6Jan95; PA739-104.</note>
+  <note>Number 9405.</note>
+  <note>Sources used: copyright data base, copyright data sheet.</note>
+  <note type="acquisition">Received: 2/10/95; viewing copy; copyright deposit--no agreement; Copyright Collection.</note>
+  <classification authority="lcc">VAD 8355 (viewing copy)</classification>
+  <identifier type="lccn">96522402</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">961025</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260107151719.2</recordChangeDate>
+    <recordIdentifier>11685723</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Recognition rebooted</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Jenniges, Sam (Sandra K.),</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">flu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Maitland, FL :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Mill City Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2018]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 132 pages ; 24 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Sam Jenniges, M.S.</note>
+  <note type="bibliography">Includes bibliographical references (pages 131-132).</note>
+  <subject authority="lcsh">
+    <topic>Incentive awards</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Performance</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Employee motivation</topic>
+  </subject>
+  <classification authority="lcc">HF5549.5.I5 J4624 2018</classification>
+  <classification authority="ddc" edition="23">658.3/124</classification>
+  <identifier type="isbn">9781545623909</identifier>
+  <identifier type="lccn">2018942766</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180427</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607090020.5</recordChangeDate>
+    <recordIdentifier>20475056</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot</title>
+    <partName>Enzo the smart</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Enzo the smart</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="mim">Animation.</genre>
+  <genre authority="mim">Television.</genre>
+  <genre authority="mim">Series.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1995</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette of 1 (VHS) : sd., col. ; 1/2 in. viewing copy.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">directed by Zondag Entertainment.</note>
+  <note>Copyright: ATFL (1991) III Limited Partnership. NM: dramatization. DCR 1995; PUB 8Feb95; REG 2Mar95; PA751-586.</note>
+  <note>Number 9411.</note>
+  <note>Sources used: copyright data base; copyright data sheet.</note>
+  <note type="acquisition">Received: 6/19/95; viewing copy; copyright deposit--no agreement; Copyright Collection.</note>
+  <classification authority="lcc">VBM 6529 (viewing copy)</classification>
+  <identifier type="lccn">97500023</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">970103</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175319.1</recordChangeDate>
+    <recordIdentifier>11688873</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot</title>
+    <partName>The crimson binome</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Crimson binome</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Copyright application title:">
+    <title>ReBoot!</title>
+    <partNumber>no. 7</partNumber>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="mim">Computer animation.</genre>
+  <genre authority="mim">Television.</genre>
+  <genre authority="mim">Series.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette of 1(VHS) : sd., col. ; 1/2 in. viewing copy.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">directed by Zondag Entertainment.</note>
+  <note>Copyright: ATFL (1991) III, LP. NM: dramatization. DCR 1994; PUB 4Jan95; REG 24Feb95; PA696-047.</note>
+  <note>Number 9414.</note>
+  <note>Sources used: copyright data base, copyright data sheet.</note>
+  <note type="acquisition">Received: 4/11/95; viewing copy; copyright deposit--no agreement; Copyright Collection.</note>
+  <classification authority="lcc">VAD 9187 (viewing copy)</classification>
+  <identifier type="lccn">96522406</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">961025</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175303.3</recordChangeDate>
+    <recordIdentifier>11685727</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot</title>
+    <partName>Racing the clock</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Racing the clock</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="mim">Animation.</genre>
+  <genre authority="mim">Television.</genre>
+  <genre authority="mim">Series.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette of 1(VHS) : sd., col. ; 1/2 in. viewing copy.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">directed by Zondag Entertainment and co-produced by BLT Productions, Ltd. and Alliance.</note>
+  <note>Copyright: ATFL (1991) III, LP. NM: dramatization. DCR 1994; PUB 14Sep94; REG 28Dec94; PA735-828.</note>
+  <note>Number 9401.</note>
+  <note>Sources used: copyright data base, copyright data sheet.</note>
+  <note type="acquisition">Received: 2/10/95; viewing copy; copyright deposit--no agreement; Copyright Collection.</note>
+  <classification authority="lcc">VAD 8002 (viewing copy)</classification>
+  <identifier type="lccn">96522371</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">961025</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175303.5</recordChangeDate>
+    <recordIdentifier>11685701</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot</title>
+    <partName>Quick and the fed</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Quick and the fed</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="mim">Animation.</genre>
+  <genre authority="mim">Television.</genre>
+  <genre authority="mim">Series.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette of 1(VHS) : sd., col. ; 1/2 in. viewing copy.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">directed by Zondag Entertainment and co-produced by BLT Productions, Ltd. and Alliance.</note>
+  <note>Copyright: ATFL (1991) III, LP. NM: dramatization. DCR 1994; PUB 21Sep94; REG 28Dec94; PA735-830.</note>
+  <note>Number 9403.</note>
+  <note>Sources used: copyright data base, copyright data sheet.</note>
+  <note type="acquisition">Received: 2/10/95; viewing copy; copyright deposit--no agreement; Copyright Collection.</note>
+  <classification authority="lcc">VAD 8003 (viewing copy)</classification>
+  <identifier type="lccn">96522399</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">961025</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175303.4</recordChangeDate>
+    <recordIdentifier>11685720</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot!</title>
+    <partName>The great brain robbery</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Great brain robbery</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Copyright application title:">
+    <title>Reboot!</title>
+    <partNumber>No.10</partNumber>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Children's television programs.</genre>
+  <genre authority="lcgft">Television comedies.</genre>
+  <genre authority="lcgft">Science fiction television programs.</genre>
+  <genre authority="lcgft">Computer animation television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxc</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Canada</placeTerm>
+    </place>
+    <agent>
+      <namePart>[s.n.]</namePart>
+    </agent>
+    <dateIssued>1995</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>1 videocassette of 1 : sd., col. ; 3/4 in. viewing copy.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Zondag Entertainment ; co-produced by BLT Productions, Ltd. and Alliance.</note>
+  <note>Copyright: ATFL (1991) III, LP. DCR 1994; PUB 15Mar95; REG 5Jul95; PA722-918.</note>
+  <note>Number 9406.</note>
+  <note>Sources used: copyright data base, copyright data sheet and TV guide (Washington-Baltimore edition), 2/25/1995, p. 73</note>
+  <note type="acquisition">Received: 8/10/1995; viewing copy; copyright deposit--no agreement; Copyright Collection.</note>
+  <classification authority="lcc">VBM 7378 (viewing copy)</classification>
+  <identifier type="lccn">96514672</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960729</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250910145217.6</recordChangeDate>
+    <recordIdentifier>11678882</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot!</title>
+    <partNumber>Part 1</partNumber>
+    <partName>Identity crisis</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Identity crisis</title>
+    <partNumber>Part 1</partNumber>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Copyright application title:">
+    <title>Identity crisis</title>
+    <partNumber>Part 1</partNumber>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="mim">Animation.</genre>
+  <genre authority="mim">Television.</genre>
+  <genre authority="mim">Series.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxc</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Canada</placeTerm>
+    </place>
+    <agent>
+      <namePart>[s.n.]</namePart>
+    </agent>
+    <dateIssued>1995</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette of 1 : sd., col. ; 3/4 in. viewing copy.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">directed by Zondag Entertainment and co-produced by BLT Productions, Ltd. and Alliance.</note>
+  <note>Copyright: ATFL (1991) III, LP. DCR 1994; PUB 5May95; REG 5Jul95; PA722-914.</note>
+  <note>Number 9415A.</note>
+  <note>Sources used: copyright data base, copyright data sheet and TV guide (Washington-Baltimore edition), 2/25/95, p. 73</note>
+  <note type="acquisition">Received: 8/10/95; viewing copy; copyright deposit--no agreement; Copyright Collection.</note>
+  <classification authority="lcc">VBM 7379 (viewing copy)</classification>
+  <identifier type="lccn">96514662</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960729</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175222.1</recordChangeDate>
+    <recordIdentifier>11678873</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot</title>
+    <partNumber>Part 2</partNumber>
+    <partName>Identity crisis</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Identity crisis</title>
+    <partNumber>Part 2</partNumber>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Copyright application title:">
+    <title>Reboot</title>
+    <partNumber>No. 13</partNumber>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="lcgft">Animated television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Canada</placeTerm>
+    </place>
+    <agent>
+      <namePart>s.n.]</namePart>
+    </agent>
+    <dateIssued>1995</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette of 1 : sd., col. ; 3/4 in. viewing copy.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">directed by Zonday Entertainment and co-produced by BLT Productions, Ltd. and Alliance.</note>
+  <note>Copyright: ATFL (1991) III, LP. DCR 1995; PUB 13Jun95; REG 11Aug95; PA772-067.</note>
+  <note>Number 9415B.</note>
+  <note>Animated.</note>
+  <note>Sources used: copyright data base, copyright data sheet and TV guide (Washington-Baltimore edition), 2/25/95, p. 73.</note>
+  <note type="acquisition">viewing copy; Received: 3-28-1996; copyright deposit--no agreement; Copyright Collection.</note>
+  <classification authority="lcc">VBN 1448 (viewing copy)</classification>
+  <identifier type="lccn">98514118</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">980820</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175619.2</recordChangeDate>
+    <recordIdentifier>11720709</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Je&#x301;ro&#x302;me Boutterin</title>
+    <subTitle>reboot 1999-2022</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Reboot 1999-2022</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Je&#x301;ro&#x302;me Boutterin (Snoeck) English</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Stopa, Jason,</namePart>
+    <role>
+      <roleTerm type="text">writer of added commentary</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Mosbach, Catherine,</namePart>
+    <namePart type="date">1962-</namePart>
+    <role>
+      <roleTerm type="text">writer of added commentary</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Duchenet, Antoine,</namePart>
+    <role>
+      <roleTerm type="text">writer of added commentary</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Mazau, Mathilde,</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Boutterin, Je&#x301;ro&#x302;me,</namePart>
+    <namePart type="date">1960-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">be</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Ghent] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Snoeck Publications :</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">[Ghent] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Marc Minjauw,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2022]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>255 pages : illustrations (chiefly color) ; 31 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">texts from Jason Stopa, Catherine Mosbach, Antoine Duchenet ; translation from French by Mathilde Mazau.</note>
+  <note type="bibliography">Includes bibliographical references (page 253).</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Boutterin, Je&#x301;ro&#x302;me,</namePart>
+      <namePart type="date">1960-</namePart>
+    </name>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Boutterin, Je&#x301;ro&#x302;me,</namePart>
+      <namePart type="date">1960-</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">ND553.B68 J47 2022</classification>
+  <classification authority="ddc" edition="23">709.2</classification>
+  <identifier type="isbn">9789461618375</identifier>
+  <identifier type="isbn">9461618379</identifier>
+  <identifier type="lccn">2022490489</identifier>
+  <identifier type="oclc">1351696365</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UKMGB</recordContentSource>
+    <recordCreationDate encoding="marc">221020</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607122814.8</recordChangeDate>
+    <recordIdentifier>23250918</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>rebooting of a teacher's mind</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dyck, Brenda A.,</namePart>
+    <namePart type="date">1953-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ohu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2004</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Westerville, Ohio</placeTerm>
+    </place>
+    <agent>
+      <namePart>National Middle School Association</namePart>
+    </agent>
+    <dateIssued>c2004</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x, 126 p. : ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Brenda A. Dyck.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <topic>Educational technology</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Effective teaching</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Educational change</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Middle school education</topic>
+  </subject>
+  <classification authority="lcc">LB1028.3 .D93 2004</classification>
+  <classification authority="ddc" edition="22">373.1102</classification>
+  <identifier type="isbn">1560901756</identifier>
+  <identifier type="isbn">9781560901754</identifier>
+  <identifier type="lccn">2004058753</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">040827</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606211856.3</recordChangeDate>
+    <recordIdentifier>13702040</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mommie dearest rebooted</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Covino, Joseph,</namePart>
+    <namePart type="termsOfAddress">Jr.,</namePart>
+    <namePart type="date">1954-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <copyrightDate encoding="marc">2018</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Walnut Creek, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Epic Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2018]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>278 pages ; 23 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Joseph Covino Jr.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Covino, Joseph,</namePart>
+      <namePart type="termsOfAddress">Jr.,</namePart>
+      <namePart type="date">1954-</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Covino, Joseph,</namePart>
+      <namePart type="termsOfAddress">Jr.,</namePart>
+      <namePart type="date">1954-</namePart>
+    </name>
+    <topic>Family</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Abused children</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sexually abused children</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">HV6626.52 .C69 2018</classification>
+  <classification authority="ddc" edition="23">362.76092 B</classification>
+  <identifier type="isbn">9780943283432</identifier>
+  <identifier type="lccn">2018934272</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180212</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607085143.2</recordChangeDate>
+    <recordIdentifier>20355058</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Amazo and the planetary reboot</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title:">
+    <title>DC</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Snider, Brandon T.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Levins, Tim,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">North Mankato, Minnesota :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Stone Arch Books, a Capstone imprint,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2017.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>80 pages : color illustrations ; 20 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">The android Amazo returns through a portal, determined to exterminate the human race, and it is up to the members of the Justice League to stop him.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Brandon T. Snider ; illustrated by Tim Levins.</note>
+  <subject authority="lcsh">
+    <topic>Justice League United (Fictitious characters)</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Superheroes</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Supervillains</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Androids</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Superheroes</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Supervillains</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Robots</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.S6798 Am 2017</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Justice league</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781496551566</identifier>
+  <identifier type="isbn">9781496551641</identifier>
+  <identifier type="isbn" invalid="yes">9781496551696 (ebook pdf)</identifier>
+  <identifier type="lccn">2017022647</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NJQ/DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170613</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607075706.2</recordChangeDate>
+    <recordIdentifier>19707616</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Ctrl alt delete</title>
+    <subTitle>reboot your business. reboot your life. your future depends on it</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Joel, Mitch.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2013</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Business Plus,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2013.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 276 pages ; 24 cm</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Prelude -- Introduction -- Reboot : business -- From me to you -- Give me utility (or give me death) -- Built to touch -- Sex with data -- The one screen world -- Interlude -- Reboot : you -- Digital erectus -- The long and squiggly road -- The new way we work -- The marketing of you -- Work the space -- Your life in startup mode -- Embracing the next -- Acknowledgments -- Index.</tableOfContents>
+  <note type="statement of responsibility">Mitch Joel, President of Twist Image, author of Six Pixels of Separation.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Electronic commerce</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Business enterprises</topic>
+    <topic>Computer networks</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Internet marketing</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Entrepreneurship</topic>
+  </subject>
+  <classification authority="lcc">HF5548.32 .J64 2013</classification>
+  <classification authority="ddc" edition="23">658.8/72</classification>
+  <identifier type="isbn">9781455523306</identifier>
+  <identifier type="isbn">9781455523320</identifier>
+  <identifier type="isbn" invalid="yes">9781455523313 (ebk.)</identifier>
+  <identifier type="isbn" invalid="yes">9781619693784 (audiobook)</identifier>
+  <identifier type="lccn">2012040770</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">121105</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607052207.9</recordChangeDate>
+    <recordIdentifier>17519510</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Try rebooting yourself</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Dilbert. Selections</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Adams, Scott,</namePart>
+    <namePart type="date">1957-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">comic strip</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Comic books, strips, etc.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mou</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2006</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Kansas City, Mo</placeTerm>
+    </place>
+    <agent>
+      <namePart>Andrews McMeel</namePart>
+    </agent>
+    <dateIssued>c2006</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>128 p. : chiefly ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Another collection of comics about the work-place antics of Dilbert and his co-workers.</abstract>
+  <note type="statement of responsibility">by Scott Adams.</note>
+  <note>"Includes eight fantastic cubicle stickers"--Cover.</note>
+  <classification authority="lcc">PN6727.A3 D5835 2006</classification>
+  <classification authority="ddc" edition="22">741.5/6973</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Dilbert book</title>
+      <partNumber>28</partNumber>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Adams, Scott,</namePart>
+      <namePart type="date">1957-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">0740761900</identifier>
+  <identifier type="isbn">9780740761904</identifier>
+  <identifier type="isbn">1428703462</identifier>
+  <identifier type="isbn">9781428703469</identifier>
+  <identifier type="lccn">2006925658</identifier>
+  <identifier type="oclc">74651761</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0642/2006925658-d.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0740/2006925658-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">060412</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607012626.6</recordChangeDate>
+    <recordIdentifier>14337802</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Remake television</title>
+    <subTitle>reboot, re-use, recycle</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Lavigne, Carlen,</namePart>
+    <namePart type="date">1976-</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mdu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Lanham :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lexington Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2014]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (vii, 256 pages)</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">edited by Carlen Lavigne.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Television remakes</topic>
+    <geographic>United States</geographic>
+    <topic>History and criticism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Television adaptations</topic>
+    <geographic>United States</geographic>
+    <topic>History and criticism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Television programs</topic>
+    <topic>Social aspects</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">PN1992.3.U5</classification>
+  <classification authority="ddc" edition="23">791.45/75</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Remake television</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Lanham : Lexington Books, [2014]</publisher>
+    </originInfo>
+    <identifier type="isbn">9780739183335 (cloth : alk. paper)</identifier>
+    <identifier type="local">(DLC)  2013048980</identifier>
+  </relatedItem>
+  <identifier type="isbn">9780739183342</identifier>
+  <identifier type="isbn" invalid="yes">9780739183335</identifier>
+  <identifier type="isbn" invalid="yes">9780739183342</identifier>
+  <identifier type="lccn">2021675875</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">131211</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607105646.0</recordChangeDate>
+    <recordIdentifier>22050324</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Book club reboot</title>
+    <subTitle>71 creative twists</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ostman, Sarah,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Saba, Stephanie,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2017026140">Case studies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Chicago :</placeTerm>
+    </place>
+    <agent>
+      <namePart>ALA Editions,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2019.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xxiv, 119 pages : illustrations ; 23 cm</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Change of scenery -- Find a partner -- Unite people with common interests -- Make it easy for them -- Meet a need -- Target your audience -- Get quirky -- Encourage activism -- Meet them where they are -- Short on time -- Put it online -- Get them meeting at an early age.</tableOfContents>
+  <note type="statement of responsibility">Sarah Ostman, Stephanie Saba.</note>
+  <note type="bibliography">Includes bibliographical references (pages 101-105) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Libraries</topic>
+    <topic>Activity programs</topic>
+    <geographic>United States</geographic>
+    <genre>Case studies</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Book clubs (Discussion groups)</topic>
+    <geographic>United States</geographic>
+    <genre>Case studies</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Libraries and community</topic>
+    <geographic>United States</geographic>
+    <genre>Case studies</genre>
+  </subject>
+  <classification authority="lcc">Z716.33 .O85 2019</classification>
+  <classification authority="ddc" edition="23">025.5</classification>
+  <identifier type="isbn">9780838918562</identifier>
+  <identifier type="isbn" invalid="yes">9780838918869</identifier>
+  <identifier type="isbn" invalid="yes">9780838918876</identifier>
+  <identifier type="isbn" invalid="yes">9780838918883</identifier>
+  <identifier type="lccn">2018059751</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607092501.1</recordChangeDate>
+    <recordIdentifier>20833521</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Momentum</title>
+    <subTitle>reboot your career. unlock your potential</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Chambers, Lee</namePart>
+    <namePart type="termsOfAddress">(Psychologist),</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Kogan Page Inc,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Break free of the fast-paced, competitive work cycle. Redefine success and build your Momentum to pursue a satisfying and successful career. Leading psychologist and wellbeing expert Lee Chambers has found his success not by overworking within the competitive, fast-paced business world, but by taking an alternative path: one that prioritizes wellbeing and embraces uncertainty. This books shows you how to break free from the daily grind to pursue a career on your own terms.There are countless opportunities to break free from an unrewarding career. With psychological insights and fascinating interviews, this book guides you through the key stages: shaping your vision, redefining success and finding your purpose. Build your Momentum and discover a career that is fulfilling, versatile and successful"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Lee Chambers.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject authority="lcsh">
+    <topic>Career development</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Job satisfaction</topic>
+  </subject>
+  <classification authority="lcc">HF5381</classification>
+  <classification authority="ddc" edition="23/eng/20241114">650.1</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Momentum</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Kogan Page Inc, 2025</publisher>
+    </originInfo>
+    <identifier type="isbn">9781398614956</identifier>
+    <identifier type="local">(DLC) 2024044007</identifier>
+    <name>
+      <namePart>Chambers, Lee</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781398614963</identifier>
+  <identifier type="isbn" invalid="yes">9781398614956</identifier>
+  <identifier type="isbn" invalid="yes">9781398614970</identifier>
+  <identifier type="lccn">2024044008</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">241114</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607131800.0</recordChangeDate>
+    <recordIdentifier>23922527</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Superhuman samurai syber squad</title>
+    <partName>Do not reboot til xmas</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Do not reboot til xmas</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="mim">Television.</genre>
+  <genre authority="mim">Series.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette of 1 (30 min) : sd., col.  3/4 in. viewing copy.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">directed by Adam Weissman.</note>
+  <note>Copyright: DIC Productions, L.P. PUB 19Dec94; PA703-783.</note>
+  <note>Episode no. 138.</note>
+  <note>Source used: copyright data base.</note>
+  <note type="acquisition">Received: 8/08/95; viewing copy; copyright deposit--no agreement; Copyright Collection.</note>
+  <classification authority="lcc">VBM 7265 (viewing copy)</classification>
+  <identifier type="lccn">95514946</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">951003</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175004.9</recordChangeDate>
+    <recordIdentifier>11655958</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>NATO 2.0</title>
+    <subTitle>reboot or delete?</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>NATO two . zero</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kashmeri, Sarwar A.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2011</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Washington, D.C</placeTerm>
+    </place>
+    <agent>
+      <namePart>Potomac Books</namePart>
+    </agent>
+    <dateIssued>c2011</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xxvi, 243 p., [8] p. of plates : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Fault lines -- NATO : the nuts and bolts -- One for all, all for one -- NATO at war -- At the crossroads of NATO and the European Union -- Turkey, Islam, and NATO -- To NATO 2.0.</tableOfContents>
+  <note type="statement of responsibility">Sarwar A. Kashmeri ; foreword by Robert E. Hunter.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>North Atlantic Treaty Organization.</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">JZ5930 .K38 2011</classification>
+  <classification authority="ddc" edition="22">355/.031091821</classification>
+  <identifier type="isbn">9781597976640</identifier>
+  <identifier type="lccn">2010054080</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">110110</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607041639.7</recordChangeDate>
+    <recordIdentifier>16605691</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Remake television</title>
+    <subTitle>reboot, re-use, recycle</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Lavigne, Carlen,</namePart>
+    <namePart type="date">1976-</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mdu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Lanham :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lexington Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2014]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vii, 256 pages ; 24 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">edited by Carlen Lavigne.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Television remakes</topic>
+    <geographic>United States</geographic>
+    <topic>History and criticism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Television adaptations</topic>
+    <geographic>United States</geographic>
+    <topic>History and criticism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Television programs</topic>
+    <topic>Social aspects</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">PN1992.3.U5 R47 2014</classification>
+  <classification authority="ddc" edition="23">791.45/75</classification>
+  <identifier type="isbn">9780739183335</identifier>
+  <identifier type="isbn" invalid="yes">9780739183342 (ebook)</identifier>
+  <identifier type="lccn">2013048980</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">131211</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607055440.2</recordChangeDate>
+    <recordIdentifier>17968799</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rebecca Reznik reboots the universe</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Shanker, Samara,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Novels.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Atheneum Books for Young Readers,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2023]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>245 pages ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Thirteen-year-old Becca's family is in turmoil and her home is haunted by demons, but with the help of her best friends, Naomi and Eitan, and the lessons learned from their last tussle with mythological figures, she is determined to defend her loved ones and save Hanukkah.</abstract>
+  <targetAudience displayLabel="Audience">Ages 8 to 12. Atheneum Books for Young Readers.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Samara Shanker.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Haunted houses</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Demonology</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Family problems</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Best friends</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Friendship</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Hanukkah</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Jews</topic>
+    <geographic>United States</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.1.S4818 Re 2023</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem otherType="Sequel to:">
+    <titleInfo>
+      <title>Naomi Teitelbaum ends the world</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Shanker, Samara.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781665935234</identifier>
+  <identifier type="isbn" invalid="yes">9781665935258</identifier>
+  <identifier type="lccn">2022053199</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230501</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607121523.8</recordChangeDate>
+    <recordIdentifier>23088869</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Employment generation and rebooting India</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Mukhopadhyay, Abhijit</namePart>
+    <namePart type="termsOfAddress">(Economist),</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Dalakoti, Harshika,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Thought Arbitrage (Institute)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Associated Chambers of Commerce &amp; Industry of India,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New Delhi :</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Associated Chambers of Commerce and Industry of India,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>September 2016.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>64 pages ; 30 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">prepared by TARI for ASSOCHAM ; principal researchers and authors, Abhijit Mukhopadhyay, Harshika Dalakoti.</note>
+  <note>Includes statistical tables.</note>
+  <note>"Thought Arbitrage; ASSOCHAM, India."</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-ii---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Labor supply</topic>
+    <geographic>India</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Job creation</topic>
+    <geographic>India</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Manpower policy</topic>
+    <geographic>India</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>India</geographic>
+    <topic>Economic policy</topic>
+    <temporal>1991-</temporal>
+  </subject>
+  <classification authority="lcc">HD5819 .M85 2016</classification>
+  <identifier type="lccn">2017325957</identifier>
+  <identifier type="stock number">Library of Congress -- New Delhi Overseas Office</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">171020</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607082908.4</recordChangeDate>
+    <recordIdentifier>20085412</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Digisprudence</title>
+    <subTitle>code as law rebooted</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Diver, Laurence E.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">stk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Edinburgh :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Edinburgh University Press Ltd,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2022]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xii, 264 pages ; 25 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Introduction -- A design perspective : code is more than law -- A legal philosophy perspective : code is less than law -- Criteria for laws -- Criteria for code -- The digisprudential affordances -- Operationalising digisprudence -- Rebooting code as a law : conclusions and next steps.</tableOfContents>
+  <note type="statement of responsibility">Laurence E Diver.</note>
+  <note type="bibliography">Includes bibliographical references (pages 241-259) and index.</note>
+  <subject authority="lcsh">
+    <topic>Computer networks</topic>
+    <topic>Law and legislation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Cyberspace</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Computer programming</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <classification authority="lcc">K564.C6 D58 2022</classification>
+  <classification authority="udc">681.3</classification>
+  <classification authority="ddc" edition="23">343.09/944</classification>
+  <relatedItem type="otherFormat" otherType="ebook version :" displayLabel="ebook version :">
+    <identifier type="isbn">9781474485357</identifier>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Future law</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">1474485324</identifier>
+  <identifier type="isbn">9781474485326</identifier>
+  <identifier type="isbn" invalid="yes">9781474485357</identifier>
+  <identifier type="isbn" invalid="yes">9781474485340</identifier>
+  <identifier type="lccn">2020479388</identifier>
+  <identifier type="oclc">1264141154</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">220805</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607115011.8</recordChangeDate>
+    <recordIdentifier>22738434</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot</title>
+    <subTitle>a democracy makeover to empower Australia's voters</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Walsh, Richard,</namePart>
+    <namePart type="date">1941-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">vra</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Carlton, Victoria, Australia :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Melbourne University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2017.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>128 pages ; 20 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Richard Walsh.</note>
+  <note>Includes index.</note>
+  <subject>
+    <geographicCode authority="marcgac">u-at---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Democracy</topic>
+    <geographic>Australia</geographic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Australia</geographic>
+    <topic>Politics and government</topic>
+  </subject>
+  <classification authority="lcc">JQ4031 .W33 2017</classification>
+  <identifier type="isbn">9780522872156</identifier>
+  <identifier type="isbn" invalid="yes">9780522872163 (ebook)</identifier>
+  <identifier type="lccn">2018377599</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180706</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607090647.9</recordChangeDate>
+    <recordIdentifier>20571029</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot</title>
+    <subTitle>leadership and the art of growing up</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Colonna, Jerry,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>HarperBusiness,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2019]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiii, 265 pages ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"One of the start-up world's most in-demand executive coaches--hailed as the "CEO Whisperer" (Wired)--reveals why radical self-inquiry is critical to professional success and healthy relationships in all realms of life.Jerry Colonna helps start-up CEOs make peace with their demons, the psychological habits and behavioral patterns that have helped them to succeed--molding them into highly accomplished individuals--yet have been detrimental to their relationships and ultimate well-being. Now, this venture capitalist turned executive coach shares his unusual yet highly effective blend of Buddhism, Jungian therapy, and entrepreneurial straight talk to help leaders overcome their own psychological traumas. Reboot is a journey of radical self-inquiry, helping you to reset your life by sorting through the emotional baggage that is holding you back professionally, and even more important, in your relationships. Jerry has taught CEOs and their top teams to realize their potential by using the raw material of their lives to find meaning, to build healthy interpersonal bonds, and to become more compassionate and bold leaders. In Reboot, he inspires everyone to hold themselves responsible for their choices and for the possibility of truly achieving their dreams. Work does not have to destroy us. Work can be the way in which we achieve our fullest self, Jerry firmly believes. What we need, sometimes, is a chance to reset our goals and to reconnect with our deepest selves and with each other. Reboot moves and empowers us to begin this journey"-- Provided by publisher.</abstract>
+  <abstract type="Summary">"One of the startup world's most in-demand coaches--Wired magazine calls him the "CEO Whisperer"--reveals why radical self-inquiry is critical to professional success and healthy relationships in all realms of life"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Jerry Colonna.</note>
+  <subject authority="lcsh">
+    <topic>Leadership</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Conscience, Examination of</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>BUSINESS &amp; ECONOMICS / Leadership</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>BUSINESS &amp; ECONOMICS / Entrepreneurship</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>BUSINESS &amp; ECONOMICS / Workplace Culture</topic>
+  </subject>
+  <classification authority="lcc">BF637.L4 C577 2019</classification>
+  <classification authority="ddc" edition="23">158/.4</classification>
+  <classification authority="bisacsh">BUS071000 BUS025000 BUS097000</classification>
+  <identifier type="isbn">9780062749536</identifier>
+  <identifier type="lccn">2018049676</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190110</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607092315.8</recordChangeDate>
+    <recordIdentifier>20806022</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>monomyth reboot</title>
+    <subTitle>a transmodern update for mythopoeia</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Salem, Nadia,</namePart>
+    <namePart type="date">1973-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mdu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Lanham :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lexington Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2024]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"In this book, Nadia Salem expands the standardized mythic quest of the hero's journey for storytellers to include the heroine's journey. By arguing that the former reflects coming of age while the latter coming of middle-age, Salem reveals how both are integral to depictions of fully developed characters"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Nadia Salem.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <note>Description based on print version record and CIP data provided by publisher.</note>
+  <subject authority="lcsh">
+    <topic>Myth in literature</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women heroes in literature</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Characters and characteristics in literature</topic>
+  </subject>
+  <classification authority="lcc">PN56.M94</classification>
+  <classification authority="ddc" edition="23/eng/20230919">809/.915</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Monomyth reboot</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Lanham : Lexington Books, [2024]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781793648075</identifier>
+    <identifier type="local">(DLC) 2023038268</identifier>
+    <name>
+      <namePart>Salem, Nadia, 1973-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781793648082</identifier>
+  <identifier type="isbn" invalid="yes">9781793648075</identifier>
+  <identifier type="lccn">2023038269</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230919</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607123329.8</recordChangeDate>
+    <recordIdentifier>23323196</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>monomyth reboot</title>
+    <subTitle>a transmodern update for mythopoeia</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Salem, Nadia,</namePart>
+    <namePart type="date">1973-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mdu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Lanham :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lexington Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2024]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xvi, 137 pages ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"In this book, Nadia Salem expands the standardized mythic quest of the hero's journey for storytellers to include the heroine's journey. By arguing that the former reflects coming of age while the latter coming of middle-age, Salem reveals how both are integral to depictions of fully developed characters"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Nadia Salem.</note>
+  <note type="bibliography">Includes bibliographical references (pages 123-130) and index.</note>
+  <subject authority="lcsh">
+    <topic>Myth in literature</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women heroes in literature</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Characters and characteristics in literature</topic>
+  </subject>
+  <classification authority="lcc">PN56.M94 S25 2024</classification>
+  <classification authority="ddc" edition="23/eng/20230919">809/.915</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Monomyth reboot</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Lanham : Lexington Books, [2024]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781793648082</identifier>
+    <identifier type="local">(DLC) 2023038269</identifier>
+    <name>
+      <namePart>Salem, Nadia, 1973-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781793648075</identifier>
+  <identifier type="isbn" invalid="yes">9781793648082</identifier>
+  <identifier type="lccn">2023038268</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230919</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260714160331.6</recordChangeDate>
+    <recordIdentifier>23322485</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Macrowikinomics</title>
+    <subTitle>rebooting business and the world</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Macro Wikinomics</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Tapscott, Don,</namePart>
+    <namePart type="date">1947-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Williams, Anthony D.,</namePart>
+    <namePart type="date">1974-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Portfolio/Penguin</namePart>
+    </agent>
+    <dateIssued>2010</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 424 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">I From wikinomics to macrowikinomics: -- Rebooting the world -- Five principles for the age of networked intelligence -- II Rethinking the fundamentals: -- Opening up the financial services industry -- Bootstrapping innovation and wealth creation -- III Reindustrializing the planet: -- Reversing the tide of disruptive climate change: a new global power emerges -- Wikinomics meets the green energy economy -- The transportation revolution: moving around in the twenty-first century -- IV Learning, discovery, and well-being: -- Rethinking the university: collaborative learning -- Science 2.0: igniting knowledge creation in a networked world -- Collaborative health care -- V Turning the media inside out: -- The demise of the newspaper and the rise of the new news -- Inside the future of music: prosumers take center stage -- The future of television and film: just another cool internet application? -- VI Rebooting the public square: -- Creating public value: government as a platform for social achievement -- The rise of the citizen regulator -- Solving global problems: beyond the nation-state -- Fighting for justice: user-generated freedom from Tehran to Rangoon to Beijing -- VII Conclusion: -- Ground rules for reinvention: making wikinomics happen in your organization -- Leadership for a changing world.</tableOfContents>
+  <note type="statement of responsibility">Don Tapscott and Anthony D. Williams.</note>
+  <note type="bibliography">Includes bibliographical references (p. [381]-409) and index.</note>
+  <subject authority="lcsh">
+    <topic>Information technology</topic>
+    <topic>Economic aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Information technology</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Online social networks</topic>
+    <topic>Economic aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Business networks</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Technological innovations</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <classification authority="lcc">HC79.I55 T369 2010</classification>
+  <classification authority="ddc" edition="22">303.48/33</classification>
+  <identifier type="isbn">9781591843566</identifier>
+  <identifier type="lccn">2010023338</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">100622</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607035415.8</recordChangeDate>
+    <recordIdentifier>16296027</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Time to reboot</title>
+    <subTitle>feminism in the algorithm age</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wilshire, Carla,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">vra</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <copyrightDate encoding="marc">2024</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Clayton, Victoria :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Monash University Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2024.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>88 pages ; 18 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Technology is radically transforming society. From social media to artificial intelligence, our world is now governed by algorithms, powerful tools that not only predict human behaviour but affect how we look at each other, and ourselves. At the same time, we are seeing hard-fought-for women's rights being recontested and women feeling increasingly threatened. In America, Roe v Wade has been overturned, while in Australia, the number of sexual assaults reported to police has increased year on year for the past decade. Could it be that the digital revolution is killing feminism? Time to Reboot explores the new digital gender divide. It shows how the algorithms favoured by Big Tech, designed to respond to and reinforce group characteristics, are dramatically recasting our relationships and our personal values. AI trained on biased data is generating a new wave of male privilege, sometimes subtle, sometimes blatant. In the 2020s, the 'virtual rape' of female players in online gaming is rarely commented on, while feminist values are in record decline among a younger generation swayed by an online ethos that promotes tech libertarianism and rewards the obsessive cultivation of self-image. This book unpacks the uncomfortable parallels between a digital and tech consumer culture we find impossible to resist and the nascent decline of gender equity. It questions whether the technology that is meant to both guide us today and show us the future is, in fact, pushing women backwards - and if so, how we can fix this.</abstract>
+  <targetAudience authority="marctarget">adult</targetAudience>
+  <note type="statement of responsibility">Carla Wilshire.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <topic>Feminism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Cyberfeminism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Internet and women</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Internet</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mass media and women</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women</topic>
+    <topic>Violence against</topic>
+  </subject>
+  <classification authority="lcc">HQ1154 .W545 2024</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>In the national interest</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>In the national interest</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781922979490</identifier>
+  <identifier type="isbn" invalid="yes">9781922979513</identifier>
+  <identifier type="lccn">2023527427</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240523</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607130220.9</recordChangeDate>
+    <recordIdentifier>23704777</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Brain reboot</title>
+    <subTitle>new treatments for healing depression</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Henry, Michael E.</namePart>
+    <namePart type="termsOfAddress">(Medical doctor),</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Self-help publications.</genre>
+  <genre authority="lcgft">Self-help publications.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <copyrightDate encoding="marc">2022</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hachette Go,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2022</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiv, 257 pages ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">The Director of the Bipolar Clinic and Research Program at Massachusetts General examines three groundbreaking treatments for depression--electroconvulsive therapy (ECT), ketamine, and transcranial magnetic stimulation (TMS)--discussing the benefits and potential side effects of each treatment.</abstract>
+  <tableOfContents type="Contents">Depression 101 -- The reboot: introducing ketamine, TMS, and ECT -- Adjunct therapies and the future of treatment.</tableOfContents>
+  <targetAudience authority="marctarget">adult</targetAudience>
+  <note type="statement of responsibility">Michael E. Henry, MD.</note>
+  <note>"How ketamine, TMS, and ECT can give relief--and hope"--Cover</note>
+  <note type="bibliography">Includes bibliographical references (pages 225-250) and index.</note>
+  <subject authority="lcsh">
+    <topic>Depression, Mental</topic>
+    <topic>Treatment</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ketamine</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Magnetic brain stimulation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Electroconvulsive therapy</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00890967">
+    <topic>Depression, Mental</topic>
+    <topic>Treatment</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00906393">
+    <topic>Electroconvulsive therapy</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00986931">
+    <topic>Ketamine</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01005663">
+    <topic>Magnetic brain stimulation</topic>
+  </subject>
+  <classification authority="lcc">RC537 .H457 2022</classification>
+  <classification authority="ddc" edition="23/eng/20221108">616.85/27</classification>
+  <identifier type="isbn">9780306925177</identifier>
+  <identifier type="isbn">0306925176</identifier>
+  <identifier type="lccn">2023277465</identifier>
+  <identifier type="oclc">1351085600</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NjBwBT</recordContentSource>
+    <recordCreationDate encoding="marc">230628</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607122507.8</recordChangeDate>
+    <recordIdentifier>23206314</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot</title>
+    <partName>In the belly of the beast</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>In the belly of the beast</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Copyright application title:">
+    <title>ReBoot!</title>
+    <partNumber>no. 6</partNumber>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="mim">Computer animation.</genre>
+  <genre authority="mim">Television.</genre>
+  <genre authority="mim">Series.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette of 1(VHS) : sd., col. ; 1/2 in. viewing copy.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">directed by Zondag Entertainment.</note>
+  <note>Copyright: ATFL (1991) III, LP. NM: dramatization. DCR 1994; PUB 2Oct94; REG 24Feb95; PA696-049.</note>
+  <note>Number 9408.</note>
+  <note>Sources used: copyright data base, copyright data sheet.</note>
+  <note type="acquisition">Received: 2/10/95; viewing copy; copyright deposit--no agreement; Copyright Collection.</note>
+  <classification authority="lcc">VAD 9186 (viewing copy)</classification>
+  <identifier type="lccn">96522403</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">961025</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175303.6</recordChangeDate>
+    <recordIdentifier>11685724</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reboot</title>
+    <subTitle>ai and the race to save democracy</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Noveck, Beth Simone,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ctu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New Haven :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Yale University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Democracy is in retreat at home and abroad. Our institutions and our politics are more broken than ever. At this delicate moment, artificial intelligence has burst onto the scene-a powerful technology that holds as much potential to bolster democracy as to harm it. But we've stopped treating democracy as a solvable problem. We've built extraordinary tools but are not yet using them where they're needed most: to fix our public institutions. Beth Simone Noveck, a global leader in democratic innovation, shows how institutions around the world are putting AI to work to strengthen democracy. Drawing on field research, real-world case studies, and decades of hands-on experience, she takes readers inside projects that reveal AI's democratic potential: European cities engaging residents in policymaking, Latin American legislatures drafting better laws, and U.S. states transforming how they deliver services. We stand at an inflection point: Will governments and companies wield AI to tighten their grip on power, or will citizens use it to repair our institutions? Noveck offers a blueprint for tipping the scales in favor of democracy. Reboot is a playbook to help organizations innovate with AI to shore up the foundations of our society"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Beth Simone Noveck.</note>
+  <identifier type="isbn">9780300279993</identifier>
+  <identifier type="isbn" invalid="yes">9780300292411</identifier>
+  <identifier type="isbn" invalid="yes">9780300292404</identifier>
+  <identifier type="lccn">2025948297</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">251117</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251117141545.6</recordChangeDate>
+    <recordIdentifier>in00024344270</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Reboot"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

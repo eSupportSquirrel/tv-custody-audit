@@ -1,0 +1,3427 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>861</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Peacemaker</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Peacemaker (New York, N.Y. : 1988)</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Kupperberg, Paul.</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Smith, Tod.</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Marcos, Pablo.</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Superhero comics</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1988</dateIssued>
+    <dateIssued encoding="marc" point="end">1988</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <frequency>Monthly</frequency>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, N.Y. :</placeTerm>
+    </place>
+    <agent>
+      <namePart>DC Comics,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1988.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>4 numbers : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <note type="date/sequential designation">Began 1 (Jan. 88); ceased with 4 (Apr. 88).</note>
+  <note>4 part mini series by Paul Kupperberg, Tod Smith &amp; Pablo Marcos.</note>
+  <note>"Christopher Smith was born Christopher Schmidt, son of Nazi war criminal Wolfgang Schmidt. Chris' father had been the enthusiastic commandant of the Schlasa concentration camp. Although Wolfgang Schmidt escaped prosecution at the end of the war, his crimes were eventually revealed. In desperation, and in the presence of young Christopher, Wolfgang Schmidt took his own life.    Christopher grew up as a troubled child, intelligent, but possessed by an inner rage. When grown, he enlisted in the military and fought in the Viet Nam war. In the midst of the tour, Christopher seemed to crack and opened fire on a village of unarmed Vietnamese civilians. He was sentenced to life in prison for his crimes, but was recruited later as part of a 'Peacemaker' program to fight terrorists. Obsessed with his new mission, he sees it as a way of atoning for his, and his father's crimes. But all the same, he's giving a new meaning to the term, 'loose cannon.'"--atomicavenue.com description, website last viewed August 16, 2021.</note>
+  <note>1 (Jan. 88); title from indicia.</note>
+  <note>4 (Apr. 88).</note>
+  <subject authority="lcsh">
+    <topic>Terrorism</topic>
+    <topic>Prevention</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Vigilantes</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <classification authority="lcc">Comic Book 05685</classification>
+  <identifier type="lccn">sv 97025418</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">970823</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606165651.8</recordChangeDate>
+    <recordIdentifier>11119481</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Peacemaker</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States</placeTerm>
+    </place>
+    <agent>
+      <namePart>s.n.]</namePart>
+    </agent>
+    <dateIssued>1995</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette of 1 : sd. ; 1/2 in. viewing copy.</extent>
+    <extent>1 videoreel of 1 : sd. ; 1 in. master.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">directed and produced by Rob Tranchin.</note>
+  <note>Copyright: North Texas Public Broadcasting, Inc. DCR 1995; PUB 25May95; REG 27Oct95; PA774-955.</note>
+  <note>Sources used: copyright data base; copyright data sheet.</note>
+  <note type="acquisition">Received: 4-24-96; viewing copy; copyright deposit--no agreement; Copyright Collection.</note>
+  <note type="acquisition">Received: 4-24-95; master; copyright deposit--no agreement; Copyright Collection.</note>
+  <classification authority="lcc">VAE 9188 (viewing copy)</classification>
+  <classification authority="lcc">VTB 5329 (master)</classification>
+  <identifier type="lccn">97507442</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">970501</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175358.4</recordChangeDate>
+    <recordIdentifier>11695333</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Peacemaker</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Peacemaker Movement.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Periodicals.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1949</dateIssued>
+    <dateIssued encoding="marc" point="end">1992</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <frequency>Every three weeks</frequency>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Arcata, Calif., etc.] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>[Peacemaker Movement],</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1949]-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">microfilm</form>
+    <form authority="marccategory">microform</form>
+    <form authority="marcsmd">microfilm reel</form>
+    <form type="media" authority="rdamedia">microform</form>
+    <form type="carrier" authority="rdacarrier">microfilm reel</form>
+    <extent>volumes ; 28 cm</extent>
+  </physicalDescription>
+  <note type="date/sequential designation">V. 1- June 1949-</note>
+  <note type="date/sequential designation">Ceased in 1992?</note>
+  <note type="numbering">Vols. 8 and 9 not published.</note>
+  <note type="reproduction">Microfilm. Washington, D.C. : Library of Congress Preservation Microfilming Program : Available from Library of Congress Photoduplication Service. microfilm reels ; 35mm.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ca</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Peace</topic>
+    <topic>Societies, etc</topic>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Peace</topic>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Passive resistance</topic>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01054436">
+    <topic>Passive resistance</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01055758">
+    <topic>Peace</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01055832">
+    <topic>Peace</topic>
+    <topic>Societies, etc</topic>
+  </subject>
+  <classification authority="lcc">Microfilm 06272</classification>
+  <relatedItem type="otherFormat">
+    <titleInfo>
+      <title>Peacemaker (Yellow Springs, Ohio)</title>
+    </titleInfo>
+    <identifier type="issn">0031-3602</identifier>
+    <identifier type="local">(OCoLC)18066939</identifier>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Reproduction of (manifestation)" displayLabel="Reproduction of (manifestation)">
+    <titleInfo>
+      <title>Peacemaker</title>
+    </titleInfo>
+    <identifier type="local">(DLC)sf 80001246</identifier>
+    <identifier type="local">(OCoLC)3884462</identifier>
+  </relatedItem>
+  <identifier type="lccn">2016218576</identifier>
+  <identifier type="oclc">945987902</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">160405</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607070944.1</recordChangeDate>
+    <recordIdentifier>19044209</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>peacemaker</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Kidder, Daniel P. (Daniel Parish),</namePart>
+    <namePart type="date">1815-1891</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Longking, Joseph,</namePart>
+    <role>
+      <roleTerm type="text">printer</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Lane &amp; Tippett,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Methodist Episcopal Church.</namePart>
+    <namePart>Sunday School Union.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rbgenr">Juvenile literature-1848.</genre>
+  <genre authority="Library of Congress Subject Headings">Sunday school literature-1848.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1848</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New-York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Published by Lane &amp; Tippett for the Sunday-School Union of the Methodist Episcopal Church, 200 Mulberry-Street,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1848]</dateIssued>
+  </originInfo>
+  <originInfo eventType="manufacture">
+    <place>
+      <placeTerm type="text">[New York] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Joseph Longking, printer,</namePart>
+      <role>
+        <roleTerm>manufacturer</roleTerm>
+      </role>
+    </agent>
+    <dateOther type="manufacture">1848.</dateOther>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>62 pages : 1 illustration ; 14 cm</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">edited by D.P. Kidder.</note>
+  <note>In original publisher's binding: marbled paper over boards with a leather spine. Title stamped in gilt on spine.</note>
+  <note>On spine: B 58.</note>
+  <note type="ownership">LC copy is a copyright deposit: 359, Jan. 11, 1849. DLC</note>
+  <classification authority="lcc">PZ6 .P314 1848</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Stories on the beatitudes</title>
+      <partNumber>no. VIII</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2013660940</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140624</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607061128.5</recordChangeDate>
+    <recordIdentifier>18199262</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Peacemaker</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Peacemaker Movement.</namePart>
+    <nameIdentifier>https://id.oclc.org/worldcat/entity/E39QH7JmpY44MpWrHjy8cKJpJt</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Periodicals.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1949</dateIssued>
+    <dateIssued encoding="marc" point="end">1992</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <place>
+      <placeTerm type="text">Arcata, Calif., etc.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>[Peacemaker Movement]</namePart>
+    </agent>
+    <dateIssued>[1949]-</dateIssued>
+    <frequency>Every three weeks</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>volumes 28 cm</extent>
+  </physicalDescription>
+  <note type="date/sequential designation">v. 1- June 1949-</note>
+  <note type="date/sequential designation">Ceased in 1992?</note>
+  <note type="numbering">Vols. 8 and 9 not published.</note>
+  <note type="additional physical form">Also issued on microfilm.</note>
+  <subject authority="lcsh">
+    <topic>Peace</topic>
+    <topic>Societies, etc</topic>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Peace</topic>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Passive resistance</topic>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01054436">
+    <topic>Passive resistance</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01055758">
+    <topic>Peace</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01055832">
+    <topic>Peace</topic>
+    <topic>Societies, etc</topic>
+  </subject>
+  <classification authority="lcc">JX1901 .P398</classification>
+  <classification authority="lcc">JK1901 .P4</classification>
+  <relatedItem type="otherFormat">
+    <titleInfo>
+      <title>Peacemaker (Yellow Springs, Ohio)</title>
+    </titleInfo>
+    <identifier type="issn">0031-3602</identifier>
+    <identifier type="local">(OCoLC)18066939</identifier>
+  </relatedItem>
+  <identifier type="issn">0031-3602</identifier>
+  <identifier type="lccn">sf 80001246</identifier>
+  <identifier type="oclc">3884462</identifier>
+  <identifier type="stock number">Peacemaker, Box 4793, Arcata CA 95521</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">780511</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250920125938.3</recordChangeDate>
+    <recordIdentifier>11235183</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>peacemaker</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Prints.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>[publisher not transcribed]</namePart>
+    </agent>
+    <dateIssued>1892</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : chromolithograph ; sheet 92 x 122 cm. or less.</extent>
+  </physicalDescription>
+  <accessCondition type="restriction on access">Served only by appointment because the material requires special handling. For more information, see: Materials Designated "Served by Appointment Only,"</accessCondition>
+  <accessCondition type="use and reproduction">No known restrictions on publication. For information see: "Popular Graphic Arts,"</accessCondition>
+  <note>Title information compiled by Junior Fellows, 2005-2017.</note>
+  <note>Knapp, copyright claimant.</note>
+  <note>Category designation on original folder: Courtship.</note>
+  <note>Product advertised: Print.</note>
+  <note xmlns:xlink="http://www.w3.org/1999/xlink" type="biographical/historical" xlink:href="https://hdl.loc.gov/loc.pnp/pp.pga">General information about the Popular and Applied Graphic Art print materials is available at: https://hdl.loc.gov/loc.pnp/pp.pga</note>
+  <subject>
+    <topic>Men</topic>
+    <topic>Women</topic>
+    <topic>Relations between the sexes</topic>
+  </subject>
+  <classification authority="lcc">PAGA 7, no. 1245</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original item" usage="primary display">https://hdl.loc.gov/loc.pnp/ppmsca.44645</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Popular and applied graphic art print filing series (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC)  2009632517</identifier>
+  </relatedItem>
+  <identifier type="lccn">2018695294</identifier>
+  <identifier type="stock number">LC-DIG-ppmsca-44645 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190214</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607093621.2</recordChangeDate>
+    <recordIdentifier>21002604</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kent, Gordon.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Spy stories.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2001</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>G.P. Putnam's Sons</namePart>
+    </agent>
+    <dateIssued>c2001</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>406 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Gordon Kent.</note>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Navy</namePart>
+    </name>
+    <topic>Officers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Craik, Alan (Fictitious character)</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Intelligence officers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Military intelligence</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Married people</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3561.E5185 P42 2001</classification>
+  <classification authority="ddc" edition="21">813/.54</classification>
+  <identifier type="isbn">0399146636</identifier>
+  <identifier type="isbn">9780399146633</identifier>
+  <identifier type="lccn">00040298</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">000518</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606182032.2</recordChangeDate>
+    <recordIdentifier>12011991</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>peacemaker</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[music by Hans   Zimmer].</note>
+  <classification authority="lcc">SDA 06160</classification>
+  <identifier type="lccn">00580890</identifier>
+  <identifier type="issue number">DRMD-50027 DreamWorks</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">000316</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606181445.2</recordChangeDate>
+    <recordIdentifier>11943420</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Poole, Richard,</namePart>
+    <namePart type="date">1907-1982</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Larry Dingman Western Fiction Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Western stories.</genre>
+  <genre authority="lcgft">Western fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1954</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ballantine Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1954]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>199 pages ; 21 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Richard Poole.</note>
+  <note>Dust jacket illustration signed: Schulz.</note>
+  <classification authority="lcc">PZ3.W46534 Pe</classification>
+  <classification authority="lcc">PS3545.E5425</classification>
+  <identifier type="lccn">53013259</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">751104</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608012149.7</recordChangeDate>
+    <recordIdentifier>7445110</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Knight, Janet Dean,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <copyrightDate encoding="marc">2018</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Winchester, UK :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Top Hat Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2019.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>221 pages ; 22 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Janet Dean Knight.</note>
+  <classification authority="lcc">PR6111.N536 P43 2019</classification>
+  <classification authority="ddc" edition="23">823.92</classification>
+  <relatedItem type="otherFormat" otherType="ebook version :" displayLabel="ebook version :">
+    <identifier type="isbn">9781789040722</identifier>
+  </relatedItem>
+  <identifier type="isbn">9781789040715</identifier>
+  <identifier type="isbn">178904071X</identifier>
+  <identifier type="isbn" invalid="yes">9781789040722 (ebook)</identifier>
+  <identifier type="lccn">2018936098</identifier>
+  <identifier type="oclc">1084317020</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UKMGB</recordContentSource>
+    <recordCreationDate encoding="marc">180226</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607085329.9</recordChangeDate>
+    <recordIdentifier>20378546</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Okoro, Ofia M.,</namePart>
+    <namePart type="date">1943-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Chapbooks.</genre>
+  <genre authority="fast">Fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nr</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1967</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Ibadan, Nigeria :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Daystar Press</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1967.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>20 pages 18 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Ofia M. Okoro, and, A matter of conscience by Gregory Archibong.</note>
+  <subject authority="lcsh">
+    <topic>Christian life</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Vie chre&#x301;tienne</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00859185">
+    <topic>Christian life</topic>
+  </subject>
+  <classification authority="lcc">PR9387.9.O379162 P43 1967</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Daystar story books</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem>
+    <titleInfo>
+      <title>Matter of conscience</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Archibong, Gregory.</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Daystar story books</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2023472044</identifier>
+  <identifier type="oclc">25802059</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">EMT</recordContentSource>
+    <recordCreationDate encoding="marc">240518</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607130159.7</recordChangeDate>
+    <recordIdentifier>23698937</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Forester, C. S. (Cecil Scott),</namePart>
+    <namePart type="date">1899-1966</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1934</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>W. Heinemann, ltd.</namePart>
+    </agent>
+    <dateIssued>[1934]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 p. l., 341 p. 19 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by C. S. Forester.</note>
+  <classification authority="lcc">PZ3.F75956 Pe</classification>
+  <classification authority="lcc">PR6011.O56</classification>
+  <identifier type="lccn">34007300</identifier>
+  <identifier type="oclc">3919115</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">780523</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608040816.3</recordChangeDate>
+    <recordIdentifier>9228640</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wilder, Burt G,</namePart>
+    <namePart type="date">active 1922</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Kilmer, Joyce,</namePart>
+    <namePart type="date">1886-1918</namePart>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1922</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Boston :</placeTerm>
+    </place>
+    <agent>
+      <namePart>John Worley Company,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1922]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 condensed score (3 pages) ; 27 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">words by Joyce Kilmer ; music by Burt G. Wilder.</note>
+  <note>Poem by Joyce Kilmer.</note>
+  <note>For mixed voices (SATB), unaccompanied.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Kilmer, Joyce,</namePart>
+      <namePart type="date">1886-1918</namePart>
+    </name>
+    <genre>Musical settings</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>1921-1930</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Choruses, Secular (Mixed voices, 4 parts), Unaccompanied</topic>
+  </subject>
+  <classification authority="lcc">M1646 .W</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2014564640</url>
+  </location>
+  <relatedItem otherType="Musical setting of (work):">
+    <titleInfo>
+      <title>Peacemaker</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Kilmer, Joyce,</namePart>
+      <namePart type="date">1886-1918</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Performing Arts Encyclopedia</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2014564640</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060408.2</recordChangeDate>
+    <recordIdentifier>18096534</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Livingstone, Mark J.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1990</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Minneapolis, Minn</placeTerm>
+    </place>
+    <agent>
+      <namePart>Bethany House</namePart>
+    </agent>
+    <dateIssued>c1990</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>526 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Mark J. Livingstone.</note>
+  <classification authority="lcc">PS3562.I98 P4 1990</classification>
+  <classification authority="ddc" edition="20">813/.54</classification>
+  <identifier type="isbn">1556611560</identifier>
+  <identifier type="isbn">9781556611568</identifier>
+  <identifier type="lccn">90001083</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">900702</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607164721.3</recordChangeDate>
+    <recordIdentifier>4359487</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Scott, Lee (Lee G.)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Lee Scott Singers.</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1972</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">S.l.]</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Nashville, Tenn</placeTerm>
+    </place>
+    <agent>
+      <namePart>Creed</namePart>
+    </agent>
+    <agent>
+      <namePart>Dist. by Nashboro</namePart>
+    </agent>
+    <dateIssued>p1972</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : analog, 33 1/3 rpm, stereo. ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Rock of ages -- I can't stop loving God -- Let freedom ring -- All that I have belongs to God -- He said He would -- I have a dream -- Peacemaker -- He's able -- Don't let the Devil get you down -- Do what the Lord said.</tableOfContents>
+  <note type="statement of responsibility">L.G. Scott &amp; the Lee Scott Singers.</note>
+  <subject authority="lcsh">
+    <topic>Gospel music</topic>
+  </subject>
+  <classification authority="lcc">Creed 3032 </classification>
+  <identifier type="lccn">93716981</identifier>
+  <identifier type="issue number">CR 3032 Creed</identifier>
+  <identifier type="oclc">16724133</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">COn</recordContentSource>
+    <recordCreationDate encoding="marc">930630</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607223722.9</recordChangeDate>
+    <recordIdentifier>5683213</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bruchac, Joseph,</namePart>
+    <namePart type="date">1942-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dial Books for Young Readers,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2020]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A twelve-year-old Iroquois boy rethinks his calling after witnessing the arrival of a mystical figure with a message of peace in this historical novel based on the creation of the Iroquois Confederacy"-- Provided by publisher.</abstract>
+  <targetAudience displayLabel="Audience">Ages 8-12. Dial Books for Young Readers.</targetAudience>
+  <targetAudience displayLabel="Audience">Grades 4-6. Dial Books for Young Readers.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Joseph Bruchac.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ny</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Iroquois Indians</topic>
+    <geographic>New York (State)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Iroquois Indians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Indians of North America</topic>
+    <geographic>New York (State)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Peace</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.B82816</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Peacemaker</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Dial Books for Young Readers, [2020]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781984815378</identifier>
+    <identifier type="local">(DLC) 2020020334</identifier>
+    <name>
+      <namePart>Bruchac, Joseph, 1942-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781984815385</identifier>
+  <identifier type="isbn" invalid="yes">9781984815378</identifier>
+  <identifier type="lccn">2020020335</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">200506</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607101651.4</recordChangeDate>
+    <recordIdentifier>21522734</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Peacemaker</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Peacemaker Movement.</namePart>
+    <nameIdentifier>https://id.oclc.org/worldcat/entity/E39QH7JmpY44MpWrHjy8cKJpJt</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1949</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Unknown</frequency>
+    <place>
+      <placeTerm type="text">Arcata, Calif., etc.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>[Peacemaker Movement]</namePart>
+    </agent>
+    <frequency>Every three weeks</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">microfilm</form>
+    <form authority="marccategory">microform</form>
+    <form authority="marcsmd">microfilm reel</form>
+    <form type="media" authority="rdamedia">microform</form>
+    <form type="carrier" authority="rdacarrier">microfilm reel</form>
+    <extent>volumes 28 cm</extent>
+  </physicalDescription>
+  <note type="date/sequential designation">v. 1- June 1949-</note>
+  <note type="numbering">Vols. 8 and 9 not published.</note>
+  <note type="reproduction">Microfilm. Ann Arbor, Mich., University Microfilms International. reels. 35 mm.</note>
+  <classification authority="lcc">Microfilm 06272</classification>
+  <identifier type="issn">0031-3602</identifier>
+  <identifier type="lccn">sf 86091830</identifier>
+  <identifier type="oclc">13915076</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">860722</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250922115150.0</recordChangeDate>
+    <recordIdentifier>11310390</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Peacemaker</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">n.p</placeTerm>
+    </place>
+    <dateIssued>n.d.]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>p. cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">JX1901 .P398</classification>
+  <identifier type="lccn">unk82094765</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830309</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608001601.0</recordChangeDate>
+    <recordIdentifier>6737774</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Brunstetter, Wanda E.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <nameIdentifier>https://id.oclc.org/worldcat/entity/E39PBJqbhtBGG8Kb6BbRRqk4bd</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Mystery fiction.</genre>
+  <genre authority="Library of Congress Subject Headings">Christian fiction.</genre>
+  <genre authority="lcgft">Detective and mystery fiction.</genre>
+  <genre authority="lcgft">Christian fiction.</genre>
+  <genre authority="rvmgf">Romans chre&#x301;tiens.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ohu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Uhrichsville, Ohio :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Barbour Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2025]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>317 pages ; 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"An Unresolved Mystery Holds an Amish Community in Limbo In book two of A Mifflin County Mystery series, Rosa Petersheim's disappearance continues to cause suspicion and pain to swirl in the Big Valley. Ada's best friend, Rosa, disappeared a year ago and still has not been found. In their grief and confusion, Ada and Rosa's boyfriend, Ephraim, have grown very close. But some in the community feel Ephraim is responsible for Rosa's disappearance. Now Rosa's younger sister is making accusations against Ephraim that can't be true, and he pulls away from Ada, feeling betrayed. A fire set by an arsonist might finally be the thing to reveal secrets that have long been dividing this community of friends and family. But will it be too late for love between the peacemaker and the suspect?" -- Amazon.com.</abstract>
+  <targetAudience authority="marctarget">adult</targetAudience>
+  <note type="statement of responsibility">Wanda E Brunstetter.</note>
+  <note>Includes discussion questions and a recipe.</note>
+  <subject authority="lcsh">
+    <topic>Missing persons</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Amish</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Families</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Siblings</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Man-woman relationships</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Personnes disparues</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Amish</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Familles</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Fre&#x300;res et s&#x153;urs</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>FICTION / Amish &amp; Mennonite</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>FICTION / Christian / Romance</topic>
+  </subject>
+  <subject authority="sears">
+    <topic>Amish</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="sears">
+    <topic>Missing persons</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="sears">
+    <topic>Siblings</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="sears">
+    <topic>Man-woman relationship</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="ddc">813.54</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Mifflin County mystery</title>
+      <partNumber>2</partNumber>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Brunstetter, Wanda E.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781636099200</identifier>
+  <identifier type="isbn">1636099203</identifier>
+  <identifier type="lccn">2025410122</identifier>
+  <identifier type="oclc">1464909039</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">IG#</recordContentSource>
+    <recordCreationDate encoding="marc">240916</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250724115041.7</recordChangeDate>
+    <recordIdentifier>in00024286851</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Duffey, Brenda,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Brenda Duffey Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2022.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"The year is 1720 and there are rumblings along the 240-mile stretch of the Mohawk Trail (which is today upstate New York) creating fissures that are dividing the five tribes belonging to the Iroquois Confederacy that has dominated the area in peace and prosperity since the arrival of The Peacemaker in the 11th Century. The Confederacy divided the land into five regions under the control of one of the five tribes - the Mohawk, Seneca, Cayuga, Oneida and Onondaga. Each tribe was sovereign but aligned with the other tribes in a system of government based on three principles. - Land ownership based on stewardship rather than military might. - Empowerment of women - The members of the Confederacy were matrilineal with material wealth and lands controlled by the Klan mothers. The Klan mothers also appointed the men who represented the tribes at the Grand Council and could remove these men from office if they violated any of the terms of the covenant agreements. The women also had absolute veto over any decision to go to war. - Diplomacy and settlement of disagreements at the yearly council meetings and settling these agreements in treaties called covenant chains. The members of the Confederacy had welcomed the "thirteen fires" into their League when the English first arrived at Jamestown and Plymouth, but by 1720 the Confederacy was falling apart. This was due, in part, to the continual violation of treaties made in good faith with the English concerning ownership of land. In addition, the members of the Confederacy were pulled back into competition for control of the beaver trade and ever-growing dependence on manufactured goods. The introduction of firearms and firewater further seduced the men from their commitment to peace. The tribes were also decimated by the disease of small pox which had reduced their numbers in 1720 to about half of what they were before the arrival of the Europeans. The Peacemaker is a multi-generational saga that tells of the decline of the Iroquois Confederacy and the ultimate establishment of the United States of America built upon its ashes after the American Revolution. The story covers American history from 1720 until September 11, 2001. It is America's story told through the eyes of the generations of women who have struggled to attain the power lost to them in 1789 and have worked through generations to stop the endless cycles of war, poverty, and economic depression and most recently the threat of global warming. It is a call to a powerful country facing its own decline to listen to the message given to Ayowentah (Hiawatha) by the Peacemaker in the 11th Century to bring back those principles that will lead to the establishment of a strong society that will last through the Seventh Generation and beyond"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Brenda Duffey.</note>
+  <identifier type="isbn">9781958169483</identifier>
+  <identifier type="isbn" invalid="yes">9781958169490</identifier>
+  <identifier type="lccn">2022942800</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220718</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607114716.8</recordChangeDate>
+    <recordIdentifier>22699665</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>peacemaker</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Copyright application title:">
+    <title>Break out</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="lcgft">Thrillers (Motion pictures)</genre>
+  <genre authority="lcgft">Feature films.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States</placeTerm>
+    </place>
+    <agent>
+      <namePart>s.n.</namePart>
+    </agent>
+    <dateIssued>1997</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">motion picture</form>
+    <extent>13 reels of 13 on 6 (ca. 10,980 ft.) : sd., col. ; 35 mm. ref print.</extent>
+    <extent>2 compact discs of 2 in 1 can : digital sd. ; 4 3/4 in. trk.</extent>
+  </physicalDescription>
+  <abstract type="Summary">A female nuclear scientist and a military intelligence officer team up to stop an Eastern European terrorist and a renegade Russian mercenary who have stolen nuclear weapons from the former Soviet Union and intend to use them to make a statement to the free world.</abstract>
+  <note type="statement of responsibility">director, Mimi Leder ; producers, Walter Parkes, Branko Lustig ; screenplay by Michael Schiffer.</note>
+  <note>Copyright: DreamWorks Films, LLC. NM: audio viaual elements; dramatic, musical and literary material; and, all other cinematographic material. DCR 1997; PUB 26Sep97; REG 18Dec97; PA866-501.</note>
+  <note>Digital sound track (DTS) on 2 compact discs stored in 1 film can (CGC 6159). DLC</note>
+  <note>Summary taken from Baseline.</note>
+  <note>Sources used: copyright data base; copyright data sheet; Baseline, 6-18-98.</note>
+  <note type="creation/production credits">Executive producers, Michael Grillo, Laurie MacDonald ; director of photography, Dietrich Lohmann ; editor, David Rosenbloom ; music, Hans Zimmer.</note>
+  <note type="performers">George Clooney, Nicole Kidman, Marcel Iures, Alexander Baluev, Rene Medvesek.</note>
+  <note type="acquisition">Received: 2-2-1998; ref print; copyright deposit--RNR; Copyright Collection.</note>
+  <classification authority="lcc">CGC 6153-6158 (ref print)</classification>
+  <classification authority="lcc">CGC 6159 (trk)</classification>
+  <identifier type="lccn">98510184</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">980625</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175601.9</recordChangeDate>
+    <recordIdentifier>11717162</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Augsburger, Myron S.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">tnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1987</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Nashville</placeTerm>
+    </place>
+    <agent>
+      <namePart>Abingdon Press</namePart>
+    </agent>
+    <dateIssued>c1987</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>208 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Myron S. Ausgburger.</note>
+  <note type="bibliography">Bibliography: p. 205-208.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Jesus Christ</namePart>
+    </name>
+    <topic>Person and offices</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Christian ethics</topic>
+    <topic>Mennonite authors</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Peace</topic>
+    <topic>Religious aspects</topic>
+    <topic>Mennonites</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mennonites</topic>
+    <topic>Doctrines</topic>
+  </subject>
+  <classification authority="lcc">BJ1251 .A94 1987</classification>
+  <classification authority="ddc" edition="19">241/.0497</classification>
+  <identifier type="isbn">0687303532</identifier>
+  <identifier type="isbn">9780687303533</identifier>
+  <identifier type="lccn">86026520</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">861015</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607155526.9</recordChangeDate>
+    <recordIdentifier>3825004</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Forester, C. S. (Cecil Scott),</namePart>
+    <namePart type="date">1899-1966</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Joseph</namePart>
+    </agent>
+    <dateIssued>1974</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>158 p. ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">C. S. Forester.</note>
+  <classification authority="lcc">PZ3.F75956 Pe7</classification>
+  <classification authority="lcc">PR6011.O56</classification>
+  <classification authority="ddc">823/.9/12</classification>
+  <identifier type="isbn">0718113381 :</identifier>
+  <identifier type="isbn">9780718113384</identifier>
+  <identifier type="lccn">76353123</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">760220</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607162450.9</recordChangeDate>
+    <recordIdentifier>4128704</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cherryh, C. J.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Fiction.</genre>
+  <genre authority="gsafd">Science fiction.</genre>
+  <genre authority="gsafd">Fantasy fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <copyrightDate encoding="marc">2013</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Daw Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2014]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>375 pages ; 24 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"At last--Cajeiri has his young guests from the starship, three young folk entranced by weather and trees and creatures with minds of their own. It's all he dreamed of ... But now safety is foremost: Cajeiri's grandfather has been assassinated, hostile Assassins Guild invaded Great-uncle's house, and now Bren Cameron, paidhi-aiji, who was sent to keep the aiji's son safe, has more than the young guests on his mind. The aiji-dowager knows who's to blame for the attacks, and they're going after him. The fact that the person responsible is in the heart of Assassins' Guild Headquarters, the most closely guarded fortress on the continent, is not going to stop her."--Publisher's website.</abstract>
+  <note type="statement of responsibility">C.J. Cherryh.</note>
+  <subject authority="lcsh">
+    <topic>Life on other planets</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Space warfare</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Human-alien encounters</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00963475">
+    <topic>Human-alien encounters</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00998301">
+    <topic>Life on other planets</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01128112">
+    <topic>Space warfare</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="gnd" xlink:href="(DE-588)4054021-2">
+    <topic>Science-Fiction</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="gnd" xlink:href="(DE-588)4094804-3">
+    <topic>Amerikanisches Englisch</topic>
+  </subject>
+  <classification authority="lcc">PS3553.H358 P43 2014</classification>
+  <classification authority="ddc" edition="23">813/.54</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Foreigner universe</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Cherryh, C. J.</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>DAW book collectors</title>
+      <partNumber>no. 1648</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780756408831</identifier>
+  <identifier type="isbn">0756408830</identifier>
+  <identifier type="lccn">2016297651</identifier>
+  <identifier type="oclc">852221704</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">160325</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607070849.2</recordChangeDate>
+    <recordIdentifier>19030401</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ladd, Justin.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Western stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1988</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pocket Books</namePart>
+    </agent>
+    <dateIssued>[c1988]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>254 p. : map ; 17 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Justin Ladd.</note>
+  <note>Map on endpaper.</note>
+  <classification authority="lcc">CPB Box no. 1530 vol. 21</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Abilene</title>
+      <partNumber>Book 1</partNumber>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Ladd, Justin.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">0671648977 (pbk.) :</identifier>
+  <identifier type="isbn">9780671648978</identifier>
+  <identifier type="lccn">99604247</identifier>
+  <identifier type="oclc">18056081</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">JDY</recordContentSource>
+    <recordCreationDate encoding="marc">880608</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040038.6</recordChangeDate>
+    <recordIdentifier>16381893</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bruchac, Joseph,</namePart>
+    <namePart type="date">1942-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dial Books for Young Readers,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2021.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>156 pages : maps ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A twelve-year-old Iroquois boy rethinks his calling after witnessing the arrival of a mystical figure with a message of peace in this historical novel based on the creation of the Iroquois Confederacy"-- Provided by publisher.</abstract>
+  <targetAudience displayLabel="Audience">Ages 8-12. Dial Books for Young Readers.</targetAudience>
+  <targetAudience displayLabel="Audience">Grades 4-6. Dial Books for Young Readers.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Joseph Bruchac.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ny</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Iroquois Indians</topic>
+    <geographic>New York (State)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Iroquois Indians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Indians of North America</topic>
+    <geographic>New York (State)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Peace</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.B82816 Pe 2021</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Peacemaker</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Dial Books for Young Readers, 2020</publisher>
+    </originInfo>
+    <identifier type="isbn">9781984815385</identifier>
+    <identifier type="local">(DLC) 2020020335</identifier>
+    <name>
+      <namePart>Bruchac, Joseph,</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781984815378</identifier>
+  <identifier type="isbn">9781984815392</identifier>
+  <identifier type="isbn" invalid="yes">9781984815385</identifier>
+  <identifier type="lccn">2020020334</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">200506</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607101648.1</recordChangeDate>
+    <recordIdentifier>21521939</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Peacemaker</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1988</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette of 1 ; 3/4 in. viewing copy.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">directed by Jonathan Sanger.</note>
+  <note>Copyright: Chanticleer Films--Jonathan Sanger, Jana Sue Memel. DCR 1988; PUB 15Nov88; REG 31Jul89; PA477-469.</note>
+  <note>Reference source used: COPICS data base.</note>
+  <note type="acquisition">Received: 10/24/91; viewing copy; copyright deposit--MPA; Copyright Collection.</note>
+  <classification authority="lcc">VBI 3881 (viewing copy)</classification>
+  <identifier type="lccn">92508135</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">920413</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606174440.9</recordChangeDate>
+    <recordIdentifier>11599380</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Copeland, Lori.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Christian fiction.</genre>
+  <genre authority="gsafd">Western stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2004</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Wheaton, Ill</placeTerm>
+    </place>
+    <agent>
+      <namePart>Tyndale House Publishers</namePart>
+    </agent>
+    <dateIssued>c2004</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x, 298 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Lori Copeland.</note>
+  <classification authority="lcc">PS3553.O6336 P43 2004</classification>
+  <classification authority="ddc" edition="22">813/.54</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Men of the saddle</title>
+      <partNumber>#1</partNumber>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Copeland, Lori.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">0842369309</identifier>
+  <identifier type="isbn">9780842369305</identifier>
+  <identifier type="lccn">2004017202</identifier>
+  <identifier type="oclc">56051135</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">040726</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606211335.7</recordChangeDate>
+    <recordIdentifier>13666345</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Peacemaker</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States</placeTerm>
+    </place>
+    <agent>
+      <namePart>[s.n.]</namePart>
+    </agent>
+    <dateIssued>1990</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">motion picture</form>
+    <extent>10 reels of 10 on 5 (ca. 8100) : sd., col. ; 35 mm. ref print.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">a Gibraltar Releasing Organization and Amentone Pictures, Inc. production ; director-writer, Kevin S. Tenney.</note>
+  <note>Copyright: Fries Entertainment, Inc. DCR 1990; PUB 18May90; REG 5Oct90; PA487-830.</note>
+  <note>Sources used: copyright data base; Leonard Maltin's movie and video guide, 1992.</note>
+  <note type="performers">Robert Forster, Lance Edwards, Hilary Shepard.</note>
+  <note type="acquisition">Received: 8/24/92; ref print; copyright deposit--MPA; Copyright Collection.</note>
+  <classification authority="lcc">CGB 6519-5623 (ref print)</classification>
+  <identifier type="lccn">93514471</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">931001</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606174710.5</recordChangeDate>
+    <recordIdentifier>11625249</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>peacemaker</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Carlton &amp; Porter,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Methodist Episcopal Church.</namePart>
+    <namePart>Sunday School Union.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rbgenr">Juvenile literature-1848.</genre>
+  <genre authority="Library of Congress Subject Headings">Sunday school literature-1848.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1848</dateIssued>
+    <copyrightDate encoding="marc">1848</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New-York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Published by Carlton &amp; Porter, Sunday-School Union, 200 Mulberry-Street,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1848]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>62 pages, 2 unnumbered pages : 1 illustration ; 14 cm</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note>In original publisher's binding: marbled paper over boards with a leather spine. Title stamped in gilt on spine.</note>
+  <note>Publisher's advertisement on 2 pages at end: Books for Sunday schools.</note>
+  <note>On spine: 58.</note>
+  <classification authority="lcc">PZ6 .P314 1848b</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Stories on the beatitudes</title>
+      <partNumber>no. VII</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2013660942</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140624</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607061128.5</recordChangeDate>
+    <recordIdentifier>18199386</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Forester, C. S. (Cecil Scott),</namePart>
+    <namePart type="date">1899-1966</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown, and Company</namePart>
+    </agent>
+    <dateIssued>1934</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 p. l., [3]-310 p. 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by C. S. Forester.</note>
+  <classification authority="lcc">PZ3.F75956 Pe2</classification>
+  <classification authority="lcc">PR6011.O56</classification>
+  <identifier type="lccn">34007415</identifier>
+  <identifier type="oclc">1802434</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">751103</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607234625.4</recordChangeDate>
+    <recordIdentifier>6418945</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Fury</title>
+    <partName>Peacemaker</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Peacemaker</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Ennis, Garth.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Robertson, Darick.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Palmiotti, Jimmy.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Ramos, Rodney.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Comics (Graphic works)</genre>
+  <genre authority="Library of Congress Subject Headings">War stories.</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <genre authority="fast">War stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2006</dateIssued>
+    <dateIssued encoding="marc" point="end">2006</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <place>
+      <placeTerm type="text">New York, NY</placeTerm>
+    </place>
+    <agent>
+      <namePart>Marvel Pub.</namePart>
+    </agent>
+    <dateIssued>c2006</dateIssued>
+    <frequency>Monthly</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>6 v. : chiefly col. ill. ; 26 cm.</extent>
+  </physicalDescription>
+  <note type="date/sequential designation">Began with no. 1 (Apr. 2006); ceased with no. 6 (Sept. 2006).</note>
+  <note>Writer: Garth Ennis; pencils: Darick Robertson; inks: Jimmy Palmiotti.</note>
+  <note>Inker for no. 5-6: Rodney Ramos.</note>
+  <note>"MK"--Cover.</note>
+  <note>Description based on: No. 1 (Apr. 2006); title from indicia.</note>
+  <note>Latest issue consulted: No. 6 (Sept. 2006).</note>
+  <subject>
+    <geographicCode authority="marcgac">ff-----</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Fury, Nick</namePart>
+      <namePart type="termsOfAddress">(Fictitious character)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Fury, Nick</namePart>
+      <namePart type="termsOfAddress">(Fictitious character)</namePart>
+    </name>
+  </subject>
+  <subject authority="fast">
+    <temporal>1939-1945</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1939-1945</topic>
+    <topic>Campaigns</topic>
+    <geographic>Africa, North</geographic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>War</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01710190">
+    <topic>Military campaigns</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01170328">
+    <topic>War</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01239515">
+    <geographic>North Africa</geographic>
+  </subject>
+  <classification authority="lcc">Comic Book 07963</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Marvel limited series</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2011257537</identifier>
+  <identifier type="oclc">752210931</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">INU</recordContentSource>
+    <recordCreationDate encoding="marc">090929</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607032800.9</recordChangeDate>
+    <recordIdentifier>15925687</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>India, the peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Richard, Paul,</namePart>
+    <namePart type="date">1874-1967</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Madras</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ganesh</namePart>
+    </agent>
+    <dateIssued>1951</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>35 p. 16 cm.</extent>
+  </physicalDescription>
+  <subject>
+    <geographicCode authority="marcgac">a-ii---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Kashmir</geographic>
+    <topic>Politics and government. [from old catalog]</topic>
+  </subject>
+  <classification authority="lcc">DS485.K2 R5</classification>
+  <identifier type="lccn">52040690</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821020</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608041621.1</recordChangeDate>
+    <recordIdentifier>9313845</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Peacemaker assembly</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>St. Francis Duo.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Live sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">au</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Austria]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Trost Records</namePart>
+    </agent>
+    <dateIssued>[2015]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">zxx</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">St. Francis Duo.</note>
+  <note>Compact disc.</note>
+  <note type="performers">St. Francis Duo (Steve Noble, drums, percussion ; Stephen O'Malley, guitars, amplifiers.</note>
+  <note type="venue">Recorded live, May 19, 2014, St. Francis de Sales, Philadelphia, Pa.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Noise music</topic>
+  </subject>
+  <classification authority="lcc">SDC 83324</classification>
+  <identifier type="lccn">2017622026</identifier>
+  <identifier type="issue number">TR 142 Trost Records</identifier>
+  <identifier type="oclc">946046518</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">TDF</recordContentSource>
+    <recordCreationDate encoding="marc">170503</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607075022.9</recordChangeDate>
+    <recordIdentifier>19620364</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>peacemaker's vengeance</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Svee, Gary D.,</namePart>
+    <namePart type="date">1943-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Guidall, George.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">nrt</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-nonmusical</typeOfResource>
+  <genre authority="marcgt">fiction</genre>
+  <genre authority="gsafd">Western stories.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mdu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2004</dateIssued>
+    <copyrightDate encoding="marc">2003</copyrightDate>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Prince Frederick, MD</placeTerm>
+    </place>
+    <agent>
+      <namePart>Recorded Books</namePart>
+    </agent>
+    <dateIssued>p2004, [2003]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound cassette</form>
+    <form authority="gmd">sound recording</form>
+    <extent>7 sound cassettes (9 hr., 30 min.) : analog.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Sheriff Frank Drinkwalter has faced some unscrupulous men in his time, but Jack Galt, the new blacksmith in Eagles Nest, Montana, is among the worst. Although he has no proof, Frank suspects Jack is man behind a series of recent murders. Catherine, Frank's true love, may be in harm's way, and the sheriff's only option seems to be breaking his own laws.</abstract>
+  <note type="statement of responsibility">Gary D. Svee.</note>
+  <note>Unabridged.</note>
+  <note>In container (23 cm.).</note>
+  <note type="performers">Narrated by George Guidall.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-mt</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Montana</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">RZA 8389</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Lone Star audio</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">1402598165</identifier>
+  <identifier type="isbn">9781402598166</identifier>
+  <identifier type="lccn">2005580370</identifier>
+  <identifier type="issue number">W1022 Recorded Books</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">050628</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606220339.5</recordChangeDate>
+    <recordIdentifier>14018618</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>great peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Smedley, Ralph C.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Santa Ana, Calif</placeTerm>
+    </place>
+    <agent>
+      <namePart>Toastmasters International</namePart>
+    </agent>
+    <dateIssued>1955</dateIssued>
+    <edition>[1st ed.]</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>96 p. illus. 22 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Robert, Henry M. (Henry Martyn),</namePart>
+      <namePart type="date">1837-1923</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Parliamentary practice</topic>
+  </subject>
+  <classification authority="lcc">JF515.R672 S5</classification>
+  <identifier type="lccn">55011372</identifier>
+  <identifier type="oclc">2579270</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">761124</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606160245.2</recordChangeDate>
+    <recordIdentifier>10266768</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Peacemaker bounty</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Blair, Clifford.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Western stories.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Avalon Books</namePart>
+    </agent>
+    <dateIssued>c1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>184 p. ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Clifford Blair.</note>
+  <note>"An Avalon western"--Jacket.</note>
+  <subject authority="lcsh">
+    <topic>Stark, James (Fictitious character)</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3552.L3462 P43 1998</classification>
+  <classification authority="ddc" edition="21">813/.54</classification>
+  <identifier type="isbn">0803493312</identifier>
+  <identifier type="isbn">9780803493315</identifier>
+  <identifier type="lccn">98096620</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">000229</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606181313.5</recordChangeDate>
+    <recordIdentifier>11925837</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>pugnacious peacemaker</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Wheels of if</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Turtledove, Harry.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>DeCamp, L. Sprague.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Science fiction.</genre>
+  <genre authority="gsafd">Adventure fiction.</genre>
+  <genre authority="gsafd">Suspense fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1990</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>TOR</namePart>
+    </agent>
+    <dateIssued>c1990</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1-88, 93-185 p.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Harry Turtledove.</note>
+  <note>With: The wheels of if / by L. Sprague DeCamp.</note>
+  <classification authority="lcc">CPB Box no. 1305 vol. 11</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Tor SF double</title>
+      <partNumber>no. 20</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0812502027</identifier>
+  <identifier type="isbn">9780812502022</identifier>
+  <identifier type="lccn">98818349</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">980611</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040137.5</recordChangeDate>
+    <recordIdentifier>16394282</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Peacemaker prey</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Blair, Clifford.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Western stories.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2000</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Avalon Books</namePart>
+    </agent>
+    <dateIssued>c2000</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>182 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Clifford Blair.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ok</geographicCode>
+    <geographicCode authority="marcgac">e-uk-en</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>British</topic>
+    <geographic>Oklahoma</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Stark, James (Fictitious character)</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Scientific expeditions</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Oklahoma</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3552.L3462 P47 2000</classification>
+  <classification authority="ddc" edition="21">813/.54</classification>
+  <identifier type="isbn">0803494203</identifier>
+  <identifier type="isbn">9780803494206</identifier>
+  <identifier type="lccn">00190023</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">000104</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606180934.6</recordChangeDate>
+    <recordIdentifier>11881628</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Peacemaker Pass</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dalton, Kit.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Western stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1988</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, NY</placeTerm>
+    </place>
+    <agent>
+      <namePart>Leisure Books</namePart>
+    </agent>
+    <dateIssued>c1988</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>188 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Kit Dalton.</note>
+  <classification authority="lcc">CPB Box no. 647 vol. 6</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Buckskin</title>
+      <partNumber>21</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0843926198 (pbk.) :</identifier>
+  <identifier type="isbn">9780843926194</identifier>
+  <identifier type="lccn">97817163</identifier>
+  <identifier type="oclc">18299438</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">TUL</recordContentSource>
+    <recordCreationDate encoding="marc">880802</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040239.3</recordChangeDate>
+    <recordIdentifier>16407025</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Question</title>
+    <subTitle>peacemaker</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>O'Neil, Dennis,</namePart>
+    <namePart type="date">1939-2020</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Cowan, Denys.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Jones, Malcolm,</namePart>
+    <namePart type="termsOfAddress">III.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Garzon, Carlos.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Wood, Tatjana.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Schubert, Willie.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Graphic novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>DC Comics</namePart>
+    </agent>
+    <dateIssued>c2010</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>157 p. : chiefly col. ill. ; 26 cm.</extent>
+  </physicalDescription>
+  <targetAudience>"Suggested for mature readers"--P. [4] of cover.</targetAudience>
+  <note type="statement of responsibility">Dennis O'Neil, writer ; Denys Cowan, penciller ; Malcolm Jones III, Carlos Garzon, inkers ; Tatjana Wood, colorist ; Willie Schubert, letterer.</note>
+  <note>"Originally published in single magazine form in The Question #31-36"--T.p. verso.</note>
+  <note>"6" -- spine.</note>
+  <subject authority="lcsh">
+    <topic>Vigilantes</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Organized crime</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Political corruption</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <classification authority="lcc">PN6727.O54 Q44 2010</classification>
+  <classification authority="ddc" edition="22">741.5/973</classification>
+  <identifier type="isbn">9781401227609</identifier>
+  <identifier type="lccn">2010513998</identifier>
+  <identifier type="oclc">462880875</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">101021</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607041002.5</recordChangeDate>
+    <recordIdentifier>16512433</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Peacemaker legacy</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Blair, Clifford.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Western stories.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2002</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Avalon Books</namePart>
+    </agent>
+    <dateIssued>c2002</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>182 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Clifford Blair.</note>
+  <note>"An Avalon western"--Jacket.</note>
+  <subject authority="lcsh">
+    <topic>Stark, James (Fictitious character)</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women lawyers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Inheritance and succession</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3552.L3462 P44 2002</classification>
+  <classification authority="ddc" edition="21">813/.54</classification>
+  <identifier type="isbn">0803495412</identifier>
+  <identifier type="isbn">9780803495418</identifier>
+  <identifier type="lccn">2002090089</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030326</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606200450.6</recordChangeDate>
+    <recordIdentifier>13137535</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>waterfront peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Comey, Dennis J.,</namePart>
+    <namePart type="date">1896-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1983</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Philadelphia, Pa. (5600 City Ave., Philadelphia 19131)</placeTerm>
+    </place>
+    <agent>
+      <namePart>Saint Joseph's University Press</namePart>
+    </agent>
+    <dateIssued>c1983</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xi, 202 p. : port. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Dennis J. Comey.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-pa</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Comey, Dennis J.,</namePart>
+      <namePart type="date">1896-</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Jesuits</namePart>
+    </name>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Philadelphia</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Strikes and lockouts</topic>
+    <topic>Stevedores</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Philadelphia</geographic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Arbitration, Industrial</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Philadelphia</geographic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Industrial arbitrators</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Philadelphia</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">HD5326.P5 C66 1983</classification>
+  <classification authority="ddc" edition="19">331.89/143</classification>
+  <identifier type="lccn">82060025</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">840615</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608040317.4</recordChangeDate>
+    <recordIdentifier>917559</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Counterstrike</title>
+    <partName>Peacemaker</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Peacemaker</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="mim">Television.</genre>
+  <genre authority="mim">Series.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1992</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette of 1 : sd., col. ; 3/4 in. viewing copy.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">directed by George Mendeluk.</note>
+  <note>Copyright: Alliance Communications Corporation, Gaumont Television, Atlantique Productions, S.A. Appl. au.: Cinegramme IV, Inc. DCR 1992; PUB 18Apr93; REG 19May93; PA627-298.</note>
+  <note>Number 64.</note>
+  <note>Source used: copyright data base.</note>
+  <note type="acquisition">Received: 2/2/95; viewing copy; copyright deposit--MPA; Copyright Collection.</note>
+  <classification authority="lcc">VBM 2863 (viewing copy)</classification>
+  <identifier type="lccn">95506756</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">950509</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606174929.8</recordChangeDate>
+    <recordIdentifier>11648785</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>wandering peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Plunk, Roger.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">vau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2000</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Charlottesville, VA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hampton Roads Pub.</namePart>
+    </agent>
+    <dateIssued>[c2000]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiv, 189 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Roger Plunk.</note>
+  <note>Includes index.</note>
+  <classification authority="lcc">MLCS 2004/05799 (B)</classification>
+  <identifier type="isbn">1571741798</identifier>
+  <identifier type="isbn">9781571741790</identifier>
+  <identifier type="lccn">99091425</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">991014</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606180322.7</recordChangeDate>
+    <recordIdentifier>11810248</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Peacemaker prizefight</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Blair, Clifford.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Western stories.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2001</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Avalon Books</namePart>
+    </agent>
+    <dateIssued>c2001</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>184 p. ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Clifford Blair.</note>
+  <note>"An Avalon western"--Jacket.</note>
+  <subject authority="lcsh">
+    <topic>Stark, James (Fictitious character)</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women lawyers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3552.L3462 P48 2001</classification>
+  <classification authority="ddc" edition="21">813/.54</classification>
+  <identifier type="isbn">080349470X</identifier>
+  <identifier type="lccn">00110071</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">001017</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606183723.5</recordChangeDate>
+    <recordIdentifier>12203902</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Peacemaker's journey</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Shenandoah, Joanne.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Wasinger, Tom.</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cou</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1996</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boulder, CO</placeTerm>
+    </place>
+    <agent>
+      <namePart>Silver Wave</namePart>
+    </agent>
+    <dateIssued>p2000</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Peacemaker is born (4:09) -- Good message (3:22) -- Mother of nations (4:07) -- Tadodaho/Snakes in his hair (3:48) -- Aiionwatha creates wampum (3:48) -- Aiionwatha forgives (3:49) -- Planting the tree of peace (4:32) -- Eagle watches (4:00) -- Great law of peace (3:35) -- You will have peace (4:52) -- Peace and power (3:24) -- All the Earth will see (3:33).</tableOfContents>
+  <note type="statement of responsibility">Joanne Shenandoah.</note>
+  <note>Joanne Shenandoah composed "songs which tell the story of our beloved Peacemaker who helped bring peace to the Haudenosaunee, the People of the Longhouse, known also as the Iroquois."</note>
+  <note>Compact disc.</note>
+  <note>Program notes on container insert.</note>
+  <note type="performers">All songs written and sun by Joanne Shenandoah ; Tom Wasinger, guitars, bass, bowed zither, cittern, drums, duduk, dulcimer, hammered zither, kalimba, lap steel guitar, mandolin, marxaphone, ocarina, percussion, rebab, resonating stones, udu, backing vocals with accomp. musicians.</note>
+  <note type="venue">Recorded at Indian Spring, Oneida Iroquois Territory, New York, and at Subterranean Snake Recording, Boulder, Colorado.</note>
+  <subject authority="lcsh">
+    <topic>Iroquois Indians</topic>
+    <genre>Music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Indian women</topic>
+    <geographic>New York (State)</geographic>
+    <genre>Music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Indians of North America</topic>
+    <geographic>New York (State)</geographic>
+    <genre>Music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>New Age music</topic>
+  </subject>
+  <classification authority="lcc">SDA 21856</classification>
+  <identifier type="lccn">2001539978</identifier>
+  <identifier type="issue number">SD 923 Silver Wave Records</identifier>
+  <identifier type="issue number">SD 923 Silver Wave Records</identifier>
+  <identifier type="oclc">44039943</identifier>
+  <identifier type="upc">021585092327</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OEK</recordContentSource>
+    <recordCreationDate encoding="marc">010117</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606184413.6</recordChangeDate>
+    <recordIdentifier>12280982</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>peacemaker's vengeance</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Svee, Gary D.,</namePart>
+    <namePart type="date">1943-</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Western stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2003</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pocket Star Books</namePart>
+    </agent>
+    <dateIssued>c2003</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>339 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Gary Svee.</note>
+  <classification authority="lcc">CPB Box no. 2075 vol. 6</classification>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/simon053/2003611733.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon041/2003611733.html</url>
+  </location>
+  <location>
+    <url displayLabel="Sample text" usage="primary display">http://www.loc.gov/catdir/enhancements/fy0645/2003611733-s.html</url>
+  </location>
+  <identifier type="isbn">0743463463 :</identifier>
+  <identifier type="isbn">9780743463461</identifier>
+  <identifier type="lccn">2003611733</identifier>
+  <identifier type="oclc">52327789</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/simon053/2003611733.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon041/2003611733.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">IOS</recordContentSource>
+    <recordCreationDate encoding="marc">030528</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606203239.0</recordChangeDate>
+    <recordIdentifier>13380796</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Black robe peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hopkins, Joseph G. E.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1958</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>P.J. Kenedy</namePart>
+    </agent>
+    <dateIssued>[1958]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>188 p. illus. 22 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Smet, Pierre Jean de,</namePart>
+      <namePart type="date">1801-1873</namePart>
+    </name>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Indians of North America</topic>
+    <topic>Missions</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">F591 .S632</classification>
+  <location>
+    <url displayLabel="Table of contents" usage="primary display">http://www.loc.gov/catdir/toc/fy0601/58011453.html</url>
+  </location>
+  <identifier type="lccn">58011453</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">810611</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608050307.1</recordChangeDate>
+    <recordIdentifier>9817558</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>America the peacemaker</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gil, Jaime C.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1923</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Veritas publicity bureau</namePart>
+    </agent>
+    <dateIssued>[c1923]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>p. cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Peace</topic>
+  </subject>
+  <classification authority="lcc">JX1961.U6 G5</classification>
+  <identifier type="lccn">ca 24000038</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">810223</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607230000.2</recordChangeDate>
+    <recordIdentifier>5919244</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Peacemaker"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

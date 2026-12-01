@@ -1,0 +1,3798 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>81935</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>In love with love</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Gardner, Henrietta.</namePart>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Jacobs, A. M.</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft">Songs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1888</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Chicago :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Chicago Music Co.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1888.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">notated music</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 score (8 pages)</extent>
+  </physicalDescription>
+  <note>singer; piano.</note>
+  <subject authority="lcsh">
+    <topic>Songs with piano</topic>
+  </subject>
+  <location>
+    <physicalLocation>s-Online</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/muscopyright.111293</url>
+  </location>
+  <relatedItem type="original">
+    <note>Consult staff in the Performing Arts Reading Room for assistance in locating the original.</note>
+  </relatedItem>
+  <identifier type="lccn">2025698424</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250908</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260108144930.2</recordChangeDate>
+    <recordIdentifier>in00024406218</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>In love with love</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="https://id.loc.gov/authorities/names/no89000757">
+    <namePart>Cuvillier, Charles,</namePart>
+    <namePart type="date">1877-1955</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <name type="personal" valueURI="https://id.loc.gov/authorities/names/n83044564">
+    <namePart>Ross, Adrian,</namePart>
+    <namePart type="date">1859-1933</namePart>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1920</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text"/>
+    </place>
+    <dateIssued>1920.</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score</extent>
+  </physicalDescription>
+  <note>From: The Naughty princess.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <topic>Naughty princess</topic>
+  </subject>
+  <classification authority="lcc">M1508 .Naughty princess</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/musm1508.10041227</url>
+  </location>
+  <location>
+    <url displayLabel="Other songs from show">https://hdl.loc.gov/loc.music/musm1508callno.2016760802</url>
+  </location>
+  <identifier type="lccn">2016760802</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Other songs from show">https://hdl.loc.gov/loc.music/musm1508callno.2016760802</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210827</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607110903.9</recordChangeDate>
+    <recordIdentifier>22211866</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>In love with love</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Harris, William,</namePart>
+    <namePart type="termsOfAddress">Jr.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Milton, Robert,</namePart>
+    <namePart type="date">1885-1956</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Platt, Livingston.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Ritz Theatre (Organization : New York, N.Y.)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Theater Playbills and Programs Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rbgenr">Theater programs-New York (State)-New York.</genre>
+  <genre authority="rbgenr">Theater programs-1923.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1923</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (theater program).</extent>
+  </physicalDescription>
+  <abstract type="Summary">Ritz Theatre, 48th Street, just west of Broadway, direction of William Harris, Jr., owners Lee and J.J. Shubert. William Harris, Jr. presents "In Love With Love," a comedy by Vincent Lawrence, staged by Robert Milton, scenic production by Livingston Platt. Dresses by Gilbert Clark, scenes painted by W. Oden Waller.</abstract>
+  <note>Ritz Theatre [New York, N.Y.], week beginning Monday evening, November 5, 1923, matinees Wednesday and Saturday.</note>
+  <note>Title devised by Library staff.</note>
+  <note>Cast: Maryland Morne, Edward Donnelly, Lynn Fontanne, Henry Hull, Robert Strange, Ralph Morgan, Wanda Lyon.</note>
+  <note>With color illustrated covers and color advertisements for Kelly Springfield Tires, Murad cigarettes and Djer-Kiss cosmetics.</note>
+  <note>In: American theater programs of the late 19th and 20th centuries (Library of Congress).</note>
+  <subject>
+    <hierarchicalGeographic>
+      <country>United States</country>
+      <state>New York</state>
+      <city>New York</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">PN2093 .A44 1877 no. Thr.  E/I</classification>
+  <relatedItem>
+    <titleInfo>
+      <title>In love with love</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Lawrence, Vincent,</namePart>
+      <namePart type="date">1890-1946</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">2011675971</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120111</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607045304.3</recordChangeDate>
+    <recordIdentifier>17116444</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>In love with love ; Angry</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>In love with love</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Angry</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">19uu</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">United States : </placeTerm>
+    </place>
+    <agent>
+      <namePart>Vocalion</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc :  analog, 78 rpm, mono. ;  10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">shellac</form>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">78 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">coarse groove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">mono</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">In love with love /  Hill-Osborne (Tiny Hill &amp; His Orch; Vocal chorus Allan De Witt)  (Fox Trot) --  Angry /  Mecum-H. &amp; M. Brunies-Cassard (Tiny Hill &amp; His Orch; Vocal chorus Tiny Hill)  (Fox Trot).</tableOfContents>
+  <note>MARC record derived from legacy system without cataloger review.</note>
+  <note type="performers">Tiny Hill &amp; His Orch; Vocal chorus Allan De Witt ; Tiny Hill &amp; His Orch; Vocal chorus Tiny Hill</note>
+  <classification authority="lcc">Vocalion 4957</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>In love with love</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Angry</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025741035</identifier>
+  <identifier type="issue number">4957 Vocalion</identifier>
+  <identifier type="matrix number">24714 Vocalion</identifier>
+  <identifier type="matrix number">24715 Vocalion</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">260521</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260521201112.8</recordChangeDate>
+    <recordIdentifier>in00024703593</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Angry ; In love with love</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Angry</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>In love with love</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">19uu</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">United States : </placeTerm>
+    </place>
+    <agent>
+      <namePart>Okeh</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc :  analog, 78 rpm, mono. ;  10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">shellac</form>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">78 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">coarse groove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">mono</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Angry /  Mecum-H. and M. Brunies-Cassard (Tiny Hill and his Orchestra; Tiny Hill, vocalist)  (Fox trot) --  In love with love /  Hill-Osborne (Tiny Hill and his Orchestra; Allan De Witt, vocalist)  (Fox trot).</tableOfContents>
+  <note>MARC record derived from legacy system without cataloger review.</note>
+  <note type="performers">Tiny Hill and his Orchestra; Tiny Hill, vocalist ; Tiny Hill and his Orchestra; Allan De Witt, vocalist</note>
+  <classification authority="lcc">Okeh 4957</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Angry</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>In love with love</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025718898</identifier>
+  <identifier type="issue number">4957 Okeh</identifier>
+  <identifier type="matrix number">W 24715A Okeh</identifier>
+  <identifier type="matrix number">W 24714A Okeh</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">260521</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260521200832.7</recordChangeDate>
+    <recordIdentifier>in00024683724</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Lonely ; In love with love</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Lonely</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>In love with love</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">19uu</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">United States : </placeTerm>
+    </place>
+    <agent>
+      <namePart>Cameo</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc :  analog, 78 rpm, mono. ;  10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">shellac</form>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">78 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">coarse groove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">mono</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Lonely /  Grey-Navarro-Stothart (The Clevelanders)  (Fox Trot) --  In love with love /  Gold-Reynolds (Cliff Roberts' Dance Orchestra)  (Waltz).</tableOfContents>
+  <note>MARC record derived from legacy system without cataloger review.</note>
+  <note type="performers">The Clevelanders ; Cliff Roberts' Dance Orchestra</note>
+  <classification authority="lcc">Cameo 0429</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Lonely</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>In love with love</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025643424</identifier>
+  <identifier type="issue number">0429 Cameo</identifier>
+  <identifier type="matrix number">19836 Cameo</identifier>
+  <identifier type="matrix number">19236 Cameo</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">260520</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260520203834.8</recordChangeDate>
+    <recordIdentifier>in00024663704</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>McKuen, Rod.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1970</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Stanyan Books</namePart>
+    </agent>
+    <dateIssued>[c1970]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>45 p. 20 cm.</extent>
+  </physicalDescription>
+  <note>Poems.</note>
+  <classification authority="lcc">PS3525.A264 W5</classification>
+  <classification authority="ddc">811/.5/4</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>A Stanyan book</title>
+      <partNumber>17</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">72144395</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">710702</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608014816.7</recordChangeDate>
+    <recordIdentifier>773278</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Moon river</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Hello Dolly</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Fly me to the moon</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>In other words</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Yesterday</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Man and a woman</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Music to watch girls by</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Spanish flea</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Days of wine and roses</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Lara's theme</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>I will wait for you</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Lover's concerto</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Jankowski, Horst.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1967</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Chicago?]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Mercury</namePart>
+    </agent>
+    <dateIssued>[1967?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">zxx</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc (32 min.) : analog, 33 1/3 rpm, stereo ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Moon river -- Hello Dolly -- Fly me to the moon (In other words) -- Yesterday -- A man and a woman -- Music to watch girls by -- Spanish flea -- The days of wine and roses -- Lara's theme (from "Doctor Zhivago") -- I will wait for you -- A lover's concerto.</tableOfContents>
+  <note>Popular music for piano with orchestra.</note>
+  <note>Program notes on container.</note>
+  <subject authority="fast">
+    <temporal>1961-1970</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>1961-1970</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Piano music</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Musique populaire</topic>
+    <temporal>1961-1970</temporal>
+  </subject>
+  <subject authority="rvm">
+    <topic>Piano, Musique de</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01063403">
+    <topic>Piano music</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01071422">
+    <topic>Popular music</topic>
+  </subject>
+  <classification authority="lcc">1LP 17601</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Moon river</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Hello Dolly</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Fly me to the moon</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>In other words</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Yesterday</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Man and a woman</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Music to watch girls by</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Spanish flea</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Days of wine and roses</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Lara's theme</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>I will wait for you</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Lover's concerto</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">94767016</identifier>
+  <identifier type="issue number">SR-61125 Mercury</identifier>
+  <identifier type="oclc">12802705</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OBgU</recordContentSource>
+    <recordCreationDate encoding="marc">851116</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607224134.1</recordChangeDate>
+    <recordIdentifier>5725353</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>I love you ; Falling in love with love</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>I love you</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Falling in love with love</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">19uu</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">United States : </placeTerm>
+    </place>
+    <agent>
+      <namePart>Columbia</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc :  analog, 78 rpm, mono. ;  10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">shellac</form>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">78 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">coarse groove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">mono</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">I love you /  Cole Porter (Ris Stevens; Sylvan Shulman, conductor)  (Mezze-soprano with orchestra) --  Falling in love with love /  Hart-Rodgers (Ris Stevens; Sylvan Shulman, conductor)  (Mezze-soprano with orchestra).</tableOfContents>
+  <note>MARC record derived from legacy system without cataloger review.</note>
+  <note type="performers">Ris Stevens; Sylvan Shulman, conductor</note>
+  <classification authority="lcc">Columbia 4333 M</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>I love you</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Falling in love with love</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025759490</identifier>
+  <identifier type="issue number">4333 M Columbia</identifier>
+  <identifier type="matrix number">HCO 1439 Columbia</identifier>
+  <identifier type="matrix number">HCO 1450 Columbia</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">260522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260522164922.2</recordChangeDate>
+    <recordIdentifier>in00024727356</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>In love with Love</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Fremantle, Anne,</namePart>
+    <namePart type="date">1909-2002</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Fremantle, Christopher.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1978</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Paulist Press</namePart>
+    </agent>
+    <dateIssued>c1978</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xii, 170 p. ; 19 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">edited [and translated] by Anne and Christopher Fremantle.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <topic>God</topic>
+    <topic>Poetry</topic>
+  </subject>
+  <classification authority="lcc">PN6110.G58 I5</classification>
+  <classification authority="ddc">808.81/5</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The Spiritual masters</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0809121360 :</identifier>
+  <identifier type="isbn">9780809121366</identifier>
+  <identifier type="lccn">78064360</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">781212</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607154147.0</recordChangeDate>
+    <recordIdentifier>3684382</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>In love with love</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="mim">Music videos.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States</placeTerm>
+    </place>
+    <agent>
+      <namePart>s.n.]</namePart>
+    </agent>
+    <dateIssued>1987</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette of 1 (VHS) (ca. 3 min.) : sd., col. ; 1/2 in. viewing copy.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility"> director, by Jeff Baynes.</note>
+  <note>Copyright: The David Geffen Company. NM: all other cinematographic work. DCR 1987; PUB 5Jun87; REG 28Jun88; PA385-666.</note>
+  <note>Sources used: copyright data base and copyright data sheet.</note>
+  <note type="performers">Performer: Debbie Harry.</note>
+  <note type="acquisition">Received: 7-7-95; viewing copy; copyright deposit--RNR; Copyright Collection.</note>
+  <classification authority="lcc">VAE 0121 (viewing copy)</classification>
+  <identifier type="lccn">95521091</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">951102</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175040.0</recordChangeDate>
+    <recordIdentifier>11661624</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Looking back with love</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Love, Mike,</namePart>
+    <namePart>1941-</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+    <nameIdentifier>https://id.oclc.org/worldcat/entity/E39PBJfcQDD93vWx9HHPVX8t8C</nameIdentifier>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Popular music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1981</dateIssued>
+    <copyrightDate encoding="marc">1981</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Beverly Hills, California :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Boardwalk Records,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1981]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : analog, 33 1/3 rpm stereo ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Looking back with love (3:38) -- On and on and on (3:02) -- Runnin' around the world (2:48) -- Over and over (2:16) -- Rockin' the man in the boat (3:20) -- Calendar girl (3:16) -- Be my baby (2:39) -- One good reason (4:08) -- Teach me tonight (3:28) -- Paradise found (3:51).</tableOfContents>
+  <note type="statement of responsibility">Mike Love.</note>
+  <note>Title from disc label.</note>
+  <note type="performers">Mike Love, vocals ; with instrumental ensemble.</note>
+  <note type="venue">Recorded 1981 June-September in Santa Barbara and Los Angeles.</note>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>1981-1990</temporal>
+  </subject>
+  <classification authority="lcc">1LP 28256</classification>
+  <identifier type="lccn">2026142982</identifier>
+  <identifier type="issue number">NB1 33242 Boardwalk Records</identifier>
+  <identifier type="oclc">42259701</identifier>
+  <identifier type="upc">079123324218</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">ZCU</recordContentSource>
+    <recordCreationDate encoding="marc">990806</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260605205903.5</recordChangeDate>
+    <recordIdentifier>in00024753647</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>From Hollywood with love</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Love, Bessie.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Elm Tree Books</namePart>
+    </agent>
+    <dateIssued>1977</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>160 p. : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Bessie Love.</note>
+  <note>Includes index.</note>
+  <note type="bibliography">"Filmography": p. 148-156.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Love, Bessie.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Motion picture actors and actresses</topic>
+    <geographic>United States</geographic>
+    <topic>Biography</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Hollywood (Los Angeles, Calif.)</geographic>
+    <topic>History</topic>
+  </subject>
+  <classification authority="lcc">PN2287.L657 A34</classification>
+  <classification authority="ddc">791.43/028/0924</classification>
+  <identifier type="isbn">0241893429 :</identifier>
+  <identifier type="isbn">9780241893425</identifier>
+  <identifier type="lccn">77373530</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">780118</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607154038.8</recordChangeDate>
+    <recordIdentifier>3672137</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Raggedy Ann ; In love with love</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Raggedy Ann</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>In love with love</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">19uu</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">United States : </placeTerm>
+    </place>
+    <agent>
+      <namePart>Edison</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc :  analog, 78 rpm, mono. ;  10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">shellac</form>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">78 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">coarse groove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">mono</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Raggedy Ann /  Jerome Kern (Broadway Dance Orchestra)  (Fox trot) --  In love with love /  Jerome Kern (Broadway Dance Orchestra)  (Fox trot).</tableOfContents>
+  <note>MARC record derived from legacy system without cataloger review.</note>
+  <note type="performers">Broadway Dance Orchestra</note>
+  <classification authority="lcc">Edison 51283 L</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Raggedy Ann</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>In love with love</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025612575</identifier>
+  <identifier type="issue number">51283 L Edison</identifier>
+  <identifier type="matrix number">9297-B-1 Edison</identifier>
+  <identifier type="matrix number">9298-B-1 Edison</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">260519</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260519215026.1</recordChangeDate>
+    <recordIdentifier>in00024629909</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Falling in love with love ; Brazil</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Falling in love with love</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Brazil</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">19uu</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">United States : </placeTerm>
+    </place>
+    <agent>
+      <namePart>Victor</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc :  analog, 78 rpm, mono. ;  10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">shellac</form>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">78 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">coarse groove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">mono</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Falling in love with love /  Hart-Rodgers-Whittemore and Lowe, arrangers (Arthur Whittemore and Jack Lowe, duo-pianists with orchestra; Russ Case, conductor)  (Popular instrumental) --  Brazil /  Russell-Barroso-Whittemore and Lowe, arrangers (Arthur Whittemore and Jack Lowe, duo-pianists with orchestra; Russ Case, conductor)  (Popular instrumental).</tableOfContents>
+  <note>MARC record derived from legacy system without cataloger review.</note>
+  <note type="performers">Arthur Whittemore and Jack Lowe, duo-pianists with orchestra; Russ Case, conductor</note>
+  <classification authority="lcc">Victor 20-1823</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Falling in love with love</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Brazil</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025729442</identifier>
+  <identifier type="issue number">20-1823 Victor</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">260521</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260521200947.9</recordChangeDate>
+    <recordIdentifier>in00024692980</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Raggedy Ann ; In love with love</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Raggedy Ann</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>In love with love</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">19uu</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">United States : </placeTerm>
+    </place>
+    <agent>
+      <namePart>Puretone</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc :  analog, 78 rpm, mono. ;  10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">shellac</form>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">78 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">coarse groove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">mono</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Raggedy Ann /  Anne Caldwell-Jerome Kern (Broadway Melody Makers)  (Fox trot) --  In love with love /  Jerome Kern (Broadway Melody Makers)  (Fox trot).</tableOfContents>
+  <note>MARC record derived from legacy system without cataloger review.</note>
+  <note type="performers">Broadway Melody Makers</note>
+  <classification authority="lcc">Puretone 11328</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Raggedy Ann</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>In love with love</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025728979</identifier>
+  <identifier type="issue number">11328 Puretone</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">260521</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260521200936.7</recordChangeDate>
+    <recordIdentifier>in00024691434</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Falling in love with love ; Jalousie</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Falling in love with love</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Jalousie</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">19uu</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">United States : </placeTerm>
+    </place>
+    <agent>
+      <namePart>Decca</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc :  analog, 78 rpm, mono. ;  10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">shellac</form>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">78 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">coarse groove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">mono</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Falling in love with love /  Richard Rodgers-Lorenz Hart (Ruby Newman and his orchestra)  (Instrumental waltz) --  Jalousie /  Vera Bloom-Jacob Gade (Ruby Newman and his orchestra)  (Instrumental tango).</tableOfContents>
+  <note>MARC record derived from legacy system without cataloger review.</note>
+  <note type="performers">Ruby Newman and his orchestra</note>
+  <classification authority="lcc">Decca 3139</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Falling in love with love</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Jalousie</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025646563</identifier>
+  <identifier type="issue number">3139 Decca</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">260520</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260520203851.4</recordChangeDate>
+    <recordIdentifier>in00024666394</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Falling in love with love ; Imagination</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Falling in love with love</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Imagination</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">19uu</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">United States : </placeTerm>
+    </place>
+    <agent>
+      <namePart>Decca</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc :  analog, 78 rpm, mono. ;  12 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">shellac</form>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>12 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">78 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">coarse groove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">mono</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Falling in love with love /  Richard Rodgers-Lorenz Hart (Fred Waring and his Pennsylvanians; Jane Wilson)  (Vocal with glee club and orchestra) --  Imagination /  Johnny Burke-Jimmy Van Heusen (Fred Waring and his Pennsylvanians).</tableOfContents>
+  <note>MARC record derived from legacy system without cataloger review.</note>
+  <note type="performers">Fred Waring and his Pennsylvanians; Jane Wilson ; Fred Waring and his Pennsylvanians</note>
+  <classification authority="lcc">Decca 29219</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Falling in love with love</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Imagination</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025742541</identifier>
+  <identifier type="issue number">29219 Decca</identifier>
+  <identifier type="matrix number">WX 72262A4 Decca</identifier>
+  <identifier type="matrix number">WX 72320A1 Decca</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">260522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260522164721.6</recordChangeDate>
+    <recordIdentifier>in00024709957</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>From Eden with love</title>
+    <partNumber>No. 5</partNumber>
+    <partName>From Eden with love</partName>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1980</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">1986</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[198-]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy 1 videocassette : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <note>Information from preliminary cards.</note>
+  <note type="acquisition">Received: 05/27/86 viewing copy; copyright deposit--407; Copyright Collection.</note>
+  <classification authority="lcc">VAA 6723 (viewing copy)</classification>
+  <relatedItem type="original">
+    <titleInfo>
+      <title>From Eden with love. No. 5, From Eden with love</title>
+    </titleInfo>
+    <note>AVCMS</note>
+    <identifier type="local">(DLC) 2042728</identifier>
+  </relatedItem>
+  <identifier type="lccn">91731278</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">910621</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260107151737.3</recordChangeDate>
+    <recordIdentifier>11568555</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>For the love of him</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Happy heart</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Something</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Yesterday is crowding my world</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Come Saturday morning</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Goin' South</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Give a woman love</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Help yourself</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Easy come, easy go</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Bridge over troubled water</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Comes the sun</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Tell him I love him</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Martin, Bobbi.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Holdridge, Lee,</namePart>
+    <namePart type="date">1944-</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">arr</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Tweedy, Don.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">arr</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1970</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Los Angeles</placeTerm>
+    </place>
+    <agent>
+      <namePart>United Artists</namePart>
+    </agent>
+    <dateIssued>[1970]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc (35 min.) : analog, 33 1/3 rpm, stereo. ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">For the love of him -- Happy heart -- Something -- Yesterday is crowding my world -- Come Saturday morning -- Goin' South -- Give a woman love -- Help yourself -- Easy come, easy go -- Bridge over troubled water -- Comes the sun -- Tell him I love him.</tableOfContents>
+  <note type="statement of responsibility">Bobbi Martin.</note>
+  <note>Popular songs.</note>
+  <note>Notes by Bobbi Martin on container.</note>
+  <note type="performers">Bobbie Martin ; with orchestra ; Lee Holdridge or Don Tweedy, arrangers.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1961-1970</temporal>
+  </subject>
+  <classification authority="lcc">United Artists UAS 6755</classification>
+  <identifier type="lccn">95789974</identifier>
+  <identifier type="issue number">UAS 6755 United Artists</identifier>
+  <identifier type="oclc">15647317</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OBgU</recordContentSource>
+    <recordCreationDate encoding="marc">870507</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607224522.1</recordChangeDate>
+    <recordIdentifier>5764463</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Whittaker, Roger.</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1980</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>RCA Victor</namePart>
+    </agent>
+    <dateIssued>p1980</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc (45 min.) : 33 1/3 rpm, stereo. ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Love will (2 min., 51 sec.) -- Don't fight (2 min., 53 sec.) -- My son (3 min., 30 sec.) -- One another (2 min., 46 sec.) -- For I loved you (4 min., 25 sec.) -- I am but a small voice (3 min., 54 sec.) -- Tall dark stranger (3 min., 28 sec.) -- Newport Belle (5 min., 20 sec.) -- I would if I could (3 min., 7 sec.) -- See you shine (3 min.) -- A man without love (3 min., 56 sec.) -- Goodbye (3 min., 29 sec.).</tableOfContents>
+  <note type="statement of responsibility">[written and performed by] Roger Whittaker.</note>
+  <note>Lyrics on inner liner.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-uk-en</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>1971-1980</temporal>
+  </subject>
+  <classification authority="lcc">RCA Victor AFL1-3778</classification>
+  <identifier type="lccn">96750950</identifier>
+  <identifier type="issue number">AFL1-3778 RCA Victor</identifier>
+  <identifier type="oclc">7532825</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">InE</recordContentSource>
+    <recordCreationDate encoding="marc">810626</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607224604.6</recordChangeDate>
+    <recordIdentifier>5771281</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Berkley Books</namePart>
+    </agent>
+    <dateIssued>2002</dateIssued>
+    <edition>Berkley trade pbk. ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>298 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Pieces of dreams / Jennifer Blake -- Liar's moon / Kristin Hannah -- A midsummer day's dream / Linda Lael Miller.</tableOfContents>
+  <note type="statement of responsibility">Jennifer Blake, Kristin Hannah, Linda Lael Miller.</note>
+  <subject authority="lcsh">
+    <topic>Romance fiction, American</topic>
+  </subject>
+  <classification authority="lcc">PS648.L6 W57 2002</classification>
+  <classification authority="ddc" edition="21">813/.08508</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Pieces of dreams</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Blake, Jennifer,</namePart>
+      <namePart type="date">1942-</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Liar's moon</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Hannah, Kristin.</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Midsummer day's dream</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Miller, Linda Lael.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">0425184951</identifier>
+  <identifier type="isbn">9780425184950</identifier>
+  <identifier type="lccn">2002022348</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0717/2002022348-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0717/2002022348-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020214</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606192155.2</recordChangeDate>
+    <recordIdentifier>12685054</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ali, Ghulam,</namePart>
+    <namePart type="date">1940-</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1994</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Calcutta</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Middx., U.K</placeTerm>
+    </place>
+    <agent>
+      <namePart>Concord Records</namePart>
+    </agent>
+    <agent>
+      <namePart>Distributed by ABC Magazine Distributors</namePart>
+    </agent>
+    <dateIssued>[1994?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">urd</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Rooh jab wajd mein aye / lyric, Ahmed Faraz -- Zulf raaton si hai -- Sochte aur jaagte / lyric, Atahar Nafeez -- Gham hai ya khushi hai tu / lyric, Nasir Kazmi -- Teri baaten hi sunane aye / lyric, Ahmed Faraz -- Sab kuchh kais achha achha lagta tha / lyric, Razi Tiramzi.</tableOfContents>
+  <note type="statement of responsibility">Ghulam Ali.</note>
+  <note>Concord Records: 02015.</note>
+  <note>Ghazals.</note>
+  <note>Sung in Urdu.</note>
+  <note>Compact disc.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-ii---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ghazals, Urdu</topic>
+    <geographic>India</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Music</topic>
+    <geographic>India</geographic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00942372">
+    <topic>Ghazals, Urdu</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01030269">
+    <topic>Music</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01210276">
+    <geographic>India</geographic>
+  </subject>
+  <classification authority="lcc">SDD 25542</classification>
+  <identifier type="lccn">95900656</identifier>
+  <identifier type="oclc">33443752</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">950829</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607224522.6</recordChangeDate>
+    <recordIdentifier>5764561</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Williams, Joe,</namePart>
+    <namePart type="date">1918-1999</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Carter, Benny.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">arr</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">cnd</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1972</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Hollywood, Calif</placeTerm>
+    </place>
+    <agent>
+      <namePart>Temponic</namePart>
+    </agent>
+    <dateIssued>p1972</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : analog, 33 1/3 rpm ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Care -- I'm a lucky guy -- Once upon a happy time -- Right here in my heart -- God bless you.</tableOfContents>
+  <note>Brief record.</note>
+  <note type="performers">Joe Williams, vocals ; orchestra arranged and conducted by Benny Carter.</note>
+  <subject authority="lcsh">
+    <topic>Jazz vocals</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>1971-1980</temporal>
+  </subject>
+  <classification authority="lcc">Temponic TB-29561</classification>
+  <identifier type="lccn">95787409</identifier>
+  <identifier type="issue number">TB-29561 Temponic</identifier>
+  <identifier type="oclc">33056864</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">950829</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607224510.1</recordChangeDate>
+    <recordIdentifier>5762167</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Khorshid, Omar,</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Folk-rock music.</genre>
+  <genre authority="lcgft">Psychedelic rock music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[United Kingdom] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Wewantsounds :</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <agent>
+      <namePart>Voice of Lebanon,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2021]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">zxx</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : analog, 33 1/3 rpm, stereo ; 12 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">vinyl</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">33 1/3 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">microgroove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Ahwak -- Habibati -- Hebbina hebbina -- Ya nassini -- Zorba -- Banadi aleyk -- Beyni ou beynak -- Ana lak ala toul -- Rahbaniyat -- Samai el eryan.</tableOfContents>
+  <note type="statement of responsibility">Omar Khorshid.</note>
+  <note>Title from disc label.</note>
+  <note>Selections also printed in Arabic.</note>
+  <note type="performers">Omar Khorshid.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-le---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <geographic>Lebanon</geographic>
+    <temporal>1971-1980</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Folk-rock music</topic>
+    <geographic>Lebanon</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Psychedelic rock music</topic>
+    <geographic>Lebanon</geographic>
+  </subject>
+  <classification authority="lcc">1LP 19490</classification>
+  <identifier type="lccn">2025147241</identifier>
+  <identifier type="issue number">WWSLP045 Wewantsounds</identifier>
+  <identifier type="issue number">045 Wewantsounds</identifier>
+  <identifier type="oclc">1243626528</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">TDF</recordContentSource>
+    <recordCreationDate encoding="marc">250610</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250630035748.0</recordChangeDate>
+    <recordIdentifier>24240191</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lin, Yali.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Small Press Expo Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Comic books, strips, etc.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Place of publication not identified] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Yali Lin,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>c2006.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[20 pages] : black-and-white illustrations ; 22 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Yali Lin.</note>
+  <note>Title from cover.</note>
+  <classification authority="lcc">Comic Book 10663</classification>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">141015</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607062044.5</recordChangeDate>
+    <recordIdentifier>18335242</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Charles Tolliver Big Band with love</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Charles Tolliver Big Band.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Tolliver, Charles.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2006</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Blue Note/Mosaic Records</namePart>
+    </agent>
+    <dateIssued>p2006</dateIssued>
+    <dateCaptured>20060602</dateCaptured>
+    <dateCaptured>20060603</dateCaptured>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">zxx</languageTerm>
+  </language>
+  <language objectPart="accompanying material">
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Rejoicin' (6:19) -- With love (9:24) -- 'Round midnight (9:08) -- Mournin' variations (10.55) -- Right now (6:29) -- Suspicion (8:36) -- Hit the spot (8:06)</tableOfContents>
+  <note type="statement of responsibility">Charles Tolliver Big Band.</note>
+  <note>Big band jazz.</note>
+  <note>Compact disc.</note>
+  <note>Program notes by Gil Noble and Charles Tolliver ([12] p. : ill.) inserted in container.</note>
+  <note type="performers">Charles Tolliver, trumpet ; the Charles Tolliver Big Band (David Guy, Chris Albert, Keyon Harrold, David Weiss, James Zollar, trumpet ; Joe Fiedler, Clark Gayton, Stafford Hunter, Jason Jackson, trombone ; Aaron Johnson, bass trombone, tuba ; Todd Bashore, Bill Saxton, Howard Johnson, saxophone, clarinet ; Jimmy Cozier, Billy Harper, saxophone ; Craig Handy, saxophone, clarinet, flute ; Stanley Cowell, Robert Glasper, piano ; Cecil McBee, bass ; Victor Lewis, drums) ; with special guest Ched Tolliver, guitar (track 6).</note>
+  <note type="venue">Recorded June 2-3, 2006 at Bennett Studios, Englewood, N.J.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Big band music</topic>
+  </subject>
+  <classification authority="lcc">SDB 78003</classification>
+  <identifier type="lccn">2008644501</identifier>
+  <identifier type="issue number">0946 3 69315 2 4 Blue Note/Mosaic Records</identifier>
+  <identifier type="oclc">81296714</identifier>
+  <identifier type="upc">094636931524</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">ZPP</recordContentSource>
+    <recordCreationDate encoding="marc">081024</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607025701.3</recordChangeDate>
+    <recordIdentifier>15497488</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Anita, with love</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bryant, Anita.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mou</placeTerm>
+    </place>
+    <dateIssued encoding="marc">199u</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Branson, MO</placeTerm>
+    </place>
+    <agent>
+      <namePart>A. Bryant, Inc.</namePart>
+    </agent>
+    <dateIssued>[199-?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">I am what I am -- How great thou art -- The old rugged Cross -- In the garden -- Trusting and believing -- Second sight -- Softly and tenderly -- God bless America -- Amazing grace -- Battle hymn of the republic.</tableOfContents>
+  <note type="statement of responsibility">Anita [Bryant].</note>
+  <note>Hymns and patriotic songs.</note>
+  <note>Compact disc.</note>
+  <note type="performers">Anita Bryant, vocals; with acc.</note>
+  <note type="venue">Recorded at Digital Services Recording, Houston, Tex.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Hymns, English</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Patriotic music</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00965547">
+    <topic>Hymns, English</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01055120">
+    <topic>Patriotic music</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01204155">
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">SDC 71626</classification>
+  <identifier type="lccn">2016625990</identifier>
+  <identifier type="issue number">ABI 1002CD A. Bryant, Inc.</identifier>
+  <identifier type="oclc">51336151</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">CPL</recordContentSource>
+    <recordCreationDate encoding="marc">160912</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607072515.3</recordChangeDate>
+    <recordIdentifier>19271246</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Subtitle on cover:">
+    <title>Ten heartwarming stories of chimpanzees in the wild</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Goodall, Jane,</namePart>
+    <namePart type="date">1934-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Marks, Alan,</namePart>
+    <namePart type="date">1957-</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>North-South Books</namePart>
+    </agent>
+    <dateIssued>1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill. ; 26 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">A collection of stories based on the author's experiences with chimpanzees in Gombe Stream National Park in Tanzania over a period of almost forty years.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Jane Goodall ; illustrated by Alan Marks.</note>
+  <subject>
+    <geographicCode authority="marcgac">f-tz---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Chimpanzees</topic>
+    <geographic>Tanzania</geographic>
+    <geographic>Gombe Stream National Park</geographic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Chimpanzees</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Animal behavior</topic>
+  </subject>
+  <classification authority="lcc">QL737.P96 G588 1998</classification>
+  <classification authority="ddc" edition="21">599.885</classification>
+  <identifier type="isbn">1558589112</identifier>
+  <identifier type="isbn">1558589120</identifier>
+  <identifier type="isbn">9781558589117</identifier>
+  <identifier type="isbn">9781558589124</identifier>
+  <identifier type="lccn">97049948</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">971110</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608005115.6</recordChangeDate>
+    <recordIdentifier>711417</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Fatback (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1983</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Spring Records</namePart>
+    </agent>
+    <dateIssued>p1983</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : analog, 33 1/3 rpm, stereo. ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">He's a freak, undercover -- I found lovin' -- Rasta jam -- I wanna be your lover -- Wide glide -- I love your body language -- Please stay.</tableOfContents>
+  <note>Brief record.</note>
+  <note type="performers">Performed by Fatback Band.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>1981-1990</temporal>
+  </subject>
+  <classification authority="lcc">Spring Records SPR-33-6741</classification>
+  <identifier type="lccn">95786741</identifier>
+  <identifier type="issue number">SPR-33-6741 Spring Records</identifier>
+  <identifier type="oclc">32988905</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">950815</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607224506.9</recordChangeDate>
+    <recordIdentifier>5761504</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Vinton, Bobby.</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1974</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Epic</namePart>
+    </agent>
+    <dateIssued>p1974</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : analog, 33 1/3 rpm, stereo. ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Seasons in the sun -- And I love you so -- When you love -- Moody -- She's gotta be a saint -- Sealed with a kiss -- Hurt -- I love you the way you are -- Clinging vine -- I can't believe that it's all over.</tableOfContents>
+  <note type="statement of responsibility">Bobby Vinton.</note>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>1971-1980</temporal>
+  </subject>
+  <classification authority="lcc">Epic PE 32921</classification>
+  <identifier type="lccn">93727954</identifier>
+  <identifier type="issue number">PE 32921 Epic</identifier>
+  <identifier type="oclc">9551686</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">NjWhiM</recordContentSource>
+    <recordCreationDate encoding="marc">931020</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607223819.5</recordChangeDate>
+    <recordIdentifier>5693001</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Bennett, Tony,</namePart>
+    <namePart type="date">1926-2023</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Bunch, John.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Farnon, Robert,</namePart>
+    <role>
+      <roleTerm type="text">arr</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>London Philharmonic Orchestra.</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1972</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">n.p.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Columbia KC 31460. [1972]</namePart>
+    </agent>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="gmd">Sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <extent>2 s. 12 in. 33 1/3 rpm. stereophonic.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Here's that rainy day.--Remind me.--Maybe this time.--The Riviera.--Street of dreams.--Love.--Twilight world.--Lazy day.--Easy come, easy go.--Harlem butterfly.--Dream.</tableOfContents>
+  <note>Songs; Tony Bennett; John Bunch, piano; London Philharmonic Orchestra; Robert Farnon, arranger-conductor.</note>
+  <note>Program notes by Pearl Bailey on slipcase.</note>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>1971-1980</temporal>
+  </subject>
+  <identifier type="lccn">72761511</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">860530</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608021832.8</recordChangeDate>
+    <recordIdentifier>8053056</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lester, Joe,</namePart>
+    <namePart type="date">1950-</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Country music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">txu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1995</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Houston, TX :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lasting Treasures Records ;</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">Nashville :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Chosen Few Productions,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1995]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">I need a place to go crazy -- What's her name -- Where do I belong -- Hurtin' cowboy -- It hurts -- What if -- Jota jota -- 35 and climbin' -- I forgot to say goodbye -- Grandma served the Lord.</tableOfContents>
+  <note type="statement of responsibility">Joe Lester.</note>
+  <note>Title from disc label.</note>
+  <note>Songs written and co-written by Loe Lester.</note>
+  <note type="performers">Joe Lester ; with accompanying musicians.</note>
+  <note type="venue">Recorded Nashville, Tennessee.</note>
+  <subject authority="lcsh">
+    <topic>Country music</topic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <classification authority="lcc">SDD 46857</classification>
+  <identifier type="lccn">2021617339</identifier>
+  <identifier type="upc">602211199520</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210913</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607111038.3</recordChangeDate>
+    <recordIdentifier>22231223</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Mumphard, Danita.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Trio Tre&#x301;s Bien.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Live sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mou</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2005</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">St. Louis, Mo.?]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Stratosphere Music Group</namePart>
+    </agent>
+    <dateIssued>[2005]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Great is your love (3:47) -- Sometime soon (4:57) -- When I fall in love (6:44) -- Wait until the time is right (5:04) -- With you I'm born again (6:53) -- Skylark (5:33) -- A house is not a home (7:33) -- Fever (5:12) -- Send one your love (5:21) -- Everything must change (4:55) -- Swangin' blue (4:33).</tableOfContents>
+  <note type="statement of responsibility">Danita Mumphard.</note>
+  <note type="creation/production credits">Produced by Danita Mumphard and Robert Mumphard, Jr.</note>
+  <note type="performers">Danita Mumphard, jazz vocals ; with Trio Tre&#x301;s Bien (Jeter Thompson, piano ; Harold Thompson, bass ; Howard Thompson, drums).</note>
+  <note type="venue">Recorded &amp; mixed by Robert Mumphard, Jr. at Reap Pen Studios, St. Louis, Mo. Selections 5,6,7,8 and 11 recorded live at Cookie's Jazz &amp; More, St. Louis, Mo.</note>
+  <subject authority="fast">
+    <temporal>2001 - 2010</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Jazz vocals</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00982165">
+    <topic>Jazz</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00982216">
+    <topic>Jazz vocals</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01000613">
+    <topic>Live sound recordings</topic>
+  </subject>
+  <classification authority="lcc">SDC 62416</classification>
+  <identifier type="lccn">2016616624</identifier>
+  <identifier type="oclc">184941258</identifier>
+  <identifier type="upc">837101093286</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">SVP</recordContentSource>
+    <recordCreationDate encoding="marc">160209</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607070444.5</recordChangeDate>
+    <recordIdentifier>18969047</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Sylvan Esso (Musical group),</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Alternative rock music.</genre>
+  <genre authority="lcgft">Songs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <copyrightDate encoding="marc">2021</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Beverly Hills, [California] ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Loma Vista Recordings,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Loma Vista Recordings,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2021]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : analog, 45 rpm, stereo ; 12 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">vinyl</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">45 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">microgroove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Train (3:55) -- Ferris wheel (2:59) -- Numb (4:24) -- Frequency (3:05) -- Rooftop dancing (3:40) -- Free (2:55).</tableOfContents>
+  <note type="statement of responsibility">Sylvan Esso.</note>
+  <note>Title from disc label.</note>
+  <note>All songs by Nicholas Sanborn and Amelia Meath, with others.</note>
+  <note type="creation/production credits">Produced by Sylvan Esso.</note>
+  <note type="performers">Sylvan Esso (Amelia Meath, vocals ; Nick Sanborn, bass, synthesizers, keyboards, electronics, vocals ; Molly Sarle&#x301;, Alexandra Sauser-Monnig, vocals ; Adam Schatz, woodwinds, electronics, vocals ; Jenn Wasner, bass, synthesizers, guitar, keyboards, vocals ; Yan Westerlund, drums, percussion ; Meg Duffy, guitar ; Dev Gupta, synthesizer, keyboards, electronics ; Matt McCaughan, drums, electronics).</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Alternative rock music</topic>
+  </subject>
+  <classification authority="lcc">1LP 12608</classification>
+  <identifier type="lccn">2023617050</identifier>
+  <identifier type="issue number">LVR01762 Loma Vista</identifier>
+  <identifier type="upc">888072228559</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230202</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607120527.9</recordChangeDate>
+    <recordIdentifier>22954058</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Oh Honey (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, NY</placeTerm>
+    </place>
+    <agent>
+      <namePart>Atlantic</namePart>
+    </agent>
+    <dateIssued>p2014</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">I love you will still sound the same -- Be okay -- Lonely neighbor (What am I to you) -- Get it right.</tableOfContents>
+  <note type="statement of responsibility">Oh Honey.</note>
+  <note>Compact disc ; extended play.</note>
+  <note type="performers">Oh Honey (Mitchy Collins, vocals, guitar ; Danielle Bouchard, vocals, tambourine) ; with assisting musicians.</note>
+  <subject authority="lcsh">
+    <topic>Indie pop music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <classification authority="lcc">SDC 79700</classification>
+  <identifier type="lccn">2017615777</identifier>
+  <identifier type="issue number">542732-2 Atlantic</identifier>
+  <identifier type="upc">075678672866</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170206</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607074026.6</recordChangeDate>
+    <recordIdentifier>19482218</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">gau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2008</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Atlanta, Ga.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Alicia Grugett</namePart>
+    </agent>
+    <dateIssued>p2008</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Un amore per sempre (A love that's forever) (4:29) -- Alejate = Go away (5:00) -- Broken vow (4:37) -- Gira con me (It (the world) turns with me tonight) (4:50) -- To where you are (3:56) -- Hymne a l'amour = A hymn to love (4:04) -- Mi mancherai = I'll miss you (6:06).</tableOfContents>
+  <note type="statement of responsibility">Alicia Grugett.</note>
+  <note>Descriptive metadata provided in part by All Media Guide, LLC.</note>
+  <note>Compact disc.</note>
+  <note>Brief record.</note>
+  <note type="performers">Alicia Grugett, vocals ; with assisting musicians.</note>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <classification authority="lcc">SDC 12014</classification>
+  <identifier type="lccn">2012617259</identifier>
+  <identifier type="upc">606041345522</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120224</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607045733.5</recordChangeDate>
+    <recordIdentifier>17180501</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Huntsberry, Howard.</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1988</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Universal City, Calif</placeTerm>
+    </place>
+    <agent>
+      <namePart>MCA Records</namePart>
+    </agent>
+    <dateIssued>&#x2117;1988</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Sleepless weekend -- Don't take this out on me -- Married men get lonely too -- Typical reaction -- Roses -- With love -- You ought to be with me -- For you.</tableOfContents>
+  <note type="statement of responsibility">Howard Huntsberry.</note>
+  <note>Compact disc.</note>
+  <note>Analog recording.</note>
+  <note type="performers">Howard Huntsberry, vocals ; with various instrumentalists and backing vocals.</note>
+  <subject authority="fast">
+    <temporal>1981-1990</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Rhythm and blues music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>1981-1990</temporal>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01071422">
+    <topic>Popular music</topic>
+  </subject>
+  <classification authority="lcc">SDD 04777</classification>
+  <identifier type="lccn">92750773</identifier>
+  <identifier type="issue number">MCAD-42217 MCA Records</identifier>
+  <identifier type="oclc">23844988</identifier>
+  <identifier type="upc">076742221720</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OT</recordContentSource>
+    <recordCreationDate encoding="marc">920117</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607223327.1</recordChangeDate>
+    <recordIdentifier>5642177</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Buck, Mere.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Batham, Tere,</namePart>
+    <namePart type="date">1943-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nz</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1976</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Auckland</placeTerm>
+    </place>
+    <agent>
+      <namePart>Janacia</namePart>
+    </agent>
+    <dateIssued>1976]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vi, 102 p. : ill. ; 20 x 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Mere Buck ; [photographer, Tere Batham].</note>
+  <note>Poem.</note>
+  <classification authority="lcc">PR9639.3.B8 W5</classification>
+  <classification authority="ddc">821</classification>
+  <identifier type="lccn">77376145</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">780119</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608024835.2</recordChangeDate>
+    <recordIdentifier>837660</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hunter, James</namePart>
+    <namePart type="termsOfAddress">(Guitarist),</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>James Hunter Six,</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Rhythm and blues music.</genre>
+  <genre authority="lcgft">Soul music.</genre>
+  <genre authority="lcgft">Songs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Brooklyn, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Daptone Records,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2022]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc (42 min., 13 sec.) : digital, mono. ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Something's calling -- I don't want to be without you -- Who's fooling who -- If I only knew -- Carina -- Take it as you find it -- This is where we came in -- Heartbreak -- It was gonna be you -- Never -- He's your could have been -- MM-HMM.</tableOfContents>
+  <note type="statement of responsibility">the James Hunter Six.</note>
+  <note>Title from disc label.</note>
+  <note>All songs by J. (James) Hunter.</note>
+  <note type="performers">The James Hunter Six.</note>
+  <note type="venue">Recorded to 8-tracks Penrose Records, Daptone West, Riverside, CA.</note>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>2021-2030</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Rhythm and blues music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Soul music</topic>
+  </subject>
+  <classification authority="lcc">SDD 56978</classification>
+  <classification authority="ddc" edition="23">782.42164</classification>
+  <identifier type="lccn">2022625024</identifier>
+  <identifier type="issue number">DAP-072 Daptone Records</identifier>
+  <identifier type="oclc">1295022686</identifier>
+  <identifier type="upc">823134007222</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">TEFMT</recordContentSource>
+    <recordCreationDate encoding="marc">220902</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607115255.2</recordChangeDate>
+    <recordIdentifier>22776407</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bumbry, Grace,</namePart>
+    <namePart type="date">1937-2023</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Warwick, Dionne.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">gw</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1995</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Hamburg</placeTerm>
+    </place>
+    <agent>
+      <namePart>Polydor</namePart>
+    </agent>
+    <dateIssued>p1995</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital, stereo ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <note type="statement of responsibility">Grace Bumbry.</note>
+  <note>"Grace Bumbry first time ever soul pop record"--Container.</note>
+  <note>Produced and arranged by Andrew White.</note>
+  <note>Compact disc (AAD).</note>
+  <note>Just like a woman (featuring Dionne Warwick) -- Sometimes when we touch -- When I fall in love -- We had this time -- Smile -- Will you still love me tomorrow -- Everytime -- Wee small hours of the morning -- Was it a dream -- My way</note>
+  <note type="performers">Grace Bumbry ; with vocal and instrumental acc.</note>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <classification authority="lcc">SDD 16702</classification>
+  <identifier type="lccn">2019615029</identifier>
+  <identifier type="issue number">529 138-2 Polydor</identifier>
+  <identifier type="upc">731452913821</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190319</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607092859.9</recordChangeDate>
+    <recordIdentifier>20895717</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Sleepless weekend</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Don't take this out on me</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Sorrow</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Married men get lonely too</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Typical reaction</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Roses</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>You ought to be with me</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>For you</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Huntsberry, Howard.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1988</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Universal City, Calif</placeTerm>
+    </place>
+    <agent>
+      <namePart>MCA Records</namePart>
+    </agent>
+    <dateIssued>p1988</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc (41 min.) : analog, 33 1/3 rpm ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Sleepless weekend -- Don't take this out on me -- Interlude: Sorrow ; Married men get lonely too -- Typical reaction -- Roses -- With love -- You ought to be with me -- For you.</tableOfContents>
+  <note type="statement of responsibility">Howard Huntsberry.</note>
+  <note>Popular songs with orchestra.</note>
+  <note type="performers">Howard Huntsberry ; with instrumental and vocal acc.</note>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>1981-1990</temporal>
+  </subject>
+  <classification authority="lcc">MCA Records MCA-42217</classification>
+  <identifier type="lccn">94761866</identifier>
+  <identifier type="issue number">MCA-42217 MCA Records</identifier>
+  <identifier type="oclc">18579450</identifier>
+  <identifier type="upc">7674222171</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OBgU</recordContentSource>
+    <recordCreationDate encoding="marc">881007</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607224101.7</recordChangeDate>
+    <recordIdentifier>5720508</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Williams, Jessica.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">wau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Seattle]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Origin Records</namePart>
+    </agent>
+    <dateIssued>p2014</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">zxx</languageTerm>
+  </language>
+  <language objectPart="accompanying material">
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">For all we know (5:26) -- My foolish heart (9:36) -- I fall in love too easily (6:06) -- Summertime (5:53) -- But beautiful (6:33) -- When I fall in love (6:15) -- Paradise of love (9:29) -- It might as well be spring (4:07) -- Somewhere (3:32).</tableOfContents>
+  <note type="statement of responsibility">Jessica Williams.</note>
+  <note>Compact disc.</note>
+  <note>Program notes inserted in container.</note>
+  <note type="performers">Jessica Williams, piano.</note>
+  <note type="venue">Recorded Dec. 10, 2013-Jan. 16, 2014.</note>
+  <subject authority="fast">
+    <temporal>2011 - 2020</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Piano music (Jazz)</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00982165">
+    <topic>Jazz</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01063433">
+    <topic>Piano music (Jazz)</topic>
+  </subject>
+  <classification authority="lcc">SDC 60938</classification>
+  <classification authority="ddc" edition="23">786.2</classification>
+  <identifier type="lccn">2015662003</identifier>
+  <identifier type="issue number">82660 Origin Records</identifier>
+  <identifier type="issue number">Origin 82660 Origin Records</identifier>
+  <identifier type="oclc">870298578</identifier>
+  <identifier type="upc">805558266027</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">151217</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607070032.4</recordChangeDate>
+    <recordIdentifier>18908091</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Clooney, Rosemary.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Hamilton, Scott,</namePart>
+    <namePart type="date">1954-</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Vache&#x301;, Warren.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Collins, Cal,</namePart>
+    <namePart type="date">1933-2001</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Pierce, Nat.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Tjader, Cal.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Maize, Bob.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Hanna, Jake.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Concord Jazz Repertory Players.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1981</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Concord, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Concord Jazz</namePart>
+    </agent>
+    <dateIssued>p1981</dateIssued>
+    <dateCaptured>198011--</dateCaptured>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : analog, 33 1/3 rpm ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Just the way you are (5:07) -- The way we were (5:00) -- Alone at last (4:53) -- Come in from the rain (4:49) -- Meditation (4:43) -- Hello young lovers (3:46) -- Just in time (3:17) -- Tenderly (5:08) -- Will you still be mine (3:04).</tableOfContents>
+  <note type="statement of responsibility">[sung by] Rosemary Clooney.</note>
+  <note>Popular songs with instrumental acc.</note>
+  <note type="performers">Rosemary Clooney, vocals ; Concord Jazz Repertory Players (Scott Hamilton, tenor saxophone ; Warren Vache&#x301;, cornet, flugelhorn ; Cal Collins, guitar ; Nat Pierce, piano ; Cal Tjader, vibraphone ; Bob Maize, double bass ; Jake Hanna, drums).</note>
+  <note type="venue">Recorded Nov. 1980, Coast Recorders, San Francisco, Calif.</note>
+  <subject authority="lcsh">
+    <topic>Jazz vocals</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>1971-1980</temporal>
+  </subject>
+  <classification authority="lcc">Concord Jazz CJ-144</classification>
+  <identifier type="lccn">93714696</identifier>
+  <identifier type="issue number">CJ 144 Concord Jazz</identifier>
+  <identifier type="oclc">7926614</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OEu</recordContentSource>
+    <recordCreationDate encoding="marc">930610</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607223713.9</recordChangeDate>
+    <recordIdentifier>5681402</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">meu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Scarborough, Me.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>[s.n.]</namePart>
+    </agent>
+    <dateIssued>[2012]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Ant farm -- About a girl, part 1 -- Seashell song -- Better than half -- So long -- When I'm gone.</tableOfContents>
+  <note type="statement of responsibility">Keelan Donovan.</note>
+  <note>Recordable compact disc.</note>
+  <note>Brief record.</note>
+  <note type="performers">Keelan Donovan.</note>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <classification authority="lcc">ICD 86787</classification>
+  <identifier type="lccn">2017664423</identifier>
+  <identifier type="upc">606548684940</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170919</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607082240.2</recordChangeDate>
+    <recordIdentifier>20008155</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Zomby.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2013</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Domino Music Publishing/4AD</namePart>
+    </agent>
+    <dateIssued>[2013]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>2 sound discs : digital, stereo. ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <abstract type="Summary">A grand double album that draws an arc through dance music history, touching upon rave, jungle, house, techno, grime, but not in a way that feels nostalgic. it's basically 'post-everything'; a palimpsest of true experience, from a producer who has absorbed by osmosis dance's shifting textures and plains, and reconfigured them into a definitive, sprawling love letter to the soulful dance music of his past.--Midwest Tape.</abstract>
+  <tableOfContents type="Contents">Volume 1. As darkness falls -- Ascenstion -- Horrid -- If I will -- Isis -- It's time -- Memories -- Orion -- Overdose -- Pray for me -- Rendezvous -- The things you do -- This one -- Vanishment -- XV-XI -- VxV -- 777 --</tableOfContents>
+  <tableOfContents type="Contents">Volume 2. Black rose -- Digital smoke -- Entropy sketch -- Glass ocean -- How to ascend -- I saw golden light -- Pyrex nights -- Quickening -- Reflection in black glass -- Shiva -- Soliloquy -- Sphinx -- Sunshine in November -- Vast emptiness -- White smoke -- With love.</tableOfContents>
+  <note type="statement of responsibility">Zomby.</note>
+  <note>Compact discs.</note>
+  <note>Credits printed on container.</note>
+  <note type="performers">Mixed by Zomby.</note>
+  <subject authority="fast">
+    <temporal>2011 - 2020</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Electronica (Music)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01765256">
+    <topic>Electronica (Music)</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01071422">
+    <topic>Popular music</topic>
+  </subject>
+  <classification authority="lcc">SDC 62878</classification>
+  <classification authority="ddc" edition="23">782.42164</classification>
+  <identifier type="lccn">2016616792</identifier>
+  <identifier type="issue number">CAD3305CD Domino Music Publishing/4AD</identifier>
+  <identifier type="oclc">843865046</identifier>
+  <identifier type="upc">652637330526</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">160217</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607070517.6</recordChangeDate>
+    <recordIdentifier>18978487</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Chevalier, Maurice,</namePart>
+    <namePart type="date">1888-1972</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Pollock, Eileen.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Pollack, Robert Mason.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026141">Personal correspondence.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1960</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown</namePart>
+    </agent>
+    <dateIssued>[1960]</dateIssued>
+    <edition>[1st ed.]</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>424 p. illus. 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Maurice Chevalier, as told to Eileen and Robert Mason Pollock.</note>
+  <note>Autobiographical.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Chevalier, Maurice,</namePart>
+      <namePart type="date">1888-1972</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Musicians</topic>
+    <genre>Correspondence</genre>
+  </subject>
+  <classification authority="lcc">ML420.C473 A39</classification>
+  <classification authority="ddc">927.8</classification>
+  <identifier type="lccn">60011641</identifier>
+  <identifier type="oclc">1327594</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">750512</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608020929.5</recordChangeDate>
+    <recordIdentifier>7957730</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Twins (Musical group : Marc &amp; Michael Stith),</namePart>
+    <role>
+      <roleTerm type="text">singer</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Johnny O'Neal Trio,</namePart>
+    <role>
+      <roleTerm type="text">instrumentalist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Jazz.</genre>
+  <genre authority="lcgft">Songs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">gau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1994</dateIssued>
+    <copyrightDate encoding="marc">1994</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Atlanta, GA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>V-Pat Records,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1994]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">1.4 m/s</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">You stepped out of a dream / Nacio Herb Brown ; Gus Kahn  -- It never entered my mind / Lorenz Hart ; Richard Rodgers -- Night and day / Cole Porter -- The touch of your lips / Ray Nobel  -- You're looking at me / Bobby Troup -- Lush life / Billy Strayhorn -- Funny (not much) / Bob Neil, P. Broughton, H. Prince, B. Merrill -- Straighten up and fly right / N. Cole ; I. Mills.</tableOfContents>
+  <note type="statement of responsibility">the Twins.</note>
+  <note>Title from disc label.</note>
+  <note type="performers">The Twins (Marc &amp; Michael Stith), vocals ; Johnny O'Neal Trio (Johnny O'Neal, piano ; Ramon Posser, bass ; Kermit Walker, drums).</note>
+  <note type="venue">Recorded Songbird Studios, Atlanta, GA.</note>
+  <subject authority="lcsh">
+    <topic>Jazz vocals</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <classification authority="lcc">SDD 89817</classification>
+  <identifier type="lccn">2026143129</identifier>
+  <identifier type="issue number">7888 V-Pat Records</identifier>
+  <identifier type="oclc">1404460521</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">EMU</recordContentSource>
+    <recordCreationDate encoding="marc">231018</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260209145243.3</recordChangeDate>
+    <recordIdentifier>in00024446811</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>McKuen, Rod.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">spk</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Kerr, Anita.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">cnd</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>San Sebastian Strings.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1975</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Burbank, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Warner Bros.</namePart>
+    </agent>
+    <dateIssued>p1975</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc ; 12 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">33 1/3 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Declaration ; Atlas (2:54) -- With love (3:37) -- Tearing down walls (1:34) -- Close ; Tell me how the wind blows (2:05) -- The prize (1:39) -- Boxing lessons (3:03) -- The runner (1:30) -- Cycles (2:27) -- School ; The distance to Monterey (2:00) -- Towards security ; The meaning of gifts (4:40) -- The initiation (3:35) -- Furrows ; Do it with love (1:49) -- Late October ; Did you know? (4:08).</tableOfContents>
+  <note type="statement of responsibility">Rod McKuen &amp; Anita Kerr, San Sebastian Strings.</note>
+  <note>Poems from the best-selling book by Rod McKuen, in a musical setting by Anita Kerr.</note>
+  <note type="performers">Rod McKuen, reader ; San Sebastian Strings ; Anita Kerr, conductor.</note>
+  <subject authority="lcsh">
+    <topic>Monologues with music (Orchestra)</topic>
+  </subject>
+  <classification authority="lcc">1LP 27254</classification>
+  <identifier type="lccn">2023620321</identifier>
+  <identifier type="issue number">BS 2837 Warner Brothers</identifier>
+  <identifier type="oclc">22159642</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">VLB</recordContentSource>
+    <recordCreationDate encoding="marc">230419</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260430152846.9</recordChangeDate>
+    <recordIdentifier>23072796</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>With love</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Jankowski, Horst.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1967</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Chicago]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Mercury</namePart>
+    </agent>
+    <dateIssued>[1967]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">zxx</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : analog, 33 1/3 rpm, mono. ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Moon river -- Hello Dolly -- Fly me to the moon (In other words) -- Yesterday -- A man and a woman -- Music to watch girls by -- Spanish flea -- The days of wine and roses -- Lara's theme -- I will wait for you -- A lover's concerto.</tableOfContents>
+  <note type="statement of responsibility">Horst Jankowski.</note>
+  <note type="performers">Horst Jankowski, piano ; with assisting musicians.</note>
+  <subject authority="lcsh">
+    <topic>Popular instrumental music</topic>
+    <temporal>1961-1970</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Piano music</topic>
+  </subject>
+  <classification authority="lcc">1LP 14743</classification>
+  <identifier type="lccn">94766249</identifier>
+  <identifier type="issue number">MG-21125 Mercury</identifier>
+  <identifier type="oclc">31614137</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">941205</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607224130.3</recordChangeDate>
+    <recordIdentifier>5724600</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="With Love"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

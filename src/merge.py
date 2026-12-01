@@ -12,7 +12,7 @@ from pathlib import Path
 def _index(path):
     if not Path(path).exists():
         return {}
-    with open(path, newline="") as f:
+    with open(path, newline="", encoding="utf-8") as f:
         return {r["wikidata_id"]: r for r in csv.DictReader(f)}
 
 
@@ -37,7 +37,7 @@ def merge(root, snapshot):
     out = Path(root) / "data" / "final"
     out.mkdir(parents=True, exist_ok=True)
     fields = sorted({k for r in rows for k in r})
-    with open(out / f"audit_{snapshot}.csv", "w", newline="") as f:
+    with open(out / f"audit_{snapshot}.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=fields)
         w.writeheader()
         w.writerows(rows)

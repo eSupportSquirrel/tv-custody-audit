@@ -1,0 +1,3612 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>446</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night sky</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Night sky (Cambridge, Mass.)</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Sky and telescope</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Sky Publishing Corporation.</namePart>
+    <nameIdentifier>https://id.oclc.org/worldcat/entity/E39QH7JmrTXcQR4pqp9Y4PRpqF</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Electronic journals.</genre>
+  <genre authority="fast">Periodicals.</genre>
+  <genre authority="fast">Popular works.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2004</dateIssued>
+    <dateIssued encoding="marc" point="end">2007</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Bimonthly</frequency>
+    <place>
+      <placeTerm type="text">Cambridge, Mass</placeTerm>
+    </place>
+    <agent>
+      <namePart>Sky Pub. Corp.</namePart>
+    </agent>
+    <dateIssued>2004-</dateIssued>
+    <frequency>Bimonthly</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>volumes : color illustrations ; 28 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustration</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Color content">polychrome</form>
+  </physicalDescription>
+  <note type="date/sequential designation">Vol. 1, no. 1 (May/June 2004)-</note>
+  <note type="date/sequential designation">Ceased with Mar./Apr. 2007.</note>
+  <note>Title from cover.</note>
+  <note>Produced by the publishers of: Sky &amp; telescope.</note>
+  <note>Latest issue consulted: Vol. 2, no. 1 (Jan./Feb. 2005).</note>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <genre>Popular works</genre>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00819673">
+    <topic>Astronomy</topic>
+  </subject>
+  <classification authority="lcc">QB1 .N49</classification>
+  <classification authority="ddc" edition="13">520</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Night sky (Cambridge, Mass. : Online)</title>
+    </titleInfo>
+    <identifier type="local">(OCoLC)60617816</identifier>
+  </relatedItem>
+  <identifier type="issn">1546-9743</identifier>
+  <identifier type="lccn">2003212386</identifier>
+  <identifier type="oclc">53141470</identifier>
+  <identifier type="stock number">Sky Publishing Corporation, 49 Bay State Road, Cambridge, MA 02138</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">NSD</recordContentSource>
+    <recordCreationDate encoding="marc">031003</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260828104830.0</recordChangeDate>
+    <recordIdentifier>13361927</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Francis, Clare.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">War stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Morrow</namePart>
+    </agent>
+    <dateIssued>1984</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>631 p. ; 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Clare Francis.</note>
+  <subject authority="lcsh">
+    <topic>World War, 1939-1945</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PR6056.R268 N5 1984</classification>
+  <classification authority="ddc" edition="19">823/.914</classification>
+  <identifier type="isbn">0688026338</identifier>
+  <identifier type="isbn">9780688026332</identifier>
+  <identifier type="lccn">83017351</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830810</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607124758.6</recordChangeDate>
+    <recordIdentifier>2350906</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night sky</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Nature is beautiful</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Connelly, Claire,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Small Press Expo Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[United States :</placeTerm>
+    </place>
+    <agent>
+      <namePart>self-published],</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2020.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : black-and-white illustrations ; 11 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Claire Connelly.</note>
+  <note>Cover title.</note>
+  <note>Comic appears to be printed out of page order.</note>
+  <subject authority="lcsh">
+    <topic>Alien abduction</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Unidentified flying objects</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <classification authority="lcc">Comic Book 19949</classification>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240220</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607125215.1</recordChangeDate>
+    <recordIdentifier>23566923</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bauer, Marion Dane,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Wallace, John,</namePart>
+    <namePart type="date">1966-</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Spotlight,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>32 pages : color illustrations ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"From planets and stars to constellations and meteor showers, readers will discover the amazing sights that can be seen in our night sky in this stellar Level 1 Ready-to-Read"-- Provided by publisher.</abstract>
+  <targetAudience displayLabel="Audience">Ages 4-6 Simon Spotlight</targetAudience>
+  <targetAudience displayLabel="Audience">Grades K-1 Simon Spotlight</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Marion Dane Bauer ; illustrated by John Wallace.</note>
+  <note>"Ready-to-read."</note>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">QB46 .B375 2023</classification>
+  <classification authority="ddc" edition="23/eng20230508">520</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Night sky</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York, New York : Simon Spotlight, 2023</publisher>
+    </originInfo>
+    <identifier type="isbn">9781665931502</identifier>
+    <identifier type="local">(DLC) 2022031653</identifier>
+    <name>
+      <namePart>Bauer, Marion Dane.</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Our universe</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Bauer, Marion Dane.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781665931496</identifier>
+  <identifier type="isbn">9781665931489</identifier>
+  <identifier type="isbn" invalid="yes">9781665931502</identifier>
+  <identifier type="lccn">2022031652</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">PSt/DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220712</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607114631.5</recordChangeDate>
+    <recordIdentifier>22691063</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Stott, Carole,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Handbooks and manuals.</genre>
+  <genre authority="fast">Juvenile works.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>DK,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2018.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>61 pages : color illustrations ; 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Explore the world of stars, planets, and astronomy with fun facts and activities.</abstract>
+  <tableOfContents type="Contents">Looking at the night sky -- What's in the night sky? -- What is a star? -- Life of a star -- Dots of light -- Patterns in the sky -- Northern stars -- Southern stars -- The zodiac -- fuzzy objects -- Galaxies -- The Milky Way -- the sun and its family -- The Solar System -- Mercury and Venus -- Planet Earth -- The changing moon -- The moon in close-up -- Mars -- Jupiter -- Saturn -- Uranus and Neptune -- Pluto, moons, and asteroids -- Comets and meteors -- Astronomers' tools -- Exploring space.</tableOfContents>
+  <targetAudience>Ages 6-8.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">written by Carole Stott ; consultant, Jerry Stone.</note>
+  <note>Includes index.</note>
+  <subject>
+    <geographicCode authority="marcgac">zo-----</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <genre>Observers' manuals</genre>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Astronomy</topic>
+    <genre>Observers' manuals</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE NONFICTION / Science &amp; Nature / Astronomy</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00819673">
+    <topic>Astronomy</topic>
+  </subject>
+  <classification authority="lcc">QB64 .S758 2018</classification>
+  <classification authority="ddc" edition="23">523.8</classification>
+  <identifier type="isbn">9781465473394</identifier>
+  <identifier type="isbn">1465473394</identifier>
+  <identifier type="lccn">2017300297</identifier>
+  <identifier type="oclc">993692050</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">180907</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607091304.9</recordChangeDate>
+    <recordIdentifier>20662244</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kerrod, Robin.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2001</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">North Mankato, MN</placeTerm>
+    </place>
+    <agent>
+      <namePart>Thameside Press</namePart>
+    </agent>
+    <dateIssued>c2001</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>32 p. : ill. (some col.) ; 27 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Describes what stars and constellations can be seen in the night sky and provides instructions for finding them.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Robin Kerrod.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <genre>Observers' manuals</genre>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Astronomy</topic>
+    <genre>Observers' manuals</genre>
+  </subject>
+  <classification authority="lcc">QB63 .K44 2001</classification>
+  <classification authority="ddc" edition="21">523.8/022/3</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Looking at stars</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Kerrod, Robin.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">193064325X</identifier>
+  <identifier type="lccn">2001027277</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">010212</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606184626.8</recordChangeDate>
+    <recordIdentifier>12308185</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Drimmer, Stephanie Warren,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>National Geographic Society (U.S.)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Washington, DC :</placeTerm>
+    </place>
+    <agent>
+      <namePart>National Geographic,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2017]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>32 pages : color illustrations ; 23 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Information about the stars in the sky for very young children"-- Provided by publisher.</abstract>
+  <tableOfContents type="Contents">Look up! -- Earth's sidekick -- Twinkle, twinkle -- Stellar space facts -- A home for the sun -- Flying objects -- Spot the dots -- Who's out there? -- Quiz whiz.</tableOfContents>
+  <targetAudience displayLabel="Interest age level">Ages 5-8.</targetAudience>
+  <targetAudience displayLabel="Interest grade level">K to grade 3.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Stephanie Warren Drimmer.</note>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Stars</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">QB46 .D776 2017</classification>
+  <classification authority="ddc" edition="23">520</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>National geographic readers</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Night sky</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Washington, DC : National Geographic, [2017]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781426328176</identifier>
+    <identifier type="local">(DLC) 2016053551</identifier>
+    <name>
+      <namePart>Drimmer, Stephanie Warren, author.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781426328152</identifier>
+  <identifier type="isbn">9781426328169</identifier>
+  <identifier type="lccn">2016051334</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NJQ/DLC</recordContentSource>
+    <recordCreationDate encoding="marc">161117</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607073312.8</recordChangeDate>
+    <recordIdentifier>19377448</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Brockmann, Suzanne,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Brockmann, Melanie,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Naperville, Illinois :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Sourcebooks Fire,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2014.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>484 pages ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Sixteen-year-old Skylar Reid joins her best friend Cal, Dana, a girl with supernatural abilities, and Dana's friend Milo on a quest to rescue young Sasha from the Organization that kidnapped her because, according to Dana, Sky and Sasha both have special abilities, too.</abstract>
+  <targetAudience displayLabel="Interest age level">Ages 14 and up.</targetAudience>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">Suzanne Brockmann and Melanie Brockmann.</note>
+  <note>Sequel: Wild sky.</note>
+  <subject authority="lcshac">
+    <topic>Kidnapping</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Psychic ability</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Supernatural</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Adventure and adventurers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.B7827 Nig 2014</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <identifier type="isbn">9781492601449</identifier>
+  <identifier type="lccn">2014022430</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140701</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607061208.0</recordChangeDate>
+    <recordIdentifier>18208710</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Morris, Mary,</namePart>
+    <namePart type="date">1947-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcsh">Domestic fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Picador USA</namePart>
+    </agent>
+    <dateIssued>1997</dateIssued>
+    <edition>1st Picador USA ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>287 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Mary Morris.</note>
+  <note>Originally published: A mother's love : New York : N.A. Talese, 1993.</note>
+  <subject authority="lcsh">
+    <topic>Single mothers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3563.O87445 N54 1997</classification>
+  <classification authority="ddc" edition="21">813/.54</classification>
+  <relatedItem>
+    <titleInfo>
+      <title>Mother's love</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Morris, Mary,</namePart>
+      <namePart type="date">1947-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">031215609X</identifier>
+  <identifier type="lccn">97000799</identifier>
+  <identifier type="oclc">36301339</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/hol054/97000799.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/hol042/97000799.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">970123</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607095416.9</recordChangeDate>
+    <recordIdentifier>2122969</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kerrod, Robin.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">txu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2002</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Austin</placeTerm>
+    </place>
+    <agent>
+      <namePart>Raintree Steck-Vaughn</namePart>
+    </agent>
+    <dateIssued>c2002</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>48 p. : ill. (some col.) ; 28 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Explores astronomy, discussing both ancient research and modern developments.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Robin Kerrod.</note>
+  <note type="bibliography">Includes bibliographical references (p. 47) and index.</note>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Astronomy</topic>
+  </subject>
+  <classification authority="lcc">QB46 .K417 2002</classification>
+  <classification authority="ddc" edition="21">520</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Exploring the universe</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Kerrod, Robin.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">0739828150</identifier>
+  <identifier type="isbn">9780739828151</identifier>
+  <identifier type="lccn">2001031674</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">010418</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606185315.1</recordChangeDate>
+    <recordIdentifier>12383449</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Grossinger, Richard,</namePart>
+    <namePart type="date">1944-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1988</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Los Angeles</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>J.P. Tarcher, Inc.</namePart>
+    </agent>
+    <agent>
+      <namePart>Distributed by St. Martin's Press</namePart>
+    </agent>
+    <dateIssued>c1988</dateIssued>
+    <edition>1st ed., rev.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xxiv, 470 ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Richard Grossinger.</note>
+  <note>Cover subtitle: The science and anthropology of the stars and planets.</note>
+  <note>Includes index.</note>
+  <note type="bibliography">Bibliography: p. 444-456.</note>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <topic>Popular works</topic>
+  </subject>
+  <classification authority="lcc">QB44.2 .G765 1988</classification>
+  <classification authority="ddc" edition="19">520</classification>
+  <identifier type="isbn">0874774896 :</identifier>
+  <identifier type="isbn">9780874774894</identifier>
+  <identifier type="lccn">88013974</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">880401</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607021324.7</recordChangeDate>
+    <recordIdentifier>1492520</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hutchings, Sophie.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">at</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Australia]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Preservation</namePart>
+    </agent>
+    <dateIssued>[2012]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">zxx</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Half hidden -- In light -- Shadowed -- Between earth and sky -- Saber's beads -- By night -- The near side -- Last quarter.</tableOfContents>
+  <note type="statement of responsibility">Sophie Hutchings.</note>
+  <note>Compact disc.</note>
+  <note type="performers">Sophie Hutchings, piano, harmonium, tacked piano, accordion, percussion, vocals ; with instrumental acc.</note>
+  <note type="venue">Recorded at Level 7, Megaphon, Oceanic Studios, and Sophie's place.</note>
+  <subject authority="lcsh">
+    <topic>Piano music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Piano with instrumental ensemble</topic>
+  </subject>
+  <classification authority="lcc">SDC 49589</classification>
+  <identifier type="lccn">2015620105</identifier>
+  <identifier type="issue number">PRE036 Preservation</identifier>
+  <identifier type="oclc">809163774</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">TDF</recordContentSource>
+    <recordCreationDate encoding="marc">150408</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607063735.9</recordChangeDate>
+    <recordIdentifier>18567494</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Astronomical society of the pacific.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">n.p</placeTerm>
+    </place>
+    <dateIssued>n.d.]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>6 maps. cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">QB1 .A43</classification>
+  <identifier type="lccn">unk82074831</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821206</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608022635.5</recordChangeDate>
+    <recordIdentifier>8141316</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Nelson, Robin,</namePart>
+    <namePart type="date">1971-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2011</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Minneapolis</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lerner Publications</namePart>
+    </agent>
+    <dateIssued>c2011</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>23 p. : col. ill. ; 19 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Robin Nelson.</note>
+  <note>Includes index.</note>
+  <subject>
+    <geographicCode authority="marcgac">zmo----</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Moon</geographic>
+    <topic>Phases</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Moon</geographic>
+    <topic>Orbit</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">QB588 .N45 2011</classification>
+  <classification authority="ddc" edition="22">523.3</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>First step nonfiction. Discovering nature's cycles</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780761345770</identifier>
+  <identifier type="lccn">2009020610</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">090519</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607031455.7</recordChangeDate>
+    <recordIdentifier>15743254</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Stott, Carole.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">handbook</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dorling Kindersley</namePart>
+    </agent>
+    <dateIssued>1993</dateIssued>
+    <edition>1st American ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>61 p. : col. ill. ; 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Describes and illustrates the astronomical aspects of the sky, including constellations, planets, moons, and the astronomer's role in observing these.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">written by Carole Stott.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <topic>Observers' manuals</topic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Astronomy</topic>
+    <topic>Observers' manuals</topic>
+  </subject>
+  <classification authority="lcc">QB64 .S758 1993</classification>
+  <classification authority="ddc" edition="20">520</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Eyewitness explorers</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">1564583937</identifier>
+  <identifier type="isbn">9781564583932</identifier>
+  <identifier type="lccn">93000644</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">930219</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607031658.8</recordChangeDate>
+    <recordIdentifier>1577069</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Cielo. English</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Banqueri, Eduardo,</namePart>
+    <namePart type="date">1966-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Enchanted Lion Book</namePart>
+    </agent>
+    <dateIssued>2007</dateIssued>
+    <edition>1st American ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">spa</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>33 p. : col. ill. ; 25 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">text by Eduardo Banqueri.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <genre>Observers' manuals</genre>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <genre>Amateurs' manuals</genre>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">QB63 .B2913 2007</classification>
+  <classification authority="ddc" edition="22">523.8022/3</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Field guides</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781592700660</identifier>
+  <identifier type="isbn">1592700667</identifier>
+  <identifier type="lccn">2006052178</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1007/2006052178-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1405/2006052178-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">061206</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607015201.4</recordChangeDate>
+    <recordIdentifier>14657849</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night sky</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Falcon Night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Nigro, Nicholas J.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Handbooks and manuals.</genre>
+  <genre authority="fast">Popular works.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mdu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>Second edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Lanham, MD :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Falcon, an imprint of Rowman &amp; Littlefield Publishing Group, Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2021]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource : color illustrations</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Nicholas Nigro.</note>
+  <note>Includes index.</note>
+  <note>At head of title: Falcon.</note>
+  <note>Print version record.</note>
+  <subject>
+    <geographicCode authority="marcgac">zs-----</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Stars</topic>
+    <genre>Observers' manuals</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Constellations</topic>
+    <genre>Observers' manuals</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <genre>Observers' manuals</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>E&#x301;toiles</topic>
+    <genre>Manuels d'observation</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Constellations</topic>
+    <genre>Manuels d'observation</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00819673">
+    <topic>Astronomy</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00875735">
+    <topic>Constellations</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01131648">
+    <topic>Stars</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Solar system</geographic>
+    <genre>Popular works</genre>
+  </subject>
+  <subject authority="rvm">
+    <geographic>Syste&#x300;me solaire</geographic>
+    <genre>Ouvrages de vulgarisation</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01244288">
+    <geographic>Solar system</geographic>
+  </subject>
+  <classification authority="lcc">QB63</classification>
+  <classification authority="ddc" edition="23">523</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Night sky</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Lanham, MD : Falcon, an imprint of Rowman &amp; Littlefield Publishing Group, Inc., [2021]</publisher>
+      <edition>Second edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9781493055432</identifier>
+    <identifier type="local">(OCoLC)1239319600</identifier>
+    <name>
+      <namePart>Nigro, Nicholas J.</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Falcon field guide</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781493055449</identifier>
+  <identifier type="isbn">1493055445</identifier>
+  <identifier type="isbn" invalid="yes">9781493055432</identifier>
+  <identifier type="lccn">2021763566</identifier>
+  <identifier type="oclc">1249692998</identifier>
+  <identifier type="stock number">9781493055449 Ingram Content Group</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">N$T</recordContentSource>
+    <recordCreationDate encoding="marc">210505</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607120021.8</recordChangeDate>
+    <recordIdentifier>22879805</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/n2005082301">
+    <namePart>Gagne, Tammy</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2005082301</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Minneapolis, Minnesota :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Early Encyclopedias, an imprint of Abdo Reference,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2026]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (128 pages) : illustrations.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustrations</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Tools and techniques -- Stars -- Constellations -- Planets -- The Moon -- Deep space objects -- Comets and meteors.</tableOfContents>
+  <targetAudience displayLabel="Audience">Ages PreK - 4 Abdo Reference, a division of ABDO</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Tammy Gagne.</note>
+  <note type="bibliography">Includes bibliographical references (page 127) and index.</note>
+  <note>Description based on print version record; resource not viewed.</note>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85009003">
+    <topic>Astronomy</topic>
+  </subject>
+  <classification authority="lcc">QB46</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Early space encyclopedias</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Print Version:" displayLabel="Print Version:">
+    <titleInfo>
+      <title>The night sky</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Minneapolis, Minnesota : Early Encyclopedias, an imprint of Abdo Reference, [2026]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781098298791</identifier>
+    <identifier type="local">(DLC) 2025939295</identifier>
+  </relatedItem>
+  <identifier type="isbn">9798384932598</identifier>
+  <identifier type="isbn">9781098298791</identifier>
+  <identifier type="isbn" invalid="yes">9781098298791</identifier>
+  <identifier type="lccn">2026669284</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260908</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20261007133326.6</recordChangeDate>
+    <recordIdentifier>in00024895578</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Keane (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2007</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Santa Monica, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Universal/Interscope</namePart>
+    </agent>
+    <dateIssued>[2007]</dateIssued>
+    <edition>E-release.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">The night sky -- Under pressure -- Put it behind you (Ffrisco mix).</tableOfContents>
+  <note type="statement of responsibility">Keane.</note>
+  <note>"Rel. date: October 22, 2007."</note>
+  <note>Recordable compact disc.</note>
+  <note>Brief record.</note>
+  <note type="performers">Keane.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <classification authority="lcc">ICD 89677</classification>
+  <identifier>00602517511064</identifier>
+  <identifier type="lccn">2017608266</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">171120</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607083407.3</recordChangeDate>
+    <recordIdentifier>20148113</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Schneider, Howard,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Field guides.</genre>
+  <genre authority="fast">Handbooks and manuals.</genre>
+  <genre authority="fast">Juvenile works.</genre>
+  <genre authority="lcgft">Field guides.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Washington, D.C. :</placeTerm>
+    </place>
+    <agent>
+      <namePart>National Geographic,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2016]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>159 pages : color illustrations ; 20 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Provides a guide for beginning stargazers, including sky maps and constellation charts, identification tips, and space facts and jokes.-- Source other than Library of Congress.</abstract>
+  <tableOfContents type="Contents">The sky above us! -- Our solar system -- Our galaxy: the Milky Way -- Seasons of the sky -- The zodiac -- More amazing constellations! -- Sighting charts -- Glossary.</tableOfContents>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Howard Schneider.</note>
+  <note>"Find adventure! Go outside! Have fun! Be a backyard stargazer!"--Cover.</note>
+  <note type="bibliography">Includes bibliographical references (page 151) and index.</note>
+  <subject authority="lcsh">
+    <topic>Stars</topic>
+    <genre>Observers' manuals</genre>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <genre>Observers' manuals</genre>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Stars</topic>
+    <genre>Observers' manuals</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Astronomy</topic>
+    <genre>Observers' manuals</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE NONFICTION / Science &amp; Nature / Astronomy</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00819673">
+    <topic>Astronomy</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01131648">
+    <topic>Stars</topic>
+  </subject>
+  <subject authority="sears">
+    <topic>Stars</topic>
+  </subject>
+  <subject authority="sears">
+    <topic>Handbooks and manuals</topic>
+  </subject>
+  <subject authority="sears">
+    <topic>Astronomy</topic>
+  </subject>
+  <subject>
+    <geographic>Solar system</geographic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject>
+    <geographic>Solar system</geographic>
+  </subject>
+  <subject>
+    <geographic>Milky Way</geographic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject>
+    <geographic>Milky Way</geographic>
+  </subject>
+  <classification authority="lcc">QB63 .S398 2016</classification>
+  <classification authority="ddc" edition="23">523.8</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>National Geographic kids</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Ultimate explorer field guide</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781426325465</identifier>
+  <identifier type="isbn">1426325460</identifier>
+  <identifier type="isbn">9781426325472</identifier>
+  <identifier type="isbn">1426325479</identifier>
+  <identifier type="lccn">2017448986</identifier>
+  <identifier type="oclc">936532519</identifier>
+  <identifier type="stock number">Natl Geographic Soc Childrens books, C/O Random House Attn Order Entry 400 Hahn rd, Westminster, MD, USA, 21157</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDXCP</recordContentSource>
+    <recordCreationDate encoding="marc">180314</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607085531.0</recordChangeDate>
+    <recordIdentifier>20406013</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>The Times, London</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Completely irregular</frequency>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <dateIssued>[n.d.]</dateIssued>
+    <frequency>Monthly</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v. illus. 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">stars month by month.</note>
+  <subject authority="lcsh">
+    <topic>Stars</topic>
+  </subject>
+  <classification authority="lcc">QB802 .T5</classification>
+  <identifier type="lccn">56031441</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">930612</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606165357.2</recordChangeDate>
+    <recordIdentifier>11056308</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Barrett, Norman S.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1986</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>F. Watts</namePart>
+    </agent>
+    <dateIssued>c1986</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>32 p. : col. ill. ; 26 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Introduces aspects of astronomy such as constellations, planets, and comets.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">N.S. Barrett.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Astronomy</topic>
+  </subject>
+  <classification authority="lcc">QB46 .B37 1986</classification>
+  <classification authority="ddc" edition="19">520</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Picture library</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0531100049</identifier>
+  <identifier type="isbn">9780531100042</identifier>
+  <identifier type="lccn">85050158</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850415</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607174856.7</recordChangeDate>
+    <recordIdentifier>499728</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kerrod, Robin.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Hadler, Terry,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Tarrytown, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Benchmark Books</namePart>
+    </agent>
+    <dateIssued>1996</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>64 p. : ill. (some col.) ; 26 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Describes what stars and constellations can be seen in the night sky and provides instructions for finding them.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Robin Kerrod ; illustrated by Terry Hadler.</note>
+  <note type="bibliography">Includes bibliographical references (p. 59) and index.</note>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <topic>Observers' manuals</topic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Astronomy</topic>
+    <topic>Observers' manuals</topic>
+  </subject>
+  <classification authority="lcc">QB46 .K425 1996</classification>
+  <classification authority="ddc" edition="20">520</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Let's investigate science</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">076140029X</identifier>
+  <identifier type="lccn">95016534</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">950425</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607034414.5</recordChangeDate>
+    <recordIdentifier>1615153</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Mammana, Dennis.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1989</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Philadelphia, Pa</placeTerm>
+    </place>
+    <agent>
+      <namePart>Running Press</namePart>
+    </agent>
+    <dateIssued>c1989</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>94 p. : ill. ; 22 x 28 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Introduces the sky at night with informational articles, activities, sky maps, charts, and a description of an astronomer's work.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Dennis Mammana.</note>
+  <note>Accompanied by 4 cardboard sheets (22 x 30 cm.) containing parts for telescope model.</note>
+  <note type="bibliography">Includes bibliographical references (p. [83]-84).</note>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Astronomy</topic>
+  </subject>
+  <classification authority="lcc">QB46 .M26 1989</classification>
+  <classification authority="ddc" edition="20">520</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Start exploring</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0894717642 :</identifier>
+  <identifier type="isbn">9780894717642</identifier>
+  <identifier type="lccn">89043032</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">890512</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607173140.7</recordChangeDate>
+    <recordIdentifier>4819301</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Grossinger, Richard,</namePart>
+    <namePart type="date">1944-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1981</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">San Francisco</placeTerm>
+    </place>
+    <agent>
+      <namePart>Sierra Club Books</namePart>
+    </agent>
+    <dateIssued>c1981</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xxv, 481 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Richard Grossinger.</note>
+  <note>Includes index.</note>
+  <note type="bibliography">Bibliography: p. 449-460.</note>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <topic>Popular works</topic>
+  </subject>
+  <classification authority="lcc">QB44.2 .G765</classification>
+  <classification authority="ddc" edition="19">520</classification>
+  <identifier type="isbn">087156288X :</identifier>
+  <identifier type="lccn">81005293</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">810401</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607163218.7</recordChangeDate>
+    <recordIdentifier>4205510</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hulick, Kathryn,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="Library of Congress Subject Headings">Junior literature.</genre>
+  <genre authority="aat">field guides.</genre>
+  <genre authority="aat">illustrated books.</genre>
+  <genre authority="fast">Field guides.</genre>
+  <genre authority="fast">Illustrated works.</genre>
+  <genre authority="fast">Juvenile works.</genre>
+  <genre authority="fast">Reference works.</genre>
+  <genre authority="lcgft">Field guides.</genre>
+  <genre authority="lcgft">Illustrated works.</genre>
+  <genre authority="lcgft">Reference works.</genre>
+  <genre authority="rvmgf">Ouvrages de re&#x301;fe&#x301;rence.</genre>
+  <genre authority="rvmgf">Guides d'identification.</genre>
+  <genre authority="rvmgf">Ouvrages illustre&#x301;s.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <copyrightDate encoding="marc">2022</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Minneapolis, Minnesota :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Abdo Reference, an imprint of Abdo Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2022]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>112 pages : color illustrations ; 23 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">This field guide highlights 100 objects that can be seen in the night sky. Readers will gain a greater understanding about how to spot these things, including constellations and objects in our solar system. Features include a helpful introduction to the topic, a glossary, additional resources, and an index. Aligned to Common Core Standards and correlated to state standards.</abstract>
+  <tableOfContents type="Contents">What is the night sky? -- How to use this book -- The solar system -- Moons -- Constellations -- Stars -- Star clusters -- Nebulae -- Galaxies -- Comets -- Meteor showers -- Atmospheric phenomena -- Human objects.</tableOfContents>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Kathryn Hulick.</note>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Stars</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Constellations</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <topic>Identification</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Stars</topic>
+    <topic>Identification</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Constellations</topic>
+    <topic>Identification</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Sky</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Stars</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Galaxies</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Constellations</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Astronomie</topic>
+    <genre>Ouvrages pour la jeunesse</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>E&#x301;toiles</topic>
+    <genre>Ouvrages pour la jeunesse</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Constellations</topic>
+    <genre>Ouvrages pour la jeunesse</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Astronomie</topic>
+    <topic>Identification</topic>
+    <genre>Ouvrages pour la jeunesse</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>E&#x301;toiles</topic>
+    <topic>Identification</topic>
+    <genre>Ouvrages pour la jeunesse</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Constellations</topic>
+    <topic>Identification</topic>
+    <genre>Ouvrages pour la jeunesse</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00819673">
+    <topic>Astronomy</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00875735">
+    <topic>Constellations</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01131648">
+    <topic>Stars</topic>
+  </subject>
+  <classification authority="lcc">QB46 .H85 2022</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Field guides for kids</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781532196980</identifier>
+  <identifier type="isbn">1532196989</identifier>
+  <identifier type="isbn" invalid="yes">9781098218799</identifier>
+  <identifier type="lccn">2021941707</identifier>
+  <identifier type="oclc">1273915679</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">210621</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607110019.0</recordChangeDate>
+    <recordIdentifier>22094833</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Morgan, Frederick,</namePart>
+    <namePart type="date">1922-2004</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Ashland, OR</placeTerm>
+    </place>
+    <agent>
+      <namePart>Story Line Press</namePart>
+    </agent>
+    <dateIssued>2002</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>56 p. : ill. ; 21 x 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Frederick Morgan ; photographs by Gaylen Morgan ; introduction by Emily Grosholz.</note>
+  <classification authority="lcc">PS3563.O83 N54 2002</classification>
+  <classification authority="ddc" edition="21">811/.54</classification>
+  <identifier type="isbn">1586540173</identifier>
+  <identifier type="isbn">9781586540173</identifier>
+  <identifier type="lccn">2001031439</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">010412</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606185242.2</recordChangeDate>
+    <recordIdentifier>12377644</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Sparrow, Giles,</namePart>
+    <namePart type="date">1970-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Brown, Tim,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Loughhead, Tim,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2013</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Scholastic</namePart>
+    </agent>
+    <dateIssued>c2012</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill., col. maps ; 29 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Giles Sparrow ; [illustration: Tim Brown, Tim Loughhead].</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">QB46 .S6957 2013</classification>
+  <classification authority="ddc" edition="23">520</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Discover more</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780531229583</identifier>
+  <identifier type="lccn">2012018131</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120618</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607050943.6</recordChangeDate>
+    <recordIdentifier>17350783</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Owen, Evan.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Gemmell, Ian,</namePart>
+    <role>
+      <roleTerm type="text">joint author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1965</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Oxford, Blackwell</placeTerm>
+    </place>
+    <dateIssued>[1965]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>82 p. illus., charts. 21 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Evan Owen and Ian Gemmell. Illustrated by F. T. W. Cook.</note>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <classification authority="lcc">QB46 .O87</classification>
+  <classification authority="ddc">520</classification>
+  <identifier type="lccn">67008564</identifier>
+  <identifier type="oclc">13129421</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830907</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608004732.1</recordChangeDate>
+    <recordIdentifier>7075056</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hutmacher, Kimberly.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">flu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2013</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Vero Beach, FL</placeTerm>
+    </place>
+    <agent>
+      <namePart>Rourke Pub.</namePart>
+    </agent>
+    <dateIssued>c2013</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>24 p. : col. ill. ; 27 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Kimberly M. Hutmacher.</note>
+  <note type="bibliography">Includes bibliographical references (p. 24) and index.</note>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Stars</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Moon</geographic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">QB46 .H88 2013</classification>
+  <classification authority="ddc" edition="23">520</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>My science library</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781618100924</identifier>
+  <identifier type="isbn">1618100920</identifier>
+  <identifier type="isbn">9781618102256</identifier>
+  <identifier type="isbn">1618102257</identifier>
+  <identifier type="lccn">2011943575</identifier>
+  <identifier type="oclc">810337532</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">JBI</recordContentSource>
+    <recordCreationDate encoding="marc">111115</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607044817.5</recordChangeDate>
+    <recordIdentifier>17046068</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Salzano, Tammi.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Myers, Lawrence E.</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2009</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, NY</placeTerm>
+    </place>
+    <agent>
+      <namePart>Tangerine Press</namePart>
+    </agent>
+    <dateIssued>c2009</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>48 p. : col. ill. ; 26 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Describes the constellations and how to find the ten brightest stars in the night sky.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">written by Tammi Salzano ; illustrated by Lawrence E. Myers ; designed by Sheila Lutringer.</note>
+  <note>"Glow-in-the-dark cover and pages 24 &amp; 25"--Cover.</note>
+  <subject authority="lcsh">
+    <topic>Constellations</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Constellations</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+  </subject>
+  <classification authority="lcc">QB63 .S34 2009</classification>
+  <identifier type="isbn">0545138329</identifier>
+  <identifier type="isbn">9780545138321</identifier>
+  <identifier type="lccn">2009278165</identifier>
+  <identifier type="oclc">318541902</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">JJJ</recordContentSource>
+    <recordCreationDate encoding="marc">090603</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607031616.4</recordChangeDate>
+    <recordIdentifier>15761195</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bauer, Marion Dane,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Wallace, John,</namePart>
+    <namePart type="date">1966-</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Spotlight,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"From planets and stars to constellations and meteor showers, readers will discover the amazing sights that can be seen in our night sky in this stellar Level 1 Ready-to-Read"-- Provided by publisher.</abstract>
+  <targetAudience displayLabel="Audience">Ages 4-6 Simon Spotlight</targetAudience>
+  <targetAudience displayLabel="Audience">Grades K-1 Simon Spotlight</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Marion Dane Bauer ; illustrated by John Wallace.</note>
+  <note>"Ready-to-read."</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">QB46</classification>
+  <classification authority="ddc" edition="23/eng20230508">520</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Night sky</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York, New York : Simon Spotlight, 2023</publisher>
+    </originInfo>
+    <identifier type="isbn">9781665931496</identifier>
+    <identifier type="local">(DLC) 2022031652</identifier>
+    <name>
+      <namePart>Bauer, Marion Dane.</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Our universe</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Bauer, Marion Dane.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781665931502</identifier>
+  <identifier type="isbn" invalid="yes">9781665931496</identifier>
+  <identifier type="isbn" invalid="yes">9781665931489</identifier>
+  <identifier type="lccn">2022031653</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220712</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607121806.1</recordChangeDate>
+    <recordIdentifier>23118291</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night sky</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2004</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">California?]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Donald Shaffer</namePart>
+    </agent>
+    <dateIssued>[2004]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Moonrise -- Night sky -- Dance of the seven sisters -- Weep for Andromeda -- Polaris -- Orion's journey -- Auroralaeum -- Hymn to the morning star.</tableOfContents>
+  <note type="statement of responsibility">Donald Shaffer.</note>
+  <note>Cataloged from information on label, copyright registration information, and outside sources.</note>
+  <note>Recordable compact disc.</note>
+  <note>Brief record.</note>
+  <note type="performers">Donald Shaffer.</note>
+  <subject authority="lcsh">
+    <topic>New Age music</topic>
+  </subject>
+  <classification authority="lcc">ICD 35186</classification>
+  <identifier type="lccn">2008640520</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">080611</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607024342.2</recordChangeDate>
+    <recordIdentifier>15325019</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hulick, Kathryn,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Junior literature.</genre>
+  <genre authority="aat">field guides.</genre>
+  <genre authority="aat">illustrated books.</genre>
+  <genre authority="fast">Field guides.</genre>
+  <genre authority="fast">Illustrated works.</genre>
+  <genre authority="fast">Juvenile works.</genre>
+  <genre authority="fast">Reference works.</genre>
+  <genre authority="lcgft">Field guides.</genre>
+  <genre authority="lcgft">Illustrated works.</genre>
+  <genre authority="lcgft">Reference works.</genre>
+  <genre authority="rvmgf">Ouvrages de re&#x301;fe&#x301;rence.</genre>
+  <genre authority="rvmgf">Guides d'identification.</genre>
+  <genre authority="rvmgf">Ouvrages illustre&#x301;s.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <copyrightDate encoding="marc">2022</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Minneapolis, Minnesota :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Abdo Reference, an imprint of Abdo Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2022]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (112 pages)</extent>
+  </physicalDescription>
+  <abstract type="Summary">This field guide highlights 100 objects that can be seen in the night sky. Readers will gain a greater understanding about how to spot these things, including constellations and objects in our solar system. Features include a helpful introduction to the topic, a glossary, additional resources, and an index. Aligned to Common Core Standards and correlated to state standards.</abstract>
+  <tableOfContents type="Contents">What is the night sky? -- How to use this book -- The solar system -- Moons -- Constellations -- Stars -- Star clusters -- Nebulae -- Galaxies -- Comets -- Meteor showers -- Atmospheric phenomena -- Human objects.</tableOfContents>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Kathryn Hulick.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Stars</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Constellations</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <topic>Identification</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Stars</topic>
+    <topic>Identification</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Constellations</topic>
+    <topic>Identification</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Sky</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Stars</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Galaxies</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Constellations</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Astronomie</topic>
+    <genre>Ouvrages pour la jeunesse</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>E&#x301;toiles</topic>
+    <genre>Ouvrages pour la jeunesse</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Constellations</topic>
+    <genre>Ouvrages pour la jeunesse</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Astronomie</topic>
+    <topic>Identification</topic>
+    <genre>Ouvrages pour la jeunesse</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>E&#x301;toiles</topic>
+    <topic>Identification</topic>
+    <genre>Ouvrages pour la jeunesse</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Constellations</topic>
+    <topic>Identification</topic>
+    <genre>Ouvrages pour la jeunesse</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00819673">
+    <topic>Astronomy</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00875735">
+    <topic>Constellations</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01131648">
+    <topic>Stars</topic>
+  </subject>
+  <classification authority="lcc">QB46</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>The night sky</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Minneapolis, Minnesota : Abdo Reference, an imprint of Abdo Publishing, [2022]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781532196980</identifier>
+    <identifier type="local">(DLC)  2021941707</identifier>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Field guides for kids</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781532196980</identifier>
+  <identifier type="isbn" invalid="yes">9781532196980</identifier>
+  <identifier type="isbn" invalid="yes">1532196989</identifier>
+  <identifier type="lccn">2023701669</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210621</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607122937.5</recordChangeDate>
+    <recordIdentifier>23266531</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Nigro, Nicholas J.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ctu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Guilford, Conn</placeTerm>
+    </place>
+    <agent>
+      <namePart>FalconGuides</namePart>
+    </agent>
+    <dateIssued>c2012</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v, 97 p. : ill. (some col.) ; 18 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Stargazing ABCs -- Nearby celestial sights -- Distant space attractions -- Navigating space neighborhoods -- Leading constellations -- Zodiac constellations -- Star search -- Moon observation -- Planet observation -- Exploring the deep sky -- Night-sky phenomena and visitations.</tableOfContents>
+  <note type="statement of responsibility">Nicholas Nigro.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Stars</topic>
+    <genre>Observers' manuals</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Constellations</topic>
+    <genre>Observers' manuals</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Solar system</geographic>
+    <genre>Observers' manuals</genre>
+  </subject>
+  <classification authority="lcc">QB63 .N54 2012</classification>
+  <classification authority="ddc" edition="23">523</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Falcon field guide</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Falcon guides</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780762774241</identifier>
+  <identifier type="isbn">076277424X</identifier>
+  <identifier type="lccn">2011032707</identifier>
+  <identifier type="oclc">711045880</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">110804</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607043718.7</recordChangeDate>
+    <recordIdentifier>16903123</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Yankowitz, Susan.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1992</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>S. French</namePart>
+    </agent>
+    <dateIssued>c1992</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>71 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Susan Yankowitz.</note>
+  <classification authority="lcc">PS3575.A54 N54 1992</classification>
+  <classification authority="ddc" edition="20">812/.54</classification>
+  <identifier type="isbn">057369320X</identifier>
+  <identifier type="lccn">92213809</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">920911</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607085706.4</recordChangeDate>
+    <recordIdentifier>2042965</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hamer, Martyn.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Barnett, Russell,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>F. Watts</namePart>
+    </agent>
+    <dateIssued>1983</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>32 p. : col. ill. ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">An introduction to planets, constellations, comets, meteors, and other objects that can be seen in the sky at night, with suggestions for nocturnal observers.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Martyn Hamer ; [illustrated by Russell Barnett ... et al.].</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <topic>Observers' manuals</topic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Astronomy</topic>
+    <topic>Observers' manuals</topic>
+  </subject>
+  <classification authority="lcc">QB64 .H28 1983</classification>
+  <classification authority="ddc" edition="19">523</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Easy-read fact books</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0531046192</identifier>
+  <identifier type="isbn">9780531046197</identifier>
+  <identifier type="lccn">82062986</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821210</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607150242.2</recordChangeDate>
+    <recordIdentifier>3280070</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/n2005082301">
+    <namePart>Gagne, Tammy</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2005082301</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Minneapolis, Minnesota :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Early Encyclopedias, an imprint of Abdo Reference,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2026]</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>128 pages color illustrations 27 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustrations</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Tools and techniques -- Stars -- Constellations -- Planets -- The Moon -- Deep space objects -- Comets and meteors.</tableOfContents>
+  <targetAudience displayLabel="Audience">Ages PreK - 4 Abdo Reference, a division of ABDO</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Tammy Gagne.</note>
+  <note type="bibliography">Includes bibliographical references (page 127) and index.</note>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85009003">
+    <topic>Astronomy</topic>
+  </subject>
+  <classification authority="lcc">QB46 .G265 2026</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Early space encyclopedias</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781098298791</identifier>
+  <identifier type="isbn" invalid="yes">9798384932598</identifier>
+  <identifier type="lccn">2025939295</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250521</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260820194319.3</recordChangeDate>
+    <recordIdentifier>24214358</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night Sky Press</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Night sky</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Periodicals.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2021</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Semiannual</frequency>
+    <frequency>Twice a year</frequency>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Ann Arbor, Michigan] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>A'liya Spinner and Keith Nelson,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2021]-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+  </physicalDescription>
+  <abstract type="Summary">Biannual indie literary magazine dedicated to making same-world science fiction modern and accessible to writers of all backgrounds. Night Sky Press was founded to be an inclusive, supportive space where we could reinvent a speculative fiction artform.</abstract>
+  <note type="date/sequential designation">Began with: #1.</note>
+  <note>Each issue has a unique title e.g. first called Orcanus.</note>
+  <note type="numbering">First issue lacks chronology, but constitutes 2021.</note>
+  <note>Issue #1 ([copyrighted 2021]); title from title page.</note>
+  <note>Issue #1 ([copyrighted 2021]).</note>
+  <subject authority="lcsh">
+    <topic>Speculative fiction</topic>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Science fiction</topic>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Poetry</topic>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01067691">
+    <topic>Poetry</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01108566">
+    <topic>Science fiction</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01764397">
+    <topic>Speculative fiction</topic>
+  </subject>
+  <classification authority="lcc">PN3433 .N54</classification>
+  <classification authority="ddc" edition="23/eng/20220725">813</classification>
+  <identifier type="issn">2769-1489</identifier>
+  <identifier type="lccn">2021200592</identifier>
+  <identifier type="oclc">1259678955</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210712</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607110234.7</recordChangeDate>
+    <recordIdentifier>22125945</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night sky, poems</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kenyon, Bernice Lesbia.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Scribner</namePart>
+    </agent>
+    <dateIssued>1951</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>75 p. 22 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PS3521.E594 N5</classification>
+  <classification authority="ddc">811.5</classification>
+  <identifier type="lccn">51011497</identifier>
+  <identifier type="oclc">1381991</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">750610</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608024802.5</recordChangeDate>
+    <recordIdentifier>8369453</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky companion</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Springer Science+Business Media.</namePart>
+    <nameIdentifier>https://id.oclc.org/worldcat/entity/E39QH7JmtdKqWXQydRHM7VqHRg</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="Source not specified">Observers' manuals.</genre>
+  <genre authority="fast">Handbooks and manuals.</genre>
+  <genre authority="fast">Periodicals.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">200u</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Unknown</frequency>
+    <place>
+      <placeTerm type="text">New York, NY</placeTerm>
+    </place>
+    <agent>
+      <namePart>Springer Science+Business Media</namePart>
+    </agent>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <extent>v. : ill. (some col.) ; 26 cm.</extent>
+  </physicalDescription>
+  <note>"A yearly guide to sky-watching."</note>
+  <note>Description based on: 2008/2009; title from title page.</note>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <genre>Observers' manuals</genre>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00819673">
+    <topic>Astronomy</topic>
+  </subject>
+  <classification authority="lcc">QB64 .N4953</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Patrick Moore's practical astronomy series</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2007207106</identifier>
+  <identifier type="lccn" invalid="yes">2007933079</identifier>
+  <identifier type="oclc">186503626</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">080102</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250924114149.9</recordChangeDate>
+    <recordIdentifier>15106186</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Red sky at night</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Matthews, Ronald</namePart>
+    <namePart type="date">1903-1967</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hollis &amp; Carter</namePart>
+    </agent>
+    <dateIssued>1951</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>219 p. 21 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.M4326 Re</classification>
+  <identifier type="lccn">52022901</identifier>
+  <identifier type="oclc">6961446</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">801120</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608020452.6</recordChangeDate>
+    <recordIdentifier>7907402</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>sky at night</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Moore, Patrick.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1965</dateIssued>
+    <copyrightDate encoding="marc">1964</copyrightDate>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>W.W. Norton</namePart>
+    </agent>
+    <dateIssued>[1965, c1964]</dateIssued>
+    <edition>[1st American ed.].</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>223 p. illus., ports. 22 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <topic>Popular works</topic>
+  </subject>
+  <classification authority="lcc">QB44 .M559 1965</classification>
+  <classification authority="ddc">523</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>[The Amateur astronomer's library]</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">65018888</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC/ICU</recordContentSource>
+    <recordCreationDate encoding="marc">850416</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607141611.2</recordChangeDate>
+    <recordIdentifier>279914</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night Sky Fish</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1978</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : lithograph, col.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">Rights status not evaluated. For general information see "Copyright and Other Restrictions..." (http://lcweb.loc.gov/rr/print/195_copr.html).</accessCondition>
+  <note>Color lithograph by Joseph Raffael, 1933- .</note>
+  <note>24/25. Signed and dated in pencil.</note>
+  <note>This record contains unverified, old data from caption card.</note>
+  <note type="acquisition">Purchase (Pennell Fund); (DLC/PP-1979:145). DLC</note>
+  <classification authority="lcc">FP - XX - R136</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="b&amp;w film copy neg." usage="primary display">http://hdl.loc.gov/loc.pnp/cph.3b19663</url>
+  </location>
+  <identifier type="lccn">2003665352</identifier>
+  <identifier type="stock number">LC-USZ62-72309 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/cph.3b19663</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030403</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606200548.4</recordChangeDate>
+    <recordIdentifier>13147111</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night sky at Rhodes</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Toulmin, Stephen,</namePart>
+    <namePart type="date">1922-2009</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1963</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Methuen</namePart>
+    </agent>
+    <dateIssued>[1963]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>221 p. illus., map (on lining papers) 23 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <geographic>Greece</geographic>
+    <topic>Description and travel</topic>
+  </subject>
+  <classification authority="lcc">DF727 .T64 1963</classification>
+  <identifier type="lccn">63025716</identifier>
+  <identifier type="oclc">3086418</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">770701</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608033901.1</recordChangeDate>
+    <recordIdentifier>8914632</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Pink sky at night</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Crane, Caroline.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1963</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Garden City, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Doubleday</namePart>
+    </agent>
+    <dateIssued>[1963]</dateIssued>
+    <edition>[1st ed.]</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>168 p. 22 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">PZ7.C8475 Pi</classification>
+  <identifier type="lccn">63012882</identifier>
+  <identifier type="oclc">1857104</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">751126</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606160749.2</recordChangeDate>
+    <recordIdentifier>10318932</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Red sky at night</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bradbury, Bianca.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1968</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>I. Washburn</namePart>
+    </agent>
+    <dateIssued>[1968]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>184 p. 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">When her mother dies, a high school senior gives up her plans for the future in order to fill her mother's place in the family, but through experiences with the family's new boat she realizes she must continue living her own life.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <subject authority="lcshac">
+    <topic>Family life</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Boats and boating</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ7.B716 Re</classification>
+  <classification authority="ddc">[Fic]</classification>
+  <identifier type="lccn">67030938</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850823</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607142000.8</recordChangeDate>
+    <recordIdentifier>283754</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night sky at Rhodes</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Toulmin, Stephen,</namePart>
+    <namePart type="date">1922-2009</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1964</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Harcourt, Brace &amp; World</namePart>
+    </agent>
+    <dateIssued>[1964, c1963]</dateIssued>
+    <edition>[1st American ed.]</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>221 p. illus., map (on lining papers) 22 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <geographic>Greece</geographic>
+    <topic>Description and travel</topic>
+  </subject>
+  <classification authority="lcc">DF727 .T64 1964</classification>
+  <classification authority="ddc">914.95</classification>
+  <identifier type="lccn">63017777</identifier>
+  <identifier type="oclc">1333576</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">750514</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608025504.2</recordChangeDate>
+    <recordIdentifier>8446062</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>night sky [Filmstrip]</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Encylclop&#xE6;dia Britannica Films, inc.</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">filmstrip</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">n.p.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Encyclop&#xE6;dia Britannica Films, 1955. Made by William P. Gottlieb Co.</namePart>
+    </agent>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">projected graphic</form>
+    <form authority="marcsmd">other filmstrip type</form>
+    <form type="media" authority="rdamedia">projected</form>
+    <form type="carrier" authority="rdacarrier">filmstrip</form>
+    <extent>p. 49 fr., color, 35 mm.</extent>
+  </physicalDescription>
+  <note>Primary science.</note>
+  <note>Eastman color.</note>
+  <note>SUMMARY: Describes the moon, stars, planets, and meteors in the night sky. Presents a demonstration with a projector and a ball to illustrate the phases of the moon's cycle. Shows how ancient people names groups of stars. Explains that pilots and ship captains use the position of stars in navigation. Captioned drawings.</note>
+  <note>CREDITS: Collaborator, George G. Mallinson.</note>
+  <subject authority="lcsh">
+    <topic>Astronomy</topic>
+    <genre>Juvenile films</genre>
+  </subject>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Primary science [Filmstrip]</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">fi 56001218</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">861009</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607231258.7</recordChangeDate>
+    <recordIdentifier>6057453</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Red sky at night</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>McCutcheon, Hugh.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1972</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Walker</namePart>
+    </agent>
+    <dateIssued>[1972]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>183 p. 22 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.M1393 Re4</classification>
+  <classification authority="lcc">PR6025.A216</classification>
+  <classification authority="ddc">823/.9/14</classification>
+  <identifier type="isbn">0802752616</identifier>
+  <identifier type="isbn">9780802752611</identifier>
+  <identifier type="lccn">72080529</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">730910</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607045558.8</recordChangeDate>
+    <recordIdentifier>1715987</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Night Sky"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

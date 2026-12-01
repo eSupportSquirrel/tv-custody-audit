@@ -24,7 +24,7 @@ STEPS = ("sample", "tmdb", "loc", "merge")
 
 
 def read_csv(path):
-    with open(path, newline="") as f:
+    with open(path, newline="", encoding="utf-8") as f:
         return list(csv.DictReader(f))
 
 
@@ -47,7 +47,7 @@ def main():
     if "tmdb" in args.steps:
         tmdb_key()  # ask up front, not partway through a long run
 
-    cfg = yaml.safe_load(open(ROOT / "config" / "audit.yaml"))
+    cfg = yaml.safe_load(open(ROOT / "config" / "audit.yaml", encoding="utf-8"))
     snap = ROOT / "data" / "raw" / args.snapshot
     snap.mkdir(parents=True, exist_ok=True)
     client = Client(cfg["user_agent"], snap)

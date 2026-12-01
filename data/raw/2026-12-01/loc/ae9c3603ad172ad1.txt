@@ -1,0 +1,155 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>2</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Public international law and the future world order</title>
+    <subTitle>liber amicorum in honor of A.J. Thomas, Jr</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Thomas, A. J. (Aaron Joshua),</namePart>
+    <namePart type="termsOfAddress">Jr.,</namePart>
+    <namePart type="date">1918-1982</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Norton, Joseph Jude.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Southern Methodist University.</namePart>
+    <namePart>School of Law.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>SMU Center for International Studies.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">festschrift</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cou</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Littleton, Colo</placeTerm>
+    </place>
+    <agent>
+      <namePart>F.B. Rothman</namePart>
+    </agent>
+    <dateIssued>1987</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>572 p. in various pagings ; 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">general editor, Joseph Jude Norton ; sponsored by Southern Methodist University-School of Law and Center for International Studies ; co-sponsors, the American Society of International Law, Faculty of Law, University of Muenster [and] Faculty of Law, Queen Mary College (London).</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Thomas, A. J. (Aaron Joshua),</namePart>
+      <namePart type="termsOfAddress">Jr.,</namePart>
+      <namePart type="date">1918-1982</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>International law</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>International organization</topic>
+  </subject>
+  <classification authority="lcc">KZ3275 .P83 1987</classification>
+  <classification authority="ddc" edition="19">341</classification>
+  <identifier type="isbn">0837725100</identifier>
+  <identifier type="isbn">9780837725109</identifier>
+  <identifier type="lccn">87004688</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">870303</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607182036.3</recordChangeDate>
+    <recordIdentifier>531791</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Boyle &amp; Birds' company law</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Boyle and Birds' company law</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Company law</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Birds, John.,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Boyle, A. J.,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>9th edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Bristol [England] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Jordans Publishing Limited,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2014]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>ci, 966 pages ; 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">editors, John Birds LLM, Emeritus professor in the School of Law, University of Manchester and Honorary professor in the School of Law, University of Sheffield [and five others]; consultant editor, A.J. Boyle LLM, AJD, barrister, Emeritus professor of law, Queen Mary, University of London.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-uk---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Corporation law</topic>
+    <geographic>Great Britain</geographic>
+  </subject>
+  <classification authority="lcc">KD2079 .B69 2014</classification>
+  <identifier type="isbn">9781846619557</identifier>
+  <identifier type="lccn">2014430897</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">141212</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607062535.3</recordChangeDate>
+    <recordIdentifier>18405329</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="AJ and the Queen"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

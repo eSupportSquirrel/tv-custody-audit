@@ -1,0 +1,1227 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>20</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Why women kill</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bennett, Benjamin,</namePart>
+    <namePart type="date">1907-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">sa</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1965</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Cape Town</placeTerm>
+    </place>
+    <agent>
+      <namePart>H. Timmins</namePart>
+    </agent>
+    <dateIssued>[1965]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>183 p. 19 cm.</extent>
+  </physicalDescription>
+  <subject>
+    <geographicCode authority="marcgac">f-sa---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Murder</topic>
+    <geographic>South Africa</geographic>
+    <topic>Psychological aspects</topic>
+  </subject>
+  <classification authority="lcc">HV6535.S7 B43</classification>
+  <classification authority="ddc">364.3/74</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Timmins paper backs</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">74192220</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">760527</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607153632.9</recordChangeDate>
+    <recordIdentifier>3630082</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Why women kill themselves</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Lester, David,</namePart>
+    <namePart type="date">1942-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1988</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Springfield, Ill., U.S.A</placeTerm>
+    </place>
+    <agent>
+      <namePart>Thomas</namePart>
+    </agent>
+    <dateIssued>c1988</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xi, 148 p. ; 26 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">edited by David Lester.</note>
+  <note type="bibliography">Includes bibliographies and indexes.</note>
+  <subject authority="lcsh">
+    <topic>Suicide</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women</topic>
+    <topic>Suicidal behavior</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Suicide</topic>
+    <topic>psychology</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Women</topic>
+    <topic>psychology</topic>
+  </subject>
+  <classification authority="lcc">RC569 .W48 1988</classification>
+  <classification authority="nlm">HV 6546 W629</classification>
+  <classification authority="ddc" edition="19">616.85/8445/0088042</classification>
+  <identifier type="isbn">0398055084</identifier>
+  <identifier type="isbn">9780398055080</identifier>
+  <identifier type="lccn">88016018</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DNLM/DLC</recordContentSource>
+    <recordCreationDate encoding="marc">880516</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607183628.5</recordChangeDate>
+    <recordIdentifier>548094</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Scarecrows</title>
+    <subTitle>why women kill</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bungay, Ronda.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2017026140">Case studies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nz</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Auckland, N.Z</placeTerm>
+    </place>
+    <agent>
+      <namePart>Random House N.Z.</namePart>
+    </agent>
+    <dateIssued>1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vii, 196 p. : ill., ports. : 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Ronda Bungay.</note>
+  <subject>
+    <geographicCode authority="marcgac">u-nz---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women murderers</topic>
+    <geographic>New Zealand</geographic>
+    <genre>Case studies</genre>
+  </subject>
+  <classification authority="lcc">HV6535.N46 B85 1998</classification>
+  <classification authority="ddc" edition="21">364.15/23/0820993</classification>
+  <identifier type="lccn">99180886</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">990305</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607105344.6</recordChangeDate>
+    <recordIdentifier>220083</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>thing she loves</title>
+    <subTitle>why women kill</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Why women kill</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Greenwood, Kerry.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">at</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">St Leonards, NSW, Australia</placeTerm>
+    </place>
+    <agent>
+      <namePart>Allen &amp; Unwin</namePart>
+    </agent>
+    <dateIssued>1996</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xi, 154 p. ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">edited by Kerry Greenwood.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">u-at---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women murderers</topic>
+    <geographic>Australia</geographic>
+  </subject>
+  <classification authority="lcc">HV6535.A8 T48 1996</classification>
+  <classification authority="ddc" edition="21">364.15/23/082</classification>
+  <identifier type="isbn">1864480815</identifier>
+  <identifier type="isbn">9781864480818</identifier>
+  <identifier type="lccn">97103473</identifier>
+  <identifier type="oclc">36326347</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">NN</recordContentSource>
+    <recordCreationDate encoding="marc">970113</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607170011.0</recordChangeDate>
+    <recordIdentifier>4493455</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Why women kill</title>
+    <subTitle>homicide and gender equality</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Jensen, Vickie,</namePart>
+    <namePart type="date">1967-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cou</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boulder</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lynne Rienner Publishers</namePart>
+    </agent>
+    <dateIssued>2001</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 195 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Vickie Jensen.</note>
+  <note type="bibliography">Includes bibliographical references (p. 171-183) and index.</note>
+  <subject authority="lcsh">
+    <topic>Women murderers</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Family violence</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women's rights</topic>
+  </subject>
+  <classification authority="lcc">HV6517 .J46 2001</classification>
+  <classification authority="ddc" edition="21">364.15/23/</classification>
+  <identifier type="isbn">1588260275</identifier>
+  <identifier type="isbn">9781588260277</identifier>
+  <identifier type="lccn">2001031962</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">010514</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606185513.1</recordChangeDate>
+    <recordIdentifier>12407278</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Why women kill</title>
+    <partName>Practically lethal in every way</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Practically lethal in every way</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Anthology television programs.</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>2019</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy 1 videocassette of 1 (Digital Betacam) (51 min., 53 sec.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">creator, Marc Cherry ; director, David Warren ; writer, Joe Keenan.</note>
+  <note>Originally released through CBS All Access streaming service on September 19, 2019.</note>
+  <note>Episode no. 106.</note>
+  <note>Sources used: video container; Copyright catalog online; Copyright description; Wikipedia WWW site, viewed June 24, 2021.</note>
+  <note type="performers">Lucy Liu, Ginnifer Goodwin, Kirby Howell-Baptiste.</note>
+  <classification authority="lcc">VBZ 2935 (viewing copy)</classification>
+  <identifier type="lccn">2021602171</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210624</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251117155320.3</recordChangeDate>
+    <recordIdentifier>22100929</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Why women kill</title>
+    <partName>You had me at homicide</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>You had me at homicide</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Anthology television programs.</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>2019</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy 1 videocassette of 1 (Digital Betacam) (45 min., 3 sec.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">creator, Marc Cherry ; director, Valerie Weiss ; writer, Greg Malins.</note>
+  <note>Originally released through CBS All Access streaming service on September 5, 2019.</note>
+  <note>Episode no. 104.</note>
+  <note>Sources used: video container; Copyright catalog online; Copyright description; Wikipedia WWW site, viewed June 15, 2021.</note>
+  <note type="performers">Lucy Liu, Ginnifer Goodwin, Kirby Howell-Baptiste.</note>
+  <classification authority="lcc">VBZ 2929 (viewing copy)</classification>
+  <identifier type="lccn">2021602113</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210615</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260107151649.7</recordChangeDate>
+    <recordIdentifier>22081453</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Why women kill</title>
+    <partName>There's no crying in murder</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>There's no crying in murder</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Anthology television programs.</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>2019</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy 1 videocassette of 1 (Digital Betacam) (50 min., 54 sec.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">creator, Marc Cherry ; director, David Grossman ; writers, Jeff Strauss and Brendan Stephan.</note>
+  <note>Originally released through CBS All Access streaming service on September 12, 2019.</note>
+  <note>Episode no. 105.</note>
+  <note>Sources used: video container; Copyright catalog online; Copyright description; Wikipedia WWW site, viewed June 24, 2021.</note>
+  <note type="performers">Lucy Liu, Ginnifer Goodwin, Kirby Howell-Baptiste.</note>
+  <classification authority="lcc">VBZ 2934 (viewing copy)</classification>
+  <identifier type="lccn">2021602170</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210624</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250904200042.7</recordChangeDate>
+    <recordIdentifier>22100928</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Why women kill</title>
+    <partName>Kill me as if it were the last time</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Kill me as if it were the last time</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Anthology television programs.</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>2019</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy 1 videocassette of 1 (Digital Betacam) (55 min., 57 sec.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">creator, Marc Cherry ; director, David Warren ; writers, Marc Cherry and Curtis Kheel.</note>
+  <note>Originally released through CBS All Access streaming service on October 17, 2019.</note>
+  <note>Episode no. 110.</note>
+  <note>Sources used: video container; Copyright catalog online; Copyright description; Wikipedia WWW site, viewed June 24, 2021.</note>
+  <note type="performers">Lucy Liu, Ginnifer Goodwin, Kirby Howell-Baptiste.</note>
+  <classification authority="lcc">VBZ 2939 (viewing copy)</classification>
+  <identifier type="lccn">2021602175</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210624</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251114145527.0</recordChangeDate>
+    <recordIdentifier>22100943</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Terrifying love</title>
+    <subTitle>why battered women kill and how society responds</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Walker, Lenore E.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1989</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Harper &amp; Row</namePart>
+    </agent>
+    <dateIssued>c1989</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 342 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Lenore E. Walker.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Abused women</topic>
+    <geographic>United States</geographic>
+    <topic>Psychology</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Justifiable homicide</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Forensic psychology</topic>
+  </subject>
+  <classification authority="lcc">HV6626 .W347 1989</classification>
+  <classification authority="ddc" edition="20">155.9/24</classification>
+  <identifier type="isbn">0060161604 :</identifier>
+  <identifier type="isbn">9780060161606</identifier>
+  <identifier type="lccn">89011228</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">890522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607223234.6</recordChangeDate>
+    <recordIdentifier>563357</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Why women kill</title>
+    <partName>I'd like to kill ya, but I just washed my hair</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>I'd like to kill ya, but I just washed my hair</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Anthology television programs.</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>2019</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy 1 videocassette of 1 (Digital Betacam) (48 min., 19 sec.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">creator, Marc Cherry ; director, Marc Webb ; writer, Austin Guzman.</note>
+  <note>Originally released through CBS All Access streaming service on August 22, 2019.</note>
+  <note>Episode no. 102.</note>
+  <note>Sources used: video container; Copyright catalog online; Copyright description; Wikipedia WWW site, viewed June 24, 2021.</note>
+  <note type="performers">Lucy Liu, Ginnifer Goodwin, Kirby Howell-Baptiste.</note>
+  <classification authority="lcc">VBZ 1345 (viewing copy)</classification>
+  <identifier type="lccn">2021602168</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210624</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250916173303.6</recordChangeDate>
+    <recordIdentifier>22100919</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Why women are beaten and killed</title>
+    <subTitle>sociological predictors of femicide</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Della Giustina, Jo-Ann.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2017026140">Case studies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Lewiston, NY</placeTerm>
+    </place>
+    <agent>
+      <namePart>Edwin Mellen Press</namePart>
+    </agent>
+    <dateIssued>c2010</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>iii, 182 p. : ill ; 24 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Introduction -- Violence against women -- Theoretical approaches -- Studies of violence against women -- Methodology.</tableOfContents>
+  <note type="statement of responsibility">Jo-Ann Della Giustina ; with a foreword by Natalie J. Sokoloff.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us----</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women</topic>
+    <topic>Violence against</topic>
+    <geographic>United States</geographic>
+    <genre>Case studies</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women</topic>
+    <geographic>United States</geographic>
+    <topic>Social conditions</topic>
+    <genre>Case studies</genre>
+  </subject>
+  <classification authority="lcc">HV6250.4.W65 G58 2010</classification>
+  <classification authority="ddc" edition="22">364.15082</classification>
+  <identifier type="isbn">9780773436077</identifier>
+  <identifier type="isbn">0773436073</identifier>
+  <identifier type="lccn">2010022430</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">100603</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607035200.2</recordChangeDate>
+    <recordIdentifier>16264900</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Why women kill</title>
+    <partName>Murder means never having to say you're sorry</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Murder means never having to say you're sorry</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Anthology television programs.</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>2019-08-15</dateIssued>
+    <dateCaptured>20190815</dateCaptured>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy 1 videocassette of 1 (Digital Betacam) (48 min., 19 sec.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">creator, Marc Cherry ; director, Marc Webb ; writer, Marc Cherry.</note>
+  <note>Originally released through CBS All Access streaming service on August 15, 2019.</note>
+  <note>Episode no. 101.</note>
+  <note>Sources used: video container; Copyright catalog online; Copyright description; Wikipedia WWW site, viewed January 19, 2022.</note>
+  <note type="performers">Lucy Liu, Ginnifer Goodwin, Kirby Howell-Baptiste.</note>
+  <classification authority="lcc">VBZ 3225 (viewing copy)</classification>
+  <identifier type="lccn">2022601023</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220119</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260107151728.5</recordChangeDate>
+    <recordIdentifier>22388843</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Kill the princess</title>
+    <subTitle>why women still aren't free from the quest for a fairytale life</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Vermeulen, Stephanie.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2007</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Emeryville, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Seal</namePart>
+    </agent>
+    <dateIssued>c2007</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xviii, 324 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Introduction: To Sleeping Beauty : a wake up call -- The kiss of life -- Poor little me -- Hell hath no fury -- Survival of the prettiest -- Looks that kill -- The wicked witch of business -- Princess without a cause -- Does God really hate girls? -- Happily ever after? -- Yakkety, yak -- Conclusion: Future forward?</tableOfContents>
+  <note type="statement of responsibility">Stephanie Vermeulen.</note>
+  <note type="bibliography">Includes bibliographical references (p. 295-314) and index.</note>
+  <subject authority="lcsh">
+    <topic>Women</topic>
+    <topic>Psychology</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Self-esteem in women</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women</topic>
+    <topic>Conduct of life</topic>
+  </subject>
+  <classification authority="lcc">HQ1206 .V465 2007</classification>
+  <classification authority="ddc" edition="22">305.42</classification>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/toc/ecip0724/2007032581.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1402/2007032581-d.html</url>
+  </location>
+  <identifier type="isbn">9781580052238</identifier>
+  <identifier type="isbn">1580052231</identifier>
+  <identifier type="lccn">2007032581</identifier>
+  <identifier type="oclc">164802779</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1402/2007032581-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">070808</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607021606.1</recordChangeDate>
+    <recordIdentifier>14957690</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Why women kill</title>
+    <partName>I killed everyone he did, but backwards and in high heels</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>I killed everyone he did, but backwards and in high heels</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Anthology television programs.</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>2019</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy 1 videocassette of 1 (Digital Betacam) (46 min., 28 sec.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">creator, Marc Cherry ; director, David Grossman ; writer, Randi Mayem Singer.</note>
+  <note>Originally released through CBS All Access streaming service on August 29, 2019.</note>
+  <note>Episode no. 103.</note>
+  <note>Sources used: video container; Copyright catalog online; Copyright description; Wikipedia WWW site, viewed June 24, 2021.</note>
+  <note type="performers">Lucy Liu, Ginnifer Goodwin, Kirby Howell-Baptiste.</note>
+  <classification authority="lcc">VBZ 2556 (viewing copy)</classification>
+  <identifier type="lccn">2021602169</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210624</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251216201002.4</recordChangeDate>
+    <recordIdentifier>22100926</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Why women kill</title>
+    <partName>I was just wondering what makes dames like you so deadly</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>I was just wondering what makes dames like you so deadly</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Anthology television programs.</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>2019</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy 1 videocassette of 1 (Digital Betacam) (53 min., 10 sec.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">creator, Marc Cherry ; director, Dawn Wilkinson ; writer, Mary Elizabeth Hamilton.</note>
+  <note>Originally released through CBS All Access streaming service on October 10, 2019.</note>
+  <note>Episode no. 109.</note>
+  <note>Sources used: video container; Copyright catalog online; Copyright description; Wikipedia WWW site, viewed June 24, 2021.</note>
+  <note type="performers">Lucy Liu, Ginnifer Goodwin, Kirby Howell-Baptiste.</note>
+  <classification authority="lcc">VBZ 2938 (viewing copy)</classification>
+  <identifier type="lccn">2021602174</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210624</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260123205624.1</recordChangeDate>
+    <recordIdentifier>22100941</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Why women kill</title>
+    <partName>I found out what the secret to murder is: friends. Best friends</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>I found out what the secret to murder is: friends. Best friends</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Copyright catalog title:">
+    <title>Why women kill</title>
+    <partName>I found out what the secret to murder is: friends. Best. Friends</partName>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Anthology television programs.</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>2019</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy 1 videocassette of 1 (Digital Betacam) (49 min., 45 sec.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">creator, Marc Cherry ; director, Elizabeth Allen Rosenbaum ; writer, Hannah Schneider.</note>
+  <note>Originally released through CBS All Access streaming service on September 26, 2019.</note>
+  <note>Episode no. 107.</note>
+  <note>Sources used: video container; Copyright catalog online; Copyright description; Wikipedia WWW site, viewed June 24, 2021.</note>
+  <note type="performers">Lucy Liu, Ginnifer Goodwin, Kirby Howell-Baptiste.</note>
+  <classification authority="lcc">VBZ 2936 (viewing copy)</classification>
+  <identifier type="lccn">2021602172</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210624</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250916173247.4</recordChangeDate>
+    <recordIdentifier>22100933</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>How racism and sexism killed traditional media</title>
+    <subTitle>why the future of journalism depends on women and people of color</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Sanders, Joshunda,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Santa Barbara, California :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Praeger, An Imprint of ABC-CLIO, LLC,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2015.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xxvii, 186 pages ; 25 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"An evaluative examination that challenges the media to rise above the systematic racism and sexism that persists across all channels, despite efforts to integrate"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Joshunda Sanders.</note>
+  <note type="bibliography">Includes bibliographical references (pages 173-182) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mass media and race relations</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sexism in mass media</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Racism in mass media</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mass media and minorities</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">P94.5.M552 U665 2015</classification>
+  <classification authority="ddc" edition="23">305.8</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Racism in American Institutions</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781440830815</identifier>
+  <identifier type="isbn" invalid="yes">9781440830822 (electronic)</identifier>
+  <identifier type="lccn">2015013427</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">150413</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607063803.1</recordChangeDate>
+    <recordIdentifier>18573362</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Why women kill</title>
+    <partName>Marriages don't break up on account of murder - it's just a symptom that something else is wrong</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Marriages don't break up on account of murder - it's just a symptom that something else is wrong</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Anthology television programs.</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>2019</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy 1 videocassette of 1 (Digital Betacam) (49 min., 52 sec.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">creator, Marc Cherry ; director, Lucy Liu ; writer, Alexa Junge.</note>
+  <note>Originally released through CBS All Access streaming service on October 3, 2019.</note>
+  <note>Episode no. 108.</note>
+  <note>Sources used: video container; Copyright catalog online; Copyright description; Wikipedia WWW site, viewed June 24, 2021.</note>
+  <note type="performers">Lucy Liu, Ginnifer Goodwin, Kirby Howell-Baptiste.</note>
+  <classification authority="lcc">VBZ 2937 (viewing copy)</classification>
+  <identifier type="lccn">2021602173</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210624</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251230144530.8</recordChangeDate>
+    <recordIdentifier>22100938</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>G[o]ing back</title>
+    <subTitle>16 Jewish women tell their life stories, and why they returned to Germany-the country that once wanted to kill them</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Going back</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Zuru&#x308;ck in das Land, das uns to&#x308;ten wollte. English</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Treuenfeld, Andrea von,</namePart>
+    <namePart type="date">1957-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Siegal-Bergman, Cathryn,</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Biography.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ohu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First American edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Cleveland, Ohio :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Clevo Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2018.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">ger</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>271 pages : illustrations ; 24 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Andrea von Treuenfeld ; translated by Cathryn Siegal-Bergman.</note>
+  <note>Letter O is replaced by a hexagram in title on title page and cover.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-gx---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Jewish women</topic>
+    <geographic>Germany</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Jewish refugees</topic>
+    <geographic>Germany</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Holocaust survivors</topic>
+    <geographic>Germany</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Jews</topic>
+    <geographic>Germany</geographic>
+    <topic>Migrations</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00958838">
+    <topic>Holocaust survivors</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01730523">
+    <topic>Jewish refugees</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00983062">
+    <topic>Jewish women</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00983310">
+    <topic>Jews</topic>
+    <topic>Migrations</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01210272">
+    <geographic>Germany</geographic>
+  </subject>
+  <classification authority="lcc">DS134.4 .T7413 2018</classification>
+  <classification authority="ddc" edition="23">940.53/180922</classification>
+  <relatedItem otherType="Translation of:">
+    <titleInfo>
+      <title>Zuru&#x308;ck in das Land, das uns to&#x308;ten wollte</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Treuenfeld, Andrea von,</namePart>
+      <namePart type="date">1957-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780997305203</identifier>
+  <identifier type="isbn">0997305207</identifier>
+  <identifier type="lccn">2017959784</identifier>
+  <identifier type="oclc">1046656716</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">CLE</recordContentSource>
+    <recordCreationDate encoding="marc">171103</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607083253.2</recordChangeDate>
+    <recordIdentifier>20129522</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Why Women Kill"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

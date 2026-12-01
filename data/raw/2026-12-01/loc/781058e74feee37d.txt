@@ -1,0 +1,260 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>3</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Tiny beautiful things</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Vardalos, Nia,</namePart>
+    <namePart type="date">1962-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">drama</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Acting editions.</genre>
+  <genre authority="fast">Drama.</genre>
+  <genre authority="lcgft">Acting editions.</genre>
+  <genre authority="lcgft">Drama.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026201">Trivia and miscellanea.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>Samuel French acting edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[New York] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Samuel French,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2018]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>61 pages ; 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Personifies the questions and answers that 'Sugar' was publishing online from 2010-2012. When the struggling writer was asked to take over the unpaid, anonymous position of advice columnist, Strayed used empathy and her personal experiences to help those seeking guidance for obstacles both large and small."--Page [4] of cover.</abstract>
+  <note type="statement of responsibility">based on the book by Cheryl Strayed ; adapted for the stage by Nia Vardalos ; co-conceived by Marshall Heyman, Thomas Kail, and Nia Vardalos.</note>
+  <note>Cast: 1 woman, 3 men or women.</note>
+  <subject authority="lcsh">
+    <topic>Conduct of life</topic>
+    <genre>Miscellanea</genre>
+    <genre>Drama</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00874563">
+    <topic>Conduct of life</topic>
+  </subject>
+  <classification authority="lcc">MLCS 2019/45199 (P)</classification>
+  <classification authority="ddc" edition="23">812/.6</classification>
+  <relatedItem otherType="Adaptation of (work) :">
+    <titleInfo>
+      <title>Tiny beautiful things</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Strayed, Cheryl,</namePart>
+      <namePart type="date">1968-</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Samuel French acting edition</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780573706806</identifier>
+  <identifier type="isbn">0573706808</identifier>
+  <identifier type="lccn">2019457104</identifier>
+  <identifier type="oclc">1051771287</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">WIS</recordContentSource>
+    <recordCreationDate encoding="marc">190924</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607095321.1</recordChangeDate>
+    <recordIdentifier>21215562</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Tiny beautiful things</title>
+    <subTitle>advice from Dear Sugar</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Advice from Dear Sugar</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Dear Sugar</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Tiny beautiful things (2022)</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Strayed, Cheryl,</namePart>
+    <namePart type="date">1968-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Almond, Steve,</namePart>
+    <role>
+      <roleTerm type="text">writer of introduction</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Trivia and miscellanea.</genre>
+  <genre authority="lcgft">Self-help publications.</genre>
+  <genre authority="lcgft">Trivia and miscellanea.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <copyrightDate encoding="marc">2022</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>Vintage Books edition.</edition>
+    <edition>Tenth anniversary edition.</edition>
+    <edition>Vintage Books tenth anniversary edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Vintage Books, a Division of Penguin Random House LLC,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2022.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xii, 387 pages ; 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Tiny Beautiful Things collects the best of Dear Sugar in one volume, bringing her wisdom to many more readers. This tenth-anniversary edition features six new columns and a new preface by Strayed. Rich with humor, insight, compassion--and absolute honesty--this book is a balm for everything life throws our way."</abstract>
+  <tableOfContents type="Contents">Introduction / Steve Almond -- Part I: It was always only us -- Part II: Whatever mysterious starlight that guided you this far -- Part III: Carry the water yourself -- Part IV: You don't have to be broken for me -- Part V: Put it in a box and wait -- Part VI: We are the solid.</tableOfContents>
+  <targetAudience authority="marctarget">adult</targetAudience>
+  <note type="statement of responsibility">Cheryl Strayed ; [introduction by Steve Almond].</note>
+  <note>"With new material"--Cover.</note>
+  <note>"Soon to be a hulu Original Series"--Cover.</note>
+  <note>Edition statements from title page verso, cover, and preface.</note>
+  <note>Originally published in 2012 as: Tiny beautiful things : advice on love and life from Dear Sugar.</note>
+  <note>"Much of the material in this work was originally published in the Dear Sugar column on TheRumpus.net"--Title page verso.</note>
+  <subject authority="lcsh">
+    <topic>Conduct of life</topic>
+    <genre>Miscellanea</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Interpersonal relations</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Man-woman relationships</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Advice columns</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00874563">
+    <topic>Conduct of life</topic>
+  </subject>
+  <classification authority="lcc">BJ1589 .S84 2022</classification>
+  <classification authority="ddc" edition="23">070.4/44</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Reese's book club</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780593685211</identifier>
+  <identifier type="isbn">0593685210</identifier>
+  <identifier type="lccn">2022302088</identifier>
+  <identifier type="oclc">1338301131</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">230420</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607121422.9</recordChangeDate>
+    <recordIdentifier>23074786</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Tiny beautiful things</title>
+    <subTitle>advice on love and life from Dear Sugar</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Strayed, Cheryl,</namePart>
+    <namePart type="date">1968-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026201">Trivia and miscellanea.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Vintage Books</namePart>
+    </agent>
+    <dateIssued>c2012</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xi, 353 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Cheryl Strayed.</note>
+  <note>"A Vintage Books original"--T.p. verso.</note>
+  <subject authority="lcsh">
+    <topic>Conduct of life</topic>
+    <genre>Miscellanea</genre>
+  </subject>
+  <classification authority="lcc">BJ1589 .S84 2012</classification>
+  <classification authority="ddc" edition="23">070.4/44</classification>
+  <identifier type="isbn">9780307949332</identifier>
+  <identifier type="isbn">9780307949325</identifier>
+  <identifier type="lccn">2012007154</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120308</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607045906.8</recordChangeDate>
+    <recordIdentifier>17200869</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Tiny Beautiful Things"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

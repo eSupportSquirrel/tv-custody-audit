@@ -1,0 +1,3738 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>2848</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>recruit</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Weatherly, F. E. (Frederic Edward)</namePart>
+    <namePart type="date">1848-1929</namePart>
+    <role>
+      <roleTerm type="text">Lyricist</roleTerm>
+    </role>
+  </name>
+  <name>
+    <namePart>Marzials, Theodore</namePart>
+    <role>
+      <roleTerm type="text">Composer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Berge, Louis,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[date of publication not identified].</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">notated music</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 score</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">sheet music</form>
+  </physicalDescription>
+  <targetAudience authority="marctarget">general</targetAudience>
+  <note>Location: Box 51</note>
+  <note xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.music/eadmus.mu002003">For information about this resource, refer to finding aid available at https://hdl.loc.gov/loc.music/eadmus.mu002003</note>
+  <note>Record created through migration from the Performing Arts Encyclopedia Database.</note>
+  <classification authority="lcc">ML31 .E3</classification>
+  <location>
+    <physicalLocation>c-Music</physicalLocation>
+    <shelfLocator>Edison sheet music collection</shelfLocator>
+  </location>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.music/ihas.100007572</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Edison sheet music collection, 1830-1958</title>
+    </titleInfo>
+    <identifier type="local">(DLC)  2002604960</identifier>
+  </relatedItem>
+  <identifier type="lccn">2023793768</identifier>
+  <identifier type="hdl">hdl:loc.music/ihas.100007572</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">231115</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607123907.6</recordChangeDate>
+    <recordIdentifier>23406683</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Recruit</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Completely irregular</frequency>
+    <place>
+      <placeTerm type="text">New-York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Gallagher &amp; Morrill</namePart>
+    </agent>
+    <dateIssued>[1848]</dateIssued>
+    <frequency>Unknown</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. illus. 55 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">E420 .R33</classification>
+  <identifier type="lccn">unk82090251</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">921229</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606165211.4</recordChangeDate>
+    <recordIdentifier>11026415</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>recruit</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Muchamore, Robert.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Spy stories.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <copyrightDate encoding="marc">2004</copyrightDate>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Pulse</namePart>
+    </agent>
+    <dateIssued>2010, c2004</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>342 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">James is recruited into CHERUB, a secret division of MI5 which consists of teenage spies.  He successfully completes his training and goes on his first mission.</abstract>
+  <targetAudience>Ages 12 up.</targetAudience>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">Robert Muchamore.</note>
+  <note>Originally published in Great Britain in 2004 by Hodder Children's Books.</note>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Great Britain.</namePart>
+      <namePart>MI5</namePart>
+    </name>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <name type="corporate">
+      <namePart>Great Britain.</namePart>
+      <namePart>MI5</namePart>
+    </name>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Spies</topic>
+    <geographic>Great Britain</geographic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Teenagers</topic>
+    <geographic>Great Britain</geographic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Intelligence service</topic>
+    <geographic>Great Britain</geographic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Undercover operations</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Intelligence service</topic>
+    <geographic>Great Britain</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Teenagers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Spies</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.M869647 Re 2010</classification>
+  <classification authority="ddc" edition="22">823.92</classification>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1011/2010294547-b.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1011/2010294547-d.html</url>
+  </location>
+  <location>
+    <url displayLabel="Sample text" usage="primary display">http://www.loc.gov/catdir/enhancements/fy1408/2010294547-s.html</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>CHERUB</title>
+      <partNumber>mission 1</partNumber>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Muchamore, Robert.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781416999409</identifier>
+  <identifier type="isbn">141699940X</identifier>
+  <identifier type="lccn">2010294547</identifier>
+  <identifier type="oclc">449893304</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1011/2010294547-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1011/2010294547-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">100622</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607035422.4</recordChangeDate>
+    <recordIdentifier>16296646</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>recruit</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>McCarty, Monica.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Love stories.</genre>
+  <genre authority="gsafd">Historical fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ballantine Books</namePart>
+    </agent>
+    <dateIssued>2012</dateIssued>
+    <edition>Ballantine mass market ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>414 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Kenneth Sutherland is determined to prove himself worthy of a place in Robert the Bruce's Highland Guard, but his unexpected strong attraction to Mary of Mar makes him vow to win both admission into the Guard and Mary's heart.</abstract>
+  <note type="statement of responsibility">Monica McCarty.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-uk-st</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Highlands (Scotland)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Scotland</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">CPB Box no. 3761 vol. 18</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>A Ballantine Books mass market original</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Highland Guard novel</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>McCarty, Monica.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780345528414</identifier>
+  <identifier type="isbn">0345528417</identifier>
+  <identifier type="lccn">2013659938</identifier>
+  <identifier type="oclc">776519485</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">140320</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060223.4</recordChangeDate>
+    <recordIdentifier>18074777</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>recruit</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Muchamore, Robert.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Pulse</namePart>
+    </agent>
+    <dateIssued>2005</dateIssued>
+    <edition>1st U.S. ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>342 p. ; 19 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">Robert Muchamore.</note>
+  <note>"Mission 1"--Cover.</note>
+  <note>"Originally published in Great Britain in 2004 by Hodder Children's Books."--T.p.  verso.</note>
+  <subject authority="lcshac">
+    <topic>Spies</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Adventure and adventurers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Orphans</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.M869647 Re 2005</classification>
+  <classification authority="ddc" edition="22">[Fic]</classification>
+  <location>
+    <url displayLabel="Sample text" usage="primary display">http://www.loc.gov/catdir/enhancements/fy0641/2004118121-s.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0631/2004118121-d.html</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>CHERUB, a division of MI5</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780689877797</identifier>
+  <identifier type="isbn">068987779X</identifier>
+  <identifier type="lccn">2004118121</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0631/2004118121-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">090312</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607030847.2</recordChangeDate>
+    <recordIdentifier>15657671</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>recruit</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Coleman, K. R.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Minneapolis :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Darby Creek,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2018]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>98 pages ; 20 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">With her family's farm failing, Tessa's best hope of attending college is a soccer scholarship but the offer her best friend helps arrange would mean giving up her boyfriend.</abstract>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">K.R. Coleman.</note>
+  <subject authority="lcshac">
+    <topic>College choice</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Soccer</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Dating</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Best friends</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Friendship</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Farm life</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>Kansas</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.1.C644 Rec 2018</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Kick!</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781541500235</identifier>
+  <identifier type="isbn">9781541500334</identifier>
+  <identifier type="isbn" invalid="yes">9781541500341 (eb pdf : alk. paper)</identifier>
+  <identifier type="lccn">2017029923</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170815</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607081312.4</recordChangeDate>
+    <recordIdentifier>19900305</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>recruit</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Reaper, Jonathan,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026142">Personal narratives.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[United States] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>[Jonathan Reaper],</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2014]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>220 pages : illustrations ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A true account in real time of Marine Corps Recruit Depot Parris Island 20+ years ago."-- Amazon.com.</abstract>
+  <tableOfContents type="Contents">A brief history of Parris Island -- Processing -- Receiving -- Forming -- First phase -- Second phase -- Third phase -- Graduation day.</tableOfContents>
+  <note type="statement of responsibility">written by Jonathan Reaper.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-sc</geographicCode>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Reaper, Jonathan</namePart>
+    </name>
+    <genre>Diaries</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Parris Island (S.C. : Recruit depot)</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Marine Corps</namePart>
+    </name>
+    <topic>Military life</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Marines</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Basic training (Military education)</topic>
+    <genre>Personal narratives</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Marines</topic>
+    <geographic>United States</geographic>
+    <topic>Training of</topic>
+  </subject>
+  <classification authority="lcc">VE25.R437 A3 2014</classification>
+  <identifier type="isbn">9780996450102</identifier>
+  <identifier type="isbn">9780996450119</identifier>
+  <identifier type="lccn">2015945742</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">150706</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607064540.8</recordChangeDate>
+    <recordIdentifier>18687692</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>recruit</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Recruit (Motion picture)</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="lcgft">Thrillers (Motion pictures)</genre>
+  <genre authority="lcgft">Fiction films.</genre>
+  <genre authority="lcgft">Feature films.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>2003</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>12 film reels of 12 on 6 : sd., col. ; 35 mm. viewing print.</extent>
+    <extent>2 sound disc : digital, DTS ; 4 3/4 in. track.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Touchstone Pictures and Spyglass Entertainment present a Birnbaum/Barber production ; directed by Roger Donaldson.</note>
+  <note>Copyright: Spyglass Entertainment Group, LP (employer for hire). DCR 2003; PUB 31Jan03; REG 5May03; PA1-121-325.</note>
+  <note>Digital sound on two disc stored in (CGD 4632) DLC</note>
+  <note>Sources used: copyright data base; copyright data sheet.</note>
+  <note type="acquisition">Received: 6/13/2003; viewing print and track; copyright deposit--MPA; Copyright Collection.</note>
+  <classification authority="lcc">CGD 4626-4631 (viewing print)</classification>
+  <classification authority="lcc">CGD 4632 (track)</classification>
+  <identifier type="lccn">2003641090</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030915</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606202708.6</recordChangeDate>
+    <recordIdentifier>13344347</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Recruit galop</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Denton, Robert</namePart>
+    <role>
+      <roleTerm type="text">Composer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1864</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Buffalo :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Sheppard, Cottier &amp; Co.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1864.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">zxx</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">notated music</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">sheet music</form>
+  </physicalDescription>
+  <targetAudience authority="marctarget">general</targetAudience>
+  <note>Record created through migration from the Performing Arts Encyclopedia Database.</note>
+  <subject authority="lcsh">
+    <topic>Piano music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Galops</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Soldiers</topic>
+    <geographic>United States</geographic>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>Civil War, 1861-1865</temporal>
+    <genre>Songs and music</genre>
+  </subject>
+  <classification authority="lcc">M20.C59 D</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.music/muscivilwar.200000133</url>
+  </location>
+  <identifier type="lccn">2023782100</identifier>
+  <identifier type="hdl">hdl:loc.music/muscivilwar.200000133</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">231025</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607123701.8</recordChangeDate>
+    <recordIdentifier>23375956</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>little recruit</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Currier &amp; Ives.</namePart>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Lithographs-1860-1870.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1863</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Published by Currier &amp; Ives</namePart>
+    </agent>
+    <dateIssued>c1863</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 print : lithograph.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <classification authority="lcc">PGA - Currier &amp; Ives--Little recruit</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.pnp/pga.04920</url>
+  </location>
+  <location>
+    <url displayLabel="b&amp;w film copy neg.">http://hdl.loc.gov/loc.pnp/cph.3a16478</url>
+  </location>
+  <relatedItem type="isReferencedBy">
+    <titleInfo>
+      <title>Currier &amp; Ives : a catalogue raisonne&#x301; / compiled by Gale Research. Detroit, MI : Gale Research, c1983,</title>
+    </titleInfo>
+    <part>
+      <detail type="part">
+        <number>no. 3998</number>
+      </detail>
+    </part>
+  </relatedItem>
+  <identifier type="lccn">2002708580</identifier>
+  <identifier type="stock number">LC-DIG-pga-04920 DLC</identifier>
+  <identifier type="stock number">LC-USZ62-14212 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/pga.04920</identifier>
+  <identifier type="hdl">hdl:loc.pnp/cph.3a16478</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020416</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606192722.6</recordChangeDate>
+    <recordIdentifier>12742384</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>militant recruit</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1912</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[1912]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : drawing.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">Rights status not evaluated. For general information see "Copyright and Other Restrictions ...,"</accessCondition>
+  <note>This record contains unverified, old data from caption card.</note>
+  <note>Drawn by E. W. Kemble.</note>
+  <note>Publication: Harper's Weekly, 1912 February 17.</note>
+  <classification authority="lcc">No call number recorded on caption card [item]</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from b&amp;w film copy neg." usage="primary display">http://hdl.loc.gov/loc.pnp/cph.3a09810</url>
+  </location>
+  <identifier type="lccn">2021648578</identifier>
+  <identifier type="stock number">LC-USZ62-7158 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/cph.3a09810</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210831</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607110827.6</recordChangeDate>
+    <recordIdentifier>22205758</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>golf recruit</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Berryman, Clifford Kennedy,</namePart>
+    <namePart type="date">1869-1949</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Cartoons (Commentary)-American.</genre>
+  <genre authority="gmgpc">Drawings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1913</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[ca. 1913]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">drawing</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 drawing.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note type="acquisition">(DLC/PP-1945:R1.486)</note>
+  <note type="publications">Probably published in: Washington star.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Cannon, Joseph Gurney,</namePart>
+      <namePart type="date">1836-1926</namePart>
+    </name>
+  </subject>
+  <subject>
+    <topic>Golf</topic>
+    <topic>Dissenters</topic>
+  </subject>
+  <classification authority="lcc">CD 1 - Berryman (C.K.), no. 1189</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from intermediary roll film" usage="primary display">http://hdl.loc.gov/loc.pnp/acd.2a06866</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Cartoon Drawings (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC)   95861312</identifier>
+  </relatedItem>
+  <identifier type="lccn">2016679474</identifier>
+  <identifier type="hdl">hdl:loc.pnp/acd.2a06866</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">970625</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607072032.6</recordChangeDate>
+    <recordIdentifier>19207348</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">[The  </nonSort>
+    <title>New recruit]</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Posters-Chinese-1970.</genre>
+  <genre authority="gmgpc">Prints-Color-1970.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1970</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[ca. 1970]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">chi</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print ; (poster format)</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">Publication may be restricted. For information see "Yanker poster collection"</accessCondition>
+  <note>Title translated from Chinese.</note>
+  <note>Published by People's Fine Arts Publishing House, Peking.</note>
+  <note>Poster reproducing a Chinese painting showing teacher helping boy prepare for race while other children look on.</note>
+  <note type="acquisition">Gift; Gary Yanker; 1975-1983.</note>
+  <subject authority="lctgm">
+    <topic>Children</topic>
+    <temporal>1970</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Physical education</topic>
+    <temporal>1970</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Track athletics</topic>
+    <temporal>1970</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Play (Recreation)</topic>
+    <temporal>1970</temporal>
+  </subject>
+  <subject>
+    <hierarchicalGeographic>
+      <country>China</country>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">POS 6 - China, no. 142</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from intermediary roll film" usage="primary display">http://hdl.loc.gov/loc.pnp/yan.1a35915</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Yanker poster collection (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 95861313</identifier>
+  </relatedItem>
+  <identifier type="lccn">2017648438</identifier>
+  <identifier type="hdl">hdl:loc.pnp/yan.1a35915</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170324</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607074701.5</recordChangeDate>
+    <recordIdentifier>19569952</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>recruit</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Recruit (Motion picture)</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Donaldson, Roger,</namePart>
+    <role>
+      <roleTerm type="text">film director</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Birnbaum, Roger,</namePart>
+    <role>
+      <roleTerm type="text">film producer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Apple, Jeff,</namePart>
+    <namePart type="date">1954-</namePart>
+    <role>
+      <roleTerm type="text">film producer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Barber, Gary,</namePart>
+    <role>
+      <roleTerm type="text">film producer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Towne, Roger,</namePart>
+    <role>
+      <roleTerm type="text">screenwriter</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Wimmer, Kurt,</namePart>
+    <namePart type="date">1964-</namePart>
+    <role>
+      <roleTerm type="text">screenwriter</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Glazer, Mitch,</namePart>
+    <role>
+      <roleTerm type="text">screenwriter</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Pacino, Al,</namePart>
+    <namePart type="date">1940-</namePart>
+    <role>
+      <roleTerm type="text">actor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Farrell, Colin,</namePart>
+    <namePart type="date">1976-</namePart>
+    <role>
+      <roleTerm type="text">actor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Moynahan, Bridget,</namePart>
+    <namePart type="date">1972-</namePart>
+    <role>
+      <roleTerm type="text">actor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Macht, Gabriel,</namePart>
+    <namePart type="date">1972-</namePart>
+    <role>
+      <roleTerm type="text">actor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Dryburgh, Stuart,</namePart>
+    <role>
+      <roleTerm type="text">cinematographer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Rosenbloom, David (David L.),</namePart>
+    <role>
+      <roleTerm type="text">editor of moving image work</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Badelt, Klaus,</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Pa&#x301;sztor, Beatrix,</namePart>
+    <namePart type="date">1958-</namePart>
+    <role>
+      <roleTerm type="text">costume designer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>McAlpine, Andrew,</namePart>
+    <role>
+      <roleTerm type="text">production designer</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Touchstone Pictures,</namePart>
+    <role>
+      <roleTerm type="text">presenter</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Spyglass Entertainment (Firm),</namePart>
+    <role>
+      <roleTerm type="text">presenter</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Buena Vista Home Entertainment (Firm),</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="fast">Action and adventure films.</genre>
+  <genre authority="fast">Crime films.</genre>
+  <genre authority="fast">Drama.</genre>
+  <genre authority="fast">Feature films.</genre>
+  <genre authority="fast">Fiction films.</genre>
+  <genre authority="fast">Spy films.</genre>
+  <genre authority="fast">Thrillers (Motion pictures)</genre>
+  <genre authority="fast">Video recordings for the hearing impaired.</genre>
+  <genre authority="lcgft">Thrillers (Motion pictures)</genre>
+  <genre authority="lcgft">Feature films.</genre>
+  <genre authority="lcgft">Fiction films.</genre>
+  <genre authority="lcgft">Video recordings for the hearing impaired.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2003</dateIssued>
+    <issuance>monographic</issuance>
+    <dateCreated encoding="marc" point="start">2003</dateCreated>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Burbank, Calif. :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Buena Vista Home Entertainment,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2003]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videodisc</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videodisc</form>
+    <extent>viewing copy 1 videodisc (114 min.) : sound, color ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+    <form type="Recording medium">optical</form>
+    <form type="Configuration of playback channels">surround</form>
+    <form type="Special playback characteristics">5.1 Dolby Digital</form>
+    <form type="Special playback characteristics">DTS 5.1</form>
+  </physicalDescription>
+  <abstract type="Summary">Clayton recently completed his studies at MIT. One evening, Clayton is approached by Walter Burke, a recruiter for the CIA, and believes Clayton is just the sort of man the CIA is looking for. Clayton, who has little interest in an ordinary nine-to-five career and accepts the offer. Clayton has to keep in mind Burke's dictum that "nothing is as it seems," especially when Clayton is given a special assignment -- find the mole within the Agency's training program who is actually feeding information to America's enemies.</abstract>
+  <note type="statement of responsibility">Touchstone Pictures and Spyglass Entertainment present a Birnbaum/Barber production, a film by Roger Donaldson ; produced by Robert Birnbaum, Jeff Apple, Gary Barber ; written by Roger Towne and Kurt Wimmer and Mitch Glazer ; directed by Roger Donaldson.</note>
+  <note>Wide screen (1.78:1 ; 16x9).</note>
+  <note>Originally released as a motion picture in 2003.</note>
+  <note>Title from container.</note>
+  <note>Special features: deleted scenes with optional commentary; "Spy school: inside the CIA Training program" a never-before-seen look inside the CIA; feature commentary with director Roger Donaldson and Colin Farrell.</note>
+  <note>Sources used: videodisc container; Internet movie database WWW site, July 14, 2022.</note>
+  <note type="creation/production credits">Director of photography, Stuart Dryburgh ; editor, David Rosenbloom ; music, Klaus Badelt ; costume designer, Beatrix Aruna Pasztor ; production designer, Andrew McAlpine.</note>
+  <note type="performers">Al Pacino, Colin Farrell, Bridget Moynahan, Gabriel Macht.</note>
+  <note type="language">English or French dialogue, Spanish subtitles; closed-captioned.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Central Intelligence Agency</namePart>
+    </name>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="fast">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Central Intelligence Agency.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Intelligence officers</topic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Employees</topic>
+    <topic>Recruiting</topic>
+    <genre>Drama</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00909181">
+    <topic>Employees</topic>
+    <topic>Recruiting</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00975843">
+    <topic>Intelligence officers</topic>
+  </subject>
+  <classification authority="lcc">DVE 6571 (viewing copy)</classification>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Roger Blunck Collection (Library of Congress)</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0788842951</identifier>
+  <identifier type="isbn">9780788842955</identifier>
+  <identifier type="lccn">2022605040</identifier>
+  <identifier type="videorecording identifier">29124 Touchstone Home Video</identifier>
+  <identifier type="oclc">51940760</identifier>
+  <identifier type="stock number">Midwest Tape (http://www.midwesttapes.com)</identifier>
+  <identifier type="upc">786936207996</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220714</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607114642.8</recordChangeDate>
+    <recordIdentifier>22693831</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>village recruit</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Romer,</namePart>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1798</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Printed for G. Astor</namePart>
+    </agent>
+    <dateIssued>[1798?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <extent>4 p. 33 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Songs (High voice) with piano</topic>
+  </subject>
+  <classification authority="lcc">M1 .A15 vol. 90, no. 22 (Case)</classification>
+  <identifier type="lccn">m 56000857</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830613</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608025041.8</recordChangeDate>
+    <recordIdentifier>8398598</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>devil's recruit</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>MacLean, Shona,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Detective and mystery fiction.</genre>
+  <genre authority="lcgft">Novels.</genre>
+  <genre authority="fast">Detective and mystery fiction.</genre>
+  <genre authority="fast">Fiction.</genre>
+  <genre authority="fast">Historical fiction.</genre>
+  <genre authority="fast">History.</genre>
+  <genre authority="gsafd">Mystery fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <copyrightDate encoding="marc">2013</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Quercus,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2019.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>360 pages ; 20 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"1635, and Europe is in the grip of the brutal territorial and religious struggle of the Thirty Years' War. Fear stalks the town of Aberdeen as a ship recruiting for the wars lies at anchor in the river mouth, and a sinister figure watches from the shadows ..."--Publisher's description.</abstract>
+  <note type="statement of responsibility">S.G. MacLean.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-uk-st</geographicCode>
+  </subject>
+  <subject authority="fast">
+    <temporal>1625-1649</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Teachers</topic>
+    <geographic>Scotland</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ex-clergy</topic>
+    <geographic>Scotland</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Missing persons</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Scotland</geographic>
+    <topic>History</topic>
+    <temporal>Charles I, 1625-1649</temporal>
+    <genre>Fiction</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01206715">
+    <geographic>Scotland</geographic>
+  </subject>
+  <classification authority="lcc">PR6113.A266 D48 2019</classification>
+  <classification authority="ddc" edition="23">823.92</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Alexander Seaton</title>
+      <partNumber>4</partNumber>
+    </titleInfo>
+    <name type="personal">
+      <namePart>MacLean, Shona.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781849163194</identifier>
+  <identifier type="isbn">9781849163170</identifier>
+  <identifier type="isbn">9781849163187</identifier>
+  <identifier type="isbn">9781849169684</identifier>
+  <identifier type="lccn">2023285267</identifier>
+  <identifier type="oclc">817266725</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UKMGB</recordContentSource>
+    <recordCreationDate encoding="marc">230227</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607120801.5</recordChangeDate>
+    <recordIdentifier>22990032</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Recruit manual</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Thorpe, George C. (George Cyrus),</namePart>
+    <namePart type="date">1875-1936</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1919</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Philadelphia</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>J.B. Lippincott company</namePart>
+    </agent>
+    <dateIssued>[c1919]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>168 p. 15 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by George C. Thorpe. Prepared by direction of the brigade commander, second provisional brigade, U.S. marine corps.  Authorized for publication by the secretary of the navy.</note>
+  <note type="additional physical form">Also available in digital form.</note>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Army</namePart>
+    </name>
+    <genre>Handbooks, manuals, etc</genre>
+  </subject>
+  <classification authority="lcc">U113 .T5</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.gdc/scd0001.00211831972</url>
+  </location>
+  <identifier type="lccn">19005873</identifier>
+  <identifier type="oclc">3719304</identifier>
+  <identifier type="hdl">hdl:loc.gdc/scd0001.00211831972</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">780315</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608044743.9</recordChangeDate>
+    <recordIdentifier>9654682</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>green recruit</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Paulsen, Gary.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Peekner, Ray,</namePart>
+    <role>
+      <roleTerm type="text">joint author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mou</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1978</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Independence, Mo</placeTerm>
+    </place>
+    <agent>
+      <namePart>Independence Press</namePart>
+    </agent>
+    <dateIssued>c1978</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>105 p. ; 20 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">An emerald green youth from another planet, with a unique power to change skin color, is brought to earth to play pro basketball.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Gary Paulsen and Ray Peekner.</note>
+  <subject authority="lcshac">
+    <topic>Basketball</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Science fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ7.P2843 Gr</classification>
+  <classification authority="ddc">[Fic]</classification>
+  <identifier type="isbn">0830902023</identifier>
+  <identifier type="isbn">9780830902026</identifier>
+  <identifier type="lccn">78000637</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">780113</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607141005.6</recordChangeDate>
+    <recordIdentifier>2735915</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>awkward recruit</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Mawkin:Causley (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2009</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Derby, UK</placeTerm>
+    </place>
+    <agent>
+      <namePart>Navigator Records</namePart>
+    </agent>
+    <dateIssued>p2009</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Jolly broom man -- L'homme arme&#x301; -- Drummer boy for Waterloo -- Keeper of the game -- Cutty wren -- The saucy sailor -- Todos los bienes del mundo -- The downfall of Charing Cross -- Cropper lads -- Greenlander -- The awkward recruit -- I am the song.</tableOfContents>
+  <note type="statement of responsibility">Mawkin:Causley.</note>
+  <note>Title from container.</note>
+  <note>Compact disc.</note>
+  <note type="performers">Mawkin:Causley.</note>
+  <note type="venue">Recorded Oct. 2008 and Jan. 2009 at Specific Studios, South London.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-uk---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Folk music</topic>
+    <geographic>Great Britain</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>Great Britain</geographic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <classification authority="lcc">SDC 46441</classification>
+  <classification authority="ddc" edition="23">782.42162</classification>
+  <identifier type="lccn">2015616530</identifier>
+  <identifier type="issue number">19 Navigator Records</identifier>
+  <identifier type="issue number">navigator 19 Navigator Records</identifier>
+  <identifier type="oclc">760171333</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">TDF</recordContentSource>
+    <recordCreationDate encoding="marc">150120</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607062929.0</recordChangeDate>
+    <recordIdentifier>18456054</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Robin's recruit</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Plympton, A. G. (Almira George),</namePart>
+    <namePart type="date">1852-</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Roberts Brothers (Boston, Mass.),</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rbgenr">Juvenile literature-1893.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Roberts Bros.</namePart>
+    </agent>
+    <dateIssued>1893</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>179, [8] p. : ill. ; 19 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by A.G. Plympton ; illustrated by the author.</note>
+  <note>Publisher's advertisements on 8 p. at end.</note>
+  <classification authority="lcc">PZ7</classification>
+  <identifier type="lccn">12037851</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">060403</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607012532.0</recordChangeDate>
+    <recordIdentifier>14326546</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Young recruit galop</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Wittig, Rudolph</namePart>
+    <role>
+      <roleTerm type="text">Composer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026057">Catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1863</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Philadelphia :</placeTerm>
+    </place>
+    <agent>
+      <namePart>W. R. Smith,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1863.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">zxx</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">notated music</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">sheet music</form>
+  </physicalDescription>
+  <targetAudience authority="marctarget">general</targetAudience>
+  <note>Illustrated Cover. Color Cover.</note>
+  <note>Music associated with the Union side</note>
+  <note>Record created through migration from the Performing Arts Encyclopedia Database.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Bowen, Edward R., d. 1908</namePart>
+    </name>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>United States. Army</namePart>
+    </name>
+    <topic>Recruiting, enlistment, etc</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>United States. Army. Pennsylvania Infantry Regiment, 114th (1862-1865)</namePart>
+    </name>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Piano music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Galops</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sheet music</topic>
+    <genre>Catalogs</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>Civil War, 1861-1865</temporal>
+    <genre>Songs and music</genre>
+  </subject>
+  <classification authority="lcc">M20.C59 W</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.music/muscivilwar.200000548</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Camp scenes</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2023782498</identifier>
+  <identifier type="hdl">hdl:loc.music/muscivilwar.200000548</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">231025</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607123703.6</recordChangeDate>
+    <recordIdentifier>23376358</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>On the RECRUIT</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Bain News Service,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Glass negatives.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1917</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[1917 May 30]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">photonegative</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 negative : glass ; 5 x 7 in. or smaller.</extent>
+  </physicalDescription>
+  <abstract type="Subject">Photograph shows a sailor demonstrating a "deck gun," possibly a Hotchkiss 1 pounder, aboard the U.S.S. Recruit, a fake battleship built in Union Square, New York City by the Navy to recruit seamen and sell Liberty Bonds during World War I.  The photograph was taken on Memorial Day, May 30, 1917, the day of the "launch" of the ship. (Source: Flickr Commons project, 2014)</abstract>
+  <accessCondition type="use and reproduction">No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information</accessCondition>
+  <note>Title from data provided by the Bain News Service on the negative.</note>
+  <note xmlns:xlink="http://www.w3.org/1999/xlink" type="biographical/historical" xlink:href="http://hdl.loc.gov/loc.pnp/pp.ggbain">General information about the George Grantham Bain Collection is available at http://hdl.loc.gov/loc.pnp/pp.ggbain</note>
+  <note>Forms part of: George Grantham Bain Collection (Library of Congress).</note>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+  </subject>
+  <classification authority="lcc">LC-B2- 4228-7</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original neg." usage="primary display">http://hdl.loc.gov/loc.pnp/ggbain.24534</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Bain News Service photograph collection</title>
+    </titleInfo>
+    <identifier type="local">(DLC)  2005682517</identifier>
+  </relatedItem>
+  <identifier type="lccn">2014704716</identifier>
+  <identifier type="stock number">LC-DIG-ggbain-24534 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/ggbain.24534</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">050808</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607084905.0</recordChangeDate>
+    <recordIdentifier>20322575</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>The Golf Recruit</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>[no date recorded on caption card]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : line cut.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">Rights status not evaluated. For general information see "Copyright and Other Restrictions ...,"</accessCondition>
+  <note>This record contains unverified, old data from caption card.</note>
+  <note>On caption card: line cut by Clifford Berryman. Washington Star.</note>
+  <classification authority="lcc">No call number recorded on caption card [item]</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from b&amp;w film copy neg." usage="primary display">http://hdl.loc.gov/loc.pnp/cph.3a06506</url>
+  </location>
+  <identifier type="lccn">2021654567</identifier>
+  <identifier type="stock number">LC-USZ62-2911 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/cph.3a06506</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">211110</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607111601.8</recordChangeDate>
+    <recordIdentifier>22306570</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>"Deitrick"</title>
+    <subTitle>the Dutch recruit</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Vegiard, J. T.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>YA Pamphlet Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026297">Drama.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1872</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Rochester, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Daily evening express steam printing house]</namePart>
+    </agent>
+    <dateIssued>c1872</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <extent>36 p. 19 cm.</extent>
+  </physicalDescription>
+  <note type="additional physical form">Also available in digital form.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>Civil War, 1861-1865</temporal>
+    <genre>Drama</genre>
+  </subject>
+  <classification authority="lcc">PS3119.V67 D4</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.gdc/scd0001.00019493763</url>
+  </location>
+  <identifier type="lccn">47039697</identifier>
+  <identifier type="hdl">hdl:loc.gdc/scd0001.00019493763</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820416</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608024616.8</recordChangeDate>
+    <recordIdentifier>8350330</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Lost</title>
+    <partName>The last recruit</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Last recruit</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <genre authority="lcgft">Survival television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>2010-04-20</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy. 1 videocassette of 1 (Betacam SP) (60 min.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <note>Copyright Claimant: Disney Enterprises, Inc. Date of Creation: 2010; Date of Publication: 2010-04-20; Registration Number / Date: PA0001684105 / 2010-06-22.</note>
+  <note>Episode no. 613.</note>
+  <note>Sources used: videocassette container; Copyright catalog online; Copyright description.</note>
+  <note type="acquisition">viewing copy; Received: 2010-07-15; Copyright deposit--RNR; Copyright Collection.</note>
+  <classification authority="lcc">VBU 5732 (viewing copy)</classification>
+  <identifier type="lccn">2010611732</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">100722</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251209152906.6</recordChangeDate>
+    <recordIdentifier>16345075</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>contraband</title>
+    <subTitle>The recruit ; The veteran</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Rockwood, George Gardner,</namePart>
+    <namePart type="date">1832-1911</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Wood, Thomas Waterman,</namePart>
+    <namePart type="date">1823-1903</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Periodical illustrations-1860-1870.</genre>
+  <genre authority="gmgpc">Wood engravings-1860-1870.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York]</placeTerm>
+    </place>
+    <agent>
+      <namePart>[Harper &amp; Brothers]</namePart>
+    </agent>
+    <dateIssued>1867</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>3 prints on 1 sheet : wood engravings ; page 40 x 28 cm.</extent>
+  </physicalDescription>
+  <abstract type="Subject">Images show African American men including a man with a hat and bundle on a stick, a soldier with rifle and a veteran with one leg.</abstract>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note type="statement of responsibility">Photographed by Rockwood, 839 Broadway, from F.W. Wood's Picture.</note>
+  <note>On page: "These admirable works, by T. Waterman Wood, were made from studies made in Tennesse during the late war, and tell their own thrilling story."</note>
+  <note>Title from item.</note>
+  <note>Illus. in: Harper's weekly, v. XI, no. 540 (1867 May 4), p. 284.</note>
+  <subject>
+    <topic>African Americans</topic>
+    <topic>Military service</topic>
+    <geographic>Tennessee</geographic>
+    <temporal>1860-1870</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Soldiers</topic>
+    <topic>American</topic>
+    <temporal>1860-1870</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Disabled veterans</topic>
+    <topic>American</topic>
+    <temporal>1860-1870</temporal>
+  </subject>
+  <subject>
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>Civil War, 1861-1865</temporal>
+    <topic>Veterans</topic>
+  </subject>
+  <classification authority="lcc">Illus. in AP2.H32 1867</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original" usage="primary display">http://hdl.loc.gov/loc.pnp/ds.09706</url>
+  </location>
+  <identifier type="lccn">2016651390</identifier>
+  <identifier type="stock number">LC-DIG-ds-09706 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/ds.09706</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">160921</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607072606.6</recordChangeDate>
+    <recordIdentifier>19284156</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rangrut</title>
+    <subTitle>(The recruit)</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>The recruit</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Basu, Baren,</namePart>
+    <namePart type="date">1916-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Bombay</placeTerm>
+    </place>
+    <agent>
+      <namePart>People's Pub. House</namePart>
+    </agent>
+    <dateIssued>1954</dateIssued>
+    <edition>[1st English ed.]</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">ben</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>272 p. illus. 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Translated from the Bengali by Subrata Bannerji. Illustrated by Chittaprasad.</note>
+  <classification authority="lcc">PZ4.B327 Ran</classification>
+  <identifier type="lccn">54037625</identifier>
+  <identifier type="oclc">4433770</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">781208</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607235527.0</recordChangeDate>
+    <recordIdentifier>6516363</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Nikita</title>
+    <partName>The recruit</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Recruit</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Spy television programs.</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>2010-10-28</dateIssued>
+    <dateCaptured>20101028</dateCaptured>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy 1 videocassette of 1 (Betacam SP) (60 min.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Alex informs Nikita that one of the recruits has been activated to carry out a suicide mission. Nikita intercepts the recruit just as Michael arrives -- gunfire is exchanged.</abstract>
+  <note type="statement of responsibility">written by Amanda Segel ; directed by Eagle Egilsson.</note>
+  <note>Episode no. 107.</note>
+  <note>Production no. 3X6257.</note>
+  <note>Sources used: video container; Copyright catalog online; Copyright description; Wikipedia WWW site, viewed May 7, 2014.</note>
+  <classification authority="lcc">VBW 8939 (viewing copy)</classification>
+  <identifier type="lccn">2014603440</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140507</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250917155448.3</recordChangeDate>
+    <recordIdentifier>18142599</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Recruit Francois, recruit Anglois or The contrasted recruits</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Cartoons (Commentary)-British-1780-1790.</genre>
+  <genre authority="gmgpc">Engravings-Color-1780-1790.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1781</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pub. by W Holland, No. 50 Oxford Street</namePart>
+    </agent>
+    <dateIssued>[ca. 1781?]</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : engraving, color.</extent>
+  </physicalDescription>
+  <abstract type="Subject">"A French recruit (left), an English recruit (right) face each other in profile, both are standing erect in a soldierly way, but are in civilian clothes except for the favour in the Englishman's round hat, and except for the bulky knapsack of fur or skin which each wears..." (Source: George)</abstract>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note type="statement of responsibility">T. Colley, invt.</note>
+  <note>This record contains unverified data from George.</note>
+  <note>Forms part of: British Cartoon Prints Collection (Library of Congress).</note>
+  <classification authority="lcc">PC 1 - 5862</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+  </location>
+  <relatedItem type="isReferencedBy">
+    <titleInfo>
+      <title>Catalogue of Political and Personal Satires preserved in the Department of Prints and Drawings in the British Museum  / by Mary Dorothy George,</title>
+    </titleInfo>
+    <part>
+      <detail type="part">
+        <number>v. 5, no. 5862</number>
+      </detail>
+    </part>
+  </relatedItem>
+  <identifier type="lccn">2006685560</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">060724</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607013648.1</recordChangeDate>
+    <recordIdentifier>14465087</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Special Forces</title>
+    <subTitle>the recruit</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Recruit</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dees, Cindy.</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">novel</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Love stories.</genre>
+  <genre authority="gsafd">Romantic suspense fiction.</genre>
+  <genre authority="gsafd">Suspense fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">onc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Toronto, Ontario, Canada :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Harlequin Enterprises Limited,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2019.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>282 pages ; 17 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Years of intense training have prepared Tessa Wilkes to become a Medusa - part of an elite, women-only Special Forces team. But all the mental prep and physical training in the world can't prepare her to take on one of the world's most dangerous men. The ultimate operative, Tessa teams up with trainer Beau Lambert to track her target, but even if she survives, will her heart?"-- Page 4 of cover</abstract>
+  <targetAudience authority="marctarget">adult</targetAudience>
+  <note type="statement of responsibility">Cindy Dees.</note>
+  <subject authority="lcsh">
+    <topic>Special forces (Military science)</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women soldiers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">CPB Box no. 4325 vol. 1</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Mission Medusa</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Harlequin</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Harlequin romantic suspense</title>
+      <partNumber>2041</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781335661999</identifier>
+  <identifier type="isbn">1335661999</identifier>
+  <identifier type="lccn">2020417740</identifier>
+  <identifier type="oclc">1098216092</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">CRM</recordContentSource>
+    <recordCreationDate encoding="marc">211214</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607111907.2</recordChangeDate>
+    <recordIdentifier>22346835</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>recruit</title>
+    <subTitle>a novel</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Drew, Alan,</namePart>
+    <namePart type="date">1970-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Mystery fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Random House,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2021]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Santa Elena in 1985 is a sleepy, sedate town-that is, until unusual crimes start to occur. The body of a dog is left outside a Vietnamese grocery store. An encampment of Mexican strawberry pickers is brutally attacked with mysterious weapons. A wealthy real estate developer is found dead inside the pool of his beach-side house. When rat poison and other clues are found across these crime scenes, Detective Ben Wade and forensic expert Natasha Betencourt begin to wonder: Are these crimes connected? As Ben and Natasha uncover a string of heightening racist incidents, they begin to suspect a gang of young people is part of the town's vicious underbelly, and part of a much larger nationwide racist conspiracy. This gripping new novel captures the lethal cost of deep-seated ignorance, racism, and hateful violence"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Alan Drew.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <classification authority="lcc">PS3604.R48</classification>
+  <classification authority="ddc" edition="23">813/.6</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Recruit</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Random House, [2021]</publisher>
+      <edition>First Edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9780399592126</identifier>
+    <identifier type="local">(DLC) 2021040788</identifier>
+    <name>
+      <namePart>Drew, Alan, 1970-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780399592140</identifier>
+  <identifier type="isbn" invalid="yes">9780399592126</identifier>
+  <identifier type="lccn">2021040789</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210820</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607110658.5</recordChangeDate>
+    <recordIdentifier>22185252</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>recruit</title>
+    <subTitle>a novel</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Drew, Alan,</namePart>
+    <namePart type="date">1970-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Mystery fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Random House,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2022]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>416 pages ; 25 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Santa Elena in 1985 is a sleepy, sedate town-that is, until unusual crimes start to occur. The body of a dog is left outside a Vietnamese grocery store. An encampment of Mexican strawberry pickers is brutally attacked with mysterious weapons. A wealthy real estate developer is found dead inside the pool of his beach-side house. When rat poison and other clues are found across these crime scenes, Detective Ben Wade and forensic expert Natasha Betencourt begin to wonder: Are these crimes connected? As Ben and Natasha uncover a string of heightening racist incidents, they begin to suspect a gang of young people is part of the town's vicious underbelly, and part of a much larger nationwide racist conspiracy. This gripping new novel captures the lethal cost of deep-seated ignorance, racism, and hateful violence"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Alan Drew.</note>
+  <classification authority="lcc">PS3604.R48 R43 2022</classification>
+  <classification authority="ddc" edition="23">813/.6</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Recruit</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Random House, 2022</publisher>
+    </originInfo>
+    <identifier type="isbn">9780399592140</identifier>
+    <identifier type="local">(DLC) 2021040789</identifier>
+    <name>
+      <namePart>Drew, Alan.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780399592126</identifier>
+  <identifier type="isbn" invalid="yes">9780399592140</identifier>
+  <identifier type="lccn">2021040788</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210820</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607110657.5</recordChangeDate>
+    <recordIdentifier>22184862</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>latest suffrage recruit</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Berryman, Clifford Kennedy,</namePart>
+    <namePart type="date">1869-1949</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Cartoons (Commentary)-American.</genre>
+  <genre authority="gmgpc">Drawings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1915</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[1915?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">drawing</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 drawing.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note type="acquisition">(DLC/PP-1945:R1.488)</note>
+  <note type="publications">Probably published in: Washington star.</note>
+  <note type="publications">Published in: Viewpoints; a selection from the pictorial collections of the Library of Congress ... Washington : Library of Congress lll, 1975, no. 94.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Bryan, William Jennings,</namePart>
+      <namePart type="date">1860-1925</namePart>
+    </name>
+  </subject>
+  <subject>
+    <topic>Women's suffrage</topic>
+    <topic>Flags</topic>
+  </subject>
+  <classification authority="lcc">CD 1 - Berryman (C.K.), no. 1192</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from b&amp;w film copy neg." usage="primary display">http://hdl.loc.gov/loc.pnp/cph.3a12095</url>
+  </location>
+  <location>
+    <url displayLabel="digital file from intermediary roll film">http://hdl.loc.gov/loc.pnp/acd.2a06869</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Cartoon Drawings (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC)   95861312</identifier>
+  </relatedItem>
+  <identifier type="lccn">2016679477</identifier>
+  <identifier type="stock number">LC-USZ62-9645 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/cph.3a12095</identifier>
+  <identifier type="hdl">hdl:loc.pnp/acd.2a06869</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">970625</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607072033.0</recordChangeDate>
+    <recordIdentifier>19207351</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>recruit</title>
+    <subTitle>new poems</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kaikini, Prabhakar Ramrao,</namePart>
+    <namePart type="date">1912-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Bombay</placeTerm>
+    </place>
+    <agent>
+      <namePart>New Book Co.</namePart>
+    </agent>
+    <dateIssued>1940</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>37 p. ; 19 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by P.R. Kaikini.</note>
+  <classification authority="lcc">PR9480.9.K3 R4 1940</classification>
+  <classification authority="ddc" edition="19">821</classification>
+  <identifier type="lccn">82984024</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820917</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606220808.6</recordChangeDate>
+    <recordIdentifier>1404946</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>recruit</title>
+    <subTitle>new poems</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kaikini, Prabhakar Ramrao,</namePart>
+    <namePart type="date">1912-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Bombay</placeTerm>
+    </place>
+    <agent>
+      <namePart>New Book Co.</namePart>
+    </agent>
+    <dateIssued>1940</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">microfilm</form>
+    <form authority="marccategory">microform</form>
+    <form authority="marcsmd">microfilm reel</form>
+    <form authority="gmd">microform</form>
+    <form type="media" authority="rdamedia">microform</form>
+    <form type="carrier" authority="rdacarrier">microfilm reel</form>
+    <extent>37 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by P.R. Kaikini.</note>
+  <note>Poems.</note>
+  <note type="reproduction">Microfilm. New Delhi : Library of Congress Office ; Chicago : Available from Center for Research Libraries, 1996. On 1 microfilm reel with other items ; 35 mm. (SAMP early 20th-century Indian books project ; item 09504) Master microform held by: ICRL.</note>
+  <classification authority="lcc">Microfilm BUL-ENG-174 (P)</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>SAMP early 20th-century Indian books project</title>
+      <partNumber>item 09504</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">96909577</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">970904</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607144220.1</recordChangeDate>
+    <recordIdentifier>3067952</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>recruit's farewell ; Soldiers' song</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>The recruit's farewell</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Soldiers' song</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">19uu</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">United States : </placeTerm>
+    </place>
+    <agent>
+      <namePart>Victor</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc :  analog, 78 rpm, mono. ;  10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">shellac</form>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">78 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">coarse groove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">mono</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">The recruit's farewell /  (Alexander Kipnis, bass; Balalaika Orchestra; Gleb Yellin, conductor)  (Bass w/orchestra in russian) --  Soldiers' song /  (Alexander Kipnis, bass; Balalaika Orchestra; Gleb Yellin, conductor)  (Bass w/orchestra in russian).</tableOfContents>
+  <note>MARC record derived from legacy system without cataloger review.</note>
+  <note type="performers">Alexander Kipnis, bass; Balalaika Orchestra; Gleb Yellin, conductor</note>
+  <classification authority="lcc">Victor 10-1013</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>The recruit's farewell</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Soldiers' song</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025755675</identifier>
+  <identifier type="issue number">10-1013 Victor</identifier>
+  <identifier type="matrix number">M 917-1 Victor</identifier>
+  <identifier type="matrix number">M 917-2 Victor</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">260522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260522164845.7</recordChangeDate>
+    <recordIdentifier>in00024721242</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>selection of the recruit</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Beggs, Samuel Thomas.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Baillie&#x300;re, Tindall and Cox</namePart>
+    </agent>
+    <dateIssued>1915</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>ix, 108 p. incl. tables. 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Captain S.T. Beggs.</note>
+  <note type="bibliography">Bibliography: p. 99.</note>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Great Britain.</namePart>
+      <namePart>Army</namePart>
+    </name>
+    <topic>Recruiting, enlistment, etc</topic>
+  </subject>
+  <classification authority="lcc">UB335.G7 B3</classification>
+  <identifier type="lccn">war15000121</identifier>
+  <identifier type="oclc">4469500</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">Library, War College Div. General Staff</recordContentSource>
+    <recordCreationDate encoding="marc">781218</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608015144.1</recordChangeDate>
+    <recordIdentifier>7769398</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>new recruit</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title :">
+    <title>Agents of the Glass</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Beil, Michael D.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Alfred A. Knopf,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2016]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>394 pages ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">After witnessing a bank robbery, Andy is recruited by a secret organization that finds and eliminates evil.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Michael D. Beil.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ny</geographicCode>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Good and evil</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Spies</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>New York (N.Y.)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.B38823495 Ne 2016</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Agents of the Glass</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780385753210</identifier>
+  <identifier type="isbn">9780385753241</identifier>
+  <identifier type="isbn">9780385753227</identifier>
+  <identifier type="isbn" invalid="yes">9780385753234 (ebook)</identifier>
+  <identifier type="lccn">2015033930</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">151221</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607070056.5</recordChangeDate>
+    <recordIdentifier>18914146</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rik'u&#x306;rut'u&#x306; =</title>
+    <subTitle>The Korea recruit</subTitle>
+  </titleInfo>
+  <titleInfo type="translated">
+    <title>Korea recruit</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>K'oria rik'u&#x306;rut'u&#x306;</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Periodicals.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ko</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">19uu</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <place>
+      <placeTerm type="text">So&#x306;ul</placeTerm>
+    </place>
+    <agent>
+      <namePart>K'oria Rik'u&#x306;rut'u&#x306;</namePart>
+    </agent>
+    <frequency>Monthly</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">kor</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>volumes : illustrations (some color) ; 30 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustration</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Color content">polychrome</form>
+  </physicalDescription>
+  <note type="language">In Korean.</note>
+  <note>Description based on: T'onggwo&#x306;n che 38-ho (1985-yo&#x306;n 11-wo&#x306;l ho); title from cover.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-ko---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Employees</topic>
+    <topic>Recruiting</topic>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Employment interviewing</topic>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Corporations</topic>
+    <geographic>Korea (South)</geographic>
+    <topic>Employees</topic>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00879836">
+    <topic>Corporations</topic>
+    <topic>Employees</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00909181">
+    <topic>Employees</topic>
+    <topic>Recruiting</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00909369">
+    <topic>Employment interviewing</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01206791">
+    <geographic>Korea (South)</geographic>
+  </subject>
+  <classification authority="lcc">HF5549.5.R44 R54</classification>
+  <identifier type="lccn">86658659</identifier>
+  <identifier type="oclc">14977510</identifier>
+  <identifier type="stock number">K'oria Rik'u&#x306;rut'u&#x306;, 1108 Hwagot-dong, Kangso&#x306;-ku, Seoul</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">861216</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260831104857.4</recordChangeDate>
+    <recordIdentifier>11321183</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>recruit</title>
+    <subTitle>the graphic novel</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Edginton, Ian,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Aggs, John,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Spy comics.</genre>
+  <genre authority="lcgft">Action and adventure comics.</genre>
+  <genre authority="lcgft">Graphic novels.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <copyrightDate encoding="marc">2012</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hodder Children's Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2016.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : chiefly color illustrations ; 26 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Twelve-year-old James is sent to a children's home when his mother dies and his stepfather disowns him, but CHERUB sees potential in James and, taken under cover of darkness, he finds himself in a secret location at the training centre for all CHERUB agents.</abstract>
+  <targetAudience displayLabel="Audience">Adolescent.</targetAudience>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">Robert Muchamore ; illustrated by John Aggs ; adapted by Ian Edginton.</note>
+  <note>"Not suitable for younger readers" -- Back cover.</note>
+  <subject authority="lcshac">
+    <topic>Graphic novels</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Spies</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Adventure and adventurers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Intelligence service</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.7.E34 Re 2016</classification>
+  <classification authority="ddc" edition="23/eng/20230110">741.5/942</classification>
+  <relatedItem otherType="Graphic novelization of (work)">
+    <titleInfo>
+      <title>Recruit</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Muchamore, Robert.</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>CHERUB (Hodder Children's Books)</title>
+      <partNumber>1</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781444903188</identifier>
+  <identifier type="isbn">1444903187</identifier>
+  <identifier type="lccn">2022417795</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230104</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607120300.0</recordChangeDate>
+    <recordIdentifier>22916856</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>"Deitrick"</title>
+    <subTitle>the Dutch recruit</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Vegiard, J. T.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1872</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Rochester, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Daily Evening Express Steam printing house</namePart>
+    </agent>
+    <dateIssued>1872.]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <extent>36 p. 19 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">By J. T. Vegiard.</note>
+  <note type="additional physical form">Also available in digital form.</note>
+  <classification authority="lcc">PS635.Z9 V424 1872</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.gdc/scd0001.00145456174</url>
+  </location>
+  <identifier type="lccn">tmp92007457</identifier>
+  <identifier type="hdl">hdl:loc.gdc/scd0001.00145456174</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">060321</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607012359.3</recordChangeDate>
+    <recordIdentifier>14308134</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>headquarter recruit, and other stories</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dehan, Richard,</namePart>
+    <namePart type="date">1863-1932</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1913</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Frederick A. Stokes company</namePart>
+    </agent>
+    <dateIssued>[1913]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>4 p.l., 359 p. 20 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.G7837 He2</classification>
+  <classification authority="lcc">PR6013.R32</classification>
+  <identifier type="lccn">13017413</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821213</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608044614.8</recordChangeDate>
+    <recordIdentifier>9639578</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>recruit and other stories</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Mubata, Douglas,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">rh</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Mpopoma, Bulawayo, Zimbabwe :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Tepp Motoring Driving School (Pvt) Ltd.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2019.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>158 pages ; 21 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Douglas Mubata.</note>
+  <note>Cover title.</note>
+  <classification authority="lcc">MLCS 2020/31916 (P)</classification>
+  <identifier type="lccn">2020337106</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">200522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607101759.2</recordChangeDate>
+    <recordIdentifier>21539688</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Cohen 'phones the garage ; The colored recruit</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Cohen 'phones the garage</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>The colored recruit</title>
+  </titleInfo>
+  <typeOfResource>sound recording-nonmusical</typeOfResource>
+  <genre authority="rdacontent">spoken word</genre>
+  <genre authority="lcgft">Sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">19uu</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">United States : </placeTerm>
+    </place>
+    <agent>
+      <namePart>Okeh</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc :  analog, 78 rpm, mono. ;  10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">shellac</form>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">78 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">coarse groove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">mono</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Cohen 'phones the garage /  Thompson (George L. Thompson)  (Comic monologue) --  The colored recruit /  Billy Golden (Golden and Heins)  (Descriptive talk).</tableOfContents>
+  <note>MARC record derived from legacy system without cataloger review.</note>
+  <note type="performers">George L. Thompson ; Golden and Heins</note>
+  <classification authority="lcc">Okeh 1024</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Cohen 'phones the garage</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>The colored recruit</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2026610146</identifier>
+  <identifier type="issue number">1024 Okeh</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">260522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260522165015.7</recordChangeDate>
+    <recordIdentifier>in00024732602</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>headquarter recruit, and other stories</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dehan, Richard,</namePart>
+    <namePart type="date">1863-1932</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>W. Heinemann</namePart>
+    </agent>
+    <dateIssued>1913</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>2 p.l., vii-ix, [1], 368 p. 20 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.G7837 He</classification>
+  <classification authority="lcc">PR6013.R32</classification>
+  <identifier type="lccn">13015854</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821210</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608002428.8</recordChangeDate>
+    <recordIdentifier>6829426</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>recruit's handy book, United States navy</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Fullam, William F. (William Freeland),</namePart>
+    <namePart type="date">1855-1926</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>United States Naval Institute.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mdu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Annapolis, Md</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Naval institute</namePart>
+    </agent>
+    <dateIssued>1908</dateIssued>
+    <edition>8th ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>2 p.l., [3]-102 p. illus. (part col.) pl., diagrs. 16 cm.</extent>
+  </physicalDescription>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Navy</namePart>
+    </name>
+    <genre>Sailors' handbooks</genre>
+  </subject>
+  <classification authority="lcc">V113 .A5 1908</classification>
+  <identifier type="lccn">08033931</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830309</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608014943.0</recordChangeDate>
+    <recordIdentifier>7749050</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>recruit's handy book, United States navy</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Fullam, William F. (William Freeland),</namePart>
+    <namePart type="date">1855-1926</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>United States Naval Institute.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mdu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1902</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Annapolis, Md</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Naval institute</namePart>
+    </agent>
+    <dateIssued>[1902]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>74 p. illus., col. pl., diagrs. 15 cm.</extent>
+  </physicalDescription>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Navy</namePart>
+    </name>
+    <genre>Sailors' handbooks</genre>
+  </subject>
+  <classification authority="lcc">V113 .A5 1902</classification>
+  <identifier type="lccn">02025316</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830422</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608031505.2</recordChangeDate>
+    <recordIdentifier>8664088</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>ultimate Marine recruit training guidebook</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Popaditch, Nick.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">handbook</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">El Dorado Hills, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Savas Beatie,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2012]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x, 181 pages : illustrations ; 23 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Nick Popaditch.</note>
+  <note>Includes index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Marine Corps</namePart>
+    </name>
+    <genre>Handbooks, manuals, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Basic training (Military education)</topic>
+    <geographic>United States</geographic>
+    <genre>Handbooks, manuals, etc</genre>
+  </subject>
+  <classification authority="lcc">VE23 .P66 2012</classification>
+  <classification authority="ddc" edition="23">359.9/6540973</classification>
+  <identifier type="isbn">9781932714739</identifier>
+  <identifier type="lccn">2012450200</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120911</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607051736.3</recordChangeDate>
+    <recordIdentifier>17459501</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>recruit</title>
+    <subTitle>original motion picture soundtrack</subTitle>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Recruit (Motion picture</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Badelt, Klaus.</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2002</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Studio City, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Vare&#x300;se Sarabande</namePart>
+    </agent>
+    <dateIssued>p2002</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Main title -- Spartacus -- To the farm -- CIA training -- Lie detector -- Talking over crabs -- Hijacked -- You're going to Langley -- Layla -- Under covers -- A bug for breakfast -- Aftermath -- Nothing is waht it seems -- Target is Burke.</tableOfContents>
+  <note type="statement of responsibility">music by Klaus Badelt.</note>
+  <note>Compact disc.</note>
+  <subject authority="lcsh">
+    <topic>Motion picture music</topic>
+  </subject>
+  <classification authority="lcc">SDB 28349</classification>
+  <identifier type="lccn">2005581834</identifier>
+  <identifier type="issue number">302 066 433 2 Vare&#x300;se Sarabande</identifier>
+  <identifier type="oclc">51928413</identifier>
+  <identifier type="upc">030206643329</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">UUP</recordContentSource>
+    <recordCreationDate encoding="marc">050810</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606221049.9</recordChangeDate>
+    <recordIdentifier>14069657</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>recruit's handy book, United States navy</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>[Fulham, William Freeland],</namePart>
+    <namePart type="date">1855-1926</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>United States Naval Institute.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mdu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Annapolis, Md</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Naval institute</namePart>
+    </agent>
+    <dateIssued>1907</dateIssued>
+    <edition>7th ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>2 p.l., [3]-100 p. illus. (part col.) diagrs. 16 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">prepared under the direction of the Bureau of navigation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Navy</namePart>
+    </name>
+    <genre>Sailors' handbooks</genre>
+  </subject>
+  <classification authority="lcc">V113 .A5 1907</classification>
+  <identifier type="lccn">07038234</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830608</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608002233.8</recordChangeDate>
+    <recordIdentifier>6809092</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="The Recruit"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

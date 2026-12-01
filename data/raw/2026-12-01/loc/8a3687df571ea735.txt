@@ -1,0 +1,815 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>8</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Julie and the phantoms</title>
+    <subTitle>the edge of great</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Edge of great</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Julie &amp; the phantoms : the edge of great</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Julie and the phantoms (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ostow, Micol,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">novel</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="Library of Congress Subject Headings">Young adult fiction.</genre>
+  <genre authority="fast">Paranormal fiction.</genre>
+  <genre authority="fast">Juvenile works.</genre>
+  <genre authority="fast">Fiction.</genre>
+  <genre authority="fast">Young adult works.</genre>
+  <genre authority="lcgft">Paranormal fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <copyrightDate encoding="marc">2021</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Scholastic Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2021.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>201 pages, 8 unnumbered pages of color plates : color illustrations ; 20 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">After the passing of her mom, Julie has lost her passion for music and is on the verge of being kicked out of her performing arts high school. That is, until she makes the ultimate comeback with her new band, Julie and the Phantoms. There's only one catch: all of her bandmates are ghosts. Back in the 1990s, Luke, Reggie, and Alex were on the cusp of rock stardom with their band, Sunset Curve, before an unfortunate encounter with Los Angeles street food brought their rock band dreams--and lives--to an end. Now, with Julie as their lead singer, the guys have a second chance to make it big and to help Julie discover the real power of music.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Micol Ostow.</note>
+  <note>TV tie-in.</note>
+  <subject authority="lcsh">
+    <topic>Rock groups</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Performing arts high schools</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ghost stories</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Rock groups</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Ghosts</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Groupes rock</topic>
+    <genre>Romans, nouvelles, etc. pour la jeunesse</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>E&#x301;coles secondaires des arts de la sce&#x300;ne</topic>
+    <genre>Romans, nouvelles, etc. pour la jeunesse</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Histoires de fanto&#x302;mes</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01099179">
+    <topic>Rock groups</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01057954">
+    <topic>Performing arts high schools</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00942396">
+    <topic>Ghost stories</topic>
+  </subject>
+  <classification authority="lcc">PZ7.O8475 Ed 2021</classification>
+  <classification authority="ddc" edition="23/eng/20230610">813.6</classification>
+  <identifier type="isbn">9781338713374</identifier>
+  <identifier type="isbn">133871337X</identifier>
+  <identifier type="lccn">2022276266</identifier>
+  <identifier type="oclc">1222804419</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UKMGB</recordContentSource>
+    <recordCreationDate encoding="marc">220706</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607114542.5</recordChangeDate>
+    <recordIdentifier>22680809</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>We got the music</title>
+    <subTitle>a peek inside Julie's notebook</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title:">
+    <title>Julie and the Phantoms</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>King, G. M.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Paranormal fiction.</genre>
+  <genre authority="fast">Juvenile works.</genre>
+  <genre authority="lcgft">Paranormal fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Scholastic Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2021]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : color illustrations ; 23 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Julie Molina is always writing in her notebook -- from lyric ideas to memories of her mom, and even plans for her band, Julie and the Phantoms (including words of wisdom like "Make sure no one realizes the guys are ghosts, not holograms"). This fun, in-world guide includes notes between Julie and her best friend, Flynn; messy scribbles from Luke, Reggie, and Alex with ideas for new songs (hey, it's hard to hold a pencil when you're dead!); and suspicious theories from Julie's little brother, Carlos, about exactly what's going on out in the garage... Plus, there are full-color photos on every page!</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by G. M. King.</note>
+  <note>"A Netlifx original series"--Cover.</note>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Julie and the Phantoms (Television program)</title>
+    </titleInfo>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Rock groups</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ghost stories</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Groupes rock</topic>
+    <genre>Ouvrages pour la jeunesse</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Histoires de fanto&#x302;mes</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01099179">
+    <topic>Rock groups</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00942396">
+    <topic>Ghost stories</topic>
+  </subject>
+  <classification authority="lcc">MLCM 2023/42648 (p)</classification>
+  <classification authority="ddc" edition="23">791.4572</classification>
+  <identifier type="isbn">9781338731156</identifier>
+  <identifier type="isbn">1338731157</identifier>
+  <identifier type="lccn">2022417141</identifier>
+  <identifier type="oclc">1255876010</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UKMGB</recordContentSource>
+    <recordCreationDate encoding="marc">221118</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607115938.8</recordChangeDate>
+    <recordIdentifier>22870973</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Kiss of the Phantom</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Leto, Julie Elizabeth.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">novel</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Love stories.</genre>
+  <genre authority="gsafd">Fantasy fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Signet Eclipse</namePart>
+    </agent>
+    <dateIssued>2009</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>326 p. ; 17 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Treasure seeker Mariah Hunter has traveled to a remote corner of Germany in search of a stone that could solve her financial troubles. But from the moment she touches the artifact, Mariah is haunted by erotic images of a mysterious man named Rafe who appears just in time to save her from certain death. But as she finds herself undeniably drawn to her dark savior, it might be Rafe who is the real danger to her heart."</abstract>
+  <note type="statement of responsibility">Julie Leto.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-gx---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Magic</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Germany</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">CPB Box no. 3023 vol. 17</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Signet Eclipse paranormal romance</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780451227362 (pbk.) :</identifier>
+  <identifier type="isbn">0451227360</identifier>
+  <identifier type="lccn">2009666462</identifier>
+  <identifier type="oclc">268796447</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1005/2009666462-d.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1204/2009666462-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">081103</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607033812.3</recordChangeDate>
+    <recordIdentifier>16069889</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Phantom's touch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Leto, Julie Elizabeth.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Love stories.</genre>
+  <genre authority="gsafd">Fantasy fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Signet Eclipse</namePart>
+    </agent>
+    <dateIssued>2008</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 327 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"One more movie and Lauren Cole will be free of her role as an action heroine--and of her producer ex-husband...except that he still has her beloved antique sword. Nothing a little breaking and entering can't fix, but nabbing the weapon unleashes a magic that reignites her love life and puts her in grave danger."--p. [4] of cover.</abstract>
+  <note type="statement of responsibility">Julie Leto.</note>
+  <note>Sequel to: Phantom pleasures.</note>
+  <subject authority="lcsh">
+    <topic>Magic</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Actresses</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Man-woman relationships</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">CPB Box no. 2903 vol. 7</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Signet Eclipse paranormal romance</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>A Signet Eclipse book</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780451224903</identifier>
+  <identifier type="isbn">0451224906</identifier>
+  <identifier type="lccn">2009439491</identifier>
+  <identifier type="oclc">223800364</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0912/2009439491-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">080409</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607031529.1</recordChangeDate>
+    <recordIdentifier>15750873</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Phantom pleasures</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Leto, Julie Elizabeth.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Love stories.</genre>
+  <genre authority="gsafd">Fantasy fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Signet Eclipse</namePart>
+    </agent>
+    <dateIssued>2008</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 327 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Julie Leto.</note>
+  <note>Includes preview of author's Phantom's touch.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-fl</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Magic</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Hotels</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Castles</topic>
+    <geographic>Florida</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Florida</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">CPB Box no. 2763 vol. 20</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Signet Eclipse paranormal romance</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>A Signet Eclipse book</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780451223654 (pbk.) :</identifier>
+  <identifier type="isbn">0451223659 (pbk.) :</identifier>
+  <identifier type="lccn">2008577116</identifier>
+  <identifier type="oclc">216884411</identifier>
+  <identifier type="upc">071162006995</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">ON8</recordContentSource>
+    <recordCreationDate encoding="marc">080331</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607024934.8</recordChangeDate>
+    <recordIdentifier>15401943</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Phantom tales of the night</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Bakemono yawazukushi. English</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Matsuri</namePart>
+    <namePart type="termsOfAddress">(Manga artist),</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Goniwich, Julie,</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Kamura, Takeshi,</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Paranormal comics.</genre>
+  <genre authority="lcgft">Horror comics.</genre>
+  <genre authority="lcgft">Manga.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2019</dateIssued>
+    <dateIssued encoding="marc" point="end">2024</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Yen Press edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Yen Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2019-2024.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">jpn</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>12 volumes : illustrations (some color) ; 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Welcome to the Thundercloud Inn, a curious establishment that opens its doors to the troubled masses, human or otherwise. But to pay for the stay, the equally curious innkeeper takes payment only in the form of one's deepest secrets...Who will come calling today?"-- Provided by publisher.</abstract>
+  <targetAudience>Rated: OT, for Older teen ; L V.</targetAudience>
+  <note type="statement of responsibility">Matsuri ; translation, Julie Goniwich ; lettering, Takeshi Kamura [and others].</note>
+  <subject authority="lcsh">
+    <topic>Haunted hotels</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <classification authority="lcc">PN6790.J33 M389313 2019</classification>
+  <classification authority="ddc" edition="23/eng/20220830">741.5/952</classification>
+  <identifier type="isbn">9781975385217</identifier>
+  <identifier type="isbn">9781975305864</identifier>
+  <identifier type="isbn">9781975305895</identifier>
+  <identifier type="isbn">9781975305925</identifier>
+  <identifier type="isbn">9781975315474</identifier>
+  <identifier type="isbn">9781975317454</identifier>
+  <identifier type="isbn">9781975324216</identifier>
+  <identifier type="isbn">9781975336318</identifier>
+  <identifier type="isbn">9781975345280</identifier>
+  <identifier type="isbn">9781975352677</identifier>
+  <identifier type="isbn">9781975368067</identifier>
+  <identifier type="isbn">9781975379605</identifier>
+  <identifier type="isbn" invalid="yes">9781975385224</identifier>
+  <identifier type="isbn" invalid="yes">9781975385231</identifier>
+  <identifier type="isbn" invalid="yes">9781975305901</identifier>
+  <identifier type="isbn" invalid="yes">9781975305918</identifier>
+  <identifier type="isbn" invalid="yes">9781975305932</identifier>
+  <identifier type="isbn" invalid="yes">9781975305949</identifier>
+  <identifier type="lccn">2019942895</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190604</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607093613.5</recordChangeDate>
+    <recordIdentifier>21000652</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Whatever happens</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title:">
+    <title>Julie and the phantoms</title>
+    <subTitle>an original novel</subTitle>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Julie and the Phantoms (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Buford, Candace,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Children's stories.</genre>
+  <genre authority="fast">Fiction.</genre>
+  <genre authority="fast">Juvenile works.</genre>
+  <genre authority="fast">Paranormal fiction.</genre>
+  <genre authority="lcgft">Paranormal fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Scholastic Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2021]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>195 pages ; 19 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Julie Molina is about to make it big with her band, Julie and the Phantoms. There's only one catch: All her bandmates are ghosts. Back in the 1990s, Luke, Reggie, and Alex were on the cusp of rock stardom with their band, Sunset Curve, before an unfortunate encounter with Los Angeles street food brought their rock band dreams--and lives--to an end. Now, with Julie as their lead singer, the guys have a second chance at stardom. But being bandmates--and maybe more than bandmates?--is hard enough as it is! Can Julie, Luke, Reggie, and Alex keep playing gigs and growing their fan base without anyone figuring out their big secret?</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">an original novel by Candace Buford.</note>
+  <note>TV tie-in</note>
+  <note>"Netflix: A Netflix original series"--Cover.</note>
+  <note>"Based on the hit Netflix show from Kenny Ortega!"--Back cover.</note>
+  <subject authority="lcsh">
+    <topic>Rock groups</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ghost stories</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00942396">
+    <topic>Ghost stories</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01099179">
+    <topic>Rock groups</topic>
+  </subject>
+  <classification authority="ddc" edition="23">813.54</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Julie and the Phantoms</title>
+      <partNumber>1</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">1338731165</identifier>
+  <identifier type="isbn">9781338731163</identifier>
+  <identifier type="lccn">2022279663</identifier>
+  <identifier type="oclc">1191216417</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">230313</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607121005.0</recordChangeDate>
+    <recordIdentifier>23017094</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Phantom Germanicus</title>
+    <subTitle>Spurensuche zwischen historischer U&#x308;berlieferung und archa&#x308;ologischem Befund : Symposium vom 2.-3. Juli 2015, Museum und Park Kalkriese / Universita&#x308;t Osnabru&#x308;ck</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Spurensuche zwischen historischer U&#x308;berlieferung und archa&#x308;ologischem Befund : Symposium vom 2.-3. Juli 2015, Museum und Park Kalkriese</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Burmeister, Stefan,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Ortisi, Salvatore,</namePart>
+    <namePart type="date">1965-</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Museum und Park Kalkriese (Bramsche, Osnabru&#x308;ck, Germany), conference host and sponsor.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Universita&#x308;t Osnabru&#x308;ck,</namePart>
+    <role>
+      <roleTerm type="text">conference sponsor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Niedersa&#x308;chsisches Landesamt fu&#x308;r Denkmalpflege,</namePart>
+    <role>
+      <roleTerm type="text">conference sponsor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">conference publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026068">Conference papers and proceedings.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">gw</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Rahden/Westf. :</placeTerm>
+    </place>
+    <agent>
+      <namePart>In Kommission bei VML, Verlag Marie Leidorf GmbH,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2018.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">ger</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="summary">
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>360 pages : 105 illustrations (partly color) ; 31 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Stefan Burmeister und Salvatore Ortisi (Hrsg.).</note>
+  <note>Sponsored also by Niedersa&#x308;chsisches Landesamt fu&#x308;r Denkmalpflege.</note>
+  <note type="bibliography">Includes bibliographical references</note>
+  <note type="language">11 German, 2 English contributions with summaries in German and English.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-gx---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Germanicus Caesar,</namePart>
+      <namePart type="date">15 B.C.-19 A.  D</namePart>
+    </name>
+    <genre>Congresses</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Germanicus Caesar,</namePart>
+      <namePart type="date">15 B.C.-19 A.D</namePart>
+    </name>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Varus, Publius Quintilius</namePart>
+    </name>
+    <genre>Congresses</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Varus, Publius Quintilius</namePart>
+    </name>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Excavations (Archaeology)</topic>
+    <geographic>Germany</geographic>
+    <geographic>Kalkriese</geographic>
+    <genre>Congresses</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Romans</topic>
+    <geographic>Germany</geographic>
+    <geographic>Kalkriese</geographic>
+    <genre>Congresses</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Kalkriese (Germany)</geographic>
+    <topic>Antiquities, Roman</topic>
+    <genre>Congresses</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Kalkriese (Germany)</geographic>
+    <topic>Antiquities, Roman</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <classification authority="lcc">DD901.K28 P43 2018</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Materialhefte zur Ur- und Fru&#x308;hgeschichte Niedersachsens</title>
+      <partNumber>Band 53</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9783896468451</identifier>
+  <identifier type="lccn">2018373434</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190109</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607092347.2</recordChangeDate>
+    <recordIdentifier>20816741</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Julie and the Phantoms"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

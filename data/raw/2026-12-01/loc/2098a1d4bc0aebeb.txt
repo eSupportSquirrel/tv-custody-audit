@@ -1,0 +1,3054 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>31</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Little monsters</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title">
+    <title>Disney Monsters at work</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Monsters at work (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/no2022005390">
+    <namePart>Johnson, Nicole</namePart>
+    <namePart type="termsOfAddress">(Writer of children's books)</namePart>
+    <role>
+      <roleTerm type="text">adapter</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">adp</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/adp</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2022005390</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2017158899">
+    <namePart>Roxburgh, Ricky</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2017158899</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2004051535">
+    <namePart>Gannaway, Bobs</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2004051535</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/sti" authority="rdacontent">still image</genre>
+  <genre authority="fast" valueURI="http://id.worldcat.org/fast/1423787">Fiction</genre>
+  <genre authority="fast" valueURI="http://id.worldcat.org/fast/1411637">Juvenile works</genre>
+  <genre authority="fast" valueURI="http://id.worldcat.org/fast/1726789">Picture books</genre>
+  <genre authority="fast" valueURI="http://id.worldcat.org/fast/1919959">Readers (Publications)</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026160">Readers (Publications)</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2016026096">Picture books</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026339">Fiction</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Random House,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2022]</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>31 pages color illustrations 23 cm + 1 poster</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustrations</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Color content">color</form>
+  </physicalDescription>
+  <abstract type="Summary">A story based on an episode of the Disney animated show "Monsters at Work" follows Tylor Tuskmon, who hopes to imitate his idols, Mike and Sully, and become a Jokester on the Monsters, Inc. Laugh Floor.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">adapted by Nicole Johnson ; based on the original screenplay by Ricky Roxburgh and Bobs Gannaway.</note>
+  <note>Minimal Level Cataloging Plus. DLC</note>
+  <note>"Includes Poster!"--Cover</note>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85086994">
+    <topic>Monsters</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85093862">
+    <topic>Occupations</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85070676">
+    <topic>Joking</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcshac" xlink:href="http://id.loc.gov/authorities/childrensSubjects/sj2021050219">
+    <topic>Monsters</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Media Tie-In</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Monsters</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Reader - Beginner</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00983954">
+    <topic>Joking</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01025752">
+    <topic>Monsters</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01043384">
+    <topic>Occupations</topic>
+  </subject>
+  <classification authority="lcc">MLCM 2026/01298</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Step into reading. Step 3, Reading on your own</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780736490276</identifier>
+  <identifier type="isbn">0736490272</identifier>
+  <identifier type="isbn">9780736443081</identifier>
+  <identifier type="isbn">0736443088</identifier>
+  <identifier type="lccn">2023277442</identifier>
+  <identifier type="oclc">on1331558134</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NjBwBT</recordContentSource>
+    <recordCreationDate encoding="marc">230626</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260223022448.5</recordChangeDate>
+    <recordIdentifier source="DLC">23200165</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Welcome to Monsters, Inc.!</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title:">
+    <title>Disney Monsters at work</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Monsters at work (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Higginson, Sheila Sweeny,</namePart>
+    <namePart type="date">1966-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Gannaway, Bobs,</namePart>
+    <role>
+      <roleTerm type="text">screenwriter</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Character Building Studio (Firm),</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="aat">picture books.</genre>
+  <genre authority="fast">Fiction.</genre>
+  <genre authority="fast">Juvenile works.</genre>
+  <genre authority="fast">Picture books.</genre>
+  <genre authority="lcgft">Picture books.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Random House,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2022]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 volume (unpaged) : color illustrations ; 21 cm + 2 sheets of monster cards.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Tylor Tuskmon, a member of the Monsters Inc. Facilities Team, dreams of following in the footsteps of his idols Mike and Sulley to become a jokester on the laugh floor.</abstract>
+  <targetAudience authority="marctarget">preschool</targetAudience>
+  <note type="statement of responsibility">adapted by Sheila Sweeny Higginson ; based on an original screenplay by Bobs Gannaway ; illustrated by Character Building Studio.</note>
+  <note>"Includes matching monsters card game!"--Cover</note>
+  <subject authority="lcsh">
+    <topic>Monsters</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Monsters</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Laughter</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Picture books</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01025752">
+    <topic>Monsters</topic>
+  </subject>
+  <classification authority="lcc">MLCS 2026/00096</classification>
+  <classification authority="ddc" edition="23/eng/20220111">[E]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Random House pictureback book</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780736442480</identifier>
+  <identifier type="lccn">2022287582</identifier>
+  <identifier type="oclc">1293868061</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NjBwBT</recordContentSource>
+    <recordCreationDate encoding="marc">220726</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260204025506.2</recordChangeDate>
+    <recordIdentifier>22722372</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Meet Mift</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Disney Monsters at work. Meet Mift</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Monsters at work. Meet Mift</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Monsters at work (Television program</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Random House (Firm),</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="Library of Congress Subject Headings">Graphic novels.</genre>
+  <genre authority="fast">Comics (Graphic works)</genre>
+  <genre authority="fast">Fiction.</genre>
+  <genre authority="fast">Graphic novels.</genre>
+  <genre authority="fast">Juvenile works.</genre>
+  <genre authority="fast">Monster comics.</genre>
+  <genre authority="fast">Monster fiction.</genre>
+  <genre authority="lcgft">Monster fiction.</genre>
+  <genre authority="lcgft">Monster comics.</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Graphic novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Random House,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2022]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>75 pages : chiefly color illustrations ; 23 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"It's Tylor's first official day as a member of MIFT, and the team's wacky traditions already have him longing to leave. But when a problem arises, Tylor sees how important MIFT and all its members are to Monsters, Inc. Kids ages 8 to 12 will love this graphic novel-style retelling of the episode "Meet MIFT", complete with full-color images and dialogue!"-- Provided by publisher</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note>"The episode in comics!"--Cover</note>
+  <note>Chiefly illustrations.</note>
+  <subject authority="lcsh">
+    <topic>Monsters</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Teams in the workplace</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Work environment</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Individuality</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Monsters</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Teams in the workplace</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Work environment</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Individuality</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Monsters</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Teams in the workplace</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Work environment</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Individuality</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Graphic novels</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00970343">
+    <topic>Individuality</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01025752">
+    <topic>Monsters</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01144679">
+    <topic>Teams in the workplace</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01180270">
+    <topic>Work environment</topic>
+  </subject>
+  <classification authority="lcc">PZ7.7 .M447 2022</classification>
+  <classification authority="ddc" edition="23/eng/20220503">741.5/973</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Screen comix</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Disney. Monsters at work</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Screen comix</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780736442763</identifier>
+  <identifier type="isbn">0736442766</identifier>
+  <identifier type="isbn">9781518264689</identifier>
+  <identifier type="isbn">1518264689</identifier>
+  <identifier type="isbn" invalid="yes">9780736442770</identifier>
+  <identifier type="lccn">2022289600</identifier>
+  <identifier type="oclc">1314124284</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NjBwBT</recordContentSource>
+    <recordCreationDate encoding="marc">221012</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607115621.0</recordChangeDate>
+    <recordIdentifier>22824223</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Little monster at work</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Mayer, Mercer,</namePart>
+    <namePart type="date">1943-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1978</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Golden Press</namePart>
+    </agent>
+    <dateIssued>c1978</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>45 p. : col. ill. ; 27 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Traveling with his grandfather, a little monster discovers the variety of occupations in his community.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Mercer Mayer.</note>
+  <subject authority="lcshac">
+    <topic>Occupations</topic>
+    <topic>Pictorial works</topic>
+  </subject>
+  <classification authority="lcc">PZ7.M462 Lgw</classification>
+  <classification authority="ddc">[E]</classification>
+  <identifier type="isbn">0307137368 :</identifier>
+  <identifier type="isbn">9780307137364</identifier>
+  <identifier type="lccn">77095315</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">790524</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608024520.4</recordChangeDate>
+    <recordIdentifier>834027</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>laugh floor joke book</title>
+    <subTitle>over 100 jokes!</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Disney Monsters at Work.The laugh floor joke book</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Monsters at work (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Higginson, Sheila Sweeny,</namePart>
+    <namePart type="date">1966-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Disney Storybook Artists,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">humor, satire</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <copyrightDate encoding="marc">2021</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Random House,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2021]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form authority="marcsmd">regular print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>126 pages : illustrations ; 20 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A joke book based on the newest Disney+ show Monsters at Work!"-- Amazon.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Sheila Sweeny Higginson ; illustrated by the Disney Storybook Art Team.</note>
+  <note>"With over 100 jokes! Plus poster!"--Cover.</note>
+  <classification authority="lcc">MLCS 2024/40760 (P)</classification>
+  <identifier type="isbn">9780736442497</identifier>
+  <identifier type="isbn">0736442499</identifier>
+  <identifier type="lccn">2022277711</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">CNCAR</recordContentSource>
+    <recordCreationDate encoding="marc">221102</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607115808.0</recordChangeDate>
+    <recordIdentifier>22849419</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>collection of splotch monsters</title>
+    <subTitle>selected paint splotch monster works</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Loya, Steve.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[United States] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Steve Loya,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2012]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form authority="marcsmd">regular print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : color illustrations ; 22 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Steve Loya.</note>
+  <note>Title from cover.</note>
+  <note>Lacks imprint date. Publication year inferred from online blog.</note>
+  <classification authority="lcc">Comic Book 14197</classification>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">171130</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607083451.2</recordChangeDate>
+    <recordIdentifier>20158652</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>splendid work of a monster maid</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Kaibutsu meido no karei naru oshigoto. English</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Tanabe, Yugata,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Summers, Eleanor</namePart>
+    <namePart type="termsOfAddress">(Translator),</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Blakeslee, Lys,</namePart>
+    <namePart type="date">1985-</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Fantasy comics.</genre>
+  <genre authority="lcgft">Paranormal comics.</genre>
+  <genre authority="lcgft">Manga.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2021</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Yen Press edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Yen Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2021-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">jpn</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>volumes : chiefly illustrations (some color) ; 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Once upon a time, there was an elderly woman. She lived alone, save for a darling black cat that she doted on. After many years, the cat finally gained the ability to transform--'Look, mistress! I've turned into a human. Now I can repay your kindness!'--Alas, the kitty was just a little too late to help her owner. Legend has it she now wanders the Demon Realm, looking for a place where she belongs...And so begins the tale of Sumire the nekomata and her splendid work as a monster maid!" -- page 4 of cover.</abstract>
+  <note type="statement of responsibility">Yugata Tanabe ; translation, Eleanor Summers ; lettering, Lys Blakeslee.</note>
+  <note>Translated from the Japanese.</note>
+  <note>Description based on volume 1.</note>
+  <subject authority="lcsh">
+    <topic>Shapeshifting</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women household employees</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Demonology</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <classification authority="lcc">PN6790.J33 T3735813 2021</classification>
+  <classification authority="ddc" edition="23/eng/20240613">741.5/952</classification>
+  <identifier type="isbn">9781975334970</identifier>
+  <identifier type="isbn">9781975336295</identifier>
+  <identifier type="isbn">9781975342111</identifier>
+  <identifier type="isbn">9781975360061</identifier>
+  <identifier type="isbn">9781975367244</identifier>
+  <identifier type="lccn">2021945485</identifier>
+  <identifier type="oclc">1291443497</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">CCP</recordContentSource>
+    <recordCreationDate encoding="marc">210818</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607110638.6</recordChangeDate>
+    <recordIdentifier>22181855</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Monster hunter</title>
+    <subTitle>world : the official complete works</subTitle>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="aat">illustrated books.</genre>
+  <genre authority="fast">Illustrated works</genre>
+  <genre authority="lcgft">Illustrated works.</genre>
+  <genre authority="rvmgf">Ouvrages illustre&#x301;s.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">San Francisco, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>VIZ Media</namePart>
+    </agent>
+    <dateIssued>2019</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>559 pages : color illustrations ; 30 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Monster Hunter: World is one of the biggest games to release in years, and an epic game deserves an epic book! Explore the world of Monster Hunter firsthand with detailed commentary from the producers, beautiful reproductions of designs and concept art, spotlights on the weapons you can forge, and a trek through the story of the game--from the moment the Fifth Fleet made landfall in the New World all the way through the end of their hunt for Zorah Magdaros and their investigation of the Elder Crossing!"--Supplied by publisher</abstract>
+  <tableOfContents type="Contents">Characters &amp; base -- Field exploration -- Monsters &amp; endemic life -- Weapons &amp; armor -- History of the Fifth Fleet.</tableOfContents>
+  <subject authority="lcsh">
+    <topic>Monster Hunter (Game)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Video games</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Monsters</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Dragons</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Hunting</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Weapons</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Imaginary places</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Adventure video games</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Jeux vide&#x301;o</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Monstres</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Dragons</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Chasse</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Armes</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Lieux imaginaires</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Jeux vide&#x301;o d'aventure</topic>
+  </subject>
+  <subject authority="aat">
+    <topic>video games</topic>
+  </subject>
+  <subject authority="aat">
+    <topic>hunting</topic>
+  </subject>
+  <subject authority="aat">
+    <topic>weapons</topic>
+  </subject>
+  <subject authority="aat">
+    <topic>imaginary places</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Weapons</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Monsters</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Imaginary places</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Hunting</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Dragons</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Adventure video games</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Video games</topic>
+  </subject>
+  <classification authority="lcc">GV1469.34.M665 M67 2019</classification>
+  <classification authority="ddc" edition="23">794.85</classification>
+  <classification authority="ddc">793.93</classification>
+  <identifier type="isbn">1974711099</identifier>
+  <identifier type="isbn">9781974711093</identifier>
+  <identifier type="lccn">2023280730</identifier>
+  <identifier type="oclc">1145420244</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">231121</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607123804.6</recordChangeDate>
+    <recordIdentifier>23392406</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Not a monster</title>
+    <subTitle>living and working with bpd</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Nestler, Sage,</namePart>
+    <namePart type="date">1994-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cou</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Denver :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Releasing the Phoenix Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Raising the Curtain on One of the Most Misunderstood Disorders from an Expert with Lived Experience "I must be a monster" That was the thought that came to mind when Sage was diagnosed with borderline personality disorder (BPD). While it helped them learn more about themself and treatment helped them learn how to manage their symptoms, it was also startling. They had grown up around family members with BPD and experienced how others spoke about them. They also encountered some professionals while in school and their early work who held stigma against BPD, to the point of refusing to work with anyone who had it. Experiencing personal and professional rage about the injustices associated with BPD stigma, Sage began specializing in the condition. Having developed deep expertise, they lead with their lived experience to bring a personal voice to the conversation. In Not a Monster, Sage gives rare insight into what it is like living with BPD while working in the mental health field. Including how the condition showed up in their story long before they were diagnosed. With a welcoming and compassionate voice, Sage: - Sheds Light on What Living with Internalized or "Quiet" BPD is Like - Explores How Those with BPD Often Experience Stigma in the Mental Health Field - Breaks Down Some of the Biggest Myths - Answers Some of the Internet's Most Asked Questions - Shares Hope with Those Living with BPD and Their Loved Ones - Gives Insight on Ways Individuals, Loved Ones, and Professionals Can Advocate Not a Monster offers a rare view of BPD from the inside out for those with the diagnosis, their loved ones, and anyone seeking understanding"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Sage Nestler.</note>
+  <identifier type="lccn">2026951498</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260909</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260909154400.5</recordChangeDate>
+    <recordIdentifier>in00024879174</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Heroes and monsters</title>
+    <subTitle>new works by Shag</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Shag,</namePart>
+    <namePart type="date">1962-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2004</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">San Francisco, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Outra&#x302;e Gallery Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2004]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : chiefly color illustrations ; 21 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Shag.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Shag,</namePart>
+      <namePart type="date">1962-</namePart>
+    </name>
+    <genre>Exhibitions</genre>
+  </subject>
+  <classification authority="lcc">MLCS 2021/42744 (N)</classification>
+  <identifier type="isbn">9780975107836</identifier>
+  <identifier type="lccn">2016303566</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">160519</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607071321.3</recordChangeDate>
+    <recordIdentifier>19100954</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Monsters unleashed</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Working Stiff presents monsters unleashed</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Matt Dembicki Mini-Comics Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2005</dateIssued>
+    <dateIssued encoding="marc" point="end">uuuu</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Unknown</frequency>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[United States] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Egg Media,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2005-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form authority="marcsmd">regular print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>numbers : black-and-white illustrations ; 22 cm</extent>
+  </physicalDescription>
+  <note type="date/sequential designation">Began with #1 (April 2005).</note>
+  <note>Copyright by Craig Stephens.</note>
+  <note>Description based on: #1 (April 2005); title from indicia.</note>
+  <note>Latest issue consulted: #1 (April 2005).</note>
+  <classification authority="lcc">Comic Book 14506</classification>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180110</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607084446.6</recordChangeDate>
+    <recordIdentifier>20271937</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>How do monster trucks work?</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Silverman, Buffy,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Minneapolis :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lerner Publications,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2016]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>32 pages : color illustrations ; 27 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Young readers will love this exciting, in-depth yet accessible look at monster trucks, including how they work, the special equipment they need, and how they crush puny cars under their enormous tires"--Provided by publisher.</abstract>
+  <tableOfContents type="Contents">What is a monster truck? -- Monster power -- Giant tires -- Built to bounce -- Driving the monster -- Diagram -- Fun facts.</tableOfContents>
+  <targetAudience displayLabel="Interest age level">5-8.</targetAudience>
+  <targetAudience displayLabel="Interest grade level">K-3.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Buffy Silverman.</note>
+  <note type="bibliography">Includes bibliographical references (p. 31) and index.</note>
+  <subject authority="lcsh">
+    <topic>Monster trucks</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">TL230.15 .S555 2016</classification>
+  <classification authority="ddc" edition="23">629.223/2</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Lightning bolt books. How vehicles work</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781467794992</identifier>
+  <identifier type="isbn">9781467796835</identifier>
+  <identifier type="isbn" invalid="yes">9781467796842 (eb pdf)</identifier>
+  <identifier type="lccn">2015017448</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">PSt/DLC</recordContentSource>
+    <recordCreationDate encoding="marc">150814</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607064947.7</recordChangeDate>
+    <recordIdentifier>18746645</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Look inside a monster truck</title>
+    <subTitle>how it works</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Leed, Percy,</namePart>
+    <namePart type="date">1968-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Minneapolis :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lerner Publications,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2024]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Monster trucks bounce and ride on giant tires. How do these giant vehicles make such big jumps? Readers will get a thrilling inside look at how monster trucks work"-- Provided by publisher.</abstract>
+  <tableOfContents type="Contents">What is a monster truck? -- Monster power -- Then and now -- Built to race -- Built to bounce -- Monster truck diagram -- Shock absorbers.</tableOfContents>
+  <targetAudience displayLabel="Audience">Ages 6-9 Lerner Publications</targetAudience>
+  <targetAudience displayLabel="Audience">Grades 2-3 Lerner Publications</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Percy Leed.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <note>Description based on print version record and CIP data provided by publisher.</note>
+  <subject authority="lcsh">
+    <topic>Monster trucks</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE NONFICTION / Transportation / Cars &amp; Trucks</topic>
+  </subject>
+  <classification authority="lcc">TL230.15</classification>
+  <classification authority="ddc" edition="23/eng/20230405">629.223/2</classification>
+  <classification authority="bisacsh">JNF057030</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Lightning bolt books. Under the hood</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Look inside a monster truck</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Minneapolis : Lerner Publications, [2024]</publisher>
+    </originInfo>
+    <identifier type="isbn">9798765608487</identifier>
+    <identifier type="local">(DLC) 2023016102</identifier>
+    <name>
+      <namePart>Leed, Percy, 1968-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9798765615782</identifier>
+  <identifier type="isbn" invalid="yes">9798765608487</identifier>
+  <identifier type="isbn" invalid="yes">9798765624401</identifier>
+  <identifier type="lccn">2023016103</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230405</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607121242.6</recordChangeDate>
+    <recordIdentifier>23052494</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Look inside a monster truck</title>
+    <subTitle>how it works</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Leed, Percy,</namePart>
+    <namePart type="date">1968-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Minneapolis :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lerner Publications,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2024]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>24 pages : chiefly color illustrations ; 27 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Monster trucks bounce and ride on giant tires. How do these giant vehicles make such big jumps? Readers will get a thrilling inside look at how monster trucks work"-- Provided by publisher.</abstract>
+  <tableOfContents type="Contents">What is a monster truck? -- Monster power -- Then and now -- Built to race -- Built to bounce -- Monster truck diagram -- Shock absorbers.</tableOfContents>
+  <targetAudience displayLabel="Interest age level">Ages 6-9 Lerner Publications</targetAudience>
+  <targetAudience displayLabel="Interest grade level">Grades 2-3 Lerner Publications</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Percy Leed.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Monster trucks</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE NONFICTION / Transportation / Cars &amp; Trucks</topic>
+  </subject>
+  <classification authority="lcc">TL230.15 .L4434 2024</classification>
+  <classification authority="ddc" edition="23/eng/20230405">629.223/2</classification>
+  <classification authority="bisacsh">JNF057030</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Lightning bolt books. Under the hood</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Look inside a monster truck</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Minneapolis : Lerner Publications , 2024</publisher>
+    </originInfo>
+    <identifier type="isbn">9798765615782</identifier>
+    <identifier type="local">(DLC) 2023016103</identifier>
+    <name>
+      <namePart>Leed, Percy, 1968-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9798765608487</identifier>
+  <identifier type="isbn">9798765624401</identifier>
+  <identifier type="isbn" invalid="yes">9798765615782</identifier>
+  <identifier type="lccn">2023016102</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230405</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607121227.4</recordChangeDate>
+    <recordIdentifier>23048937</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Marvel's mightiest monsters</title>
+  </titleInfo>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n77020008">
+    <namePart>Kirby, Jack</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n77020008</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n83169267">
+    <namePart>Lee, Stan,</namePart>
+    <namePart type="date">1922-2018</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n83169267</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n87934517">
+    <namePart>Lieber, Larry</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n87934517</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n81054658">
+    <namePart>Ditko, Steve</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n81054658</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n86850184">
+    <namePart>Claremont, Chris,</namePart>
+    <namePart type="date">1950-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n86850184</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n81059605">
+    <namePart>Buscema, Sal</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n81059605</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/nb2016019172">
+    <namePart>Lind, John</namePart>
+    <namePart type="termsOfAddress">(Comic book editor)</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/edt</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/nb2016019172</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2006062999">
+    <namePart>Ryall, Chris</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/edt</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2006062999</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2019026104">Monster comics</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026530">Science fiction comics</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026362">Graphic novels</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Milwaukie, Oregon :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dark Horse Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Kaiju fans assemble! This deluxe collection features a curated selection of pre-super hero monster stories from the 1950s and early 1960s. Marvel's Mightiest Monsters showcases the larger-than-life creatures that helped establish the creative foundation for the Marvel Age of Comics, including iconic monsters like the fire-breathing Fin Fang Foom, the extraterrestrial giant, Goom (along with Googam, Son of Goom), the sentient tree-creature Groot, the colossal Monsteroso, and the telepathic titan, Xemnu. These classic tales explore alien invaders threatening Earth, mutated beasts born from atomic-age anxieties, and bizarre scientific experiments gone horribly wrong. This oversize hardcover presents the best stories from anthology titles Tales to Astonish, Journey into Mystery, Strange Tales, and Tales of Suspense, spotlighting the masterful work of comics legends Stan Lee, Jack Kirby, and Steve Ditko. The collection also includes modern monster stories and cover art from acclaimed creators, including Chris Claremont, Sal Buscema, John Byrne, Gil Kane, Eric Powell, Tradd Moore, and Arthur Adams--demonstrating how these creatures continue to captivate new generations of readers. The stories are accompanied by a new essay from comics historians John Lind and Chris Ryall discussing the impact of these monster comics, original art pages, and iconic covers. It's the ultimate tribute to Marvel's monstrous heritage!"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">featuring the work of Jack Kirby, Stan Lee, Larry Lieber, Steve Ditko, Chris Claremont, and Sal Buscema ; edited by John Lind and Chris Ryall.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <classification authority="lcc">PN6726</classification>
+  <classification authority="ddc" edition="23/eng/20260223">741.5/973</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Marvel's mightiest monsters</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Milwaukie, Oregon : Dark Horse Books, 2026</publisher>
+    </originInfo>
+    <identifier type="isbn">9781506755823</identifier>
+    <identifier type="local">(DLC) 2026011079</identifier>
+  </relatedItem>
+  <identifier type="isbn">9781506755878</identifier>
+  <identifier type="isbn" invalid="yes">9781506755823</identifier>
+  <identifier type="lccn">2026011080</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260223</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260303112802.6</recordChangeDate>
+    <recordIdentifier>in00024485497</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Marvel's mightiest monsters</title>
+  </titleInfo>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n77020008">
+    <namePart>Kirby, Jack</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n77020008</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n83169267">
+    <namePart>Lee, Stan,</namePart>
+    <namePart type="date">1922-2018</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n83169267</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n87934517">
+    <namePart>Lieber, Larry</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n87934517</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n81054658">
+    <namePart>Ditko, Steve</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n81054658</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n86850184">
+    <namePart>Claremont, Chris,</namePart>
+    <namePart type="date">1950-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n86850184</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n81059605">
+    <namePart>Buscema, Sal</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n81059605</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/nb2016019172">
+    <namePart>Lind, John</namePart>
+    <namePart type="termsOfAddress">(Comic book editor)</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/edt</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/nb2016019172</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2006062999">
+    <namePart>Ryall, Chris</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/edt</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2006062999</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/sti" authority="rdacontent">still image</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2019026104">Monster comics</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026530">Science fiction comics</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026362">Graphic novels</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Milwaukie, Oregon :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dark Horse Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Kaiju fans assemble! This deluxe collection features a curated selection of pre-super hero monster stories from the 1950s and early 1960s. Marvel's Mightiest Monsters showcases the larger-than-life creatures that helped establish the creative foundation for the Marvel Age of Comics, including iconic monsters like the fire-breathing Fin Fang Foom, the extraterrestrial giant, Goom (along with Googam, Son of Goom), the sentient tree-creature Groot, the colossal Monsteroso, and the telepathic titan, Xemnu. These classic tales explore alien invaders threatening Earth, mutated beasts born from atomic-age anxieties, and bizarre scientific experiments gone horribly wrong. This oversize hardcover presents the best stories from anthology titles Tales to Astonish, Journey into Mystery, Strange Tales, and Tales of Suspense, spotlighting the masterful work of comics legends Stan Lee, Jack Kirby, and Steve Ditko. The collection also includes modern monster stories and cover art from acclaimed creators, including Chris Claremont, Sal Buscema, John Byrne, Gil Kane, Eric Powell, Tradd Moore, and Arthur Adams--demonstrating how these creatures continue to captivate new generations of readers. The stories are accompanied by a new essay from comics historians John Lind and Chris Ryall discussing the impact of these monster comics, original art pages, and iconic covers. It's the ultimate tribute to Marvel's monstrous heritage!"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">featuring the work of Jack Kirby, Stan Lee, Larry Lieber, Steve Ditko, Chris Claremont, and Sal Buscema ; edited by John Lind and Chris Ryall.</note>
+  <classification authority="lcc">PN6726 .M39 2026</classification>
+  <classification authority="ddc" edition="23/eng/20260223">741.5/973</classification>
+  <relatedItem type="otherFormat" otherType="Online version" displayLabel="Online version">
+    <titleInfo>
+      <title>Marvel's mightiest monsters</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Milwaukie, Oregon : Dark Horse Books, 2026</publisher>
+    </originInfo>
+    <identifier type="isbn">9781506755878</identifier>
+    <identifier type="local">(DLC) 2026011080</identifier>
+  </relatedItem>
+  <identifier type="isbn">9781506755823</identifier>
+  <identifier type="isbn" invalid="yes">9781506755878</identifier>
+  <identifier type="lccn">2026011079</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260223</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20261026114452.5</recordChangeDate>
+    <recordIdentifier source="DLC">in00024480038</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Landscapes with possible monsters</title>
+    <subTitle>Gallerie Nvy&#x304;a presents recent works of Viraj Naik</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Naik, Viraj,</namePart>
+    <namePart type="date">1975-</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Gallerie Nvya (New Delhi, India),</namePart>
+    <role>
+      <roleTerm type="text">host institution</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">catalog</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2007</dateIssued>
+    <copyrightDate encoding="marc">2007</copyrightDate>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New Delhi</placeTerm>
+    </place>
+    <agent>
+      <namePart>Gallerie Nvya&#x304;</namePart>
+    </agent>
+    <dateIssued>[2007], &#xA9;2007</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>47 pages : illustrations ; 31 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Art catalog of an Indian artist.</abstract>
+  <subject>
+    <geographicCode authority="marcgac">a-ii---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Naik, Viraj,</namePart>
+      <namePart type="date">1975-</namePart>
+    </name>
+    <genre>Exhibitions</genre>
+  </subject>
+  <classification authority="lcc">ND1010.N356 A4 2007</classification>
+  <identifier type="lccn">2009346915</identifier>
+  <identifier type="stock number">Library of Congress -- New Delhi Overseas Office</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">090903</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607032542.3</recordChangeDate>
+    <recordIdentifier>15891734</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Marvelous monsters</title>
+    <subTitle>recent works by Heidi Preuss Grew</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/n99024592">
+    <namePart>De Mambro Santos, Ricardo</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n99024592</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Preuss Grew, Heidi.</namePart>
+    <role>
+      <roleTerm type="text">contributor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate" valueURI="http://id.loc.gov/authorities/names/nr2001030710">
+    <namePart>Hallie Ford Museum of Art</namePart>
+    <role>
+      <roleTerm type="text">contributor</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/nr2001030710</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre authority="fast" valueURI="http://id.worldcat.org/fast/1424028">Exhibition catalogs</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Salem, Or :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hallie Ford Museum of Art, Willamette University,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>&#xA9;2010.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>40 pages color illustrations 28 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustrations</form>
+  </physicalDescription>
+  <note type="statement of responsibility">essay by Ricardo de Mambro Santos.</note>
+  <note>" ... published in conjunction with a spring 2010 exhibition at the Hallie Ford Museum of Art in Salem, Oregon."--Title page verso.</note>
+  <note type="bibliography">Includes bibliographical references (page 39)</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-or</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Preuss Grew, Heidi</namePart>
+    </name>
+    <topic>Themes, motives</topic>
+  </subject>
+  <subject authority="fast">
+    <temporal>2000-2099</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ceramic sculpture</topic>
+    <geographic>Oregon</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Pottery, American</topic>
+    <geographic>Oregon</geographic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="rvm">
+    <topic>Sculpture en c&#xE9;ramique</topic>
+    <geographic>Oregon</geographic>
+    <genre>Expositions</genre>
+  </subject>
+  <subject authority="fast">
+    <topic>Ceramic sculpture</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Pottery, American</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Themes, motives</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01204579">
+    <geographic>Oregon</geographic>
+  </subject>
+  <classification authority="lcc">NK4210.P748 D45 2010</classification>
+  <identifier type="isbn">9781930957626</identifier>
+  <identifier type="isbn">1930957629</identifier>
+  <identifier type="lccn">2026311382</identifier>
+  <identifier type="oclc">701254665</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">OWS</recordContentSource>
+    <recordCreationDate encoding="marc">260922</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260923140754.8</recordChangeDate>
+    <recordIdentifier>in01260006301</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>How technology works</title>
+    <subTitle>from monster trucks to Mars rovers</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>How technology works</title>
+  </titleInfo>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2008012185">
+    <namePart>Frances, Peter</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/edt</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2008012185</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2008059525">
+    <namePart>Bull, Peter</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2008059525</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2017051626">
+    <namePart>Burn, Edwood</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2017051626</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2017006176">
+    <namePart>Clifton, Mark</namePart>
+    <namePart type="termsOfAddress">(Illustrator)</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2017006176</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2005014525">
+    <namePart>Crisp, Dan</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2005014525</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no92033355">
+    <namePart>Franklin, Mark</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no92033355</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Julian@KJA-artists,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Max@KJA-artists,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n97057460">
+    <namePart>Tegg, Simon</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n97057460</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n92006454">
+    <namePart>Challoner, Jack</namePart>
+    <role>
+      <roleTerm type="text">contributor</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n92006454</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n85031116">
+    <namePart>Gifford, Clive</namePart>
+    <role>
+      <roleTerm type="text">contributor</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n85031116</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Jackson, Tom,</namePart>
+    <role>
+      <roleTerm type="text">contributor</roleTerm>
+    </role>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2021094237">
+    <namePart>Lamb, Hilary</namePart>
+    <role>
+      <roleTerm type="text">contributor</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2021094237</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n93020536">
+    <namePart>Bridgman, Roger,</namePart>
+    <namePart type="date">1940-</namePart>
+    <role>
+      <roleTerm type="text">consultant</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/csl</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n93020536</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">encyclopedia</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/sti" authority="rdacontent">still image</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026092">Encyclopedias</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026415">Literature</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026201">Trivia and miscellanea</genre>
+  <genre authority="aat">encyclopedias</genre>
+  <genre authority="rvmgf">Encyclop&#xE9;dies</genre>
+  <genre authority="Source not specified">Juvenile literature</genre>
+  <genre authority="Source not specified">Encyclopedias, Juvenile</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <copyrightDate encoding="marc">2024</copyrightDate>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+    <edition>First American edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>DK Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2024.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>207 pages color illustrations 29 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustrations</form>
+  </physicalDescription>
+  <abstract type="Summary">Get inside the machinery of the modern world and understand the science that makes it all work with this all-in-one encyclopedia.</abstract>
+  <tableOfContents type="Contents">Body technology -- Personal and home technology -- Power and industry -- Transportation technology -- Space technology.</tableOfContents>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">[Senior editor, Peter Frances ; illustrators Peter Bull, Edwood Burn, Mark Clifton, Dan Crisp, Mark Franklin, Julian@KJA-artists, Max@KJA-artists, Simon Tegg ; contributors, Jack Challoner, Clive Gifford, Tom Jackson, Hilary Lamb ; consultant, Roger Bridgman].</note>
+  <note>Subtitle from cover.</note>
+  <note>Includes index.</note>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85133147">
+    <topic>Technology</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85118553">
+    <topic>Science</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85043176">
+    <topic>Engineering</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcshac" xlink:href="http://id.loc.gov/authorities/childrensSubjects/sj2021050166">
+    <topic>Technology</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcshac" xlink:href="http://id.loc.gov/authorities/childrensSubjects/sj2021050047">
+    <topic>Science</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcshac" xlink:href="http://id.loc.gov/authorities/childrensSubjects/sj2021050450">
+    <topic>Engineering</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Sciences</topic>
+    <genre>Encyclop&#xE9;dies pour la jeunesse</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Technologie</topic>
+    <genre>Encyclop&#xE9;dies pour la jeunesse</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Technologie</topic>
+    <genre>Ouvrages pour la jeunesse</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Sciences</topic>
+    <genre>Ouvrages pour la jeunesse</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Ing&#xE9;nierie</topic>
+    <genre>Ouvrages pour la jeunesse</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE NONFICTION / Technology / How Things Work-Are Made</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE NONFICTION / Technology / Inventions</topic>
+  </subject>
+  <subject authority="sears">
+    <topic>Technology</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="sears">
+    <topic>Engineering</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">T185 .H754 2024</classification>
+  <classification authority="ddc" edition="23">600</classification>
+  <identifier type="isbn">9780744098754</identifier>
+  <identifier type="isbn">0744098750</identifier>
+  <identifier type="lccn">2024409301</identifier>
+  <identifier type="oclc">on1432333602</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">TOH</recordContentSource>
+    <recordCreationDate encoding="marc">241217</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260213180008.8</recordChangeDate>
+    <recordIdentifier source="DLC">23956450</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Advanced dungeons &amp; dragons, monster manual</title>
+    <subTitle>special reference work</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Monster manual</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gygax, Gary.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">wiu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1977</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Lake Geneva, WI</placeTerm>
+    </place>
+    <agent>
+      <namePart>TSR Hobbies]</namePart>
+    </agent>
+    <dateIssued>c1977</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>112 p. (p. 111-112 advertisements) : ill. ; 29 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Gary Gygax ; ill. by David C. Sutherland III D. A. Trampier, Tom Wham, cover by David C. Sutherland III.</note>
+  <subject authority="lcsh">
+    <topic>Dungeons and Dragons (Game)</topic>
+  </subject>
+  <classification authority="lcc">GV1469.D8 G93</classification>
+  <classification authority="ddc" edition="19">794</classification>
+  <identifier type="lccn">78106278</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">790109</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607155124.3</recordChangeDate>
+    <recordIdentifier>378381</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Monster bones</title>
+    <subTitle>the story of a dinosaur fossil</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bailey, Jacqui.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Lilly, Matthew,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Minneapolis, Minn</placeTerm>
+    </place>
+    <agent>
+      <namePart>Picture Window Books</namePart>
+    </agent>
+    <dateIssued>2004</dateIssued>
+    <edition>1st American ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>31 p. : col. ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Describes how the bones of a dinosaur became fossilized, were discovered by a paleontologist, and were ultimately displayed in a museum.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Jacqui Bailey, Matthew Lilly.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Dinosaurs</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Fossils</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Dinosaurs</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Fossils</topic>
+  </subject>
+  <classification authority="lcc">QE861.5 .B34 2004</classification>
+  <classification authority="ddc" edition="22">567.9</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Science works</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Bailey, Jacqui.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">1404805656</identifier>
+  <identifier type="isbn">9781404805651</identifier>
+  <identifier type="lccn">2003020117</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030911</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606202650.9</recordChangeDate>
+    <recordIdentifier>13339785</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>I am a beautiful monster</title>
+    <subTitle>poetry, prose, and provocation</subTitle>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Works. Selections. English. 2007</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Picabia, Francis,</namePart>
+    <namePart type="date">1879-1953</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Lowenthal, Marc,</namePart>
+    <namePart type="date">1969-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2007</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Cambridge, Mass</placeTerm>
+    </place>
+    <agent>
+      <namePart>MIT Press</namePart>
+    </agent>
+    <dateIssued>c2007</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 478 p. : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Francis Picabia ; translated by Marc Lowenthal.</note>
+  <note>"Originally published in French by Me&#x301;moire du livre"--T.p. verso.</note>
+  <note type="bibliography">Includes bibliographical references (p. [476]-478).</note>
+  <subject authority="lcsh">
+    <topic>French literature</topic>
+    <genre>Translations into English</genre>
+  </subject>
+  <classification authority="lcc">PQ2631.I3 A213 2007</classification>
+  <classification authority="ddc" edition="22">848/.91209</classification>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/toc/ecip072/2006033784.html</url>
+  </location>
+  <identifier type="isbn">9780262162432</identifier>
+  <identifier type="isbn">0262162431</identifier>
+  <identifier type="lccn">2006033784</identifier>
+  <identifier type="oclc">72799352</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">061010</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607014625.6</recordChangeDate>
+    <recordIdentifier>14588344</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Inside the monster</title>
+    <subTitle>writings on the United States and American imperialism</subTitle>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Works. Selections. English. 1975</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Marti&#x301;, Jose&#x301;,</namePart>
+    <namePart type="date">1853-1895</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Foner, Philip Sheldon,</namePart>
+    <namePart type="date">1910-1994</namePart>
+    <role>
+      <roleTerm type="text">ed</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1975</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Monthly Review Press</namePart>
+    </agent>
+    <dateIssued>[1975]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">spa</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>386 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Jose&#x301; Marti&#x301; ; translated by Elinor Randall, with additional translations by Luis A. Baralt, Juan de Onis, and Roslyn Held Foner ; edited with an introd. and notes by Philip S. Foner.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Politics and government</topic>
+    <temporal>1865-1900</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Foreign relations</topic>
+    <temporal>1865-1898</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Social conditions</topic>
+    <temporal>1865-1918</temporal>
+  </subject>
+  <classification authority="lcc">E661 .M2913 1975</classification>
+  <classification authority="ddc">320.9/73/08</classification>
+  <identifier type="isbn">0853453594</identifier>
+  <identifier type="isbn">9780853453598</identifier>
+  <identifier type="lccn">74021475</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">741116</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608020334.7</recordChangeDate>
+    <recordIdentifier>789396</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Pyramids and palaces, monsters and masks</title>
+    <subTitle>the golden age of Maya architecture : the collected works of George F. Andrews</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Andrews, George F.,</namePart>
+    <namePart type="date">1918-2000</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Jay I. Kislak Reference Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1995</dateIssued>
+    <dateIssued encoding="marc" point="end">1999</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Lancaster, Calif</placeTerm>
+    </place>
+    <agent>
+      <namePart>Labyrinthos</namePart>
+    </agent>
+    <dateIssued>1995-1999</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 v. : ill. (some col.), maps ; 29 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">v. 1. Architecture of the Puuc region and the northern plains areas -- v. 2. Architecture of the Chenes region -- v. 3. Architecture of the Ri&#x301;o Bec region and miscellaneous subjects.</tableOfContents>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-mx---</geographicCode>
+    <geographicCode authority="marcgac">nc-----</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Maya architecture</topic>
+    <geographic>Mexico</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Maya architecture</topic>
+    <geographic>Central America</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Mexico</geographic>
+    <topic>Antiquities</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Central America</geographic>
+    <topic>Antiquities</topic>
+  </subject>
+  <classification authority="lcc">F1435.3.A6 A54 1995</classification>
+  <classification authority="ddc" edition="20">720/.97281/09021</classification>
+  <identifier type="isbn">0911437347</identifier>
+  <identifier type="isbn">9780911437348</identifier>
+  <identifier type="lccn">93077664</identifier>
+  <identifier type="oclc">34407528</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">PPiU</recordContentSource>
+    <recordCreationDate encoding="marc">930310</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607032035.5</recordChangeDate>
+    <recordIdentifier>1581988</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>monster of the golden valley and other tales from Arunachal</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Aru&#x1E47;&#x101;cal n&#x101;&#x1E6D;&#x14D;tikkathaka&#x1E37;. English</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1" valueURI="http://id.loc.gov/authorities/names/n2025032906">
+    <namePart>Satyan&#x101;r&#x101;ya&#x1E47;an Mu&#x1E47;&#x1E0D;ay&#x16B;r</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2025032906</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2025032907">
+    <namePart>Narayanan, Kairali</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/trl</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2025032907</nameIdentifier>
+  </name>
+  <name type="corporate" valueURI="http://id.loc.gov/authorities/names/n2025032908">
+    <namePart>Lohit Youth Library Network, Arunachal Pradesh</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/pbl</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2025032908</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Tezu, Arunachal Pradesh :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lohit Youth Library Network,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2020.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">mal</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>96 pages illustrations 21 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustrations</form>
+  </physicalDescription>
+  <note type="statement of responsibility">original in Malayalam by Sathyanarayanan Mundayoor; translated into English by Kairali Narayanan ; art-work &amp; cover esign: Indrim Boo.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-ii---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Tales</topic>
+    <geographic>India</geographic>
+    <geographic>Arunachal Pradesh</geographic>
+  </subject>
+  <classification authority="lcc">GR305.5.A73 S2813 2020</classification>
+  <identifier type="lccn">2020333766</identifier>
+  <identifier type="stock number">Library of Congress -- New Delhi Overseas Office</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210611</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251024051303.3</recordChangeDate>
+    <recordIdentifier source="DLC">22076247</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>"Running a heat"--molten iron flowing from a monster blast furnace, Steel Works, Homestead, Pa., U.S.A</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>H.C. White Co.,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Stereographs-1900-1910.</genre>
+  <genre authority="gmgpc">Photographic prints-1900-1910.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1907</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">photoprint</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 photograph : print on card mount ; mount 9 x 18 cm (stereograph format)</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title transcribed from item.</note>
+  <note>No. 13106.</note>
+  <note>Copyright 1907 by H.C. White Co.</note>
+  <subject authority="lctgm">
+    <topic>Steel industry</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Homestead</geographic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <classification authority="lcc">LOT 12053-1 [item]</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <identifier type="lccn">2025167756</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250617</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250629183354.6</recordChangeDate>
+    <recordIdentifier>24252104</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Advanced dungeons &amp; dragons, monster manual</title>
+    <subTitle>special reference work : an alphabetical compedium of all of the monsters found in Advanced Dungeons &amp; dragons, including attacks, damage, special abilities, and descriptions</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Advanced dungeons and dragons, monster manual</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Monster manual</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gygax, Gary.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">wiu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1979</dateIssued>
+    <copyrightDate encoding="marc">1978</copyrightDate>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Lake Geneva, WI</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York]</placeTerm>
+    </place>
+    <agent>
+      <namePart>TSR Hobbies</namePart>
+    </agent>
+    <agent>
+      <namePart>Distributed in the U.S. by Random House</namePart>
+    </agent>
+    <dateIssued>[1979], c1978</dateIssued>
+    <edition>4th ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>112 p. : ill. ; 29 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Gary Gygax ; illustrations by David C. Sutherland III ... [et al.] ; cover by David C. Sutherland III.</note>
+  <note>"August 1979."</note>
+  <note>Pages 111-112 advertisements.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Dungeons and Dragons (Game)</topic>
+  </subject>
+  <classification authority="lcc">GV1469.D8 G93 1979</classification>
+  <classification authority="ddc" edition="19">794</classification>
+  <identifier type="isbn">0935696008</identifier>
+  <identifier type="isbn">9780935696004</identifier>
+  <identifier type="lccn">82158193</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820713</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607163438.9</recordChangeDate>
+    <recordIdentifier>4230723</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Chrysler tank arsenal. This is one of the huge machine tools used in production of the M-3 tanks, the twenty-eight ton monsters built at the Chrysler tank arsenal in Detroit. This press works with a power of 450 tons, stamping out quarter inch steel floor plates</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Palmer, Alfred T.,</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Office for Emergency Management.</namePart>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Safety film negatives.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1940</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">1946</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[between 1940 and 1946]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">photonegative</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 negative : safety ; 4 x 5 inches or smaller.</extent>
+  </physicalDescription>
+  <note>Actual size of negative is C (approximately 4 x 5 inches).</note>
+  <note>Title and other information from caption card.</note>
+  <note type="acquisition">Transfer; United States. Office of War Information. Overseas Picture Division. Washington Division; 1944.</note>
+  <note xmlns:xlink="http://www.w3.org/1999/xlink" type="biographical/historical" xlink:href="http://hdl.loc.gov/loc.pnp/pp.fsaowi">More information about the FSA/OWI Collection is available at http://hdl.loc.gov/loc.pnp/pp.fsaowi</note>
+  <subject>
+    <hierarchicalGeographic>
+      <country>United States</country>
+      <state>Michigan</state>
+      <county>Wayne County</county>
+      <city>Detroit</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">LC-USE6- D-001249</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="intermediary roll film" usage="primary display">http://hdl.loc.gov/loc.pnp/fsa.8b00691</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Farm Security Administration - Office of War Information Photograph Collection (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC)  2002708960</identifier>
+  </relatedItem>
+  <identifier type="lccn">2017699005</identifier>
+  <identifier type="stock number">LC-USE6-D-001249 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/fsa.8b00691</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020129</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607075219.1</recordChangeDate>
+    <recordIdentifier>19644756</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Chrysler tank arsenal. This is one of the huge machine tools used in production of the M-3 tanks, the twenty-eight ton monsters built at the Chrysler tank arsenal in Detroit. This press works with a power of 450 tons, stamping out quarter inch steel floor plates</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Palmer, Alfred T.,</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Office for Emergency Management.</namePart>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Safety film negatives.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1940</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">1946</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[between 1940 and 1946]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">photonegative</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 negative : safety ; 4 x 5 inches or smaller.</extent>
+  </physicalDescription>
+  <note>Actual size of negative is C (approximately 4 x 5 inches).</note>
+  <note>Title and other information from caption card.</note>
+  <note type="acquisition">Transfer; United States. Office of War Information. Overseas Picture Division. Washington Division; 1944.</note>
+  <note xmlns:xlink="http://www.w3.org/1999/xlink" type="biographical/historical" xlink:href="http://hdl.loc.gov/loc.pnp/pp.fsaowi">More information about the FSA/OWI Collection is available at http://hdl.loc.gov/loc.pnp/pp.fsaowi</note>
+  <subject>
+    <hierarchicalGeographic>
+      <country>United States</country>
+      <state>Michigan</state>
+      <county>Wayne County</county>
+      <city>Detroit</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">LC-USE6- D-001248</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="intermediary roll film" usage="primary display">http://hdl.loc.gov/loc.pnp/fsa.8b00690</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Farm Security Administration - Office of War Information Photograph Collection (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC)  2002708960</identifier>
+  </relatedItem>
+  <identifier type="lccn">2017699004</identifier>
+  <identifier type="stock number">LC-USE6-D-001248 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/fsa.8b00690</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020129</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607075219.2</recordChangeDate>
+    <recordIdentifier>19644755</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Living with Monsters? Social Implications of Algorithmic Phenomena, Hybrid Agency, and the Performativity of Technology</title>
+    <subTitle>IFIP WG 8.2 Working Conference on the Interaction of Information Systems and the Organization, IS&amp;O 2018, San Francisco, CA, USA, December 11-12, 2018, Proceedings</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Schultze, Ulrike.</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+    <nameIdentifier>https://orcid.org/0000-0003-2474-1228</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Aanestad, Margunn.</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+    <nameIdentifier>https://orcid.org/0000-0003-3731-4241</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Ma&#x308;hring, Magnus.</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+    <nameIdentifier>https://orcid.org/0000-0002-9557-7974</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>&#xD8;sterlund, Carsten.</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+    <nameIdentifier>https://orcid.org/0000-0003-0612-1551</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Riemer, Kai.</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+    <nameIdentifier>https://orcid.org/0000-0002-2348-8315</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">gw</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>1st ed. 2018.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Cham :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Springer International Publishing :</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <agent>
+      <namePart>Imprint: Springer,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2018.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (XII, 199 pages 16 illustrations, 10 illustrations in color.)</extent>
+  </physicalDescription>
+  <abstract type="Summary">This book constitutes the refereed proceedings of the IFIP WG 8.2 Working Conference on Information Systems and Organizations, IS&amp;O 2018, held in San Francisco, CA, USA, in December 2018. The 11 revised full papers presented together with one short paper and 2 keynote papers were carefully reviewed and selected from 47 submissions. The papers are organized in the following topical sections: setting the stage; social implications of algorithmic phenomena; hybrid agency and the performativity of technology; and living with monsters.</abstract>
+  <note type="statement of responsibility">edited by Ulrike Schultze, Margunn Aanestad, Magnus Ma&#x308;hring, Carsten &#xD8;sterlund, Kai Riemer.</note>
+  <note>Description based on publisher-supplied MARC data.</note>
+  <subject authority="lcsh">
+    <topic>Application software</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Computer organization</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Education-Data processing</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://scigraph.springernature.com/ontologies/product-market-codes/I18040">
+    <topic>Information Systems Applications (incl. Internet)</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://scigraph.springernature.com/ontologies/product-market-codes/I13006">
+    <topic>Computer Systems Organization and Communication Networks</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://scigraph.springernature.com/ontologies/product-market-codes/I24032">
+    <topic>Computers and Education</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://scigraph.springernature.com/ontologies/product-market-codes/I23028">
+    <topic>Computer Appl. in Social and Behavioral Sciences</topic>
+  </subject>
+  <classification authority="ddc" edition="23">005.7</classification>
+  <relatedItem type="otherFormat" otherType="Printed edition:" displayLabel="Printed edition:">
+    <identifier type="isbn">9783030040901</identifier>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Printed edition:" displayLabel="Printed edition:">
+    <identifier type="isbn">9783030040925</identifier>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>IFIP Advances in Information and Communication Technology</title>
+      <partNumber>543</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9783030040918</identifier>
+  <identifier type="doi">10.1007/978-3-030-04091-8</identifier>
+  <identifier type="lccn">2019738623</identifier>
+  <recordInfo>
+    <descriptionStandard>pn</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">181113</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607102720.1</recordChangeDate>
+    <recordIdentifier>21662047</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Advanced dungeons &amp; dragons, dungeon masters guide</title>
+    <subTitle>special reference work : a compiled volume of information primarily used by Advanced dungeons &amp; dragons game referees, including combat tables, monster lists and encounters, treasure and magic tables and descriptions, random dungeon generation, random wilderness terrain generation, suggestions on gamemastering, and more</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Advanced dungeons and dragons, dungeon master guide</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Official advanced dungeons &amp; dragons</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Official advanced dungeons and dragons</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gygax, Gary.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">wiu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Lake Geneva, WI</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York]</placeTerm>
+    </place>
+    <agent>
+      <namePart>TSR</namePart>
+    </agent>
+    <agent>
+      <namePart>Distributed in the United States by Random House</namePart>
+    </agent>
+    <dateIssued>1979</dateIssued>
+    <edition>Rev. ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>238 p. : ill. ; 29 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Gary Gygax ; illustrations by David C. Sutherland III ... [et al.].</note>
+  <note>Cover title: Official advanced dungeons &amp; dragons.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Dungeons and Dragons (Game)</topic>
+  </subject>
+  <classification authority="lcc">GV1469.62.D84 G938 1979</classification>
+  <classification authority="ddc" edition="19">794</classification>
+  <identifier type="isbn">0935696024</identifier>
+  <identifier type="isbn">9780935696028</identifier>
+  <identifier type="lccn">86136545</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">860325</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608051433.4</recordChangeDate>
+    <recordIdentifier>994021</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Monsters at Work"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

@@ -1,0 +1,3527 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>1372</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic x panic</title>
+    <partNumber>2</partNumber>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kawamura, Mika,</namePart>
+    <namePart type="date">1973-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Weeks, Joshua,</namePart>
+    <namePart type="date">1981-</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>North Market Street Graphics.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ballantine Books</namePart>
+    </agent>
+    <dateIssued>c2010</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">jpn</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>195 p. : chiefly ill. ; 20 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"After discovering their magical powers, childhood friends Mitsuki and Kakeru see each other in a new light. But they have no time to waste. An ominous shadow chases after them and a superpowered demon is on the loose. It's a showdown between humans and demons in this panic-filled climax!"--P. [4] of cover.</abstract>
+  <targetAudience>Rating: T, ages 13+.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Mika Kawamura ; translated and adapted by Joshua Weeks ; lettered by North Market Street Graphics.</note>
+  <note>Reads from right to left.</note>
+  <note type="language">Translated from the Japanese.</note>
+  <subject authority="lcsh">
+    <topic>Magic</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Demonology</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Graphic novels</topic>
+  </subject>
+  <classification authority="lcc">PZ7.7.K39 Pao 2010</classification>
+  <identifier type="isbn">9780345514622</identifier>
+  <identifier type="isbn">0345514629</identifier>
+  <identifier type="lccn">2011411123</identifier>
+  <identifier type="oclc">489003142</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1112/2011411123-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">110516</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607042857.0</recordChangeDate>
+    <recordIdentifier>16781722</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Feldstein, Albert B.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Davis, Jack,</namePart>
+    <namePart type="date">1924-2016</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Orlando, Joe.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Kamen, Jack,</namePart>
+    <namePart type="date">1920-2008</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Wood, Wallace.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Elder, Will,</namePart>
+    <namePart type="date">1922-2008</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Wolverton, Basil,</namePart>
+    <namePart type="date">-1978</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Gaines, William M.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Mendelsohn, Jack,</namePart>
+    <namePart type="date">1926-2017</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Fingerman, Bob,</namePart>
+    <namePart type="date">1964-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Aragone&#x301;s, Sergio,</namePart>
+    <namePart type="date">1937-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Comic books, strips, etc.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2016</dateIssued>
+    <dateIssued encoding="marc" point="end">2017</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Milwaukie, OR :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dark Horse Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2016-2017.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>2 volumes : chiefly color illustrations ; 29 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Panic is on the attack! Reprinting the first six issues of the madcap classic in glorious re-mastered color and collecting satires supreme from the splendid savvy of sirs Al Feldstein, Jack Davis, Joe Orlando, Jack Kamen, Wally Wood, Bill Elder, and Basil Wolverton!"-- Provided by publisher.</abstract>
+  <abstract type="Summary">v. 1 "Reprinting the first six issues of the classic EC comedy comic series in re-mastered color by comics legends Al Feldstein, Jack Davis, Joe Orlando, Jack Kamen, Wally Wood, Bill Elder, and Basil Wolverton" -- v. 2 "Collects parody and pranks from a parade of comics greats: Al Feldstein, William Gaines, Jack Mendelsohn, Jack Davis, Joe Orlando, Wally Wood, and Bill Elder!"-- Provided by publisher.</abstract>
+  <note>v. 1 foreword by Bob Fingerman -- v. 2 foreword by Sergio Aragone&#x301;s</note>
+  <note>v. 1 "This volume collects Panic #1-#6, originally published between February 1954 and January 1955 by I. C. Publishing Co., Inc." -- v. 2 "This volume collects Panic #7-#12, originally published between February 1955 and January 1956 by I. C. Publishing Co., Inc."</note>
+  <subject authority="lcsh">
+    <topic>American wit and humor, Pictorial</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>COMICS &amp; GRAPHIC NOVELS / Horror</topic>
+  </subject>
+  <classification authority="lcc">PN6728.P34 P36 2016</classification>
+  <classification authority="ddc" edition="23">741.5/973</classification>
+  <classification authority="bisacsh">CGN004040</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The EC Archives</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781616558833</identifier>
+  <identifier type="isbn">9781616558833</identifier>
+  <identifier type="lccn">2015032312</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">150903</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607065111.9</recordChangeDate>
+    <recordIdentifier>18770146</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic X panic</title>
+    <partNumber>1</partNumber>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kawamura, Mika,</namePart>
+    <namePart type="date">1973-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Weeks, Joshua,</namePart>
+    <namePart type="date">1981-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Graphic novels.</genre>
+  <genre authority="Library of Congress Subject Headings">Fantasy comic books, strips, etc.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Del Rey/Ballantine Books</namePart>
+    </agent>
+    <dateIssued>c2010</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">jpn</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vi, 193 p. : chiefly ill. ; 19 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Mitsuki and Kakeru are childhood friends--and rivals! When Mitsuki is attacked by a demon, she and Kakeru discover that they have magical powers. An ancient scroll decrees that they must work together to save the world from a demon invasion. And so begins a demon-filled adventure"--From publisher description.</abstract>
+  <targetAudience>Rating: T ages 13+.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Mika Kawamura ; translated and adapted by Joshua Weeks ; lettered by North Market Street Graphics.</note>
+  <note>"First published in Japan in 2005 by Kodansha Ltd., Tokyo"--T.p. verso.</note>
+  <note>Printed manga style from right to left.</note>
+  <note type="language">Translated from the Japanese.</note>
+  <subject authority="lcsh">
+    <topic>Magic</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Demonology</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Graphic novels</topic>
+    <geographic>Japan</geographic>
+    <genre>Translations into English</genre>
+  </subject>
+  <classification authority="lcc">PZ7.7.K39 Pan 2010</classification>
+  <classification authority="ddc" edition="22">741.5/952</classification>
+  <identifier type="isbn">9780345514639</identifier>
+  <identifier type="isbn">0345514637</identifier>
+  <identifier type="lccn">2010279345</identifier>
+  <identifier type="oclc">430838985</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1011/2010279345-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">100624</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607035437.0</recordChangeDate>
+    <recordIdentifier>16300995</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1986</dateIssued>
+    <edition>Version 1</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette (VHS) : sd., col. ; 1/2 in. viewing copy.</extent>
+  </physicalDescription>
+  <note>Copyright: PUB 05Sep86; REG 30Sep86; PA302-925.</note>
+  <note>Copyright notice on film: Warner Bros. Records, Inc. ; 1986.</note>
+  <note>Reference source used: copyright data sheet.</note>
+  <note>Music video performed by The Smiths.</note>
+  <note type="acquisition">Received: 11/06/86; viewing copy; copyright deposit--RNR; Copyright Collection.</note>
+  <classification authority="lcc">VAA 8062 (viewing copy)</classification>
+  <identifier type="lccn">91725029</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">910501</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606174112.2</recordChangeDate>
+    <recordIdentifier>11562848</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>McCloy, Helen.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Armed Services Editions Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1946</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Editions for the Armed Services</namePart>
+    </agent>
+    <dateIssued>Feb. 1946</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. ; 11 cm.</extent>
+  </physicalDescription>
+  <note>No. 1034 of the DD series of the Armed Services editions.</note>
+  <classification authority="lcc">ASE no. DD-1034</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Armed Services editions (Series)</title>
+      <partNumber>1034</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2021774592</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220419</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607113144.4</recordChangeDate>
+    <recordIdentifier>22514692</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Spencer, Colin.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcsh">Psychological fiction.</genre>
+  <genre authority="lcsh">Domestic fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Secker and Warburg</namePart>
+    </agent>
+    <dateIssued>1971</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>223 p. 21 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Mothers and sons</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Child molesters</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Murderers</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Brighton (England)</geographic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ4.S7446 Pan</classification>
+  <classification authority="lcc">PR6069.P48</classification>
+  <classification authority="ddc">823/.9/14</classification>
+  <identifier type="isbn">0436480204</identifier>
+  <identifier type="isbn">9780436480201</identifier>
+  <identifier type="lccn">72179262</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">720526</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607170609.5</recordChangeDate>
+    <recordIdentifier>4554916</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic!</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Pronzini, Bill.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1972</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Random House</namePart>
+    </agent>
+    <dateIssued>[1972]</dateIssued>
+    <edition>[1st ed.]</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>173 p. 22 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ4.P9653 Pan</classification>
+  <classification authority="lcc">PS3566.R67</classification>
+  <classification authority="ddc">813/.5/4</classification>
+  <identifier type="isbn">0394474910</identifier>
+  <identifier type="isbn">9780394474915</identifier>
+  <identifier type="lccn">72002900</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">720424</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607153412.6</recordChangeDate>
+    <recordIdentifier>3604740</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Periodicals.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1954</dateIssued>
+    <dateIssued encoding="marc" point="end">1956</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Bimonthly</frequency>
+    <place>
+      <placeTerm type="text">New York, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Tiny Tot Comics</namePart>
+    </agent>
+    <dateIssued>1954-1956</dateIssued>
+    <frequency>Bimonthly</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>12 v. : col. ill. ; 31 cm.</extent>
+  </physicalDescription>
+  <note type="date/sequential designation">Vol. 1, no. 1 (Feb.-Mar. 1954)-v. 1, no. 12 (Dec. '55-Jan. '56).</note>
+  <note>Publisher varies: Entertaining Creations, Oct.-Nov. 1955-Dec. '55-Jan. '56.</note>
+  <note>Title from indicia.</note>
+  <subject authority="lcsh">
+    <topic>Comic books, strips, etc</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>American wit and humor</topic>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00807457">
+    <topic>American wit and humor</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00869145">
+    <topic>Comic books, strips, etc</topic>
+  </subject>
+  <classification authority="lcc">Comic Book 00826</classification>
+  <identifier type="lccn">sf 96090883</identifier>
+  <identifier type="oclc">17358386</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">EEM</recordContentSource>
+    <recordCreationDate encoding="marc">880119</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606173107.7</recordChangeDate>
+    <recordIdentifier>11462160</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>E. C.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Tiny Tot Comics, N.Y.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Completely irregular</frequency>
+    <frequency>Unknown</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="gmd">Comic Book</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+  </physicalDescription>
+  <identifier type="lccn">sv 97025405</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">970823</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606165651.9</recordChangeDate>
+    <recordIdentifier>11119468</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Zzebra (Musical group)</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1976</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Polydor</namePart>
+    </agent>
+    <dateIssued>p1976</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : analog, 33 1/3 rpm, stereo. ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Panic -- You've lost that lovin' feeling -- Karrola -- Liamo -- Death by drowning -- Tree -- Put a light on me -- La si si-la so so.</tableOfContents>
+  <note>Brief record.</note>
+  <note type="performers">Performed by Zzebra.</note>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>1971-1980</temporal>
+  </subject>
+  <classification authority="lcc">Polydor PD-6043</classification>
+  <identifier type="lccn">95776362</identifier>
+  <identifier type="issue number">PD-6043 Polydor</identifier>
+  <identifier type="oclc">32053151</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">950225</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607224408.9</recordChangeDate>
+    <recordIdentifier>5751494</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>French Kiss (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1979</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Polydor</namePart>
+    </agent>
+    <dateIssued>p1979</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : analog, 33 1/3 rpm, stereo. ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Panic ; Save me suite -- We're the right combination ; Right combination suite -- You got me groovin' -- All out of tears ; Lovin' tears suite -- Mischief.</tableOfContents>
+  <note>Brief record.</note>
+  <note type="performers">Performed by French Kiss.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>1971-1980</temporal>
+  </subject>
+  <classification authority="lcc">Polydor PD-1-6197</classification>
+  <identifier type="lccn">95775783</identifier>
+  <identifier type="issue number">PD-1-6197 Polydor</identifier>
+  <identifier type="oclc">32024428</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">950221</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607224406.1</recordChangeDate>
+    <recordIdentifier>5750922</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Oliver, Lauren,</namePart>
+    <namePart type="date">1982-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Harper, an imprint of HarperCollinsPublishers,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2014]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>408 pages ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"In the poor town of Carp, New York, a group of teens enters a high-stakes game that involves a series of secretive, possibly deadly challenges throughout the summer, with the winner receiving more than $50,000--enough money to start a new life"-- Provided by publisher.</abstract>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">Lauren Oliver.</note>
+  <subject authority="lcshac">
+    <topic>Games</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Risk-taking</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.O475 Pc 2014</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <identifier type="isbn">9780062014559</identifier>
+  <identifier type="lccn">2013008472</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">130321</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607053308.2</recordChangeDate>
+    <recordIdentifier>17668716</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Draper, Sharon M. (Sharon Mills)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2013</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Atheneum Books for Young Readers</namePart>
+    </agent>
+    <dateIssued>c2013</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>262 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">As rehearsals begin for the ballet version of Peter Pan, the teenaged members of an Ohio dance troupe lose their focus when one of their own goes missing.</abstract>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">Sharon M. Draper.</note>
+  <subject authority="lcshac">
+    <topic>Dance</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Kidnapping</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Sexual abuse</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>African Americans</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.D78325 Pan 2013</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <identifier type="isbn">9781442408968</identifier>
+  <identifier type="isbn">9781442408982</identifier>
+  <identifier type="lccn">2012016339</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120601</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607050803.2</recordChangeDate>
+    <recordIdentifier>17328253</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dawn, Sasha,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Minneapolis :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Carolrhoda Lab,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2019]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"When aspiring performer Madelaine finds a poem that helps her finish a song she is writing, she decides to find the author in hopes of starting a collaboration."--Provided by publisher.</abstract>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">by Sasha Dawn.</note>
+  <note>Description based on print version record and CIP data provided by publisher.</note>
+  <subject authority="lcshac">
+    <topic>Actors and actresses</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Musicians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Family problems</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Dating</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Friendship</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>Chicago (Ill.)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.D32178</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Panic</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Minneapolis : Carolrhoda Lab, [2019]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781541535749</identifier>
+    <identifier type="local">(DLC)  2018056852</identifier>
+    <name>
+      <namePart>Dawn, Sasha, author.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781541561021</identifier>
+  <identifier type="isbn" invalid="yes">9781541535749 (th : alk. paper)</identifier>
+  <identifier type="lccn">2018060254</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">181217</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607092145.9</recordChangeDate>
+    <recordIdentifier>20784236</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>McCloy, Helen.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Detective and mystery stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>W. Morrow &amp; Company</namePart>
+    </agent>
+    <dateIssued>1944</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 p. l., 217 p. 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Helen McCloy.</note>
+  <classification authority="lcc">PZ3.M13358 Pan</classification>
+  <classification authority="lcc">PS3525.A1587</classification>
+  <identifier type="lccn">44008487</identifier>
+  <identifier type="oclc">767307</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">731227</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608024440.7</recordChangeDate>
+    <recordIdentifier>8332601</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2006</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Los Angeles, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>SIdeOneDummy Records</namePart>
+    </agent>
+    <dateIssued>[2006]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">The darkest places -- Young and depressed -- Heard that sound -- Cold streets -- The story -- Wrecking hotel rooms -- Late again -- Kicking and screaming -- Grey skies turn blue -- Emotional anarchist -- Call in sick -- Get me out -- Waiting for the world to end -- This weekend.</tableOfContents>
+  <note>Compact disc.</note>
+  <note>Brief record.</note>
+  <note type="performers">Performed by the group MxPx.</note>
+  <classification authority="lcc">SDB 55327</classification>
+  <identifier type="lccn">2007571429</identifier>
+  <identifier type="issue number">SD1269 SIdeOneDummy Records</identifier>
+  <identifier type="upc">603967126921</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">070207</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607015723.7</recordChangeDate>
+    <recordIdentifier>14726956</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dawn, Sasha,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Minneapolis :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Carolrhoda Lab,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2019]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>301 pages ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"When aspiring performer Madelaine finds a poem that helps her finish a song she is writing, she decides to find the author in hopes of starting a collaboration."--Provided by publisher.</abstract>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">Sasha Dawn.</note>
+  <subject authority="lcshac">
+    <topic>Actors and actresses</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Musicians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Family problems</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Dating</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Friendship</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>Chicago (Ill.)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.D32178 Pan 2019</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Panic</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Minneapolis : Carolrhoda Lab, [2019]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781541561021</identifier>
+    <identifier type="local">(DLC) 2018060254</identifier>
+    <name>
+      <namePart>Dawn, Sasha, author.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781541535749</identifier>
+  <identifier type="isbn" invalid="yes">9781541561021</identifier>
+  <identifier type="lccn">2018056852</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">181214</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607092132.7</recordChangeDate>
+    <recordIdentifier>20781076</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Heron, Echo.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Medical novels.</genre>
+  <genre authority="gsafd">Mystery fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ballantine  Publishing Group</namePart>
+    </agent>
+    <dateIssued>1998</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>371 p. ; 18 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Echo Heron.</note>
+  <subject authority="lcsh">
+    <topic>Nurses</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">CPB Box no. 1037 vol. 12</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>An Ivy Book</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Ivy Books</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Ivy Books Fiction</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780804114585</identifier>
+  <identifier type="isbn">0804114587</identifier>
+  <identifier type="lccn">98092890</identifier>
+  <identifier type="oclc">39447888</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">CLE</recordContentSource>
+    <recordCreationDate encoding="marc">980708</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607104029.1</recordChangeDate>
+    <recordIdentifier>21829398</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Marr, David.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">at</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2011</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Collingwood, Vic</placeTerm>
+    </place>
+    <agent>
+      <namePart>Black Inc.</namePart>
+    </agent>
+    <dateIssued>c2011</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>262 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">David Marr.</note>
+  <note>"Terror! Invasion! Disorder! Drugs! Kids! Blacks! Boats!".</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <topic>National characteristics, Australian</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Australia</geographic>
+    <topic>Social conditions</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Australia</geographic>
+    <topic>Economic conditions</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject>
+    <topic>Australian</topic>
+  </subject>
+  <classification authority="lcc">DU121 .M37 2011</classification>
+  <classification authority="ddc" edition="23">994.07</classification>
+  <identifier type="isbn">9781863955515</identifier>
+  <identifier type="lccn">2012358581</identifier>
+  <identifier type="stock number">37-39 Langridge St., Collingwood VIC 3066</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">ANL</recordContentSource>
+    <recordCreationDate encoding="marc">120223</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607045728.6</recordChangeDate>
+    <recordIdentifier>17179009</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>panic</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kleid, Neil,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Mutti, Andrea,</namePart>
+    <namePart type="date">1973-</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Stringer-Horne, Biserka,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>McCourt, Mariah,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Apocalyptic comics.</genre>
+  <genre authority="lcgft">Graphic novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Milwaukie, OR :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dark Horse Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2022.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>124 pages : chiefly color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Ten strangers, trapped beneath the Hudson River, are forced to depend on their fellow commuters in order to survive an apocalyptic event. Those left must fight their way through more than rubble to make it to safety. But the darkness is closing in, and with it their own individual fears and paranoia. It'll be a long road to the end of the tunnel . . . that is, if they don't kill each other before they get there."-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Neil Kleid, script &amp; letters ; Andrea Mutti, interiors &amp; cover ; edited by Felix Stringer Horne and Mariah McCourt.</note>
+  <classification authority="lcc">PN6727.K596 P36 2022</classification>
+  <classification authority="ddc" edition="23/eng/20220606">741.5/973</classification>
+  <identifier type="isbn">9781506728070</identifier>
+  <identifier type="lccn">2022022083</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220606</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607114222.2</recordChangeDate>
+    <recordIdentifier>22637802</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>From Ashes to New (Musical group),</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Alternative metal (Music)</genre>
+  <genre authority="lcgft">Songs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <copyrightDate encoding="marc">2020</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Better Noise Music (BNM),</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2020]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc (35 min.) : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Scars that I'm hiding -- Brick -- What I get -- Blind -- Sidefx -- Panic -- Wait for me -- Bulletproof -- Nothing -- Death of me -- Change my past.</tableOfContents>
+  <note type="statement of responsibility">From Ashes to New.</note>
+  <note>Title from container spine.</note>
+  <note>Lyrics with poster on verso of container insert.</note>
+  <note type="performers">From Ashes to New (Matt Brandyberry, vocals ; Lance Dowdle, guitar ; Matt Madiro, drums ; Danny Case, vocals) ; with vocal and instrumental accompaniment.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Alternative metal (Music)</topic>
+  </subject>
+  <classification authority="lcc">SDD 64929</classification>
+  <classification authority="ddc" edition="23">782.42166</classification>
+  <identifier type="lccn">2023617893</identifier>
+  <identifier type="issue number">BNM-854-2 Better Noise Music (BNM)</identifier>
+  <identifier type="oclc">1179235927</identifier>
+  <identifier type="upc">849320085423</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">TEFMT</recordContentSource>
+    <recordCreationDate encoding="marc">230510</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607121823.9</recordChangeDate>
+    <recordIdentifier>23122874</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">"The  </nonSort>
+    <title>panic"</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Keppler, Udo J.,</namePart>
+    <namePart type="date">1872-1956</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Periodical illustrations-1900-1910.</genre>
+  <genre authority="gmgpc">Cartoons (Commentary)-1900-1910.</genre>
+  <genre authority="gmgpc">Offset photomechanical prints-Color-1900-1910.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1907</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>J. Ottmann Lith. Co., Puck Bldg.</namePart>
+    </agent>
+    <dateIssued>1907 May 22</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">photomechanical print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 photomechanical print : offset, color.</extent>
+  </physicalDescription>
+  <abstract type="Subject">Illustration shows a crowd of capitalists on Wall Street fleeing a volcano labeled "Common Honesty" erupting in the background; they are carrying packages labeled "Secret Rate Schedules, Rebate Agreements, Watered Stocks, [and] Frenzied Accounts". The top of the volcano shows the face of Theodore Roosevelt.</abstract>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note type="statement of responsibility">Keppler.</note>
+  <note>Title from item.</note>
+  <note>Illus. in: Puck, v. 61, no. 1577 (1907 May 22), centerfold.</note>
+  <note>Copyright 1907 by Keppler &amp; Schwarzmann.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Roosevelt, Theodore,</namePart>
+      <namePart type="date">1858-1919</namePart>
+    </name>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Capitalists &amp; financiers</topic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Volcanic eruptions</topic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Corruption</topic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Honesty</topic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Government regulation</topic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Industrial trusts</topic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Stock markets</topic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <classification authority="lcc">Illus. in AP101.P7 1907</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original print" usage="primary display">http://hdl.loc.gov/loc.pnp/ppmsca.26169</url>
+  </location>
+  <identifier type="lccn">2011647205</identifier>
+  <identifier type="stock number">LC-DIG-ppmsca-26169 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/ppmsca.26169</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">110411</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607042524.1</recordChangeDate>
+    <recordIdentifier>16730660</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Tester, Keith,</namePart>
+    <namePart type="date">1960-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Routledge</namePart>
+    </agent>
+    <dateIssued>2013</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>ix, 121 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Panic and risk -- Panic and morality -- Panic and trust.</tableOfContents>
+  <note type="statement of responsibility">Keith Tester.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Panic</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Risk perception</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <classification authority="lcc">HM866 .T47 2013</classification>
+  <classification authority="ddc" edition="23">302/.17</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Shortcuts</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780415631051</identifier>
+  <identifier type="isbn">9780415631068</identifier>
+  <identifier type="isbn">9780203097175</identifier>
+  <identifier type="lccn">2012021941</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120601</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607050801.4</recordChangeDate>
+    <recordIdentifier>17327711</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">"The  </nonSort>
+    <title>Panic"</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1907</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print.</extent>
+  </physicalDescription>
+  <abstract type="Subject">Political cartoon showing lava, "common honesty," erupting from mountain in background, and people fleeing with "secret rate schedules," "rebates," "stocks," and "frenzied accounts," in the foreground.</abstract>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Illus. in: Puck, v. 61, (1907 May 22).</note>
+  <note>This record contains unverified, old data from caption card.</note>
+  <classification authority="lcc">Illus. in AP101.P7 1907</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="color film copy transparency" usage="primary display">http://hdl.loc.gov/loc.pnp/cph.3b52970</url>
+  </location>
+  <identifier type="lccn">2002719231</identifier>
+  <identifier type="stock number">LC-USZC4-1466 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/cph.3b52970</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020822</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606194153.7</recordChangeDate>
+    <recordIdentifier>12903604</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Goodrich, Joseph.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">drama</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026297">Drama.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2008</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Samuel French</namePart>
+    </agent>
+    <dateIssued>c2008</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>104 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Joseph Goodrich.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-fr---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Motion picture producers and directors</topic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Extortion</topic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Motion picture industry</topic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Paris (France)</geographic>
+    <genre>Drama</genre>
+  </subject>
+  <classification authority="lcc">PS3607.O592255 P36 2008</classification>
+  <classification authority="ddc" edition="22">812/.6</classification>
+  <identifier type="isbn">9780573662775</identifier>
+  <identifier type="lccn">2009281534</identifier>
+  <identifier type="oclc">260226538</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">YDXCP</recordContentSource>
+    <recordCreationDate encoding="marc">090916</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607032655.0</recordChangeDate>
+    <recordIdentifier>15908490</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic in the streets</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Widespread Panic (Musical group)</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Live sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2003</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York?]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Volcano</namePart>
+    </agent>
+    <dateIssued>p2003</dateIssued>
+    <dateCaptured>19980418</dateCaptured>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>2 sound discs (97 min.) : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Disco -- Tall boy -- Love tractor -- Aunt Avis -- Chilly water -- Porch song -- Pilgrims -- Fishwater -- Space wrangler -- Ain't life grand -- Send your mind -- Pigeons -- Walkin' (for your love) -- Mercy -- Makes sense to me -- Mercy (reprise)</tableOfContents>
+  <note type="statement of responsibility">Widespread Panic.</note>
+  <note>Compact disc.</note>
+  <note type="performers">Widespread Panic.</note>
+  <note type="venue">Disc 2 recorded live at the Georgia Theatre, Apr. 18, 1998.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <classification authority="lcc">SDA 81528</classification>
+  <identifier type="lccn">2003606683</identifier>
+  <identifier type="issue number">82876-53720-2 Volcano</identifier>
+  <identifier type="issue number">82876-53720-2 Volcano Entertainment</identifier>
+  <identifier type="oclc">52817916</identifier>
+  <identifier type="upc">828765372022</identifier>
+  <identifier type="upc">828765372022</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">JED</recordContentSource>
+    <recordCreationDate encoding="marc">031104</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606203416.1</recordChangeDate>
+    <recordIdentifier>13393028</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic grass</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Upton, Charles,</namePart>
+    <namePart type="date">1948-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1968</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">San Francisco]</placeTerm>
+    </place>
+    <agent>
+      <namePart>City Lights Books</namePart>
+    </agent>
+    <dateIssued>[c1968]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>26 p. 16 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PS3571.P45 P3</classification>
+  <classification authority="ddc">811/.5/4</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The Pocket poets series</title>
+      <partNumber>no. 24</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">68058257</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">690529</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607140151.7</recordChangeDate>
+    <recordIdentifier>2650031</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Fact</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Die trying</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Panic (Musical group)</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1993</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Tarzana, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Metal Blade Records</namePart>
+    </agent>
+    <dateIssued>p1993</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Die tryin' -- Close my eyes and jump -- Burn one -- Nonchalance -- Two things (XYY) -- Hit and dragged -- Rotator -- Gone bad -- Hell no fuck yes -- Think about it.</tableOfContents>
+  <note type="statement of responsibility">Panic.</note>
+  <note>"Parental advisory. Explicit lyrics."--Notes.</note>
+  <note>Compact disc.</note>
+  <note>Program notes and lyrics inserted in container.</note>
+  <note type="performers">Panic: Jeff Braimes, vocals ; Martin Chandler, guitars, vocals ; Jack Coy, drums, vocals ; George Hernandez, bass.</note>
+  <note type="venue">Recorded at Record II, Mendocino, CA.</note>
+  <subject authority="fast">
+    <temporal>1991-2000</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Thrash metal (Music)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Heavy metal (Music)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01099204">
+    <topic>Rock music</topic>
+  </subject>
+  <classification authority="lcc">SDD 31522</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Die trying</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2019656662</identifier>
+  <identifier type="issue number">9 45215-2 Metal Blade Records</identifier>
+  <identifier type="oclc">39222922</identifier>
+  <identifier type="upc">093624521525</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">UOJ</recordContentSource>
+    <recordCreationDate encoding="marc">191212</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607100250.0</recordChangeDate>
+    <recordIdentifier>21333533</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic grass</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Upton, Charles,</namePart>
+    <namePart type="date">1948-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1973</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Millwood, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Kraus Reprint Co.</namePart>
+    </agent>
+    <dateIssued>1973, c1968]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>26 p. 23 cm.</extent>
+  </physicalDescription>
+  <note>Reprint of the ed. published by City Lights Books, San Francisco.</note>
+  <classification authority="lcc">PN6101 .P462 vol. 4, no. 24</classification>
+  <classification authority="lcc">PS3571.P45</classification>
+  <classification authority="ddc">808.81/04 s 811/.5/4</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The Pocket poets series</title>
+      <partNumber>v. 4, no. 24</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">73012677</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">730725</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607140339.2</recordChangeDate>
+    <recordIdentifier>2668745</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic party</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Berkeley, Anthony,</namePart>
+    <namePart type="date">1893-1971</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Detective and mystery stories.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hodder and Stoughton, Limited</namePart>
+    </agent>
+    <dateIssued>1934</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>320 p. incl. front., plan. 20 cm.</extent>
+  </physicalDescription>
+  <note>Author's pseud., Anthony Berkeley, at head of title.</note>
+  <subject authority="lcsh">
+    <topic>Sheringham, Roger (Fictitious character)</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Detectives</topic>
+    <geographic>England</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ3.C83829 Pan</classification>
+  <classification authority="lcc">PR6005.O855</classification>
+  <identifier type="lccn">34023281</identifier>
+  <identifier type="oclc">37220257</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">970630</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608015705.6</recordChangeDate>
+    <recordIdentifier>7825111</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mother Panic</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Comics (Graphic works)</genre>
+  <genre authority="fast">Superhero comics.</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Superhero comics.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2017</dateIssued>
+    <dateIssued encoding="marc" point="end">2017</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <frequency>Monthly, June-December 2017</frequency>
+    <frequency>Monthly, January-April 2017 (except no issue published in March)</frequency>
+    <frequency>Semimonthly, May 2017</frequency>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Burbank, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>DC Comics,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2017.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>12 numbers : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustration</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Color content">polychrome</form>
+  </physicalDescription>
+  <note type="date/sequential designation">Began with 1 (January, 2017); ceased with 12 (December, 2017).</note>
+  <note>Published under DC Comics' "Young Animal" imprint.</note>
+  <note>Has variant covers.</note>
+  <note>Description based on: 1 (January, 2017); title from indicia.</note>
+  <note>Latest issue consulted: 12 (December, 2017).</note>
+  <subject authority="lcsh">
+    <topic>Vigilantes</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01166910">
+    <topic>Vigilantes</topic>
+  </subject>
+  <classification authority="lcc">Comic Book 15452</classification>
+  <classification authority="ddc" edition="23">741.5</classification>
+  <identifier type="issn">2767-6609</identifier>
+  <identifier type="lccn">2021218522</identifier>
+  <identifier type="oclc">1245492585</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210408</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260830104824.7</recordChangeDate>
+    <recordIdentifier>20877848</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Epidemic</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Blackfeather shake</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>High strung</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Hypochondriac</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Spider desire</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Morbid curiosities</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Hellfire club</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>911</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Nine-eleven</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Devil's night out</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>I stole your love</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Pile o' bones</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Panic (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Rock music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1991</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Tarzana, CA</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Burbank, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Metal Blade Records</namePart>
+    </agent>
+    <agent>
+      <namePart>Manufactured and distributed by Warner Bros. Records</namePart>
+    </agent>
+    <dateIssued>&#x2117;1991</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc (46 min.) : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Blackfeather shake (4:20) -- High strung (3:43) -- Hypochondriac (4:13) -- Spider desire (5:39) -- Morbid curiosities (4:23) -- Hellfire club (5:43) -- 911 (4:12) -- Devil's night out (5:38) -- I stole your love (2:15) -- Pile o' bones (5:28).</tableOfContents>
+  <note type="statement of responsibility">Panic.</note>
+  <note>Compact disc.</note>
+  <note>Lyrics on container insert.</note>
+  <note type="performers">Panic (George Hernandez, bass, shouts ; Jeff Braimes, vocals ; Jack Coy, drums, shouts ; Martin Chandler, guitars, shouts).</note>
+  <note type="venue">Recorded at Alpha Omega, San Francisco.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <classification authority="lcc">SDC 68134</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Blackfeather shake</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>High strung</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Hypochondriac</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Spider desire</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Morbid curiosities</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Hellfire club</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>911</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Nine-eleven</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Devil's night out</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>I stole your love</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Pile o' bones</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2016615360</identifier>
+  <identifier type="issue number">9 26576-2 Metal Blade Records</identifier>
+  <identifier type="oclc">24664921</identifier>
+  <identifier type="upc">075992657624</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OWL</recordContentSource>
+    <recordCreationDate encoding="marc">160115</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607070233.6</recordChangeDate>
+    <recordIdentifier>18938038</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Overcoming panic and panic attacks</title>
+    <subTitle>adaptive skills to release panic's grip on your life</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/n90674730">
+    <namePart>Lane, Phil</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n90674730</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/sti" authority="rdacontent">still image</genre>
+  <genre authority="fast" valueURI="http://id.worldcat.org/fast/1423846">Popular works</genre>
+  <genre authority="Source not specified">Popular works</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Sheldon Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>176 pages illustrations (black and white) 22 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustrations</form>
+  </physicalDescription>
+  <abstract type="Summary">Living with panic and panic attacks is frightening. You might feel like you are in constant, immediate danger or live with an unshakeable dread that something bad will happen. At some point, you went from being attentive and mindful around your triggers to being fixated and hypervigilant. If you're tired of being scared and exhausted all time, there are ways to heal and fully live your life. Overcoming Panic and Panic Attacks covers where panic comes from, how it manifests, and what you can do about it. Written by a therapist who specializes in anxiety and went through his own journey with panic attacks, this book walks you through how to employ evidence-based strategies such as: Grounding Techniques Breathwork Cognitive Behavioral Strategies Imaginal Exposure Guided visualizations and Meditations Panic can take over your life, especially if your triggers involve traveling, public spaces, work, medical issues, or simply going outside, but there is hope. With education and practice, you can develop adaptive skills to once again feel safe and comfortable.</abstract>
+  <note type="statement of responsibility">Phil Lane.</note>
+  <note>Written by a therapist and panic survivor, Overcoming Panic and Panic Attacks will help you understand panic, learn how to manage it, and cultivate healing. Living with panic and panic attacks is frightening. You might feel like you are in constant, immediate danger or live with an unshakeable dread that something bad will happen. At some point, you went from being attentive and mindful around your triggers to being fixated and hypervigilant. If you're tired of being scared and exhausted all time, there are ways to heal and fully live your life.Overcoming Panic and Panic Attacks covers where panic comes from, how it manifests, and what you can do about it. Written by a therapist who specializes in anxiety and went through his own journey with panic attacks, this book walks you through how to employ evidence-based strategies such as: Grounding TechniquesBreathworkCognitive Behavioral StrategiesImaginal ExposureGuided visualizations and MeditationsPanic can take over your life, especially if your triggers involve traveling, public spaces, work, medical issues, or simply going outside, but there is hope. With education and practice, you can develop adaptive skills to once again feel safe and comfortable.</note>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85097439">
+    <topic>Panic attacks</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Panic attacks</topic>
+    <topic>Treatment</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Attaques de panique</topic>
+    <genre>Ouvrages de vulgarisation</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Attaques de panique</topic>
+    <topic>Traitement</topic>
+    <genre>Ouvrages de vulgarisation</genre>
+  </subject>
+  <subject authority="fast">
+    <topic>Panic attacks</topic>
+    <topic>Treatment</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Panic attacks</topic>
+  </subject>
+  <subject authority="thema">
+    <topic>Clinical &amp; internal medicine</topic>
+  </subject>
+  <subject authority="thema">
+    <topic>Coping with anxiety &amp; phobias</topic>
+  </subject>
+  <subject authority="thema">
+    <topic>Psychiatry</topic>
+  </subject>
+  <subject authority="thema">
+    <topic>Abnormal psychology</topic>
+  </subject>
+  <subject authority="ukslc">
+    <topic>Health and Wellbeing</topic>
+  </subject>
+  <classification authority="lcc">RC535 .L35 2025</classification>
+  <classification authority="ddc" edition="23">616.85223</classification>
+  <identifier type="isbn">9781399819817</identifier>
+  <identifier type="isbn">139981981X</identifier>
+  <identifier type="isbn" invalid="yes">9781399819824</identifier>
+  <identifier type="lccn">2025934246</identifier>
+  <identifier type="oclc">1523443692</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UKWLI</recordContentSource>
+    <recordCreationDate encoding="marc">250506</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260508192913.8</recordChangeDate>
+    <recordIdentifier source="DLC">24086849</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic diaries</title>
+    <subTitle>a genealogy of panic disorder</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Orr, Jackie,</namePart>
+    <namePart type="date">1960-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ncu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Durham [N.C.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Duke University Press</namePart>
+    </agent>
+    <dateIssued>2006</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x, 362 p. : ill. ; 25 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">History, memory, story : openings -- The martian in the machine : panic theory and theaters of war -- "Keep calm!" for the Cold War : diary of a mental patient -- Performing methods : cybernetics, psychopharmacology, and postwar psychiatry -- Panic Xanax : a patient diary.</tableOfContents>
+  <note type="statement of responsibility">Jackie Orr.</note>
+  <note type="bibliography">Includes bibliographical references (p. [281]-345) and index.</note>
+  <subject authority="lcsh">
+    <topic>Panic disorders</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Panic disorders</topic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Panic disorders</topic>
+    <topic>Treatment</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Panic Disorder</topic>
+    <topic>etiology</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Panic Disorder</topic>
+    <topic>history</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Panic Disorder</topic>
+    <topic>therapy</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Socioeconomic Factors</topic>
+  </subject>
+  <classification authority="lcc">RC535 .O77 2006</classification>
+  <classification authority="ddc" edition="22">362.2/6</classification>
+  <location>
+    <url displayLabel="Table of contents" usage="primary display">http://www.loc.gov/catdir/toc/ecip0518/2005025676.html</url>
+  </location>
+  <identifier type="isbn">0822336103</identifier>
+  <identifier type="isbn">0822336235</identifier>
+  <identifier type="isbn">9780822336105</identifier>
+  <identifier type="isbn">9780822336235</identifier>
+  <identifier type="lccn">2005025676</identifier>
+  <identifier type="oclc">61499907</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DNLM/DLC</recordContentSource>
+    <recordCreationDate encoding="marc">050901</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606221414.8</recordChangeDate>
+    <recordIdentifier>14095552</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paintball panic</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lawrie, Robin.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Lawrie, Christine.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Minneapolis</placeTerm>
+    </place>
+    <agent>
+      <namePart>Stone Arch Books</namePart>
+    </agent>
+    <dateIssued>2007</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>32 p. : col. ill. ; 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Slam Duncan and his mountain biking chain gang refuse to let property developers take over the hill where they train, but when the developers try to gain support with a paintball weekend, their fun quickly backfires.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Robin &amp; Chris Lawrie ; illustrated by Robin Lawrie.</note>
+  <subject authority="lcshac">
+    <topic>All terrain cycling</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Paintball (Game)</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Cartoons and comics</topic>
+  </subject>
+  <classification authority="lcc">PZ7.L438218 Pa 2007</classification>
+  <classification authority="ddc" edition="22">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Ridge riders</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Lawrie, Robin.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781598891263</identifier>
+  <identifier type="isbn">159889126X</identifier>
+  <identifier type="lccn">2006005964</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">060313</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607012310.0</recordChangeDate>
+    <recordIdentifier>14297317</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic attack</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Starr, Jason,</namePart>
+    <namePart type="date">1966-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Suspense fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Minotaur Books</namePart>
+    </agent>
+    <dateIssued>2009</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>324 p. ; 25 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">His secure life with his wife and daughter shattered by a break-in that destroys the family's feelings of safety, Dr. Adam Bloom resists moving away from his long-time home and becomes suspicious of his daughter's new boyfriend.</abstract>
+  <note type="statement of responsibility">Jason Starr.</note>
+  <subject authority="lcsh">
+    <topic>Burglars</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Murder</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Families</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Impostors and imposture</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3569.T336225 P36 2009</classification>
+  <classification authority="ddc" edition="22">813/.54</classification>
+  <identifier type="isbn">9780312387068</identifier>
+  <identifier type="isbn">0312387067</identifier>
+  <identifier type="lccn">2009010486</identifier>
+  <identifier type="oclc">294887384</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0910/2009010486-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0910/2009010486-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">090316</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607030900.4</recordChangeDate>
+    <recordIdentifier>15661066</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Polly panic</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Shura, Mary Francis,</namePart>
+    <namePart type="date">1923-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1990</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Putnam</namePart>
+    </agent>
+    <dateIssued>c1990</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>127 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">When disastrous things happen as Polly enters sixth grade, she finds that in dealing with untrustworthy friends, bullies, and family problems, she has overcome her natural fearfulness.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Mary Francis Shura.</note>
+  <subject authority="lcshac">
+    <topic>Schools</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Friendship</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ7.S55983 Pm 1990</classification>
+  <classification authority="ddc" edition="20">[Fic]</classification>
+  <identifier type="isbn">0399222146 :</identifier>
+  <identifier type="isbn">9780399222146</identifier>
+  <identifier type="lccn">89035168</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">890607</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607223431.4</recordChangeDate>
+    <recordIdentifier>565337</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic room</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="migfg">Feature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2002</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">2002</placeTerm>
+    </place>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">motion picture</form>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <extent>12 film reels of 12 on 6 : sd., col. ; 35 mm. viewing print.</extent>
+    <extent>1 sound disc : digital, DTS ; 4 3/4 in. track.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Columbia Pictures presents a Hofflund/Polone production ; directed by David Fincher.</note>
+  <note>Copyright: PUB 29Mar02; PA1-086-849.</note>
+  <note>Notice on data sheet: Columbia Pictures Industries, Inc.</note>
+  <note>Digital sound on one compact disc stored in one film can (CGD 3102). DLC</note>
+  <note>Source used: copyright data sheet.</note>
+  <note type="acquisition">Received: 7-25-2002; viewing print and track; copyright deposit--RNR; Copyright Collection.</note>
+  <classification authority="lcc">CGD 3096-3101 (viewing print)</classification>
+  <classification authority="lcc">CGD 3102 (track)</classification>
+  <identifier type="lccn">2002636652</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">021004</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606194723.2</recordChangeDate>
+    <recordIdentifier>12958464</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Peter Panic</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Baldwin, James.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Oberon Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2012.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (67 pages)</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">James Baldwin.</note>
+  <note>Description based on print version record; resource not viewed.</note>
+  <classification authority="lcc">PR6102.A345</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Oberon modern plays</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Print Version:" displayLabel="Print Version:">
+    <titleInfo>
+      <title>Peter Panic</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>London : Oberon Books, 2012</publisher>
+    </originInfo>
+    <identifier type="isbn">9781849434713</identifier>
+    <identifier type="local">(DLC) 2012517166</identifier>
+  </relatedItem>
+  <identifier type="isbn">9781849436403</identifier>
+  <identifier type="isbn" invalid="yes">9781849434713</identifier>
+  <identifier type="lccn">2024732090</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240826</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607132232.4</recordChangeDate>
+    <recordIdentifier>23983501</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic five</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Panic 5</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hallman, Ruth,</namePart>
+    <namePart type="date">1929-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1986</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dodd, Mead</namePart>
+    </agent>
+    <dateIssued>c1986</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>128 p. : ill. ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">On his own for the first time in his life when he joins the Navy after high school, Jeff undergoes harsh survival training and acquires the self-confidence he has been lacking.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Ruth Hallman.</note>
+  <subject authority="lcshac">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Navy</namePart>
+    </name>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Self-confidence</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Survival</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ7.H15469 Pan 1986</classification>
+  <classification authority="ddc" edition="19">[Fic]</classification>
+  <identifier type="isbn">0396087884</identifier>
+  <identifier type="isbn">9780396087885</identifier>
+  <identifier type="lccn">85029210</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">851115</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607155340.7</recordChangeDate>
+    <recordIdentifier>3806544</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic vertigo</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Wrecks (Musical group),</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Rock music.</genre>
+  <genre authority="lcgft">Songs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <copyrightDate encoding="marc">2018</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY:</placeTerm>
+    </place>
+    <agent>
+      <namePart>Red Music,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2018]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc ; 10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">vinyl</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">33 1/3 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">microgroove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Figure this out -- James Dean -- Way with words -- Panic vertigo -- Revolution.</tableOfContents>
+  <targetAudience authority="marctarget">adult</targetAudience>
+  <note type="statement of responsibility">the Wrecks.</note>
+  <note>Title from disc label.</note>
+  <note type="performers">Wrecks (Nick Anderson, vocals ; Nick Schmidt, guitar ; Westen Weiss, guitar ; Aaron Kelley, bass ; Billy Nally, drums).</note>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <classification authority="lcc">Red Music 30311</classification>
+  <identifier type="lccn">2024616196</identifier>
+  <identifier type="issue number">19075830311 Red Music</identifier>
+  <identifier type="upc">190758303116</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240716</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607130832.2</recordChangeDate>
+    <recordIdentifier>23785046</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>panic hand</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Carroll, Jonathan,</namePart>
+    <namePart type="date">1949-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>St. Martin's Press</namePart>
+    </agent>
+    <dateIssued>1996</dateIssued>
+    <edition>1st U.S. ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>295 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Jonathan Carroll.</note>
+  <subject authority="lcsh">
+    <topic>Fantasy fiction, American</topic>
+  </subject>
+  <classification authority="lcc">PS3553.A7646 P36 1996</classification>
+  <classification authority="ddc" edition="20">813/.54</classification>
+  <identifier type="isbn">0312146981</identifier>
+  <identifier type="isbn">9780312146986</identifier>
+  <identifier type="lccn">96025577</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960603</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607144046.3</recordChangeDate>
+    <recordIdentifier>3052818</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Senior panic</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Johnson, Winifred MacNally,</namePart>
+    <namePart type="date">1905-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1964</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Philadelphia</placeTerm>
+    </place>
+    <agent>
+      <namePart>Westminster Press</namePart>
+    </agent>
+    <dateIssued>c1964</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>191 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Winifred Johnson.</note>
+  <classification authority="lcc">PZ7.J6395 Se</classification>
+  <identifier type="lccn">64010550</identifier>
+  <identifier type="oclc">8722817</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820826</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608042318.9</recordChangeDate>
+    <recordIdentifier>9389521</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic blues</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">200u</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Whiskeyhounds</namePart>
+    </agent>
+    <dateIssued>[200-?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Keep me away from you -- Main street -- Ain't working for the man -- Bridge -- Vagabond -- Almost grown -- Be my queen -- Like Dylan Thomas -- Nashville city lights -- Panic blues -- Lost highway.</tableOfContents>
+  <note>Compact disc.</note>
+  <note>Brief record.</note>
+  <note type="performers">Whiskeyhounds.</note>
+  <classification authority="lcc">SDB 43028</classification>
+  <identifier type="lccn">2006580800</identifier>
+  <identifier type="upc">791381825220</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">060613</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607013225.5</recordChangeDate>
+    <recordIdentifier>14411244</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>German panic</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hobson, J. A. (John Atkinson),</namePart>
+    <namePart type="date">1858-1940</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Westminster</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Cobden club</namePart>
+    </agent>
+    <dateIssued>1913</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>30 p. 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by J. A. Hobson, with an introduction by the Right Hon. the Earl Loreburn.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-uk-en</geographicCode>
+    <geographicCode authority="marcgac">e-gx---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Great Britain</geographic>
+    <topic>Foreign relations</topic>
+    <geographic>Germany</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Germany</geographic>
+    <topic>Foreign relations</topic>
+    <geographic>Great Britain</geographic>
+  </subject>
+  <classification authority="lcc">DA47.2 .H7</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Cobden club publications</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">13026785</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">080403</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607023743.5</recordChangeDate>
+    <recordIdentifier>15245683</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic blood</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Texier, Catherine.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, N.Y., U.S.A</placeTerm>
+    </place>
+    <agent>
+      <namePart>Penguin Books</namePart>
+    </agent>
+    <dateIssued>1991</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>342 p. ; 20 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Catherine Texier.</note>
+  <note>"First published in the United States of America by Viking Penguin ... 1990"--T.p. verso.</note>
+  <subject authority="lcsh">
+    <topic>Custody of children</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mother and child</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PS3570.E96 P3 1991</classification>
+  <classification authority="ddc" edition="20">813/.54</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Contemporary American fiction</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0140113401 :</identifier>
+  <identifier type="isbn">9780140113402</identifier>
+  <identifier type="lccn">90019958</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">901011</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607224911.3</recordChangeDate>
+    <recordIdentifier>580284</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Don't/panic</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Ngcobo, Gabi.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Goethe-Institut South Africa.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Heinrich-Bo&#x308;ll-Stiftung.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">sa</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2011</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Auckland Park</placeTerm>
+    </place>
+    <agent>
+      <namePart>Fanele</namePart>
+    </agent>
+    <dateIssued>c2011</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>108 p. : col. ill. ; 22 cm.</extent>
+  </physicalDescription>
+  <note>Exhibition held on the occasion of COP17 in 2011 in Durban under partnership of the Goethe-Institut and the Heinrich-Bo&#x308;ll Foundation, curated by Gabi Ngcobo.</note>
+  <subject>
+    <geographicCode authority="marcgac">f-sa----</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Climatic changes</topic>
+    <topic>In art</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, African</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <classification authority="lcc">N7650 .D66 2011</classification>
+  <classification authority="ddc" edition="23">709.6</classification>
+  <identifier type="isbn">9781920196370</identifier>
+  <identifier type="isbn">1920196374</identifier>
+  <identifier type="lccn">2011478793</identifier>
+  <identifier type="oclc">779837287</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1213/2011478793-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1213/2011478793-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">Z@L</recordContentSource>
+    <recordCreationDate encoding="marc">120628</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607051046.8</recordChangeDate>
+    <recordIdentifier>17366095</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>DC's Zatannic panic!</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Horror comics.</genre>
+  <genre authority="lcgft">Superhero comics.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2025</dateIssued>
+    <dateIssued encoding="marc" point="end">2025</dateIssued>
+    <issuance>serial</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Burbank, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>DC Comics,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 number : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <note type="date/sequential designation">Began and ceased with: 1 (December, 2025).</note>
+  <note>"Spooky stories for terrifying times, featuring bone-chilling tales from some of comics&#x2019; most fearsome fabulists and harrowing artists! With spine-tingling shorts starring Batman, Ambush Bug, Raven, The Demon, Plastic Man, Swamp Thing, and, of course, the Mistress of Magic herself, Zatanna, as they summon spirits and struggle against the supernatural!"--Publisher's description, publisher's website, last viewed November 16, 2026.</note>
+  <note>Has variant covers.</note>
+  <note>Description based on: 1 (December, 2025); title from indicia.</note>
+  <note>Latest issue consulted: 1 (December, 2025).</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Zatanna</namePart>
+      <namePart type="termsOfAddress">(Fictitious character)</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">Comic Book 25639</classification>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">261116</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20261116194621.2</recordChangeDate>
+    <recordIdentifier>in00024944669</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panics</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Viens. English</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Molinard, Barbara,</namePart>
+    <namePart type="date">1921-1986</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Ramadan, Emma,</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Short stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Feminist Press edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York City :</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Feminist Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2022.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A collection of thirteen short stories about sickness, death, mental illness, and control by French author Barbara Molinard (1921-1986), who destroyed much of her writing while still alive"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Barbara Molinard ; translated from the French by Emma Ramadan.</note>
+  <note>First published in French as Viens by E&#x301;ditions Mercure de France in 1969.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Molinard, Barbara,</namePart>
+      <namePart type="date">1921-1986</namePart>
+    </name>
+    <genre>Translations into English</genre>
+  </subject>
+  <classification authority="lcc">PQ2673.O42</classification>
+  <classification authority="ddc" edition="23/eng/20220408">843/.914</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Panics</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York City : The Feminist Press, 2022</publisher>
+      <edition>First Feminist Press edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9781558612952</identifier>
+    <identifier type="local">(DLC) 2022016241</identifier>
+    <name>
+      <namePart>Molinard, Barbara, 1921-1986.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781558612969</identifier>
+  <identifier type="isbn" invalid="yes">9781558612952</identifier>
+  <identifier type="lccn">2022016242</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220408</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607115402.5</recordChangeDate>
+    <recordIdentifier>22791792</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panic proof grade school buildings, panic proof high school building</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>[Douden, William]</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1917</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Millersburg, Pa</placeTerm>
+    </place>
+    <agent>
+      <namePart>Printed by H. W. Bowman</namePart>
+    </agent>
+    <dateIssued>c1917]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <extent>18 p. incl. illus., plans. 23 cm.</extent>
+  </physicalDescription>
+  <note type="additional physical form">Also available in digital form.</note>
+  <subject authority="lcsh">
+    <topic>School buildings</topic>
+  </subject>
+  <classification authority="lcc">LB3215 .D6</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.gdc/scd0001.00213326533</url>
+  </location>
+  <identifier type="lccn">18001573</identifier>
+  <identifier type="hdl">hdl:loc.gdc/scd0001.00213326533</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830118</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608044729.8</recordChangeDate>
+    <recordIdentifier>9651853</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Panic"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

@@ -51,5 +51,5 @@ class Client:
         out.mkdir(parents=True, exist_ok=True)
         ext = "json" if "json" in resp.headers.get("Content-Type", "") else "txt"
         (out / f"{key}.{ext}").write_bytes(resp.content)
-        with open(out / "index.jsonl", "a") as f:
+        with open(out / "index.jsonl", "a", encoding="utf-8") as f:
             f.write(json.dumps({"url": resp.url, "file": f"{key}.{ext}", "status": resp.status_code}) + "\n")

@@ -1,0 +1,3120 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>1031</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rinaldi, Ann.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">San Diego</placeTerm>
+    </place>
+    <agent>
+      <namePart>Harcourt</namePart>
+    </agent>
+    <dateIssued>2000</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>230 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">In 1878, after her mother's death on the way West, thirteen-year-old Lizzy Enders is left by her father at a convent school in Sante Fe, where she must deal with being the only non-Catholic student and where she plays a part in what some consider a miracle.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Ann Rinaldi.</note>
+  <subject authority="lcshac">
+    <topic>Catholic schools</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Schools</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Fathers and daughters</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>Santa Fe (N.M.)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.R459 Sp 2000</classification>
+  <classification authority="ddc" edition="21">[Fic]</classification>
+  <identifier type="isbn">0152024301</identifier>
+  <identifier type="isbn">9780152024307</identifier>
+  <identifier type="lccn">00008854</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/har051/00008854.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/har021/00008854.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">000328</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606181550.8</recordChangeDate>
+    <recordIdentifier>11956173</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Mwaniki, Ngure.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Nairobi</placeTerm>
+    </place>
+    <agent>
+      <namePart>Longman</namePart>
+    </agent>
+    <dateIssued>1979</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>117 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Ngure Mwaniki.</note>
+  <classification authority="lcc">MLCS 81/2268</classification>
+  <identifier type="isbn">0582785219</identifier>
+  <identifier type="isbn">9780582785212</identifier>
+  <identifier type="lccn">80980490</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">811102</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607154629.3</recordChangeDate>
+    <recordIdentifier>3732036</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>iron staircase</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Escalier de fer. English</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Simenon, Georges,</namePart>
+    <namePart type="date">1903-1989</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Harmondsworth</placeTerm>
+    </place>
+    <agent>
+      <namePart>Penguin in association with Hamish Hamilton</namePart>
+    </agent>
+    <dateIssued>1967</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>157 p. 18 1/2 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">translated from the French by Eileen Ellenbogen.</note>
+  <note>Translation of L'escalier de fer.</note>
+  <classification authority="lcc">PZ3.S5892 Ir2</classification>
+  <identifier type="lccn">67090003</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">731001</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607161839.6</recordChangeDate>
+    <recordIdentifier>4064257</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>sugarplum staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>English, Richard.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Detective and mystery stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon and Schuster</namePart>
+    </agent>
+    <dateIssued>1947</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>218 p. 20 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.E578 Su</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>An Inner sanctum mystery</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">47011922</identifier>
+  <identifier type="oclc">3372120</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">771027</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606155819.9</recordChangeDate>
+    <recordIdentifier>10221294</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>hidden staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Keene, Carolyn.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1960</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Grosset &amp; Dunlap</namePart>
+    </agent>
+    <dateIssued>[1960]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>186 p. illus. 22 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">PZ7.K23 Nan no. 2 1960</classification>
+  <identifier type="lccn">60002241</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821001</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608020923.1</recordChangeDate>
+    <recordIdentifier>7956466</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>hidden staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Keene, Carolyn</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1959</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Grosset &amp; Dunlap</namePart>
+    </agent>
+    <dateIssued>[1959]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>182 p. illus. 20 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">PZ7.K23 Nan no. 2 1959</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Her Nancy Drew mystery stories</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">59002537</identifier>
+  <identifier type="oclc">771074</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">740107</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608025227.3</recordChangeDate>
+    <recordIdentifier>8417905</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>circular staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rinehart, Mary Roberts,</namePart>
+    <namePart type="date">1876-1958</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1908</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Ind</placeTerm>
+    </place>
+    <dateIssued>[1908]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.R47 Ci</classification>
+  <classification authority="lcc">PS3535.I73</classification>
+  <identifier type="lccn">unk81041221</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">811124</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608022553.9</recordChangeDate>
+    <recordIdentifier>8133404</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>circular staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rinehart, Mary Roberts,</namePart>
+    <namePart type="date">1876-1958</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1908</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Review of Reviews Co.</namePart>
+    </agent>
+    <dateIssued>[c1908]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>301 p. 20 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.R47 Ci 5</classification>
+  <classification authority="lcc">PS3535.I73</classification>
+  <identifier type="lccn">56051695</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">811124</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607235646.8</recordChangeDate>
+    <recordIdentifier>6530093</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>hidden staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Keene, Carolyn.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1930</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Grosset &amp; Dunlap</namePart>
+    </agent>
+    <dateIssued>[c1930]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <extent>iv, 206 p. front., plates. 20 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">PZ7.K23 Nan no. 2</classification>
+  <classification authority="lcc">Microfilm 06780 PZ</classification>
+  <identifier type="lccn">30012385</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821001</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607234502.7</recordChangeDate>
+    <recordIdentifier>6405229</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>flying staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Mariett, Alice.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">meu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1949</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Portland, Me</placeTerm>
+    </place>
+    <agent>
+      <namePart>[Falmouth Pub. House</namePart>
+    </agent>
+    <dateIssued>c1949]</dateIssued>
+    <edition>A Dirigo ed. </edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>81 p. 21 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.M33822 Fl</classification>
+  <identifier type="lccn">50004320</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820708</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608041456.3</recordChangeDate>
+    <recordIdentifier>9298803</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>secret staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Barklem, Jill.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Atheneum Books for Young Readers</namePart>
+    </agent>
+    <dateIssued>1999</dateIssued>
+    <edition>1st U.S. ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill. ; 18 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Quite by accident, the young mice, Primrose and Wilfred, find a secret staircse in the Old Oak Palace which leads them to a magnificent surprise.</abstract>
+  <targetAudience displayLabel="Interest age level">"Ages 3-6"--Jkt.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Jill Barklem.</note>
+  <subject authority="lcshac">
+    <topic>Mice</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Country life</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>England</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.B25058 Se 1999</classification>
+  <classification authority="ddc" edition="21">[E]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Brambly Hedge</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Barklem, Jill.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">0689830904</identifier>
+  <identifier type="isbn">9780689830907</identifier>
+  <identifier type="lccn">99060149</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/simon052/99060149.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon032/99060149.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">990107</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607082736.5</recordChangeDate>
+    <recordIdentifier>200685</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>screaming staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Stroud, Jonathan.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2013</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Disney-Hyperion Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2013]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>390 pages ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Follows three young operatives of a Psychic Detection Agency as they battle an epidemic of ghosts in London.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Jonathan Stroud.</note>
+  <subject authority="lcshac">
+    <topic>Ghosts</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Supernatural</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Haunted houses</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Psychic ability</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>London (England)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>England</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.S92475 Sc 2013</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Lockwood &amp; Co</title>
+      <partNumber>book 1</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781423164913</identifier>
+  <identifier type="lccn">2013000352</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">130131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607052851.6</recordChangeDate>
+    <recordIdentifier>17609808</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>devil's staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>FitzGerald, Helen,</namePart>
+    <namePart type="date">1966-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">stk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Edinburgh :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Polygon,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2017.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>217 pages ; 20 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Helen Fitzgerald.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-uk-en</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Australians</topic>
+    <geographic>England</geographic>
+    <geographic>London</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Squatters</topic>
+    <geographic>England</geographic>
+    <geographic>London</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PR6106.I894 D48 2017</classification>
+  <classification authority="ddc" edition="22">823.92</classification>
+  <identifier type="isbn">9781846973994</identifier>
+  <identifier type="isbn" invalid="yes">9780857905796 (ebook)</identifier>
+  <identifier type="lccn">2017415315</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170630</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607080159.5</recordChangeDate>
+    <recordIdentifier>19765000</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>hidden staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/n79084050">
+    <namePart>Keene, Carolyn</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n79084050</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026280">Detective and mystery fiction</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2015026020">Novels</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+    <edition>Dover edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Garden City, New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dover Publications,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vi, 150 pages 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Teenage detective Nancy Drew uses her courage and powers of deduction to solve the mysterious happenings in an old stone mansion.</abstract>
+  <targetAudience displayLabel="Audience">Ages 8-12 Dover Publications</targetAudience>
+  <targetAudience displayLabel="Audience">Grades 4-6 Dover Publications</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Carolyn Keene.</note>
+  <note>"This Dover edition, first published in 2026, is an unabridged republication of the work, first published by Grosset &amp; Dunlap, Publishers, New York, in 1930."</note>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcshac" xlink:href="http://id.loc.gov/authorities/childrensSubjects/sj96005978">
+    <topic>Mystery and detective stories</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcshac" xlink:href="http://id.loc.gov/authorities/childrensSubjects/sj00001270">
+    <topic>Stealing</topic>
+  </subject>
+  <classification authority="lcc">PZ7.K23 Hh 2026</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Nancy Drew mysteries</title>
+      <partNumber>no. 2</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780486856636</identifier>
+  <identifier type="lccn">2025041457</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250925</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260820131322.8</recordChangeDate>
+    <recordIdentifier source="DLC">in00024332802</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Staircase dance</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="https://id.loc.gov/authorities/names/n79095328">
+    <namePart>Leha&#x301;r, Franz,</namePart>
+    <namePart type="date">1870-1948</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1911</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text"/>
+    </place>
+    <dateIssued>1911.</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score</extent>
+  </physicalDescription>
+  <note>From: The Count of Luxembourg : Der Graf von Luxemburg.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <topic>Count of Luxembourg</topic>
+  </subject>
+  <classification authority="lcc">M1508 .Count of Luxembourg</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/musm1508.10022473</url>
+  </location>
+  <location>
+    <url displayLabel="Other songs from show">https://hdl.loc.gov/loc.music/musm1508callno.2016779246</url>
+  </location>
+  <identifier type="lccn">2016779246</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Other songs from show">https://hdl.loc.gov/loc.music/musm1508callno.2016779246</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210827</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607110750.0</recordChangeDate>
+    <recordIdentifier>22197046</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>circular staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rinehart, Mary Roberts,</namePart>
+    <namePart type="date">1876-1958</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1908</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Grosset &amp; Dunlap</namePart>
+    </agent>
+    <dateIssued>[c1908]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>5, 362 p. front., pl., plan. 20 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.R47 Ci 3</classification>
+  <classification authority="lcc">PS3535.I73</classification>
+  <identifier type="lccn">24012441</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">811124</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608015356.4</recordChangeDate>
+    <recordIdentifier>7793063</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>iron staircase</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Escalier de fer. English</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Simenon, Georges,</namePart>
+    <namePart type="date">1903-1989</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1977</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Harcourt Brace Jovanovich</namePart>
+    </agent>
+    <dateIssued>1977, c1963</dateIssued>
+    <edition>1st American ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>176 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Georges Simenon ; translated from the French by Eileen Ellenbogen.</note>
+  <note>Translation of L'escalier de fer.</note>
+  <note>"A Helen and Kurt Wolff book."</note>
+  <classification authority="lcc">PZ3.S5892 Ir 1977</classification>
+  <classification authority="lcc">PQ2637.I53</classification>
+  <classification authority="ddc">843/.9/12</classification>
+  <identifier type="isbn">0151456305</identifier>
+  <identifier type="isbn">9780151456307</identifier>
+  <identifier type="lccn">77073061</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">770617</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607113002.6</recordChangeDate>
+    <recordIdentifier>2249306</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Spiral staircase</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Screen directors' playhouse</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Spiral staircase</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>McGuire, Dorothy,</namePart>
+    <namePart type="date">1918-2001</namePart>
+  </name>
+  <typeOfResource>sound recording-nonmusical</typeOfResource>
+  <genre authority="rdacontent">sounds</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1977</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">n.p.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>American Forces Radio and Television Service RU 30-7, 3B.</namePart>
+    </agent>
+    <dateIssued>[1977]</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="gmd">Sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>on side 2 of 1 disc. 33 1/3 rpm. mono. 12 in.</extent>
+  </physicalDescription>
+  <classification authority="lcc">LPA 93373</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>[Sound recording]</title>
+      <partNumber>274</partNumber>
+    </titleInfo>
+    <name type="corporate">
+      <namePart>Playhouse 25.</namePart>
+      <namePart/>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">78741483</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850118</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608051858.7</recordChangeDate>
+    <recordIdentifier>9987142</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>red staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Butler, Gwendoline.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Romantic suspense fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1979</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Coward, McCann &amp; Geoghegan</namePart>
+    </agent>
+    <dateIssued>c1979</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>431 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Gwendoline Butler.</note>
+  <classification authority="lcc">PZ4.B9856 Re 1979</classification>
+  <classification authority="lcc">PR6052.U813</classification>
+  <classification authority="ddc">823/.9/14</classification>
+  <identifier type="isbn">0698109813 :</identifier>
+  <identifier type="isbn">9780698109810</identifier>
+  <identifier type="lccn">78031665</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">781228</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608025857.3</recordChangeDate>
+    <recordIdentifier>848839</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>hidden staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Keene, Carolyn,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Los Angeles :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Passage Classics,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Uninvited guests, haunted houses, secret passageways: It's just another day in the life of America's favorite detective Nancy Drew! In this adventure, Nancy must unravel the mystery behind a string of thefts with a sinister stone mansion at the center. Can Nancy discover the secret before it's too late? This is a reprint of the 1930 first edition of Nancy Drew Mystery Stories: The Hidden Staircase, without cuts or censorship, as originally written by Mildred Benson under the pen name Carolyn Keene"-- Provided by publisher.</abstract>
+  <targetAudience displayLabel="Audience">Grades 7-9 Passage Classics</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Carolyn Keene.</note>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Nancy drew mystery stories</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9798901160695</identifier>
+  <identifier type="lccn">2026942441</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260513</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260513180123.4</recordChangeDate>
+    <recordIdentifier>in00024611896</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>hidden staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Keene, Carolyn,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Los Angeles :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Passage Classics,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Uninvited guests, haunted houses, secret passageways: It's just another day in the life of America's favorite detective Nancy Drew! In this adventure, Nancy must unravel the mystery behind a string of thefts with a sinister stone mansion at the center. Can Nancy discover the secret before it's too late? This is a reprint of the 1930 first edition of Nancy Drew Mystery Stories: The Hidden Staircase, without cuts or censorship, as originally written by Mildred Benson under the pen name Carolyn Keene"-- Provided by publisher.</abstract>
+  <targetAudience displayLabel="Audience">Grades 7-9 Passage Classics</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Carolyn Keene.</note>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Nancy drew mystery stories</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9798901160695</identifier>
+  <identifier type="lccn">2026942441</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260513</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260513180123.4</recordChangeDate>
+    <recordIdentifier>in00024611896</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>jewelled staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Geshe Wangyal.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Ithaca, N.Y., USA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Snow Lion Publications</namePart>
+    </agent>
+    <dateIssued>1986</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>176 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Geshe Wangyal.</note>
+  <note>Includes index.</note>
+  <note type="bibliography">Bibliography: p. 164-170.</note>
+  <subject authority="lcsh">
+    <topic>Buddhism</topic>
+    <topic>Doctrines</topic>
+  </subject>
+  <classification authority="lcc">BQ4132 .T48 1986</classification>
+  <classification authority="ddc" edition="19">294.3/42</classification>
+  <identifier type="isbn">0937938386 :</identifier>
+  <identifier type="isbn">9780937938386</identifier>
+  <identifier type="lccn">86022071</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">860828</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607132800.3</recordChangeDate>
+    <recordIdentifier>2406155</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Spiral Staircase</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Siodmak, Robert,</namePart>
+    <namePart type="date">1900-1973</namePart>
+    <role>
+      <roleTerm type="text">direction</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>RKO Radio Pictures.</namePart>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Motion picture posters-American-1940-1950.</genre>
+  <genre authority="gmgpc">Prints-Color-1940-1950.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States</placeTerm>
+    </place>
+    <agent>
+      <namePart>Publisher not identified]</namePart>
+    </agent>
+    <dateIssued>1946</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print (poster) : color ; 56 x 71 cm.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">Rights status not evaluated. For general information see "Copyright and Other Restrictions ...,"</accessCondition>
+  <note>Title from catalog card.</note>
+  <note>Producer/Distributor: RKO Radio Pictures.</note>
+  <note>Director: Robert Siodmak.</note>
+  <note>Class: Feature.</note>
+  <note type="performers">Cast: Dorothy McGuire, George Brent.</note>
+  <subject>
+    <name type="personal">
+      <namePart>McGuire, Dorothy,</namePart>
+      <namePart type="date">1918-2001</namePart>
+    </name>
+    <topic>Performances</topic>
+  </subject>
+  <subject>
+    <name type="personal">
+      <namePart>Brent, George,</namePart>
+      <namePart type="date">1904-1979</namePart>
+    </name>
+    <topic>Performances</topic>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Thriller dramas</topic>
+    <temporal>1940-1950</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Motion pictures</topic>
+    <temporal>1940-1950</temporal>
+  </subject>
+  <classification authority="lcc">POS - MOT. PIC. - 1946 .S73, no. 1</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <identifier type="lccn">2022634861</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220124</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607112243.7</recordChangeDate>
+    <recordIdentifier>22394167</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>spiral staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Koenig, David,</namePart>
+    <namePart type="date">1944-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1999</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Evanston, Ill</placeTerm>
+    </place>
+    <agent>
+      <namePart>Harp Song Press</namePart>
+    </agent>
+    <dateIssued>c1999</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>115 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by David Koenig.</note>
+  <classification authority="lcc">PS3561.O3343 S75 1999</classification>
+  <classification authority="ddc" edition="21">811/.54</classification>
+  <identifier type="isbn">0963735705</identifier>
+  <identifier type="isbn">9780963735706</identifier>
+  <identifier type="lccn">98072708</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">980722</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607014815.7</recordChangeDate>
+    <recordIdentifier>146116</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>secret staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Barklem, Jill.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Philomel Books</namePart>
+    </agent>
+    <dateIssued>1983</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[32] p. : col. ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Quite by accident, the young mice, Primrose and Wilfred, find a secret staircse in the Old Oak Palace which leads them to a magnificent surprise.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Jill Barklem.</note>
+  <subject authority="lcshac">
+    <topic>Mice</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Country life</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>England</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.B25058 Se 1983</classification>
+  <classification authority="ddc" edition="19">[E]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Brambly Hedge</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Barklem, Jill.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">0399209948 :</identifier>
+  <identifier type="isbn">9780399209949</identifier>
+  <identifier type="lccn">83006270</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830331</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607154958.5</recordChangeDate>
+    <recordIdentifier>3767986</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Spiral staircase</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>North of the border</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Samba LaRue</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Perpetrator</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Gerri-Ann</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Ika sashi</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Input</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Out of the Blue (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1989</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Hollywood, Calif</placeTerm>
+    </place>
+    <agent>
+      <namePart>Blue Note</namePart>
+    </agent>
+    <dateIssued>p1989</dateIssued>
+    <dateCaptured>19890124</dateCaptured>
+    <dateCaptured>19890125</dateCaptured>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc (ca. 47 min.) : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">North of the border / Rosnes (7:45) -- Samba LaRue / Mossman (6:34) -- The perpetrator / Mossman (6:31) -- Spiral staircase / Mossman (6:38) -- Gerri-Ann / Bowen (5:48) -- Ika sashi / Mossman (7:45) -- Input / Wilson (6:29).</tableOfContents>
+  <note type="statement of responsibility">Out of the Blue.</note>
+  <note>Compact disc.</note>
+  <note type="performers">Michael Philip Mossman, trumpet ; Steve Wilson, alto sax ; Ralph Bowen, tenor sax ; Renee Rosnes, piano ; Kenny Davis, bass ; Billy Drummond, drums.</note>
+  <note type="venue">Recorded at A &amp; R Studios, NYC, on January 24 &amp; 25, 1989.</note>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>1981-1990</temporal>
+  </subject>
+  <classification authority="lcc">SDB 53101</classification>
+  <identifier type="lccn">91754620</identifier>
+  <identifier type="issue number">CDP 7 93006 2 Blue Note</identifier>
+  <identifier type="oclc">21505338</identifier>
+  <identifier type="upc">077779300624</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">MAnMC</recordContentSource>
+    <recordCreationDate encoding="marc">910702</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607223237.3</recordChangeDate>
+    <recordIdentifier>5634040</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>staircase cat</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Thompson, Colin,</namePart>
+    <namePart type="date">1942-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Pignataro, Anna,</namePart>
+    <namePart type="date">1965-</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">at</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1999</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Sydney</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hodder Headline</namePart>
+    </agent>
+    <dateIssued>1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[30] p. : col. ill. ; 29 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Colin Thompson and Anna Pignataro.</note>
+  <subject authority="lcsh">
+    <topic>Cats</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Cats</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>War</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ10.3.T3725 St 1998</classification>
+  <classification authority="ddc" edition="21">[Fic]</classification>
+  <identifier type="isbn">0733610056</identifier>
+  <identifier type="isbn">9780733610059</identifier>
+  <identifier type="lccn">00362913</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BVXJ</recordContentSource>
+    <recordCreationDate encoding="marc">000819</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606183229.8</recordChangeDate>
+    <recordIdentifier>12149154</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>circular staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rinehart, Mary Roberts,</namePart>
+    <namePart type="date">1876-1958</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Detective and mystery stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Mineola, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dover Publications</namePart>
+    </agent>
+    <dateIssued>1997</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>ix, 178 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Mary Roberts Rinehart ; with a new introduction by Douglas G. Greene.</note>
+  <classification authority="lcc">PS3535.I73 C47 1997</classification>
+  <classification authority="ddc" edition="21">813/.52</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Dover mystery classics</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0486297136</identifier>
+  <identifier type="isbn">9780486297132</identifier>
+  <identifier type="lccn">97001445</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/dover032/97001445.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">970102</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606180131.8</recordChangeDate>
+    <recordIdentifier>1178847</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>circular staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rinehart, Mary Roberts,</namePart>
+    <namePart type="date">1876-1958</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Dresner, Lisa M.,</namePart>
+    <namePart type="date">1967-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Mystery fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dover Publications</namePart>
+    </agent>
+    <dateIssued>2009</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiv, 209 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Mary Roberts Rinehart ; introduction by LisaM. Dresner.</note>
+  <note>Originally published in 1908.</note>
+  <note type="bibliography">Bibliographical references (p. 207).</note>
+  <subject authority="lcsh">
+    <topic>Middle-aged women</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Country homes</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Murder</topic>
+    <topic>Investigation</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3535.I73 C47 2009</classification>
+  <classification authority="ddc" edition="23">813/.52</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Barnes &amp; Noble Library of essential reading</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781435110625</identifier>
+  <identifier type="isbn">1435110625</identifier>
+  <identifier type="lccn">2011453191</identifier>
+  <identifier type="oclc">551765264</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">IJC</recordContentSource>
+    <recordCreationDate encoding="marc">110817</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607043847.5</recordChangeDate>
+    <recordIdentifier>16924206</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Spiral staircase</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1975</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">motion picture</form>
+    <extent>5 reels : sd., col. ; 35 mm. ref print.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">a Raven Film production ; produced by Peter Shaw ; directed by Peter Collinson.</note>
+  <note>Copyright: PUB 20Feb75; REG 23Oct84; PA227-415.</note>
+  <note>Copyright notice on film: Warner Bros., Inc. ; 1975.</note>
+  <note>Reference source used: copyright data sheet.</note>
+  <note type="acquisition">Received: 11/19/84; ref print; copyright deposit--RNR; Copyright Collection.</note>
+  <classification authority="lcc">CGA 4431-4435 (ref print)</classification>
+  <identifier type="lccn">91719066</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>am</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">910402</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606174044.9</recordChangeDate>
+    <recordIdentifier>11557260</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>circular staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rinehart, Mary Roberts,</namePart>
+    <namePart type="date">1876-1958</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Detective and mystery stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1919</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Grosset &amp; Dunlap</namePart>
+    </agent>
+    <dateIssued>[1919?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>5, 362 p. front, pl. 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Mary Roberts Rinehart; with illustrations by Lester Ralph.</note>
+  <classification authority="lcc">PZ3.R47 Ci6</classification>
+  <classification authority="lcc">PS3535.I73</classification>
+  <identifier type="lccn">22002350</identifier>
+  <identifier type="oclc">9490748</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830509</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608040448.8</recordChangeDate>
+    <recordIdentifier>9192671</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>circular staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rinehart, Mary Roberts,</namePart>
+    <namePart type="date">1876-1958</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Detective and mystery stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1908</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Grosset &amp; Dunlap</namePart>
+    </agent>
+    <dateIssued>[c1908]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>5, 362 p. plates, plans. 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Mary Roberts Rinehart; with illustrations by Lester Ralph.</note>
+  <classification authority="lcc">PZ3.R47 Ci 2</classification>
+  <classification authority="lcc">PS3535.I73</classification>
+  <identifier type="lccn">10016717</identifier>
+  <identifier type="oclc">287902</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">720418</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608023410.8</recordChangeDate>
+    <recordIdentifier>8223853</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>hidden staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Keene, Carolyn.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Tandy, Russell H.,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Bedford, MA</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Chester, CT</placeTerm>
+    </place>
+    <agent>
+      <namePart>Applewood Books</namePart>
+    </agent>
+    <agent>
+      <namePart>Distributed by Globe Pequot Press</namePart>
+    </agent>
+    <dateIssued>1991</dateIssued>
+    <edition>Facsimile ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>206 p. : ill. ; 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Teenage detective Nancy Drew uses her courage and powers of deduction to solve the mysterious happenings in an old stone mansion.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Carolyn Keene ; illustrated by Russell H. Tandy ; with an introduction by Nancy Pickard.</note>
+  <subject authority="lcshac">
+    <topic>Mystery and detective stories</topic>
+  </subject>
+  <classification authority="lcc">PZ7.K23 Hh 1991</classification>
+  <classification authority="ddc" edition="20">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Nancy Drew mystery stories</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Keene, Carolyn.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">1557091560 :</identifier>
+  <identifier type="isbn">9781557091567</identifier>
+  <identifier type="lccn">91046734</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0715/91046734-d.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0913/91046734-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">911219</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607025318.7</recordChangeDate>
+    <recordIdentifier>1544887</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>spiral staircase</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Siodmak, Robert,</namePart>
+    <namePart type="date">1900-1973</namePart>
+    <role>
+      <roleTerm type="text">direction</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Dinelli, Mel,</namePart>
+    <role>
+      <roleTerm type="text">writing</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>McGuire, Dorothy,</namePart>
+    <namePart type="date">1918-2001</namePart>
+    <role>
+      <roleTerm type="text">cast</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Brent, George,</namePart>
+    <namePart type="date">1904-1979</namePart>
+    <role>
+      <roleTerm type="text">cast</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Barrymore, Ethel,</namePart>
+    <namePart type="date">1879-1959</namePart>
+    <role>
+      <roleTerm type="text">cast</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Aubinoe (Alvin L., Jr.) Family Film Collection (Library of Congress)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Thrillers (Motion pictures)</genre>
+  <genre authority="lcgft">Mystery films.</genre>
+  <genre authority="lcgft">Film adaptations.</genre>
+  <genre authority="lcgft">Fiction films.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1945</dateIssued>
+    <issuance>monographic</issuance>
+    <agent>
+      <namePart>RKO Radio Pictures, Inc.</namePart>
+    </agent>
+    <dateIssued>United States</dateIssued>
+    <dateIssued>1946</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">motion picture</form>
+    <form authority="marcsmd">film reel</form>
+    <form type="media" authority="rdamedia">projected</form>
+    <form type="carrier" authority="rdacarrier">film reel</form>
+    <extent>3 film reels of 3 (ca. 83 min., ca. 2,988 ft.) sd., b&amp;w ; 16 mm. viewing print.</extent>
+    <extent>3 film reels of 3 (ca. 82 min., 2,925 ft.) sd., b&amp;w ; 16 mm. pos.</extent>
+    <extent>5 film reels of 5 (ca. 83 min., ca. 7,470 ft.) sd., b&amp;w ; 35 mm. theatrical projection print.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Beautiful young mute Helen is a domestic worker for old ailing Mrs. Warren. Mrs. Warren's two sons, Albert (a professor) and womanizing impudent Steven, also live in the Warren mansion. Mrs. Warren becomes concerned for Helen's safety when a rash of murders involving 'women with afflictions' hits the neighborhood. She implores her physician, Dr. Parry, to take Helen away for her own safety. When another murder occurs inside the Warren mansion, it becomes obvious that Helen is in danger.</abstract>
+  <note type="statement of responsibility">Dore Schary Productions ; directed by Robert Siodmak ; produced by Dore Schary ; screenplay by Mel Dinelli.</note>
+  <note>Copyright: RKO Radio Pictures, Inc.; 31Dec45; LP123.</note>
+  <note>Summary taken from Internet Movie Database, 9/26/2002.</note>
+  <note>AVCMS: 10082; The spiral staircase. DLC</note>
+  <note>Based on the novel Some must watch by Ethel Lina White.</note>
+  <note>Sources used: Variety film reviews, vol. 7, 1/9/1946; copyright catalog, motion pictures, 1940-1949, p. 403.</note>
+  <note type="creation/production credits">Camera, Nicholas Musuraca ; editors, Harry Marker, Harry Gerstad ; music, Roy Webb.</note>
+  <note type="performers">Dorothy McGuire, George Brent, Ethel Barrymore, Kent Smith, Rhonda Fleming, Gordon Oliver, Elsa Lanchester, Sara Allgood, Rhys Williams, James Bell.</note>
+  <note type="acquisition">Received: 1/21/1998; viewing print gift Aubinoe ( Alvin L., Jr.) Family Film Collection.</note>
+  <note type="acquisition">Received: 3/4/1968; pos. copyright deposit, replacing nitrate original; Copyright Collection.</note>
+  <note type="acquisition">Received: 8/8/2000; theatrical projection print; preservation; Copyright Collection.</note>
+  <subject authority="lcsh">
+    <topic>Mute persons</topic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Murder</topic>
+    <genre>Drama</genre>
+  </subject>
+  <classification authority="lcc">FCB 4872-4874 (viewing print)</classification>
+  <classification authority="lcc">FBA 5357-5359 (pos.)</classification>
+  <classification authority="lcc">FQB 1128-1132 (theatrical projection print)</classification>
+  <identifier type="lccn">2002637906</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">021015</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606194818.0</recordChangeDate>
+    <recordIdentifier>12969492</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Up the down staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kaufman, Bel.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nju</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1965</dateIssued>
+    <copyrightDate encoding="marc">1964</copyrightDate>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Englewood Cliffs, N.J</placeTerm>
+    </place>
+    <agent>
+      <namePart>Prentice-Hall</namePart>
+    </agent>
+    <dateIssued>[1965, c1964]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vii, 340 p. illus. 22 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Education, Secondary</topic>
+    <topic>Humor</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>High school teachers</topic>
+    <topic>Humor</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>High schools</topic>
+    <topic>Humor</topic>
+  </subject>
+  <classification authority="lcc">PZ4.K2125 Up</classification>
+  <classification authority="lcc">PS3561.A83</classification>
+  <identifier type="lccn">64024258</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">711216</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607141548.0</recordChangeDate>
+    <recordIdentifier>279448</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>spiral staircase</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Spiral staircase (Motion picture : 1946)</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Siodmak, Robert,</namePart>
+    <namePart type="date">1900-1973</namePart>
+    <role>
+      <roleTerm type="text">film director</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Schary, Dore,</namePart>
+    <role>
+      <roleTerm type="text">film producer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Dinelli, Mel,</namePart>
+    <role>
+      <roleTerm type="text">screenwriter</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>McGuire, Dorothy,</namePart>
+    <namePart type="date">1918-2001</namePart>
+    <role>
+      <roleTerm type="text">actor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Brent, George,</namePart>
+    <namePart type="date">1904-1979</namePart>
+    <role>
+      <roleTerm type="text">actor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Barrymore, Ethel,</namePart>
+    <namePart type="date">1879-1959</namePart>
+    <role>
+      <roleTerm type="text">actor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>RKO Radio Pictures,</namePart>
+    <role>
+      <roleTerm type="text">production company</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Anchor Bay Entertainment, Inc.,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Horror films.</genre>
+  <genre authority="lcgft">Feature films.</genre>
+  <genre authority="lcgft">Fiction films.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2000</dateIssued>
+    <copyrightDate encoding="marc">1937</copyrightDate>
+    <issuance>monographic</issuance>
+    <dateCreated encoding="marc" point="start">1946</dateCreated>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Troy, MI :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Anchor Bay Entertainment,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2000]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videodisc</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videodisc</form>
+    <extent>viewing copy 1 videodisc (83 min.) : sound, black and white ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+    <form type="Recording medium">optical</form>
+    <form type="Special playback characteristics">Dolby Digital</form>
+  </physicalDescription>
+  <abstract type="Summary">A terrifying melodrama about a mute servant girl in a gloomy house who is threatened by a mysterious killer.</abstract>
+  <note type="statement of responsibility">RKO Radio Pictures, Inc. presents ; screen play by Mel Dinelli ; a Dore Schary production ; directed by Robert Siodmak.</note>
+  <note>Full-frame format.</note>
+  <note>Based on the novel Some must watch, by Ethel Lina White.</note>
+  <note>Originally released as a motion picture in 1946.</note>
+  <note>Title from container.</note>
+  <note>Includes theatrical trailer.</note>
+  <note>Sources used: videodisc container; Internet movie database, December 1, 2022.</note>
+  <note type="creation/production credits">Director of photography, Nicholas Musuraca ; editors, Harry Marker, Harry Gerstad ; music, Roy Webb.</note>
+  <note type="performers">Dorothy McGuire, George Brent, Ethel Barrymore, Kent Smith, Rhonda Fleming, Gordon Oliver, Elsa Lanchester, Sara Allgood, Rhys Williams, James BVell.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women household employees</topic>
+    <geographic>United States</geographic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mute persons</topic>
+    <geographic>United States</geographic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Serial murders</topic>
+    <geographic>United States</geographic>
+    <genre>Drama</genre>
+  </subject>
+  <classification authority="lcc">DVE 7812 (viewing copy)</classification>
+  <relatedItem>
+    <titleInfo>
+      <title>Some must watch</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>White, Ethel Lina.</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Roger Blunck Collection (Library of Congress)</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2022606034</identifier>
+  <identifier type="videorecording identifier">DV11192 Anchor Bay Entertainment</identifier>
+  <identifier type="upc">013131119299</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">221201</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607120046.8</recordChangeDate>
+    <recordIdentifier>22884562</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>On the staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Swinnerton, Frank,</namePart>
+    <namePart type="date">1884-1982</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1914</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Methuen &amp; co. ltd.</namePart>
+    </agent>
+    <dateIssued>[1914]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 347, [1] p. 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Frank Swinnerton.</note>
+  <classification authority="lcc">PZ3.S9777 On</classification>
+  <classification authority="lcc">PR6037.W85</classification>
+  <identifier type="lccn">14006003</identifier>
+  <identifier type="oclc">2569273</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">761119</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608044631.3</recordChangeDate>
+    <recordIdentifier>9641325</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>wit on the staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Callaway, Frances Bennett,</namePart>
+    <namePart type="date">-1905</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Buffalo, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>P. Paul &amp; bro.</namePart>
+    </agent>
+    <dateIssued>1890</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[38] p. 11 x 20 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Quotations</topic>
+  </subject>
+  <classification authority="lcc">PN6161 .C3345</classification>
+  <identifier type="lccn">26023506</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830715</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608032159.4</recordChangeDate>
+    <recordIdentifier>8736367</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>circular staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rinehart, Mary Roberts,</namePart>
+    <namePart type="date">1876-1958</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Detective and mystery stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1977</dateIssued>
+    <copyrightDate encoding="marc">1908</copyrightDate>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">San Diego]</placeTerm>
+    </place>
+    <agent>
+      <namePart>University Extension, University of California, San Diego</namePart>
+    </agent>
+    <dateIssued>[1977] c1908</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xv, 283 p. : ill. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Mary Roberts Rinehart ; with introd. by Phyllis A. Whitney ; bibliography by Jan Cohn ; ill. by Darrel Millsap.</note>
+  <classification authority="lcc">PZ3.R47 Ci 1977</classification>
+  <classification authority="lcc">PS3535.I73</classification>
+  <classification authority="ddc">813/.5/2</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The Mystery library</title>
+      <partNumber>3</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0891630279</identifier>
+  <identifier type="isbn">9780891630272</identifier>
+  <identifier type="lccn">76050687</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">780208</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607140726.2</recordChangeDate>
+    <recordIdentifier>2708480</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>On the staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Swinnerton, Frank,</namePart>
+    <namePart type="date">1884-1982</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1914</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>George H. Doran Company</namePart>
+    </agent>
+    <dateIssued>[c1914]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 331 p. 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Frank Swinnerton ...</note>
+  <classification authority="lcc">PZ3.S9777 On2</classification>
+  <classification authority="lcc">PR6037.W85</classification>
+  <identifier type="lccn">14008475</identifier>
+  <identifier type="oclc">1338565</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">750516</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607234108.2</recordChangeDate>
+    <recordIdentifier>6363330</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>mile-high staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Jeffreys, Toni.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nz</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Auckland</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hodder and Stoughton</namePart>
+    </agent>
+    <dateIssued>1982</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>214 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Toni Jeffreys.</note>
+  <note type="bibliography">Bibliography: p. 212-213.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Jeffreys, Toni.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Encephalomyelitis</topic>
+    <topic>Patients</topic>
+    <geographic>New Zealand</geographic>
+    <topic>Biography</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Medical errors</topic>
+  </subject>
+  <classification authority="lcc">RC370 .J44 1982</classification>
+  <classification authority="ddc" edition="19">362.1/96832/0924 B</classification>
+  <identifier type="isbn">0340279907 :</identifier>
+  <identifier type="isbn">9780340279908</identifier>
+  <identifier type="lccn">82175849</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820710</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607064541.7</recordChangeDate>
+    <recordIdentifier>1868807</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>staircase of surprise</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Mathews, Frances Aymar,</namePart>
+    <namePart type="date">approximately 1865-1925</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Edwards, H. C. (Harry C.),</namePart>
+    <namePart type="date">1868-1922</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>D. Appleton and Company,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>D. Appleton and Company</namePart>
+    </agent>
+    <dateIssued>1905</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>ix, [1], 311, [1] p. (last p. blank), [4] leaves of plates ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Frances Aymar Mathews ; illustrated.</note>
+  <note>Verso of t.p.:  Published October, 1905.</note>
+  <note>Frontispiece and plates facing pages 44, 162 and 200 by H.C. Edwards.</note>
+  <note>Tan cloth stamped in brown and red. Signed binding.</note>
+  <classification authority="lcc">PZ3.M423 St</classification>
+  <classification authority="lcc">PS3525.A8474</classification>
+  <identifier type="lccn">05034475</identifier>
+  <identifier type="oclc">11396115</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">841116</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607233807.4</recordChangeDate>
+    <recordIdentifier>6332095</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mystery of the scarlet staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Willson, Dixie.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dodd, Mead &amp; company</namePart>
+    </agent>
+    <dateIssued>1946</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii p., 1 l., 198 p. 20 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">PZ7.W684 My</classification>
+  <identifier type="lccn">46007635</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821206</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607235109.9</recordChangeDate>
+    <recordIdentifier>6469786</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>staircase in the woods</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wendig, Chuck,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Horror fiction.</genre>
+  <genre authority="lcgft">Novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <copyrightDate encoding="marc">2025</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Del Rey,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>388 pages ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A group of friends investigate the mystery of a strange staircase in the woods in this mesmerizing horror novel from the New York Times bestselling author of The Book of Accidents"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Chuck Wendig.</note>
+  <classification authority="lcc">PS3623.E534 S728 2024</classification>
+  <classification authority="ddc" edition="23/eng/20250131">813/.6</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Staircase in the woods</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Del Rey, 2025</publisher>
+      <edition>First edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9780593156575</identifier>
+    <identifier type="local">(DLC) 2025004816</identifier>
+    <name>
+      <namePart>Wendig, Chuck.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780593156568</identifier>
+  <identifier type="isbn" invalid="yes">9780593156575</identifier>
+  <identifier type="lccn">2025004815</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250212</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251204154825.0</recordChangeDate>
+    <recordIdentifier>24027202</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>staircase in the woods</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wendig, Chuck,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Horror fiction.</genre>
+  <genre authority="lcgft">Novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <copyrightDate encoding="marc">2025</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Del Rey,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A group of friends investigate the mystery of a strange staircase in the woods in this mesmerizing horror novel from the New York Times bestselling author of The Book of Accidents"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Chuck Wendig.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <classification authority="lcc">PS3623.E534</classification>
+  <classification authority="ddc" edition="23/eng/20250131">813/.6</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Staircase in the woods</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Del Rey, 2025</publisher>
+      <edition>First edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9780593156568</identifier>
+    <identifier type="local">(DLC) 2025004815</identifier>
+    <name>
+      <namePart>Wendig, Chuck.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780593156575</identifier>
+  <identifier type="isbn" invalid="yes">9780593156568</identifier>
+  <identifier type="lccn">2025004816</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250212</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607132623.2</recordChangeDate>
+    <recordIdentifier>24040685</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dyer, Charles.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1966</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Grove Press</namePart>
+    </agent>
+    <dateIssued>[c1966]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>88 p. 20 cm.</extent>
+  </physicalDescription>
+  <note>Play.</note>
+  <classification authority="lcc">PR6054.Y4 S7</classification>
+  <classification authority="ddc">822/.9/14</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Evergreen original E-475</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">68020351</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">700928</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607103448.6</recordChangeDate>
+    <recordIdentifier>2175792</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>mystery of the shaky staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Scherf, Margaret.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1965</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>F. Watts</namePart>
+    </agent>
+    <dateIssued>[c1965]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>142 p. 21 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">PZ7.S3437 Mw</classification>
+  <identifier type="lccn">64012127</identifier>
+  <identifier type="oclc">3814243</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">780419</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608025549.3</recordChangeDate>
+    <recordIdentifier>8453077</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>disappearing staircase mystery</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Warner, Gertrude Chandler,</namePart>
+    <namePart type="date">1890-1979</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Soileau, Hodges,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Morton Grove, Ill</placeTerm>
+    </place>
+    <agent>
+      <namePart>A. Whitman &amp; Co.</namePart>
+    </agent>
+    <dateIssued>2001</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>115 p. : ill. ; 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">When the Alden children join a group of volunteers to fix up an old house for senior citizens, they try to explain the puzzling behavior of their coworkers as well as investigate some unusual events.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">created by Gertrude Chandler Warner ; illustrated by Hodges Soileau.</note>
+  <subject authority="lcshac">
+    <topic>Buildings</topic>
+    <topic>Repair and reconstruction</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Charity</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Auctions</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Siblings</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Orphans</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Mystery and detective stories</topic>
+  </subject>
+  <classification authority="lcc">PZ7.W244 Dk 2001</classification>
+  <classification authority="ddc" edition="21">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Boxcar children mysteries</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Warner, Gertrude Chandler,</namePart>
+      <namePart type="date">1890-1979</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">080755491X</identifier>
+  <identifier type="isbn">0807554901</identifier>
+  <identifier type="isbn">9780807554906</identifier>
+  <identifier type="lccn">2001045671</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">010801</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606190215.3</recordChangeDate>
+    <recordIdentifier>12490084</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>circular staircase [microform]</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rinehart, Mary Roberts,</namePart>
+    <namePart type="date">1876-1958</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <originInfo>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Grosset &amp; Dunlap</namePart>
+    </agent>
+    <dateIssued>c1908</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">microform</form>
+    <form authority="marcsmd">microfilm reel</form>
+    <extent>362 p., [2] leaves of plates : ill., plan ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Mary Roberts Rinehart ; with illustrations by Lester Ralph.</note>
+  <note>Call number of original: PZ3.R47Ci.</note>
+  <note>Master microform held by: DLC.</note>
+  <note type="reproduction">Microfilm. Washington, D.C. : Library of Congress Photoduplication Service, 1985. 1 microfilm reel ; 35 mm.</note>
+  <classification authority="lcc">Microfilm 84/8572 (P) &lt;MicRR&gt;</classification>
+  <classification authority="lcc">PS3535.I73</classification>
+  <identifier type="lccn">85116740</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850211</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607155353.1</recordChangeDate>
+    <recordIdentifier>3809074</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Staircase</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dyer, Charles.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Garden City, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Doubleday</namePart>
+    </agent>
+    <dateIssued>1969</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>284 p. 22 cm.</extent>
+  </physicalDescription>
+  <note>A novel based on the author's play: Staircase.</note>
+  <classification authority="lcc">PZ4.D9957 St</classification>
+  <classification authority="lcc">PR6054.Y4</classification>
+  <classification authority="ddc">823/.9/14</classification>
+  <identifier type="lccn">79086898</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">690821</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607160654.9</recordChangeDate>
+    <recordIdentifier>394214</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="The Staircase"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

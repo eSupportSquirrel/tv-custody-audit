@@ -1,0 +1,665 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>7</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Hit-Monkey</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Hit Monkey</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2010</dateIssued>
+    <dateIssued encoding="marc" point="end">2010</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <frequency>Monthly</frequency>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Marvel Worldwide, Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2010.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 numbers : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <note type="date/sequential designation">Began with no. 1 (September, 2010); ceased with no. 3 (November, 2010).</note>
+  <note>He came from high in the mountains of Japan, where he lived in peace with others of his kind...a peace that was forever shattered by the arrival of a wounded and nameless assassin. Though the others wanted to help this assassin, he somehow knew that doing so would lead to something very bad. He was right. His tribe is now dead, his home forever lost to him. Now he wanders the world intent on revenge against the killers of the world. He is...Hit-Monkey...and this is the story of his first days in the world of men.</note>
+  <note>Description based on: No. 1 (September, 2010); title from indicia.</note>
+  <note>Latest issue consulted: No. 1 (September, 2010).</note>
+  <subject authority="lcsh">
+    <topic>Monkeys</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <classification authority="lcc">Comic Book 15701</classification>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190403</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607093022.0</recordChangeDate>
+    <recordIdentifier>20914908</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Hit-Monkey</title>
+    <partName>MDCU</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>MDCU</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Hit Monkey MDCU</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2010</dateIssued>
+    <dateIssued encoding="marc" point="end">2010</dateIssued>
+    <issuance>serial</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Marvel Worldwide, Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2010.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 number : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <note type="date/sequential designation">Began and ceased with no. 1 (April, 2010).</note>
+  <note>Description based on: No. 1 (April, 2010); title from indicia.</note>
+  <note>Latest issue consulted: No. 1 (April, 2010).</note>
+  <classification authority="lcc">Comic Book 15700</classification>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190403</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607093021.9</recordChangeDate>
+    <recordIdentifier>20914890</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Brilliant monkey</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dukes, Alan.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">drama</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026297">Drama.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xna</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Strawberry Hills, NSW :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Currency Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2012.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>94 pages : illustrations ; 21 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Alan Dukes. Skip Miller's hit songs / Sean Riley.</note>
+  <subject>
+    <geographicCode authority="marcgac">u-at---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Australian drama</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>War and society</topic>
+    <genre>Drama</genre>
+  </subject>
+  <classification authority="lcc">PR9616.62 .D85 2012</classification>
+  <relatedItem>
+    <titleInfo>
+      <title>Skip Miller's hit songs</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Riley, Sean,</namePart>
+      <namePart type="date">1967-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780868199535</identifier>
+  <identifier type="lccn">2015375918</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">150813</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607064924.6</recordChangeDate>
+    <recordIdentifier>18742641</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>monkey time and other R &amp; B hits</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Monkey time and other R and B hits</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1991</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">N.Y.?]</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York, NY</placeTerm>
+    </place>
+    <agent>
+      <namePart>Sony Music Special Products</namePart>
+    </agent>
+    <agent>
+      <namePart>Manufactured by Columbia Records</namePart>
+    </agent>
+    <dateIssued>&#x2117;1991</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Blue light boogie (Louis Jordon [i.e. Jordan]) -- Peanuts (Little Joe and the Thrillers) -- I put a spell on you (Screaming Jay Hawkins) -- Don't let go (Roy Hamilton) -- The Madison time : part 1 (Ray Bryant ; calls by Eddie Morrison) -- Whole lotta shakin' goin' on (Big Maybelle) -- The monkey time (Major Lance) -- Cry (Johnnie Ray) -- You can have her (Roy Hamilton) -- Mercy, mercy, mercy (Larry Williams ; Johnny Watson).</tableOfContents>
+  <note>Compilation of early rhythm and blues songs.</note>
+  <note>Selections previously released, presumably in the 1950s and 1960s.</note>
+  <note>Compact disc.</note>
+  <note>Durations listed on container.</note>
+  <note type="performers">Various performers.</note>
+  <subject authority="fast">
+    <temporal>1951-1970</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Rhythm and blues music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>1951-1960</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>1961-1970</temporal>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01071422">
+    <topic>Popular music</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01097281">
+    <topic>Rhythm and blues music</topic>
+  </subject>
+  <classification authority="lcc">SDD 05536</classification>
+  <identifier type="lccn">92760160</identifier>
+  <identifier type="issue number">A 22206 Sony Music Special Products</identifier>
+  <identifier type="oclc">26217295</identifier>
+  <identifier type="upc">079892220629</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">920602</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607223414.0</recordChangeDate>
+    <recordIdentifier>5650037</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Cut to the monkey</title>
+    <subTitle>a Hollywood editor's behind-the-scenes secrets to making hit comedies</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Nygard, Roger,</namePart>
+    <namePart type="date">1962-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mdu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Lanham :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Applause Theatre &amp; Cinema Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2021]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Cut to the Monkey is the story of a filmmaker's journey through Hollywood-revealing the secrets behind how the experts find the funny in any project-by a filmmaker who has worked with some of the funniest people in the business and has edited Emmy-nominated episodes from series such as Curb Your Enthusiasm, Veep, and Who Is America?"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Roger Nygard.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Motion pictures</topic>
+    <topic>Editing</topic>
+  </subject>
+  <classification authority="lcc">TR889 .N94 2021</classification>
+  <classification authority="ddc" edition="23">778.5/35</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Cut to the monkey</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Lanham : Applause Theatre &amp; Cinema Books, [2021]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781493061242</identifier>
+    <identifier type="local">(DLC) 2021020944</identifier>
+    <name>
+      <namePart>Nygard, Roger, 1962-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781493061235</identifier>
+  <identifier type="isbn" invalid="yes">9781493061242</identifier>
+  <identifier type="lccn">2021020943</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210617</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607110005.8</recordChangeDate>
+    <recordIdentifier>22091642</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Cut to the monkey</title>
+    <subTitle>a Hollywood editor's behind-the-scenes secrets to making hit comedies</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Nygard, Roger,</namePart>
+    <namePart type="date">1962-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mdu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Lanham :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Applause Theatre &amp; Cinema Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2021]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Cut to the Monkey is the story of a filmmaker's journey through Hollywood-revealing the secrets behind how the experts find the funny in any project-by a filmmaker who has worked with some of the funniest people in the business and has edited Emmy-nominated episodes from series such as Curb Your Enthusiasm, Veep, and Who Is America?"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Roger Nygard.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <note>Description based on print version record and CIP data provided by publisher.</note>
+  <subject authority="lcsh">
+    <topic>Motion pictures</topic>
+    <topic>Editing</topic>
+  </subject>
+  <classification authority="lcc">TR889</classification>
+  <classification authority="ddc" edition="23">778.5/35</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Cut to the monkey</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Lanham : Applause Theatre &amp; Cinema Books, [2021]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781493061235</identifier>
+    <identifier type="local">(DLC) 2021020943</identifier>
+    <name>
+      <namePart>Nygard, Roger, 1962-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781493061242</identifier>
+  <identifier type="isbn" invalid="yes">9781493061235</identifier>
+  <identifier type="lccn">2021020944</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210617</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607110028.7</recordChangeDate>
+    <recordIdentifier>22097783</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Annette sings golden surfin' hits</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Annette sings golden surfing hits</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Title on container:">
+    <title>Annette sings golden surfin' hits and just for fun "The Monkey's Uncle"</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Annette sings golden surfing hits and just for fun "The Monkey's Uncle"</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Surfin'</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Surfing</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Surfer boy</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Ride the wild surf</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Surfer's stomp</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Surfin' safari</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Surfing safari</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>No one could be prouder</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Sidewalk surfin'</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Sidewalk surfing</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Surfin' U.S.A</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Surfing U.S.A</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Balboa blue</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Surf city</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Boy to love</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Monkey's uncle</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Funicello, Annette,</namePart>
+    <role>
+      <roleTerm type="text">singer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Popular music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1965</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Buena Vista, California :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Buena Vista Records,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1965]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc ; 12 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>12 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">33 1/3 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">mono</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Surfin' -- Surfer boy -- Ride the wild surf -- Surfer's stomp -- Surfin' safari -- No one could be prouder -- Sidewalk surfin' U.S.A. -- Balboa blue -- Surf city -- A boy to love -- Monkey's uncle.</tableOfContents>
+  <note>Title from disc label.</note>
+  <note type="creation/production credits">Produced by Camarata.</note>
+  <note type="performers">Annette Funicello, vocals ; with unnamed accompanying musicians.</note>
+  <subject authority="lcsh">
+    <topic>Surfing</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>1961-1970</temporal>
+  </subject>
+  <classification authority="lcc">1LP 29092</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Surfin'</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Surfing</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Surfer boy</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Ride the wild surf</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Surfer's stomp</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Surfin' safari</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Surfing safari</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>No one could be prouder</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Sidewalk surfin'</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Sidewalk surfing</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Surfin' U.S.A</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Surfing U.S.A</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Balboa blue</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Surf city</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Boy to love</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Monkey's uncle</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2026146702</identifier>
+  <identifier type="issue number">BV-3327 Buena Vista Records</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180515</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260812211250.0</recordChangeDate>
+    <recordIdentifier>in00024828224</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Hit-Monkey"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

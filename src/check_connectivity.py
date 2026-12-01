@@ -11,7 +11,7 @@ from pathlib import Path
 
 from .credentials import tmdb_key
 
-UA = yaml.safe_load(open(Path(__file__).resolve().parent.parent / "config" / "audit.yaml"))["user_agent"]
+UA = yaml.safe_load(open(Path(__file__).resolve().parent.parent / "config" / "audit.yaml", encoding="utf-8"))["user_agent"]
 
 CHECKS = [
     ("Wikidata SPARQL", "https://query.wikidata.org/sparql?query=ASK%7B%7D&format=json"),

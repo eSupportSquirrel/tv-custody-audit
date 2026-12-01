@@ -1,0 +1,3629 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>846</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love and death</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Abbott, Lyman,</namePart>
+    <namePart type="date">1835-1922</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">n.p.]</placeTerm>
+    </place>
+    <dateIssued>1896</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>13 p. 15 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">BV4905 .A25</classification>
+  <identifier type="lccn">unk82060023</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821210</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250909185205.2</recordChangeDate>
+    <recordIdentifier>10013621</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Life and love and death</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>[Hall, Bolton],</namePart>
+    <namePart type="date">1854-1938</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1898</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York and London</placeTerm>
+    </place>
+    <agent>
+      <namePart>F. T. Neely</namePart>
+    </agent>
+    <dateIssued>[1898]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>114 p. 20 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Life</topic>
+  </subject>
+  <classification authority="lcc">BR125 .H27</classification>
+  <identifier type="lccn">98000348</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821210</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607233632.5</recordChangeDate>
+    <recordIdentifier>6315784</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love and Death</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>LC Purchase Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="mim">Features.</genre>
+  <genre authority="gmgpc">Videodiscs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1983</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">United States</placeTerm>
+    </place>
+    <agent>
+      <namePart>[United Artists?]</namePart>
+    </agent>
+    <agent>
+      <namePart>CBS/Fox Video</namePart>
+    </agent>
+    <dateIssued>1975</dateIssued>
+    <dateIssued>[1983?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videodisc of 1 (laser) (ca. 19 min.) : sd., col. ; 12 in. viewing copy.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">a Jack Rollins-Charles H. Joffe production ; directed and written by Woody Allen ; produced Charles H. Joffe.</note>
+  <note>Copyright notice on videodisc jacket: Jack Rollins and Charles H. Joffe Productions ; 1975.</note>
+  <note>Reissue date is date for videodisc jacket packaging.</note>
+  <note>LC videodisc copy is a reissue. DLC</note>
+  <note>On videodisc jacket: 4585-80.</note>
+  <note>Source used: videodisc jacket.</note>
+  <note type="performers">Woody Allen, Diane Keaton, Georges Adet.</note>
+  <note type="acquisition">Received: ca. 1984; viewing copy; purchase; LC Purchase Collection.</note>
+  <classification authority="lcc">DAA 1485 (viewing copy)</classification>
+  <identifier type="lccn">96510610</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960607</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175204.7</recordChangeDate>
+    <recordIdentifier>11675343</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love and death</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Szladits, Lola L.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Berg Collection.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">catalog</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York]</placeTerm>
+    </place>
+    <agent>
+      <namePart>New York Public Library</namePart>
+    </agent>
+    <dateIssued>1989</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>47 p. : ill. ; 26 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Lola L. Szladits.</note>
+  <note>A check list of the exhibition in the Henry W. and Albert A. Berg Collection of English and American literature.</note>
+  <subject authority="lcsh">
+    <topic>Love in literature</topic>
+    <topic>Exhibitions</topic>
+    <topic>Catalogs</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Death in literature</topic>
+    <topic>Exhibitions</topic>
+    <topic>Catalogs</topic>
+  </subject>
+  <classification authority="lcc">MLCM 91/11006 (P)</classification>
+  <identifier type="isbn">0871044145</identifier>
+  <identifier type="isbn">9780871044143</identifier>
+  <identifier type="lccn">89210615</identifier>
+  <identifier type="oclc">21912723</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">NN</recordContentSource>
+    <recordCreationDate encoding="marc">891128</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606162215.8</recordChangeDate>
+    <recordIdentifier>1046781</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love &amp; death</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Zuckrow, Leon.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1975</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Branden Press</namePart>
+    </agent>
+    <dateIssued>c1975</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>60 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Leon Zuckrow.</note>
+  <classification authority="lcc">PS3576.U3 L6</classification>
+  <classification authority="ddc">811/.5/4</classification>
+  <identifier type="isbn">0828316406 :</identifier>
+  <identifier type="isbn">9780828316408</identifier>
+  <identifier type="lccn">75021275</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">760204</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608021327.3</recordChangeDate>
+    <recordIdentifier>799964</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love and death</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Love and death (Motion picture)</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Allen, Woody,</namePart>
+    <namePart type="date">1935-</namePart>
+    <role>
+      <roleTerm type="text">actor</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">screenwriter</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">film director</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Joffe, Charles H.,</namePart>
+    <role>
+      <roleTerm type="text">film producer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Keaton, Diane,</namePart>
+    <role>
+      <roleTerm type="text">actor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Jack Rollins &amp; Charles H. Joffe Productions,</namePart>
+    <role>
+      <roleTerm type="text">production company</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Twilight Time (Firm),</namePart>
+    <role>
+      <roleTerm type="text">film distributor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="fast">Fiction films.</genre>
+  <genre authority="fast">Comedy films.</genre>
+  <genre authority="fast">Drama.</genre>
+  <genre authority="fast">Feature films.</genre>
+  <genre authority="lcgft">Comedy films.</genre>
+  <genre authority="lcgft">Feature films.</genre>
+  <genre authority="lcgft">Fiction films.</genre>
+  <genre authority="lcgft">Video recordings for the hearing impaired.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <copyrightDate encoding="marc">1975</copyrightDate>
+    <issuance>monographic</issuance>
+    <dateCreated encoding="marc" point="start">1975</dateCreated>
+  </originInfo>
+  <originInfo eventType="distribution">
+    <place>
+      <placeTerm type="text">[Glendale, CA] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Twilight Time, Red Jam LLC,</namePart>
+      <role>
+        <roleTerm>distributor</roleTerm>
+      </role>
+    </agent>
+    <dateOther type="distribution">[2015]</dateOther>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videodisc</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videodisc</form>
+    <extent>viewing copy 1 videodisc (85 min.) : sound, color ; 4 3/4 in. + 1 booklet (7 unnumbered pages : color illustrations ; 15 cm)</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+    <form type="Recording medium">optical</form>
+    <form type="Configuration of playback channels">mono</form>
+    <form type="Special playback characteristics">1.0 DTS-HD MA</form>
+  </physicalDescription>
+  <abstract type="Summary">Cowardly scholar Boris Grushenko has the hots for the beautiful Sonja, but cold feet for the Napoleonic Wars. Devastated by news of Sonja's plans to wed a foul-smelling herring merchant, Boris enlists in the army, only to return a penniless hero. Finally agreeing to marry him, Sonja settles down with poor Boris, to a rich life of philosophy, celibacy and meals of snow. But when the French troops invade Russia and Sonja hatches a zany scheme to assassinate Napoleon, Boris learns that God is an underachiever, there are no girls in the afterlife, and the angel of death can't be trusted.</abstract>
+  <note type="statement of responsibility">a Jack Rollins and Charles H. Joffe production ; produced by Charles H. Joffe ; written and directed by Woody Allen.</note>
+  <note>Wide screen 1.85:1.</note>
+  <note>Title from container.</note>
+  <note>Special features: isolated music soundtrack; original theatrical trailer; MGM 90th anniversary trailer.</note>
+  <note>Sources used: videodisc container.</note>
+  <note type="creation/production credits">Director of photography, Ghislain Cloquet ; editors, Ralph Rosenblum, Ron Kalish ; music supervisor, Felix Giglio ; music, Sergei Prokofiev.</note>
+  <note type="performers">Woody Allen, Diane Keaton, Harold Gould, Olga Georges-Picot, Zvee Scooler, Despo Diamantidou.</note>
+  <note type="language">In English. English subtitles for the hearing impaired.</note>
+  <subject authority="fast">
+    <temporal>1800-1815</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Napoleonic Wars, 1800-1815</topic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Assassination</topic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Love</topic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Man-woman relationships</topic>
+    <genre>Drama</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00818962">
+    <topic>Assassination</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01002769">
+    <topic>Love</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01007080">
+    <topic>Man-woman relationships</topic>
+  </subject>
+  <classification authority="lcc">DVA 6053 (viewing copy)</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The limited edition series</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="original"/>
+  <relatedItem type="host">
+    <name>
+      <namePart>Roger Blunck Collection (Library of Congress)</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">2022603580</identifier>
+  <identifier type="oclc">1000056337</identifier>
+  <identifier type="upc">811956020376</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220401</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607112941.7</recordChangeDate>
+    <recordIdentifier>22488130</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love &amp; death</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Love and death</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Sun (Rock group)</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2003</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Burbank, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Warner Bros.</namePart>
+    </agent>
+    <dateIssued>p2003</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Fell so hard (2:09) -- Rockstop (4:00)-- Love &amp; death (3:26) -- Carry it all (2:54) -- Back in the summer of '72 (2:20) -- Eyelids apart (3:00)</tableOfContents>
+  <note type="statement of responsibility">the Sun.</note>
+  <note>Compact disc.</note>
+  <note type="performers">Sun is: Chris Burney, vocals, guitar ; Sam Brown, drums, percussion ; Bryan Arendt, guitar, backing vocals ; Brad Forsblom, bass, backing vocals.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <classification authority="lcc">SDA 73302</classification>
+  <identifier type="lccn">2003607612</identifier>
+  <identifier type="issue number">48422-2 Warner Bros.</identifier>
+  <identifier type="issue number">48422-2 Warner Bros. Records</identifier>
+  <identifier type="oclc">51882473</identifier>
+  <identifier type="upc">093624842224</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OCO</recordContentSource>
+    <recordCreationDate encoding="marc">030717</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606201913.5</recordChangeDate>
+    <recordIdentifier>13278349</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love and death</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Hart, Carolyn G.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Berkley Prime Crime</namePart>
+    </agent>
+    <dateIssued>2001</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 275 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Bridal flowers / Dorothy Cannell -- Away for safekeeping / Susan Dunlap -- A girl like you / Ed Gorman -- Company wife / Jean Hager -- Secrets / Carolyn Hart -- The first one to blink / Gar Anthony Haywood -- The tunnel / M.D. Lake -- Til 3:45 / Margaret Maron -- A night at the love nest resort / Robert J. Randisi and Christine Matthews -- Tea for two / Nancy Pickard -- April in Paris / Peter Robinson -- The people's way / Eve Sandstrom -- Love at first byte / Kathy Hogan Trocheck -- The collaboration / Marilyn Wallace.</tableOfContents>
+  <note type="statement of responsibility">edited by Carolyn Hart.</note>
+  <subject authority="lcsh">
+    <topic>Detective and mystery stories, American</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Romance fiction, American</topic>
+  </subject>
+  <classification authority="lcc">PS648.D4 L675 2001</classification>
+  <classification authority="ddc" edition="21">813/.087208</classification>
+  <identifier type="isbn">0425178056</identifier>
+  <identifier type="isbn">9780425178058</identifier>
+  <identifier type="lccn">00033692</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1209/00033692-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">000428</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606181835.2</recordChangeDate>
+    <recordIdentifier>11988878</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love &amp; death</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Love and death</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Rock music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1997</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">San Francisco, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Boojum Productions</namePart>
+    </agent>
+    <dateIssued>[1997]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Strange days -- Two corbies -- We like angels never weep -- We don't die -- Mistress of ecstasy -- Falling down -- Under a harvest moon -- Catherine -- Tam Lin -- And she said come.</tableOfContents>
+  <note type="statement of responsibility">Outgrabe.</note>
+  <note>Compact disc.</note>
+  <note>Lyrics on insert.</note>
+  <note>Brief record.</note>
+  <note type="performers">Outgrabe (Christopher St. John, Mary Pennington, Leonardo Cartes, Tess O'Connor, Bailey Levis) ; with acc.</note>
+  <note type="venue">Recorded at Hyde Street Studios, San Francisco.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <classification authority="lcc">SDD 10388</classification>
+  <identifier type="lccn">2018605420</identifier>
+  <identifier type="issue number">OUTGRABE1 Boojum Productions</identifier>
+  <identifier type="upc">765481244021</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">181128</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607091953.7</recordChangeDate>
+    <recordIdentifier>20758366</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Death in love</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Feature films.</genre>
+  <genre authority="lcgft">Fiction films.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>2008</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videodisc</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videodisc</form>
+    <extent>viewing copy. 1 videodisc of 1 (DVD-R) (98 min.) : sd., col. ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"During World War II, a Jewish woman saves her life thanks to a love affair with a doctor in charge of human experiments in a Nazi concentration camp. The woman then marries and moves to New York, where she raises two emotionally stunted sons. The eldest son battles his sense of disconnection from life while working at a scam modeling agency, where he befriends a charming young co-worker who begins to restore in him a sense of excitement and purpose. The neurotic younger son is locked in a compulsive, co-dependent relationship with his mother"--Internet movie database WWW site, January 26, 2010.</abstract>
+  <note type="statement of responsibility">directed and written by Boaz Yakin.</note>
+  <note>Sources used: video container; Copyright catalog online; Copyright description.</note>
+  <note type="performers">Josh Lucas, Jacqueline Bisset, Adam Brody.</note>
+  <classification authority="lcc">DVC 0793 (viewing copy)</classification>
+  <identifier type="lccn">2010602844</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">100201</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607033851.0</recordChangeDate>
+    <recordIdentifier>16078152</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Songs of love and death</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Red Byrd (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1990</dateIssued>
+    <copyrightDate encoding="marc">1990</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Manchester, England :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Factory Classical,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1990]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">mul</languageTerm>
+  </language>
+  <language objectPart="sung or spoken text">
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="sung or spoken text">
+    <languageTerm authority="iso639-2b" type="code">ita</languageTerm>
+  </language>
+  <language objectPart="sung or spoken text">
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <language objectPart="sung or spoken text">
+    <languageTerm authority="iso639-2b" type="code">spa</languageTerm>
+  </language>
+  <language objectPart="libretto">
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="libretto">
+    <languageTerm authority="iso639-2b" type="code">ita</languageTerm>
+  </language>
+  <language objectPart="libretto">
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <language objectPart="libretto">
+    <languageTerm authority="iso639-2b" type="code">spa</languageTerm>
+  </language>
+  <language objectPart="accompanying material">
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc (60:30) : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Song / Brian Elias (9:33) -- Io che nell'otio nacqui / Claudio Monteverdi (7:34) -- Trois poe&#x300;mes de la mort / Frank Martin (14:36) -- Se vittorio si belle / Monteverdi (2:18) -- Amores passados. Al son de los arroyuelos ; No dormia ; So elle encina / John Paul Jones (15:36) -- Zefiro torna / Monteverdi (5:48) -- The red bird / Harvey Brough (7:05).</tableOfContents>
+  <note>Lyrics, with English translation of non-English lyrics, on insert.</note>
+  <note type="performers">Performed by Red Byrd (John Potter: voice, symphonie;  Richard Wistreich, Linda Hirst, Douglas Nasrawi: voices; Stephen Stubbs, chitarrone, vihuela, lutes, electric guitar; Andrew Lawrence-King: harp, harpsichord, organ, bass guitar; Erin Headley: viola da gamba, lirone, electric guitar).</note>
+  <note type="venue">Recorded 1990 May 22-23 at the Church and Bury St Studios.</note>
+  <subject authority="lcsh">
+    <topic>Songs with instrumental ensemble</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Madrigals, Italian</topic>
+  </subject>
+  <classification authority="lcc">SDD 30525</classification>
+  <relatedItem otherType="Container of (work) :" type="constituent">
+    <titleInfo>
+      <title>Songs, hurdy-gurdy accompaniment</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Elias, Brian.</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem otherType="Container of (work) :" type="constituent">
+    <titleInfo>
+      <title>Madrigals</title>
+      <partNumber>book 8</partNumber>
+      <partName>Io che nell'otio nacqui e d'otio vissi</partName>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Monteverdi, Claudio,</namePart>
+      <namePart type="date">1567-1643</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem otherType="Container of (work) :" type="constituent">
+    <titleInfo>
+      <title>Poe&#x300;mes de la mort</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Martin, Frank,</namePart>
+      <namePart type="date">1890-1974</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem otherType="Container of (work) :" type="constituent">
+    <titleInfo>
+      <title>Madrigals</title>
+      <partNumber>book 8</partNumber>
+      <partName>Se vittorie si belle</partName>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Monteverdi, Claudio,</namePart>
+      <namePart type="date">1567-1643</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem otherType="Container of (work) :" type="constituent">
+    <titleInfo>
+      <title>Amores pasados</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Jones, John Paul,</namePart>
+      <namePart type="date">1946-</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem otherType="Container of (work) :" type="constituent">
+    <titleInfo>
+      <title>Scherzi musicali</title>
+      <partNumber>(1632)</partNumber>
+      <partName>Zefiro torna</partName>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Monteverdi, Claudio,</namePart>
+      <namePart type="date">1567-1643</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem otherType="Container of (work) :" type="constituent">
+    <titleInfo>
+      <title>Red bird</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Brough, Harvey.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">92764068</identifier>
+  <identifier type="issue number">Facd 336 Factory Classical</identifier>
+  <identifier type="issue number">336 Factory Classical</identifier>
+  <identifier type="oclc">26400990</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">920715</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607223431.2</recordChangeDate>
+    <recordIdentifier>5653489</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Songs of love and death</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Mackay, George Eric.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Chapman and Hall</namePart>
+    </agent>
+    <dateIssued>1865</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>99 p. 18 cm.</extent>
+  </physicalDescription>
+  <note type="additional physical form">Also available in digital form.</note>
+  <classification authority="lcc">PR4971.M3 S6 1865</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.gdc/scd0001.0014525761A</url>
+  </location>
+  <identifier type="lccn">20002022</identifier>
+  <identifier type="hdl">hdl:loc.gdc/scd0001.0014525761A</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830623</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606154847.8</recordChangeDate>
+    <recordIdentifier>10124727</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Matters of love and death</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gittings, Robert.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Heinemann</namePart>
+    </agent>
+    <dateIssued>1968</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vi, 72 p. 21 cm.</extent>
+  </physicalDescription>
+  <note>Poems.</note>
+  <classification authority="lcc">PR6013.I9 M3</classification>
+  <classification authority="ddc">821/.9/14</classification>
+  <identifier type="isbn">0435143573</identifier>
+  <identifier type="isbn">9780435143572</identifier>
+  <identifier type="lccn">68141411</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">710709</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607103735.3</recordChangeDate>
+    <recordIdentifier>2179314</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love and death in Venice</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Subtitle on container:">
+    <title>Venetian love duets, arias and chamber music</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>LeBlanc, Suzie,</namePart>
+    <role>
+      <roleTerm type="text">singer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Ragin, Derek Lee,</namePart>
+    <role>
+      <roleTerm type="text">singer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>McFadden, Claron,</namePart>
+    <role>
+      <roleTerm type="text">singer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Stubbs, Stephen,</namePart>
+    <namePart type="date">1951-</namePart>
+    <role>
+      <roleTerm type="text">conductor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Teatro lirico (Musical group),</namePart>
+    <role>
+      <roleTerm type="text">instrumentalist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Sonatas.</genre>
+  <genre authority="lcgft">Chamber music.</genre>
+  <genre authority="lcgft">Songs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1996</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[New York, New York] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Virgin Classics,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1996]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">ita</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc (approximately 72 min.) ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+    <form type="Recording medium">sd</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">La trecchia : trio sonata / Merula (02:48) -- Ti lascio empia, incostante / Manelli (02:45) -- Ciacona trio sonata / Merula (03:26) -- Se ma piu&#x300; saro&#x300; geloso / Hasse (05:55) -- Tanti strali al sen / Handel (08:24) -- Orfeo, tu dormi? / Sartorio&#x301; (04:06) -- Lucidissima face ...-Bella quanto crudele / Cavalli (13:31) -- L'ombre, l'aure, e ancora il rio / Vivaldi (07:18) -- Gelosia, tu gia&#x300; rendi l'alma mia / Vivaldi (03:06) -- Cessate, omai cessate / Vivaldi (11:55) -- La pezzoli trio sonata / Legrenzi (04:44) -- Pur ti miro / Monteverdi (03:54).</tableOfContents>
+  <note>Virgin Classics: 7243 5 45263 2 9.</note>
+  <note type="performers">Suzie LeBlanc, soprano ; Derek Lee Ragin, countertenor ; Teatro Lirico ; Stephen Stubbs, director.</note>
+  <subject authority="lcsh">
+    <topic>Trio sonatas</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Chamber music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Songs (High voice) with continuo</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Vocal duets with continuo</topic>
+  </subject>
+  <classification authority="lcc">SDD 24976</classification>
+  <classification authority="lacc">cci1icc</classification>
+  <classification authority="lacc">coll9</classification>
+  <relatedItem otherType="Container of (work):" type="constituent">
+    <titleInfo>
+      <title>Canzonas</title>
+      <partNumber>bk. 3, op. 12</partNumber>
+      <partName>Treccha</partName>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Merula, Tarquinio,</namePart>
+      <namePart type="date">-1665</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem otherType="Container of (work):" type="constituent">
+    <titleInfo>
+      <title>Ti lascio empia, inconstate</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Mannelli, Francesco,</namePart>
+      <namePart type="date">approximately 1595-1667</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem otherType="Container of (work):" type="constituent">
+    <titleInfo>
+      <title>Canzonas</title>
+      <partNumber>bk. 3, op. 12</partNumber>
+      <partName>Chiacona</partName>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Merula, Tarquinio,</namePart>
+      <namePart type="date">-1665</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem otherType="Container of (work):" type="constituent">
+    <titleInfo>
+      <title>Cleofide</title>
+      <partName>Se mai piu&#x300; saro&#x300; geloso</partName>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Hasse, Johann Adolf,</namePart>
+      <namePart type="date">1699-1783</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem otherType="Container of (work):" type="constituent">
+    <titleInfo>
+      <title>Tanti strali al sen mi scocchi</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Handel, George Frideric,</namePart>
+      <namePart type="date">1685-1759</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem otherType="Container of (work):" type="constituent">
+    <titleInfo>
+      <title>Orfeo</title>
+      <partName>Orfeo, tu dormi</partName>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Sartorio, Antonio,</namePart>
+      <namePart type="date">1630?-1681</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem otherType="Container of (work):" type="constituent">
+    <titleInfo>
+      <title>Calisto</title>
+      <partName>Lucidissima face</partName>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Cavalli, Pier Francesco,</namePart>
+      <namePart type="date">1602-1676</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem otherType="Container of (work):" type="constituent">
+    <titleInfo>
+      <title>Ottone in villa</title>
+      <partName>Ombre, l'aure, e ancora il rio</partName>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Vivaldi, Antonio,</namePart>
+      <namePart type="date">1678-1741</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem otherType="Container of (work):" type="constituent">
+    <titleInfo>
+      <title>Ottone in villa</title>
+      <partName>Gelosia, tu gia&#x300; rendi l'alma mia</partName>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Vivaldi, Antonio,</namePart>
+      <namePart type="date">1678-1741</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem otherType="Container of (work):" type="constituent">
+    <titleInfo>
+      <title>Cessate, omai cessate</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Vivaldi, Antonio,</namePart>
+      <namePart type="date">1678-1741</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem otherType="Container of (work):" type="constituent">
+    <titleInfo>
+      <title>Sonate da chiesa e da camera</title>
+      <partName>Pezzoli</partName>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Legrenzi, Giovanni,</namePart>
+      <namePart type="date">1626-1690</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem otherType="Container of (work):" type="constituent">
+    <titleInfo>
+      <title>Pastor regio</title>
+      <partName>Pur ti miro, pur ti godo</partName>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Ferrari, Benedetto,</namePart>
+      <namePart type="date">approximately 1603-1681</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Veritas (London, England)</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2019624832</identifier>
+  <identifier type="issue number">7243 5 45263 2 9 Virgin Classics</identifier>
+  <identifier type="issue number">45263 Virgin Classics</identifier>
+  <identifier type="oclc">37433585</identifier>
+  <identifier type="upc">2435452632</identifier>
+  <identifier type="upc">724354526329</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DMM</recordContentSource>
+    <recordCreationDate encoding="marc">190809</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607094607.2</recordChangeDate>
+    <recordIdentifier>21127870</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Conspiracies of love and death</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>McLaughlin, Bill,</namePart>
+    <namePart type="date">1942-1969</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ohu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1970</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Columbus]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ohio State University Press</namePart>
+    </agent>
+    <dateIssued>[1970]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[76] p. 23 cm.</extent>
+  </physicalDescription>
+  <note>Poems.</note>
+  <classification authority="lcc">PS3563.A3179 C6</classification>
+  <classification authority="ddc">811/.5/4</classification>
+  <identifier type="isbn">0814201393</identifier>
+  <identifier type="isbn">9780814201398</identifier>
+  <identifier type="lccn">72102901</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">701119</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607104510.2</recordChangeDate>
+    <recordIdentifier>2189497</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Song of love and death</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ide, Chester Edward,</namePart>
+    <namePart type="date">1878-1944</namePart>
+    <role>
+      <roleTerm type="text">Composer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Tennyson, Alfred Tennyson, Baron, 1809-1892</namePart>
+    <role>
+      <roleTerm type="text">Lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="aat">sheet music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">gw</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1899</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Leipzig :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Breitkopf &amp; Hartel,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1899.</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">notated music</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>4 p. ; 35 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">general</targetAudience>
+  <note>"Words from Tennyson's "Lancelot &amp; Elaine""</note>
+  <note>Record created through migration from the Performing Arts Encyclopedia Database.</note>
+  <classification authority="lcc">M1621 .I</classification>
+  <location>
+    <physicalLocation>c-Music</physicalLocation>
+    <shelfLocator>M1621 .I</shelfLocator>
+  </location>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.music/ihas.200187429</url>
+  </location>
+  <identifier type="lccn">2023871147</identifier>
+  <identifier type="hdl">hdl:loc.music/ihas.200187429</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240618</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607131723.4</recordChangeDate>
+    <recordIdentifier>23914002</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Death in love</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nhu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1999</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Foreword -- Death takes hold -- An end to come -- My agony -- Bound for darkness -- Evil day -- Motherly love -- Toshua (instrumental) -- Communication -- Starraye (instrumental) -- Love to eternity -- Wanting to be wanted -- The final curtain (instrumental).</tableOfContents>
+  <note type="statement of responsibility">all music, vocals, &amp; lyrics by Rick.</note>
+  <note>Copyright registration information: (c) (p) on recording, arr., lyrics, artwork, music; Richard Alan Brodeur 2nd, 1978-.</note>
+  <note>Compact disc.</note>
+  <note>Brief record.</note>
+  <note type="performers">Heaven's Daemon.</note>
+  <classification authority="lcc">ICD 09299</classification>
+  <identifier type="lccn">2002592911</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020823</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606194154.0</recordChangeDate>
+    <recordIdentifier>12904334</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Death rattle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Plotkin, James.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Nilssen-Love, Paal.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Improvisations (Music)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">no</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Place of publication not identified]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Rune Grammofon</namePart>
+    </agent>
+    <dateIssued>2013</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">zxx</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">The skin, the colour -- Primateria -- Cock circus -- Death rattle.</tableOfContents>
+  <note type="statement of responsibility">James Plotkin &amp; Paal Nilssen-Love.</note>
+  <note>Title from container.</note>
+  <note type="performers">James Plotkin, guitar ; Paal Nilssen-Love, drums.</note>
+  <subject authority="lcsh">
+    <topic>Avant-garde (Music)</topic>
+  </subject>
+  <classification authority="lcc">SDC 88530</classification>
+  <identifier type="lccn">2017663484</identifier>
+  <identifier type="issue number">RCD2148 Rune Grammofon</identifier>
+  <identifier type="oclc">863711298</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">TDF</recordContentSource>
+    <recordCreationDate encoding="marc">170912</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607082103.7</recordChangeDate>
+    <recordIdentifier>19989171</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reign</title>
+    <partName>Love &amp; death</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Love &amp; death</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Historical television programs.</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>2017-03-24</dateIssued>
+    <dateCaptured>20170324</dateCaptured>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy 1 videocassette of 1 (Digital Betacam) (41 min., 15 sec.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">The CW ; creators, Laurie McCarthy and Stephanie SenGupta ; director, Megan Follows ; writers, Drew Lindo and Wendy Riss Gatsiounis.</note>
+  <note>Episode no. 406.</note>
+  <note>Sources used: video container; Copyright catalog online; Copyright description; Wikipedia WWW site, viewed December 31, 2019.</note>
+  <note type="performers">Adelaide Kane, Megan Follows, Torrance Coombs.</note>
+  <classification authority="lcc">VBY 7840 (viewing copy)</classification>
+  <identifier type="lccn">2019606949</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">191231</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251231142126.5</recordChangeDate>
+    <recordIdentifier>21348402</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Araki</title>
+    <subTitle>love and death</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Love and death</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Araki, Nobuyoshi,</namePart>
+    <namePart type="date">1940-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Bernasconi, Francesca.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Namioka, Fuyumi,</namePart>
+    <namePart type="date">1956-</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Museo d'arte (Lugano, Switzerland)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">it</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Cinisello Balsamo, Milano</placeTerm>
+    </place>
+    <agent>
+      <namePart>Silvana</namePart>
+    </agent>
+    <dateIssued>c2010</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">ita</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>397 p. : ill. (some col.) ; 28 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Partial contents">Nobuyoshi Araki : reality discovered through photography / Bruno Cora&#x300; -- Nobuyoshi Araki, three sentimental journeys / Fuyumi Namioka -- On the death of Chiro : a tug at the heartstrings / Philippe Forest -- The insatiable : Nobuyoshi Araki in the context of western art / Guido Comis -- Conversation with Nobuyoshi Araki / Fuyumi Namioka.</tableOfContents>
+  <note type="statement of responsibility">a cura di Francesca Bernasconi, Fuyumi Namioka.</note>
+  <note>Catalog of an exhibition held at the Museo d'arte citta&#x300; di Lugano, Lugano, Switzerland, Oct. 23, 2010-Feb. 20, 2011.</note>
+  <note type="bibliography">Includes bibliographical references (p. 391-396).</note>
+  <note type="language">Text in Italian and English.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Araki, Nobuyoshi,</namePart>
+      <namePart type="date">1940-</namePart>
+    </name>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Photography, Artistic</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <classification authority="lcc">TR647 .A693 2010</classification>
+  <identifier type="isbn">9788836617371</identifier>
+  <identifier type="isbn">8836617379</identifier>
+  <identifier type="lccn">2010553460</identifier>
+  <identifier type="oclc">698446097</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="TOC">http://www.ilibri.casalini.it/toc/10844767.pdf</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">ItFiC</recordContentSource>
+    <recordCreationDate encoding="marc">101206</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607041532.5</recordChangeDate>
+    <recordIdentifier>16589397</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love, death &amp; dancing</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Love, death and dancing</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Garratt, Jack,</namePart>
+    <namePart type="date">1991-</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">arranger of music</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">audio producer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Alternative rock music.</genre>
+  <genre authority="lcgft">Songs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <copyrightDate encoding="marc">2020</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Island Records/Universal Music Operations Limited,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2020]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc (58 min., 10 sec.) : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <abstract type="Summary">Singer-songwriter Jack Garrat's highly anticipated new album features the single Time, which he showcased during his live shows in February and March.</abstract>
+  <tableOfContents type="Contents">Return them to the one (4:25) -- Get in my way (3:45) -- Better (4:15) -- Doctor please (5:05) -- Mend a heart (4:24) -- Anyone (5:23) -- Mara (6:02) -- Circles (3:46) -- Time (5:37) -- She will lay my body on the stone (4:23) -- Old enough (3:57) -- Only the bravest (7:08).</tableOfContents>
+  <note type="statement of responsibility">Jack Garratt.</note>
+  <note>Title from disc label.</note>
+  <note>Written by Jack Garratt.</note>
+  <note>Lyrics on container insert.</note>
+  <note type="creation/production credits">Produced and arranged by Jack Garratt.</note>
+  <note type="performers">Jack Garratt.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Alternative rock music</topic>
+  </subject>
+  <classification authority="lcc">SDD 53226</classification>
+  <classification authority="ddc" edition="23">782.42166</classification>
+  <identifier type="lccn">2022617241</identifier>
+  <identifier type="issue number">B0032024-02 Island Records/Universal Music Operations Limited</identifier>
+  <identifier type="oclc">1153359229</identifier>
+  <identifier type="upc">602508786563</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">TEFMT</recordContentSource>
+    <recordCreationDate encoding="marc">220413</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607113112.3</recordChangeDate>
+    <recordIdentifier>22506502</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>exes</title>
+    <partName>Love and death</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Love and death</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Situation comedies (Television programs)</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>2014-11-20</dateIssued>
+    <dateCaptured>20141120</dateCaptured>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy 1 videocassette of 1 (Digital Betacam) (30 min.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">TV Land.</note>
+  <note>Episode no. 403.</note>
+  <note>Sources used: video container; Copyright catalog online; Copyright description.</note>
+  <classification authority="lcc">VAR 6293 (viewing copy)</classification>
+  <identifier type="lccn">2015600693</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">150817</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251229142551.5</recordChangeDate>
+    <recordIdentifier>18747079</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love, death and revolution</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Maut dan cinta. English</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Lubis, Mochtar,</namePart>
+    <namePart type="date">1922-2004</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Irawan, Stefanny,</namePart>
+    <namePart type="date">1980-</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">San Mateo, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dalang Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2015]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">ind</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>298 pages : illustrations ; 23 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Mochtar Lubis; translated from the Indonesian by Stefanny Irawan.</note>
+  <note>Originally published: Jakarta, Indonesia : Penerbit Pustaka Jaya, 1977.</note>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01007815">
+    <topic>Manners and customs</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Indonesia</geographic>
+    <topic>Social life and customs</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01209242">
+    <geographic>Indonesia</geographic>
+  </subject>
+  <classification authority="lcc">PL5089.L77 M3513 2015</classification>
+  <classification authority="ddc" edition="23">899/.22132</classification>
+  <identifier type="isbn">9780983627357</identifier>
+  <identifier type="isbn">0983627355</identifier>
+  <identifier type="lccn">2015938550</identifier>
+  <identifier type="oclc">914484750</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">CUY</recordContentSource>
+    <recordCreationDate encoding="marc">150413</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607063802.9</recordChangeDate>
+    <recordIdentifier>18573311</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love and death</title>
+    <subTitle>poems</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wainwright, Eddie</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nik</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2007</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Belfast</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lapwing</namePart>
+    </agent>
+    <dateIssued>c2005</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>52 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Eddie Wainwright.</note>
+  <classification authority="lcc">PR6073.A35 L68 2005</classification>
+  <identifier type="isbn">190542504X</identifier>
+  <identifier type="isbn" invalid="yes">978190542504X</identifier>
+  <identifier type="lccn">2008353142</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">080103</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607022847.1</recordChangeDate>
+    <recordIdentifier>15126600</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Michelangelo</title>
+    <subTitle>love and death</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Love and death</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Bickerstaff, David,</namePart>
+    <role>
+      <roleTerm type="text">film director</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Grabsky, Phil,</namePart>
+    <role>
+      <roleTerm type="text">film producer</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Seventh Art Productions,</namePart>
+    <role>
+      <roleTerm type="text">production company</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Biographical films.</genre>
+  <genre authority="lcgft">Documentary films.</genre>
+  <genre authority="lcgft">Nonfiction films.</genre>
+  <genre authority="lcgft">Video recordings for the hearing impaired.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+    <dateCreated encoding="marc" point="start">2017</dateCreated>
+  </originInfo>
+  <originInfo eventType="distribution">
+    <place>
+      <placeTerm type="text">[Great Britain] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Seventh Art Productions,</namePart>
+      <role>
+        <roleTerm>distributor</roleTerm>
+      </role>
+    </agent>
+    <dateOther type="distribution">[2017]</dateOther>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videodisc</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videodisc</form>
+    <extent>viewing copy 1 videodisc (approximately 91 min.) : sound, color ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <abstract type="Summary">The spectacular sculptures and paintings of Michelangelo seem so familiar to viewers but what do they really know about this renaissance genius? Who was this ambitious and passionate man?</abstract>
+  <note type="statement of responsibility">Seventh Art Productions ; directed by David Bickerstaff ; produced by Phil Grabsky.</note>
+  <note>Title from container.</note>
+  <note>Sources used: video container; Copyright catalog online.</note>
+  <note type="language">English dialogue; Spanish, French, Dutch, German, Japanese or English subtitles.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-it---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Michelangelo Buonarroti,</namePart>
+      <namePart type="date">1475-1564</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artists</topic>
+    <geographic>Italy</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">DVE 6337 (viewing copy)</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Exhibition on screen</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2022602195</identifier>
+  <identifier type="videorecording identifier">SEV199 Seventh Art</identifier>
+  <identifier type="upc">5060115340571</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220708</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607114602.7</recordChangeDate>
+    <recordIdentifier>22685702</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love, death, and exile</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Poems. Selections. English</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Baya&#x304;ti&#x304;, &#x2BB;Abd al-Wahha&#x304;b.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Frangieh, Bassam K.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1990</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Washington, D.C</placeTerm>
+    </place>
+    <agent>
+      <namePart>Georgetown University Press</namePart>
+    </agent>
+    <dateIssued>c1990</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">ara</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xi, 314 p. ; 24  cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Abdul Wahab Al-Bayati ; poems translated from Arabic by Bassam K. Frangieh.</note>
+  <note>Arabic and English.</note>
+  <note>Title on p. [1] of cover: H&#x323;ubb wa-mawt wa-nafi&#x304;.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Baya&#x304;ti&#x304;, &#x2BB;Abd al-Wahha&#x304;b</namePart>
+    </name>
+    <topic>Translations into English</topic>
+  </subject>
+  <classification authority="lcc">PJ7816.A92 A23 1991</classification>
+  <classification authority="ddc" edition="20">892/.716</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>H&#x323;ubb wa-mawt wa-nafi&#x304;</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0878402179</identifier>
+  <identifier type="isbn">0878402187</identifier>
+  <identifier type="isbn">9780878402175</identifier>
+  <identifier type="isbn">9780878402182</identifier>
+  <identifier type="lccn">90020394</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">901002</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607023751.5</recordChangeDate>
+    <recordIdentifier>1524777</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love, death, and sorrow</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Krishnamurti, J. (Jiddu),</namePart>
+    <namePart type="date">1895-1986</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Pacifica Radio Archive.</namePart>
+  </name>
+  <typeOfResource>sound recording-nonmusical</typeOfResource>
+  <genre authority="marcgt">speech</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1983</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Los Angeles, Calif</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pacifica Radio Archive</namePart>
+    </agent>
+    <dateIssued>p1983</dateIssued>
+    <dateCaptured>1977----</dateCaptured>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound cassette</form>
+    <form authority="gmd">sound recording</form>
+    <extent>1 sound cassette (54 min.) : analog.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Krishnamurti asks his listeners to investigate the questions of love, sorrow, and death, and to consider the possibility that something in life is sacred. He also discusses personal relationships and how conflict is caused when people build walls around themselves to prevent damage to their self-images.</abstract>
+  <note>Radio broadcast.</note>
+  <note>Issued also on reel.</note>
+  <note type="venue">Recorded in 1977.</note>
+  <subject authority="lcsh">
+    <topic>Life</topic>
+  </subject>
+  <classification authority="lcc">B5134.K754</classification>
+  <classification authority="lcc">RYA 3858</classification>
+  <identifier type="lccn">85754091</identifier>
+  <identifier type="issue number">KZ0252.01 Pacifica Radio Archive</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850918</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607222838.9</recordChangeDate>
+    <recordIdentifier>5594550</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>In love and death</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Used (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2004</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Burbank, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Reprise</namePart>
+    </agent>
+    <dateIssued>p2004</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Take it away -- I caught fire -- Let it bleed -- All that I've got -- Cut up angels -- Listening -- Yesterday's feelings -- Light with a sharpened edge -- Sound effects and overdramatics -- Hard to say -- Lunacy fringe -- I'm a fake.</tableOfContents>
+  <note type="statement of responsibility">the Used.</note>
+  <note>Rock music.</note>
+  <note>"Parental advisory, explicit content"--Container.</note>
+  <note>Compact disc.</note>
+  <note>Lyrics inserted in container.</note>
+  <note type="venue">Recorded at Foxy Studios, Los Angeles, CA.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <classification authority="lcc">SDB 17247</classification>
+  <identifier type="lccn">2005571447</identifier>
+  <identifier type="issue number">48789-2 Reprise</identifier>
+  <identifier type="oclc">56637329</identifier>
+  <identifier type="upc">093624878926</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">UUC</recordContentSource>
+    <recordCreationDate encoding="marc">050314</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606214639.3</recordChangeDate>
+    <recordIdentifier>13898505</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Galavant</title>
+    <partName>Love and death</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Love and death</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Television musicals.</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>2016-01-24</dateIssued>
+    <dateCaptured>20160124</dateCaptured>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy 1 videocassette of 1 (Betacam SP) (30 min.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">directed by Paul Murphy ; written by Robin Shorr.</note>
+  <note>Episode no. 207.</note>
+  <note>Sources used: video container; Copyright catalog online; Copyright description.</note>
+  <note type="performers">Joshua Sasse, Timothy Omundson, Vinnie Jones.</note>
+  <classification authority="lcc">VBY 2403 (viewing copy)</classification>
+  <identifier type="lccn">2016604054</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">160511</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260129203406.7</recordChangeDate>
+    <recordIdentifier>19089772</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Biography</title>
+    <subTitle>love and death</subTitle>
+    <partName>Eva Braun</partName>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Variant title:">
+    <title>A&amp;E biography</title>
+    <subTitle>love and death</subTitle>
+    <partName>Eva Braun</partName>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="Library of Congress Subject Headings">Nonfiction television programs.</genre>
+  <genre authority="lcgft">Biographical television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States</placeTerm>
+    </place>
+    <agent>
+      <namePart>A&amp;E Television Networks</namePart>
+    </agent>
+    <dateIssued>2001</dateIssued>
+    <dateCaptured>20030304</dateCaptured>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy. 1 videocassette of 1 (VHS) (ca. 50 min.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Eva Braun has remained a shadowy, captivating figure since the fall of the Third Reich. Drawing on interviews with those who knew her, including her cousin, her chambermaid and one of Hitler's personal employees, Biography examines the facts and analyzes the speculation to draw a balanced, thoughtful portrait of this enigmatic figure. Home movie footage shot by Eva herself opens a window into the private world of the woman who loved the most reviled man of the 20th century.</abstract>
+  <note>Copyright: no reg.</note>
+  <note>Summary derived from OCLC database, viewed Dec. 28, 2009.</note>
+  <note>Not viewed.</note>
+  <note>Sources used: copyright description; TV Guide WWW site, Dec. 28, 2009.</note>
+  <note type="acquisition">viewing copy; Received: 2003-04-24; copyright deposit--407; Copyright Collection.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Braun, Eva.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Hitler, Adolf,</namePart>
+      <namePart type="date">1889-1945</namePart>
+    </name>
+    <topic>Family</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mistresses</topic>
+    <geographic>Germany</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">VAJ 9766 (viewing copy)</classification>
+  <identifier type="lccn">2009638360</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">091228</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251216200950.0</recordChangeDate>
+    <recordIdentifier>16035285</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Biography</title>
+    <subTitle>love and death</subTitle>
+    <partName>Eva Braun</partName>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Variant title:">
+    <title>A&amp;E biography</title>
+    <subTitle>love and death</subTitle>
+    <partName>Eva Braun</partName>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="Library of Congress Subject Headings">Nonfiction television programs.</genre>
+  <genre authority="lcgft">Biographical television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States</placeTerm>
+    </place>
+    <agent>
+      <namePart>A&amp;E Television Networks</namePart>
+    </agent>
+    <dateIssued>2001</dateIssued>
+    <dateCaptured>20030304</dateCaptured>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy. 1 videocassette of 1 (VHS) (ca. 50 min.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Eva Braun has remained a shadowy, captivating figure since the fall of the Third Reich. Drawing on interviews with those who knew her, including her cousin, her chambermaid and one of Hitler's personal employees, Biography examines the facts and analyzes the speculation to draw a balanced, thoughtful portrait of this enigmatic figure. Home movie footage shot by Eva herself opens a window into the private world of the woman who loved the most reviled man of the 20th century.</abstract>
+  <note>Copyright: no reg.</note>
+  <note>Summary derived from OCLC database, viewed Dec. 28, 2009.</note>
+  <note>Not viewed.</note>
+  <note>Sources used: copyright description; TV Guide WWW site, Dec. 28, 2009.</note>
+  <note type="acquisition">viewing copy; Received: 2003-04-24; copyright deposit--407; Copyright Collection.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Braun, Eva.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Hitler, Adolf,</namePart>
+      <namePart type="date">1889-1945</namePart>
+    </name>
+    <topic>Family</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mistresses</topic>
+    <geographic>Germany</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">VAJ 9766 (viewing copy)</classification>
+  <identifier type="lccn">2009638360</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">091228</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251216200950.0</recordChangeDate>
+    <recordIdentifier>16035285</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Songs of life, love, and death</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Songs of life, love, and death</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lowry, Philip Wagner.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">vau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1964</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">McLean, Va</placeTerm>
+    </place>
+    <dateIssued>1964]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>80 p. cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">M1620 .L928</classification>
+  <identifier type="lccn">unk84150085</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">841204</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608001744.4</recordChangeDate>
+    <recordIdentifier>6757445</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Songs about life, love and death</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Aldrich, Anne Reeve,</namePart>
+    <namePart type="date">1866-1892</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>C. Scribner's sons</namePart>
+    </agent>
+    <dateIssued>1893</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>2 p.l., iii-vi p., 1 l., 133 p. 18 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PS1019.A7 S6 1893</classification>
+  <identifier type="lccn">06005913</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850624</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608044336.6</recordChangeDate>
+    <recordIdentifier>9611737</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love you to death</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Tegan and Sara,</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="marcmuscomp" type="musical composition">rc-pp</genre>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Rock music.</genre>
+  <genre authority="lcgft">Alternative rock music.</genre>
+  <genre authority="lcgft">Popular music.</genre>
+  <genre authority="lcgft">Synthpop (Music)</genre>
+  <genre authority="fast">Alternative rock music.</genre>
+  <genre authority="fast">Popular music.</genre>
+  <genre authority="fast">Rock music.</genre>
+  <genre authority="fast">Synthpop (Music)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <copyrightDate encoding="marc">2016</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Burbank, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Warner Bros.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2016]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc (32 min.) ; 4 3/4 in. + 1 leaflet</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+    <form type="Recording medium">optical</form>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">That girl (2:44) -- Faint of heart (2:54) -- Boyfriend (2:47) -- Dying to know (3:37) -- Stop desire (3:17) -- White knuckles (3:18) -- 100x (3:02) -- B W U (3:21) -- U-turn (2:58) -- Hang on to the night (3:29).</tableOfContents>
+  <note type="statement of responsibility">Tegan and Sara.</note>
+  <note>Title from disc label.</note>
+  <note>Lyrics on container insert.</note>
+  <note type="creation/production credits">Produced by Greg Kurstin.</note>
+  <note type="performers">Tegan and Sara.</note>
+  <subject authority="fast">
+    <temporal>2011-2020</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Alternative rock music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Synthpop (Music)</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00806181">
+    <topic>Alternative rock music</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01071422">
+    <topic>Popular music</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01099204">
+    <topic>Rock music</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01762625">
+    <topic>Synthpop (Music)</topic>
+  </subject>
+  <classification authority="lcc">SDD 06894</classification>
+  <classification authority="ddc" edition="23">782.42166</classification>
+  <identifier type="lccn">2018628104</identifier>
+  <identifier type="issue number">553726-2 Warner Bros</identifier>
+  <identifier type="oclc">947734540</identifier>
+  <identifier type="upc">093624921530</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">TEFMT</recordContentSource>
+    <recordCreationDate encoding="marc">180928</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607091520.9</recordChangeDate>
+    <recordIdentifier>20690608</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love, love, love and other essays</title>
+    <subTitle>light reflections on love, life, and death</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Taliaferro, Charles.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2006</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Cambridge, Mass</placeTerm>
+    </place>
+    <agent>
+      <namePart>Cowley Publications</namePart>
+    </agent>
+    <dateIssued>c2006</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (xvii, 181 p.)</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Divine love in ordinary time -- A professor's tale -- Jury duty with James Bond -- Shipwrecks and immortality -- Dr. Visitor -- Do not hug a tree on a job interview unless there is a very good reason for doing so -- Drugs, a bear, and an owl : a testimony -- I want to hold your hand! -- I am so sorry! -- The rock of Gibraltar -- Hello Tiepolo -- The Knights of the Round Table in the American colonies -- A student's tale -- Confessions of a sleepwalker -- The goblins and my parents -- Are we in a crisis yet? -- Going down? several problems with hate -- Love from afar -- Conversations with paintings -- Lady wisdom -- Stay awake -- Still standing? -- Divine love in politics and culture -- The counsel of the wise -- Moving images -- Be nice! -- But deliver us from evil -- Prayer and foreign policy -- Dying on campaign -- The romance of politics -- From Russia with faith, hope, and love -- Heaven in China -- Racism and the woods -- Now that is an interesting machine gun -- A modest defense of magic -- Enemies are at the gate, but friends are at the door! -- Shakespeare, actually -- The passion and the happiness of the Christ -- Is the detective chief inspector in love today? -- Going up? : the lighter side of Christian mysticism -- A very large, magical victorian -- The virtues of the cloister -- Divine love -- It's Waterloo, baby! -- It's the siege of Stalingrad, darling! -- Love, love, love.</tableOfContents>
+  <note type="statement of responsibility">Charles Taliaferro.</note>
+  <note type="bibliography">Includes bibliographical references (p. 177-181).</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject authority="lcsh">
+    <topic>Love</topic>
+  </subject>
+  <classification authority="lcc">BD436</classification>
+  <classification authority="ddc" edition="22">177/.7</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Love, love, love and other essays</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Cambridge, Mass. : Cowley Publications, c2006</publisher>
+    </originInfo>
+    <identifier type="isbn">1561012424 (pbk. : alk. paper)</identifier>
+    <identifier type="local">(DLC)  2005033487</identifier>
+  </relatedItem>
+  <identifier type="isbn">9781461635666</identifier>
+  <identifier type="isbn" invalid="yes">1561012424 (pbk. : alk. paper)</identifier>
+  <identifier type="isbn" invalid="yes">9781561012428</identifier>
+  <identifier type="lccn">2020751345</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>pn</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">051115</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607111739.2</recordChangeDate>
+    <recordIdentifier>22327180</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love, love, love and other essays</title>
+    <subTitle>light reflections on love, life, and death</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Taliaferro, Charles.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2006</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Cambridge, Mass</placeTerm>
+    </place>
+    <agent>
+      <namePart>Cowley Publications</namePart>
+    </agent>
+    <dateIssued>c2006</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xvii, 181 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Divine love in ordinary time -- A professor's tale -- Jury duty with James Bond -- Shipwrecks and immortality -- Dr. Visitor -- Do not hug a tree on a job interview unless there is a very good reason for doing so -- Drugs, a bear, and an owl : a testimony -- I want to hold your hand! -- I am so sorry! -- The rock of Gibraltar -- Hello Tiepolo -- The Knights of the Round Table in the American colonies -- A student's tale -- Confessions of a sleepwalker -- The goblins and my parents -- Are we in a crisis yet? -- Going down? several problems with hate -- Love from afar -- Conversations with paintings -- Lady wisdom -- Stay awake -- Still standing? -- Divine love in politics and culture -- The counsel of the wise -- Moving images -- Be nice! -- But deliver us from evil -- Prayer and foreign policy -- Dying on campaign -- The romance of politics -- From Russia with faith, hope, and love -- Heaven in China -- Racism and the woods -- Now that is an interesting machine gun -- A modest defense of magic -- Enemies are at the gate, but friends are at the door! -- Shakespeare, actually -- The passion and the happiness of the Christ -- Is the detective chief inspector in love today? -- Going up? : the lighter side of Christian mysticism -- A very large, magical victorian -- The virtues of the cloister -- Divine love -- It's Waterloo, baby! -- It's the siege of Stalingrad, darling! -- Love, love, love.</tableOfContents>
+  <note type="statement of responsibility">Charles Taliaferro.</note>
+  <note type="bibliography">Includes bibliographical references (p. 177-181).</note>
+  <subject authority="lcsh">
+    <topic>Love</topic>
+  </subject>
+  <classification authority="lcc">BD436 .T255 2006</classification>
+  <classification authority="ddc" edition="22">177/.7</classification>
+  <location>
+    <url displayLabel="Table of contents" usage="primary display">http://www.loc.gov/catdir/toc/ecip065/2005033487.html</url>
+  </location>
+  <identifier type="isbn">1561012424</identifier>
+  <identifier type="isbn">9781561012428</identifier>
+  <identifier type="lccn">2005033487</identifier>
+  <identifier type="oclc">62766673</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">051115</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606222432.0</recordChangeDate>
+    <recordIdentifier>14169048</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love as love</title>
+    <subTitle>death as death</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Riding, Laura,</namePart>
+    <namePart type="date">1901-1991</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Seizin Press.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Press Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Seizin Press</namePart>
+    </agent>
+    <dateIssued>1928</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[8], 64 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Laura Riding.</note>
+  <note>Poems.</note>
+  <note>"Seizin one"--Prelim. p. [2]</note>
+  <note>"175 numbered copies ... printed"--Prelim. p. [2]</note>
+  <classification authority="lcc">PS3519.A363 L6 1928</classification>
+  <classification authority="ddc" edition="19">811/.52</classification>
+  <identifier type="lccn">84249425</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">851108</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608044819.9</recordChangeDate>
+    <recordIdentifier>966050</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sonnets on love  and death</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Sponde, Jean de,</namePart>
+    <namePart type="date">1557-1595</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ohu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Painesville, Ohio</placeTerm>
+    </place>
+    <agent>
+      <namePart>[Lake Erie College Press]</namePart>
+    </agent>
+    <dateIssued>1962</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vi, 77 p. 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Translation and commentary by Robert Nugent.</note>
+  <note>French and English on opposite pages.</note>
+  <subject authority="lcsh">
+    <topic>Sonnets, French</topic>
+    <topic>Translations into English</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sonnets, English</topic>
+    <topic>Translations into French</topic>
+  </subject>
+  <classification authority="lcc">PQ1705.S7 A17 1962</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Lake Erie College studies</title>
+      <partNumber>v. 2</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">63000281</identifier>
+  <identifier type="oclc">2029410</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">760304</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608021108.4</recordChangeDate>
+    <recordIdentifier>7975287</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love and death in Brooklyn</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lovell, Glenville,</namePart>
+    <namePart type="date">1955-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Mystery fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2004</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>G.P. Putnam's Sons</namePart>
+    </agent>
+    <dateIssued>c2004</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>310 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Glenville Lovell.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ny</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Private investigators</topic>
+    <geographic>New York (State)</geographic>
+    <geographic>New York</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>African American men</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Brooklyn (New York, N.Y.)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3562.O8624 L685 2004</classification>
+  <classification authority="ddc" edition="22">813/.54</classification>
+  <identifier type="isbn">0399151974</identifier>
+  <identifier type="isbn">9780399151972</identifier>
+  <identifier type="lccn">2004044392</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0716/2004044392-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0716/2004044392-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">040203</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606204646.2</recordChangeDate>
+    <recordIdentifier>13478097</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Songs of love and death</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>An die ferne Geliebte</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Ernste Gesa&#x308;nge</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bailey, Norman,</namePart>
+    <namePart type="date">1933-</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Constable, John,</namePart>
+    <namePart type="date">1934-</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1977</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">n.p.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Saga 5450</namePart>
+    </agent>
+    <dateIssued>p1977</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">ger</languageTerm>
+  </language>
+  <language objectPart="libretto">
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc: analog, 33 1/3 rpm, stereo. ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Beethoven. An die ferne Geliebte, op. 98.--Schumann. Scho&#x308;ne Wiege meiner Leiden, op. 24, no. 5. Ich grolle nicht, op. 48, no. 7. Die Lotosblume, op. 25, no. 7. Widmung, op. 25, no. l. Die beiden Grenadiere, op. 49, no. l. Belsazar, op. 57.--Brahms. Vier ernste Gesa&#x308;nge, op. 121.</tableOfContents>
+  <note>Texts with English translations ([2] p.) inserted.</note>
+  <note>Program notes by J. Day on container.</note>
+  <note type="performers">Norman Bailey, baritone; John Constable, piano.</note>
+  <note type="venue">Recorded Jan. 4-5, 1977.</note>
+  <subject authority="lcsh">
+    <topic>Song cycles</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Songs (Medium voice) with piano</topic>
+  </subject>
+  <classification authority="lcc">Saga 5450</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>An die ferne Geliebte</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Beethoven, Ludwig van,</namePart>
+      <namePart type="date">1770-1827</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Ernste Gesa&#x308;nge</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Brahms, Johannes,</namePart>
+      <namePart type="date">1833-1897</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Liederkreis</title>
+      <partNumber>op. 24</partNumber>
+      <partName>Scho&#x308;ne Wiege meiner Leiden</partName>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Schumann, Robert,</namePart>
+      <namePart type="date">1810-1856</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Dichterliebe</title>
+      <partName>Ich grolle nicht</partName>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Schumann, Robert,</namePart>
+      <namePart type="date">1810-1856</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Myrthen</title>
+      <partName>Lotosblume</partName>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Schumann, Robert,</namePart>
+      <namePart type="date">1810-1856</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Myrthen</title>
+      <partName>Widmung</partName>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Schumann, Robert,</namePart>
+      <namePart type="date">1810-1856</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Romanzen und Balladen</title>
+      <partNumber>op. 49</partNumber>
+      <partName>Beiden Grenadiere</partName>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Schumann, Robert,</namePart>
+      <namePart type="date">1810-1856</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Belsatzar</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Schumann, Robert,</namePart>
+      <namePart type="date">1810-1856</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>An die ferne Geliebte</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Ernste Gesa&#x308;nge</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2005655282</identifier>
+  <identifier type="issue number">5450 Saga</identifier>
+  <identifier type="oclc">5367539</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">CGP</recordContentSource>
+    <recordCreationDate encoding="marc">050527</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606215900.8</recordChangeDate>
+    <recordIdentifier>13984455</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love and death in the American novel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Fiedler, Leslie A.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Ralph Ellison Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ohu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1962</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Cleveland</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>World of Publishing Co., Criterion Books</namePart>
+    </agent>
+    <dateIssued>[1962]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>603 p. 22 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>American fiction</topic>
+    <topic>History and criticism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>National characteristics, American</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Love in literature</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Death in literature</topic>
+  </subject>
+  <classification authority="lcc">PS374.L6 F5</classification>
+  <classification authority="ddc">813.093</classification>
+  <identifier type="lccn">59012195</identifier>
+  <identifier type="oclc">269741</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">720323</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607235807.7</recordChangeDate>
+    <recordIdentifier>6545764</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Songs of love and death</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Bailey, Norman,</namePart>
+    <namePart type="date">1933-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Constable, John,</namePart>
+    <namePart type="date">1934-</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1977</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London : Saga</placeTerm>
+    </place>
+    <dateIssued>c1977</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : 33 1/3 rpm, stereo. ; 12 in.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Songs (Medium voice) with piano</topic>
+  </subject>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>An die ferne Geliebte</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Beethoven, Ludwig van,</namePart>
+      <namePart type="date">1770-1827</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Songs. Selections. 1977</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Schumann, Robert,</namePart>
+      <namePart type="date">1810-1856</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Ernste Gesa&#x308;nge. 1977</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Brahms, Johannes,</namePart>
+      <namePart type="date">1833-1897</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">83752721</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">851025</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608022725.0</recordChangeDate>
+    <recordIdentifier>8150261</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Candle gold, lyrics of love and death</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Watson, Evelyn M. (Evelyn Mabel),</namePart>
+    <namePart type="date">1886-1956</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1928</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Christopher publishing house</namePart>
+    </agent>
+    <dateIssued>[c1928]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>144 p. 21 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PS3545.A863 C3 1928</classification>
+  <identifier type="lccn">28004129</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">810915</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608011129.6</recordChangeDate>
+    <recordIdentifier>7335157</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love and death in psychotherapy</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Langs, Robert,</namePart>
+    <namePart type="date">1928-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2006</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Houndmills [England] ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Palgrave Macmillan,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Palgrave Macmillan,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2006.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (x, 198 pages)</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Robert Langs.</note>
+  <note type="bibliography">Includes bibliographical references (pages 182-187) and index.</note>
+  <note>Description based on print version record; resource not viewed.</note>
+  <subject authority="lcsh">
+    <topic>Attachment behavior</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Love</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Psychotherapist and patient</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Fear of death</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Psychotherapy</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Love</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Psychotherapy</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Attitude to Death</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Object Attachment</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Physician-Patient Relations</topic>
+  </subject>
+  <classification authority="lcc">RC455.4.A84</classification>
+  <classification authority="nlm">2006 J-006</classification>
+  <classification authority="nlm">BF 175.5.L68 L285L 2006</classification>
+  <classification authority="ddc" edition="22">616.89/14</classification>
+  <relatedItem type="otherFormat" otherType="Print Version:" displayLabel="Print Version:">
+    <titleInfo>
+      <title>Love and death in psychotherapy</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Houndmills [England] ; New York : Palgrave Macmillan, 2006</publisher>
+    </originInfo>
+    <identifier type="isbn">1403936021</identifier>
+    <identifier type="local">(DLC) 2006045708</identifier>
+  </relatedItem>
+  <identifier type="isbn">9781350305519</identifier>
+  <identifier type="isbn" invalid="yes">1403936021</identifier>
+  <identifier type="isbn" invalid="yes">9781403936028</identifier>
+  <identifier type="isbn" invalid="yes">9781403936028</identifier>
+  <identifier type="lccn">2024730495</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240826</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607132224.3</recordChangeDate>
+    <recordIdentifier>23981868</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love, death, and the ladies' drill team</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>West, Jessamyn.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1955</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Harcourt, Brace</namePart>
+    </agent>
+    <dateIssued>[1955]</dateIssued>
+    <edition>[1st ed.]</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>248 p. 22 cm.</extent>
+  </physicalDescription>
+  <note>Short stories.</note>
+  <classification authority="lcc">PZ3.W51903 Lo</classification>
+  <classification authority="lcc">PS3545.E8315</classification>
+  <identifier type="lccn">55010809</identifier>
+  <identifier type="oclc">290571</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">720421</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608012252.3</recordChangeDate>
+    <recordIdentifier>7456716</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love, death &amp; customer service</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2006</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Studio City, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Bad Art Records</namePart>
+    </agent>
+    <dateIssued>p2006</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Instrumental -- Contradictions -- Cora's theme -- You gotta love those guys -- I don't believe in love -- Time of the season -- The waiting room -- You're mine -- Til now -- Can't let go -- Come and live with me -- Til you let your heart win -- Walk towards to light.</tableOfContents>
+  <note>Compact disc.</note>
+  <note>Brief record.</note>
+  <note type="performers">Lauren Wood.</note>
+  <classification authority="lcc">SDB 44481</classification>
+  <identifier type="lccn">2007569965</identifier>
+  <identifier type="issue number">1188 14300-2 Bad Art Records</identifier>
+  <identifier type="upc">611881430024</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">070308</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607020018.5</recordChangeDate>
+    <recordIdentifier>14762054</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love &amp; death</title>
+    <subTitle>a narrative of fact</subTitle>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1926</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hodder and Stoughton limited</namePart>
+    </agent>
+    <dateIssued>[1926]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xv, [2], 19-159 p. 19 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Spiritualism</topic>
+  </subject>
+  <classification authority="lcc">BF1301 .L89</classification>
+  <identifier type="lccn">45050092</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821210</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606155745.2</recordChangeDate>
+    <recordIdentifier>10214557</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Tuna</title>
+    <subTitle>love, death, and mercury</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ellis, Richard,</namePart>
+    <namePart type="date">1938-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Vintage Books</namePart>
+    </agent>
+    <dateIssued>2009</dateIssued>
+    <edition>1st Vintage Books ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xi, 346 p. : ill. ; 21 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Port Lincoln -- A celebration of tuna -- The fraternity of big tuna -- Sport fishing for tuna -- Commercial tuna fisheries -- Tsukiji -- Fishing for maguro -- Tuna farming -- The bluefin's popular little cousins -- The tuna industry -- Can we save the bluefin? -- Eminent domain -- Epilogue to the Vintage edition.</tableOfContents>
+  <note type="statement of responsibility">Richard Ellis.</note>
+  <note>Rev. ed. of: Tuna : a love story. 1st ed. 2008.</note>
+  <note type="bibliography">Includes bibliographical references (p. [305]-331) and index.</note>
+  <subject authority="lcsh">
+    <topic>Bluefin tuna</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Bluefin tuna fisheries</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Endangered species</topic>
+  </subject>
+  <classification authority="lcc">QL638.S35 E45 2009</classification>
+  <classification authority="ddc" edition="22">333.95/6783</classification>
+  <identifier type="isbn">9780307387103</identifier>
+  <identifier type="isbn">0307387100</identifier>
+  <identifier type="lccn">2009497114</identifier>
+  <identifier type="oclc">264044492</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1007/2009497114-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1007/2009497114-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">091026</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607033034.8</recordChangeDate>
+    <recordIdentifier>15960863</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Love and death in psychotherapy</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Langs, Robert,</namePart>
+    <namePart type="date">1928-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Houndmills [England]</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Palgrave Macmillan</namePart>
+    </agent>
+    <dateIssued>2006</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x, 198 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Robert Langs.</note>
+  <note type="bibliography">Includes bibliographical references (p. 182-187) and index.</note>
+  <subject authority="lcsh">
+    <topic>Attachment behavior</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Love</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Psychotherapist and patient</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Fear of death</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Psychotherapy</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Love</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Psychotherapy</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Attitude to Death</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Object Attachment</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Physician-Patient Relations</topic>
+  </subject>
+  <classification authority="lcc">RC455.4.A84 L36 2006</classification>
+  <classification authority="nlm">2006 J-006</classification>
+  <classification authority="nlm">BF 175.5.L68 L285L 2006</classification>
+  <classification authority="ddc" edition="22">616.89/14</classification>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0642/2006045708-b.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0642/2006045708-d.html</url>
+  </location>
+  <location>
+    <url displayLabel="Table of contents" usage="primary display">http://www.loc.gov/catdir/enhancements/fy0642/2006045708-t.html</url>
+  </location>
+  <identifier type="isbn">1403936021</identifier>
+  <identifier type="isbn">9781403936028</identifier>
+  <identifier type="isbn">9781403936028</identifier>
+  <identifier type="lccn">2006045708</identifier>
+  <identifier type="oclc">68192596</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0642/2006045708-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0642/2006045708-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">060414</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607012639.3</recordChangeDate>
+    <recordIdentifier>14341062</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Tales of love and death</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Resnik, Jean.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1996</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Carlton Press</namePart>
+    </agent>
+    <dateIssued>c1996</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>167 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Jean Resnik.</note>
+  <note>"A Geneva book."</note>
+  <classification authority="lcc">PS3568.E699 T35 1996</classification>
+  <classification authority="ddc" edition="21">813/.54</classification>
+  <identifier type="isbn">0806253398</identifier>
+  <identifier type="isbn">9780806253398</identifier>
+  <identifier type="lccn">96230322</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">961216</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607174510.0</recordChangeDate>
+    <recordIdentifier>4958142</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Love and Death"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

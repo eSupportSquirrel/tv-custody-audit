@@ -1,0 +1,3286 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>360</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Velma vs. Velma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>LaRocque, Linda,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">drama</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">200u</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Portland, OR :</placeTerm>
+    </place>
+    <agent>
+      <namePart>ArtAge Publications,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[200?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) ; 28 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Linda LaRocque.</note>
+  <classification authority="lcc">MLCM 2018/47189 (P)</classification>
+  <identifier type="lccn">2017486196</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180815</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607091058.3</recordChangeDate>
+    <recordIdentifier>20631158</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Homestretch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Pollard, Velma.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Burnt Mill, Harlow, Essex, England</placeTerm>
+    </place>
+    <agent>
+      <namePart>Longman</namePart>
+    </agent>
+    <dateIssued>1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>189 p. ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Velma Pollard.</note>
+  <subject>
+    <topic>English fiction</topic>
+  </subject>
+  <subject>
+    <topic>Jamaica</topic>
+  </subject>
+  <classification authority="lcc">IN PROCESS (UTILITY LOAD)</classification>
+  <classification authority="ddc" edition="20">813</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Longman Caribbean writers</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0582227321</identifier>
+  <identifier type="isbn">9780582227323</identifier>
+  <identifier type="lccn">95139944</identifier>
+  <identifier type="oclc">30709689</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">LNT</recordContentSource>
+    <recordCreationDate encoding="marc">940705</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608022717.5</recordChangeDate>
+    <recordIdentifier>81495</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Velma ; Saxophone fantasie</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Velma</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Saxophone fantasie</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">19uu</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">United States : </placeTerm>
+    </place>
+    <agent>
+      <namePart>Brunswick</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc :  analog, 78 rpm, mono. ;  10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">shellac</form>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">78 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">coarse groove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">mono</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Velma /  Rosebrook (Rudy Wiedoeft)  (Saxophone solo w/orchestra) --  Saxophone fantasie /  Rosebrook (Rudy Wiedoeft)  (Saxophone solo w/orchestra).</tableOfContents>
+  <note>MARC record derived from legacy system without cataloger review.</note>
+  <note type="performers">Rudy Wiedoeft</note>
+  <classification authority="lcc">Brunswick 2071</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Velma</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Saxophone fantasie</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025654932</identifier>
+  <identifier type="issue number">2071 Brunswick</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">260520</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260520204035.4</recordChangeDate>
+    <recordIdentifier>in00024678278</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Homestretch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Pollard, Velma.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Burnt Mill, Harlow, Essex, England</placeTerm>
+    </place>
+    <agent>
+      <namePart>Longman</namePart>
+    </agent>
+    <dateIssued>1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>189 p. ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Velma Pollard.</note>
+  <subject>
+    <topic>English fiction;</topic>
+    <topic>Jamaica</topic>
+  </subject>
+  <classification authority="lcc">PR9265.9.P65 H66 1994</classification>
+  <classification authority="ddc" edition="20">813</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Longman Caribbean writers</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0582227321</identifier>
+  <identifier type="isbn">9780582227323</identifier>
+  <identifier type="lccn">94200117</identifier>
+  <identifier type="oclc">30709689</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">LNT</recordContentSource>
+    <recordCreationDate encoding="marc">940823</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607143807.6</recordChangeDate>
+    <recordIdentifier>3025442</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Velma gone awry</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cost, Matt,</namePart>
+    <namePart type="date">1967-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">novel</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Fiction.</genre>
+  <genre authority="lcgft">Novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">meu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Farmington, Maine, U.S.A. :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Encircle Publications,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2023]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>294 pages ; 23 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"8 Ballo's mother was certain he was going to be born a girl, but when he comes out a boy, she writes down simply the number 8, as he has 7 older siblings. She meant to change it to a real name at some point but never got around to it. Now, in his mid-thirties, 8 is a college-educated man, a veteran of the Great War, jilted in love, and has his own private investigator business. He enjoys his friends, a good book, jazz music, and a very simple life. When he is hired to find the young flapper daughter of a German businessman, life suddenly becomes much more complicated"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Matt Cost.</note>
+  <subject authority="lcsh">
+    <topic>Private investigators</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Nineteen twenties</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Missing persons</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Brooklyn (New York, N.Y.)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3603.O8656 V45 2023</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Brooklyn 8 Ballo mystery</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781645994183</identifier>
+  <identifier type="isbn">9781645994176</identifier>
+  <identifier type="isbn" invalid="yes">9781645994190</identifier>
+  <identifier type="lccn">2023933060</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230221</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251207220510.1</recordChangeDate>
+    <recordIdentifier>22981908</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Astronaut I am not</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Velma (Musical group),</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">instrumentalist</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">singer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Rock music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1997</dateIssued>
+    <copyrightDate encoding="marc">1997</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Minnesota] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Get a Wick Records,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1997]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Astronaut -- Hollow -- Mothlight -- Stella -- Holiday lights -- New one.</tableOfContents>
+  <note type="statement of responsibility">Velma.</note>
+  <note>Title from disc label.</note>
+  <note>"All songs written by Ryan Seitz and Velma"--Insert.</note>
+  <note type="performers">Velma (Justin Anderson, drums, percussion ; Ryan Seitz, guitar, vocals ; John Schrei, bass, vocals).</note>
+  <note type="venue">Recorded at Planetmaker Studios.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <classification authority="lcc">SDD 35003</classification>
+  <identifier type="lccn">2020618150</identifier>
+  <identifier type="issue number">GAW 70159-2 Get a Wick Records</identifier>
+  <identifier type="upc">789577019027</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">200302</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607101200.5</recordChangeDate>
+    <recordIdentifier>21452429</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Geoffrey Chaucer</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Richmond, Velma Bourgeois.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Continuum</namePart>
+    </agent>
+    <dateIssued>1992</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>215 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Velma Bourgeois Richmond.</note>
+  <note>"A Frederick Ungar book."</note>
+  <note type="bibliography">Includes bibliographical references (p. [208]-211) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-uk-en</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Chaucer, Geoffrey,</namePart>
+      <namePart type="date">-1400</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Poets, English</topic>
+    <temporal>Middle English, 1100-1500</temporal>
+    <topic>Biography</topic>
+  </subject>
+  <classification authority="lcc">PR1905 .R5 1992</classification>
+  <classification authority="ddc" edition="20">821/.1 B</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Literature and life</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0826405452</identifier>
+  <identifier type="isbn">9780826405456</identifier>
+  <identifier type="lccn">91015955</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">910418</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606163532.2</recordChangeDate>
+    <recordIdentifier>1069801</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Those sensational soaps</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Angel, Velma.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1983</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Brea, Calif</placeTerm>
+    </place>
+    <agent>
+      <namePart>Uplift Books</namePart>
+    </agent>
+    <dateIssued>c1983</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>125 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Velma Angel.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Television soap operas</topic>
+    <geographic>United States</geographic>
+    <topic>History and criticism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Television soap operas</topic>
+    <topic>Religious aspects</topic>
+    <topic>Christianity</topic>
+  </subject>
+  <classification authority="lcc">PN1992.8.S4 A53 1983</classification>
+  <classification authority="ddc" edition="19">302.2/345</classification>
+  <identifier type="isbn">0880050039 (pbk.) :</identifier>
+  <identifier type="isbn">9780880050036</identifier>
+  <identifier type="lccn">83005818</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830309</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607171111.0</recordChangeDate>
+    <recordIdentifier>460698</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Not as far as Velma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Freeling, Nicolas.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Detective and mystery stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1989</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Mysterious Press</namePart>
+    </agent>
+    <dateIssued>c1989</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>234 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Nicolas Freeling.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Castang, Henri</namePart>
+      <namePart type="termsOfAddress">(Fictitious character)</namePart>
+    </name>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Police</topic>
+    <geographic>France</geographic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PR6056.R4 N64 1989</classification>
+  <classification authority="ddc" edition="19">823/.914</classification>
+  <identifier type="isbn">0892963808 :</identifier>
+  <identifier type="isbn">9780892963805</identifier>
+  <identifier type="lccn">88039333</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">881025</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607164421.0</recordChangeDate>
+    <recordIdentifier>4330647</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Muriel Spark</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Richmond, Velma Bourgeois.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1984</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>F. Ungar Pub. Co.</namePart>
+    </agent>
+    <dateIssued>c1984</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x, 197 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Velma Bourgeois Richmond.</note>
+  <note>Includes index.</note>
+  <note type="bibliography">Bibliography: p. 187-191.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Spark, Muriel</namePart>
+    </name>
+    <topic>Criticism and interpretation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women and literature</topic>
+    <geographic>Scotland</geographic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <classification authority="lcc">PR6037.P29 Z88 1984</classification>
+  <classification authority="ddc" edition="19">823/.914</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Literature and life series</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0804427313 :</identifier>
+  <identifier type="isbn">9780804427319</identifier>
+  <identifier type="lccn">82040267</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">840621</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607141657.3</recordChangeDate>
+    <recordIdentifier>2806829</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>banana horse</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Armstrong, Velma.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">tnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1986</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Nashville, Tenn</placeTerm>
+    </place>
+    <agent>
+      <namePart>Winston-Derek</namePart>
+    </agent>
+    <dateIssued>c1986</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>64 p. : ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Roger hopes that with the help of the Indian Whiskey Wolf he can break Old Gray, the wild horse haunting his family's ranch, and thus prove to his father that he is growing up.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Velma Armstrong.</note>
+  <subject authority="lcshac">
+    <topic>Wild horses</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Horses</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Ranch life</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>West (U.S.)</geographic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ7.A73393 Ban 1986</classification>
+  <classification authority="ddc" edition="19">[Fic]</classification>
+  <identifier type="isbn">0938232983</identifier>
+  <identifier type="isbn">9780938232988</identifier>
+  <identifier type="lccn">85051966</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">851220</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607150757.1</recordChangeDate>
+    <recordIdentifier>3334521</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Quest for freedom</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Clark, Velma.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Biographical fiction.</genre>
+  <genre authority="gsafd">Historical fiction.</genre>
+  <genre authority="lcsh">Christian fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">flu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1986</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Pompano Beach, Fla</placeTerm>
+    </place>
+    <agent>
+      <namePart>Exposition Press of Florida</namePart>
+    </agent>
+    <dateIssued>c1986</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiii, 178 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Velma Clark.</note>
+  <note type="bibliography">Bibliography: p. xi-xii.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Clark family</namePart>
+    </name>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Quakers</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PS3553.L293 Q4 1986</classification>
+  <classification authority="ddc" edition="19">813/.54</classification>
+  <identifier type="isbn">0682402982 :</identifier>
+  <identifier type="isbn">9780682402989</identifier>
+  <identifier type="lccn">86091155</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">861126</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608051208.9</recordChangeDate>
+    <recordIdentifier>991582</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Caravan</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hitchcock, Velma,</namePart>
+    <namePart type="date">1900-1938</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1927</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>R.G. Badger</namePart>
+    </agent>
+    <dateIssued>[c1927]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 p. l., 9-63 p. 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[by] Velma Hitchcock Seeley.</note>
+  <note>Poems.</note>
+  <classification authority="lcc">PS3537.E283 C3 1927</classification>
+  <identifier type="lccn">27020844</identifier>
+  <identifier type="oclc">18486117</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">880915</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608002757.0</recordChangeDate>
+    <recordIdentifier>6865540</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Virginia cookery</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Moeschler, Velma</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1930</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Roanoke, Va</placeTerm>
+    </place>
+    <agent>
+      <namePart>Roanoke Printing Co., Inc.</namePart>
+    </agent>
+    <dateIssued>[1930]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>115, [5] p. front. 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[by] Velma Moeschler.</note>
+  <note>Blank pages ([5] at end)</note>
+  <subject authority="lcsh">
+    <topic>Cooking, American</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Cooking</topic>
+    <geographic>Virginia</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Menus</topic>
+  </subject>
+  <classification authority="lcc">TX715 .M75</classification>
+  <classification authority="ddc">641.597</classification>
+  <identifier type="lccn">30016663</identifier>
+  <identifier type="oclc">3225330</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">770829</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608045028.8</recordChangeDate>
+    <recordIdentifier>9683862</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Grief work</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>After weeping, a song</title>
+    <partNumber>Chapters 1-4</partNumber>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Stevens, Velma Darbo.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">tnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1990</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Nashville, Tenn</placeTerm>
+    </place>
+    <agent>
+      <namePart>Broadman Press</namePart>
+    </agent>
+    <dateIssued>c1990</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>95 p. ; 16 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Velma D. Stevens.</note>
+  <note>Reprint of the first 4 chapters of After weeping, a song published in 1980.</note>
+  <note type="bibliography">Includes bibliographical references (p. 93-95).</note>
+  <subject authority="lcsh">
+    <topic>Bereavement</topic>
+    <topic>Religious aspects</topic>
+    <topic>Christianity</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Grief</topic>
+    <topic>Religious aspects</topic>
+    <topic>Christianity</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Consolation</topic>
+  </subject>
+  <classification authority="lcc">BV4905.2 .S728 1990</classification>
+  <classification authority="ddc" edition="20">248.8/6</classification>
+  <identifier type="isbn">0805450882 :</identifier>
+  <identifier type="isbn">9780805450880</identifier>
+  <identifier type="lccn">89038487</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">890731</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607142846.5</recordChangeDate>
+    <recordIdentifier>2927786</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Black and blue ; Velma's blues</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Black and blue</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Velma's blues</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">19uu</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">United States : </placeTerm>
+    </place>
+    <agent>
+      <namePart>Anthologie du Jazz</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc :  analog, 78 rpm, mono. ;  12 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">shellac</form>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>12 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">78 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">coarse groove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">mono</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Black and blue /  Razaf-Waller (Louis Armstrong au festival de Nice) --  Velma's blues /  Armstrong-Middleton (Louis Armstrong au festival de Nice).</tableOfContents>
+  <note>MARC record derived from legacy system without cataloger review.</note>
+  <note type="performers">Louis Armstrong au festival de Nice</note>
+  <classification authority="lcc">Anthologie du Jazz AFG 10</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Black and blue</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Velma's blues</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025661095</identifier>
+  <identifier type="issue number">AFG 10 Anthologie du Jazz</identifier>
+  <identifier type="matrix number">Partx 8051 Anthologie du Jazz</identifier>
+  <identifier type="matrix number">Partx 8052 Anthologie du Jazz</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">260520</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260520204008.4</recordChangeDate>
+    <recordIdentifier>in00024675119</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Velma West Sykes papers, 1820-1975 (bulk 1963-1975)</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Sykes, Velma West,</namePart>
+    <namePart type="date">1892-</namePart>
+  </name>
+  <typeOfResource collection="yes" manuscript="yes">mixed material</typeOfResource>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026141">Personal correspondence.</genre>
+  <originInfo>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <extent unit="items.">350</extent>
+    <extent unit="containers.">2</extent>
+    <note type="arrangement">Organized by type of material.</note>
+  </physicalDescription>
+  <abstract>Correspondence, literary manuscripts, research material, newspaper clippings, and printed matter relating primarily to an unpublished work by Sykes entitled "Widowed by the Gallows, a Biography of Mrs. John Brown" concerning Mary Ann Day Brown.  Correspondents include Clarence S. Gee, Boyd B. Stutler, and descendants of John Brown and Mary Ann Day Brown.</abstract>
+  <accessCondition type="restriction on access">Open to research.</accessCondition>
+  <note type="acquisition">Gift, Velma West Sykes, 1972-1975.</note>
+  <note type="biographical/historical">Author.</note>
+  <note type="language">Collection material in English.</note>
+  <note xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.mss/eadmss.ms011153">Finding aid available in the Library of Congress Manuscript Reading Room and at http://hdl.loc.gov/loc.mss/eadmss.ms011153</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Brown, John,</namePart>
+      <namePart type="date">1800-1859</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Brown, Mary Ann Day,</namePart>
+      <namePart type="date">1816-1884</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Gee, Clarence S.</namePart>
+    </name>
+    <genre>Correspondence</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Stutler, Boyd B. (Boyd Blynn),</namePart>
+      <namePart type="date">1889-1970</namePart>
+    </name>
+    <genre>Correspondence</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Brown family</namePart>
+    </name>
+    <genre>Correspondence</genre>
+  </subject>
+  <subject authority="itoamc">
+    <occupation>Authors</occupation>
+  </subject>
+  <location>
+    <physicalLocation>Library of Congress Manuscript Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.mss/mss.home">http://hdl.loc.gov/loc.mss/mss.home</physicalLocation>
+  </location>
+  <identifier type="lcmd">MSS50005</identifier>
+  <identifier type="lccn">mm 76050005</identifier>
+  <identifier type="hdl">hdl:loc.mss/eadmss.ms011153</identifier>
+  <identifier type="hdl">hdl:loc.mss/eadmss.ms011153.3</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Finding aid">http://hdl.loc.gov/loc.mss/eadmss.ms011153</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Finding aid (PDF)">http://hdl.loc.gov/loc.mss/eadmss.ms011153.3</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>dacs</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">761018</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250630041348.4</recordChangeDate>
+    <recordIdentifier>5801680</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Golden oak furniture</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Warren, Velma Susanne.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1992</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">West Chester, Pa</placeTerm>
+    </place>
+    <agent>
+      <namePart>Schiffer Pub.</namePart>
+    </agent>
+    <dateIssued>c1992</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>187 p. : ill. (some col.) ; 28 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Velma Susanne Warren.</note>
+  <note type="bibliography">Includes bibliographical references (p. [189]) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Furniture, Oak</topic>
+    <geographic>United States</geographic>
+    <topic>Catalogs</topic>
+  </subject>
+  <classification authority="lcc">NK2407 .W37 1992</classification>
+  <classification authority="ddc" edition="22">749/.10973075</classification>
+  <identifier type="isbn">0887403875</identifier>
+  <identifier type="isbn">9780887403873</identifier>
+  <identifier type="lccn">91067004</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">911024</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607025346.3</recordChangeDate>
+    <recordIdentifier>1545576</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Celebrate joy!</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Daniels, Velma Seawell.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026044">Anecdotes.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Garden City, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Doubleday</namePart>
+    </agent>
+    <dateIssued>1981</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x, 153 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Velma Seawell Daniels.</note>
+  <note>Doubleday/Galilee original."</note>
+  <subject authority="lcsh">
+    <topic>Christian life</topic>
+    <genre>Anecdotes</genre>
+  </subject>
+  <classification authority="lcc">BV4501.2 .D35</classification>
+  <classification authority="ddc" edition="19">248.4</classification>
+  <identifier type="isbn">0385172885 :</identifier>
+  <identifier type="isbn">9780385172882</identifier>
+  <identifier type="lccn">80002851</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">810313</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607120703.6</recordChangeDate>
+    <recordIdentifier>2297745</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Joe Bean</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Agle, Nan Hayden.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1967</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Seabury Press</namePart>
+    </agent>
+    <dateIssued>[c1967]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>126 p. illus. 21 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Illustrated by Velma Ilsley.</note>
+  <classification authority="lcc">PZ7.A2678 Jo</classification>
+  <identifier type="lccn">66031695</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">740801</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608013020.3</recordChangeDate>
+    <recordIdentifier>753653</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>God is faithful</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Stevens, Velma Darbo.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">tnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1986</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Nashville, Tenn</placeTerm>
+    </place>
+    <agent>
+      <namePart>Broadman Press</namePart>
+    </agent>
+    <dateIssued>c1986</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>128 p. ; 19 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Velma Darbo Stevens.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <topic>Christian life</topic>
+    <topic>Baptist authors</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Trust in God</topic>
+    <topic>Baptists</topic>
+  </subject>
+  <classification authority="lcc">BV4501.2 .S7584 1986</classification>
+  <classification authority="ddc" edition="19">231.7</classification>
+  <identifier type="isbn">0805450289</identifier>
+  <identifier type="isbn">9780805450286</identifier>
+  <identifier type="lccn">86000921</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">860106</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607132626.9</recordChangeDate>
+    <recordIdentifier>2404182</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>collected poems of Velma Hitchcock</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hitchcock, Velma,</namePart>
+    <namePart type="date">1900-1938</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1939</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>G. P. Putnam's Sons</namePart>
+    </agent>
+    <dateIssued>[c1939]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>2 p. l., 7-269 p. 21 cm.</extent>
+  </physicalDescription>
+  <note>"Bon voyage" and "Lord of the years" (words and music) on lining-papers.</note>
+  <classification authority="lcc">PS3537 .E283 1939</classification>
+  <classification authority="ddc">811.5</classification>
+  <identifier type="lccn">40003583</identifier>
+  <identifier type="oclc">8076350</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820119</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608045351.9</recordChangeDate>
+    <recordIdentifier>9719171</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Woman on death row</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Barfield, Velma,</namePart>
+    <namePart type="date">1932-1984</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">tnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1985</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Nashville</placeTerm>
+    </place>
+    <agent>
+      <namePart>Oliver-Nelson</namePart>
+    </agent>
+    <dateIssued>c1985</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>ix, 175 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Velma Barfield.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Barfield, Velma,</namePart>
+      <namePart type="date">1932-1984</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women murderers</topic>
+    <geographic>United States</geographic>
+    <topic>Biography</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Murder</topic>
+    <geographic>United States</geographic>
+    <topic>Case studies</topic>
+  </subject>
+  <classification authority="lcc">HV6248.B26 A38 1985</classification>
+  <classification authority="ddc" edition="19">364.1/523/0924 B</classification>
+  <identifier type="isbn">0840795319 (pbk.) :</identifier>
+  <identifier type="isbn">9780840795311</identifier>
+  <identifier type="lccn">85007289</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850329</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607071557.5</recordChangeDate>
+    <recordIdentifier>1913861</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Stormy summer</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Harrington, Lyn.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1956</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Abelard-Schuman</namePart>
+    </agent>
+    <dateIssued>[1956]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>190 p. illus. 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Illustrated by Velma Ilsley.</note>
+  <classification authority="lcc">PZ7.H2382 St</classification>
+  <identifier type="lccn">56005909</identifier>
+  <identifier type="oclc">1815077</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">751107</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608012327.2</recordChangeDate>
+    <recordIdentifier>7462588</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Golden oak furniture</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Warren, Velma Susanne.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026057">Catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2005</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Atglen, PA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Schiffer Pub.</namePart>
+    </agent>
+    <dateIssued>c2005</dateIssued>
+    <edition>Rev. and updated 4th ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>187, [3] p. : ill. (chiefly col.) ; 28 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Velma Susanne Warren.</note>
+  <note>"Forth edition with revised price guide"--Cover.</note>
+  <note type="bibliography">Includes bibliographical references (p. [189]) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Furniture, Oak</topic>
+    <topic>Collectors and collecting</topic>
+    <geographic>United States</geographic>
+    <genre>Catalogs</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Furniture</topic>
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>19th century</temporal>
+    <genre>Catalogs</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Furniture</topic>
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+    <genre>Catalogs</genre>
+  </subject>
+  <classification authority="lcc">NK2407 .W37 2005</classification>
+  <classification authority="ddc" edition="22">749/.10973075</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>A Schiffer book for collectors</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0764322419</identifier>
+  <identifier type="isbn">9780764322419</identifier>
+  <identifier type="lccn">2005920622</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">050114</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606213913.7</recordChangeDate>
+    <recordIdentifier>13843809</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>More golden oak</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Warren, Velma Susanne.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Atglen, PA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Schiffer Pub. Ltd.</namePart>
+    </agent>
+    <dateIssued>1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>191 p. : col. ill. ; 28 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Velma Susanne Warren.</note>
+  <note>"With price guide"--Cover.</note>
+  <note type="bibliography">Includes bibliographical references (p. [192]).</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Furniture, Oak</topic>
+    <geographic>United States</geographic>
+    <topic>Catalogs</topic>
+  </subject>
+  <classification authority="lcc">NK2407 .W375 1998</classification>
+  <classification authority="ddc" edition="21">749.213/075</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>A Schiffer book for collectors</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0764306456</identifier>
+  <identifier type="isbn">9780764306457</identifier>
+  <identifier type="lccn">98086444</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">980611</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607042606.9</recordChangeDate>
+    <recordIdentifier>1674076</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Enchanted sixteen</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Conrad, Sybil.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1957</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Holt</namePart>
+    </agent>
+    <dateIssued>[1957]</dateIssued>
+    <edition>[1st ed.]</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>219 p. illus. 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Illustrated by Velma Ilsley.</note>
+  <classification authority="lcc">PZ7.C7648 En</classification>
+  <identifier type="lccn">57005751</identifier>
+  <identifier type="oclc">949421</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">740717</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608020737.0</recordChangeDate>
+    <recordIdentifier>7937167</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karl and other stories</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Pollard, Velma.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Essex, England</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">White Plains, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Longman</namePart>
+    </agent>
+    <dateIssued>1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>137 p. ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Velma Pollard.</note>
+  <subject>
+    <geographicCode authority="marcgac">nw-----</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Readers</topic>
+    <topic>West Indies</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>West Indies</geographic>
+    <topic>Literary collections</topic>
+  </subject>
+  <classification authority="lcc">PE1127.H75 W476 1994</classification>
+  <classification authority="ddc" edition="20">813</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Longman Caribbean writers</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0582227267</identifier>
+  <identifier type="isbn">9780582227262</identifier>
+  <identifier type="lccn">93024169</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">930615</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607090241.2</recordChangeDate>
+    <recordIdentifier>2051138</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Brownies--hurry !</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Adshead, Gladys L.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>H. Z. Walck</namePart>
+    </agent>
+    <dateIssued>1959</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>unpaged. illus. 15 x 19 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Pictures by Velma Ilsley.</note>
+  <classification authority="lcc">PZ8.A23 Bp</classification>
+  <identifier type="lccn">59005539</identifier>
+  <identifier type="oclc">1389618</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">750612</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608012510.9</recordChangeDate>
+    <recordIdentifier>7481629</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Only Jane</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cone, Molly.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Ilsley, Velma.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1960</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>T. Nelson</namePart>
+    </agent>
+    <dateIssued>[1960]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>160 p. illus. 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">A 15-year-old overcomes her shyness and attends her first dance during a memorable summer.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Drawings by Velma Ilsley.</note>
+  <classification authority="lcc">PZ7.C7592 On</classification>
+  <classification authority="ddc">[Fic]</classification>
+  <identifier type="lccn">60007288</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">790927</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607141358.5</recordChangeDate>
+    <recordIdentifier>277546</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karl</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Karl. English &amp; Spanish</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Pollard, Velma.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Cunill, Felipe.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1993</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Ciudad de la Habana</placeTerm>
+    </place>
+    <agent>
+      <namePart>Casa de las Ame&#x301;ricas</namePart>
+    </agent>
+    <dateIssued>c1993</dateIssued>
+    <edition>Ed. bilingu&#x308;e.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">spa</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>203 p. ; 19 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Velma Pollard ; traduccio&#x301;n Felip Cunill.</note>
+  <note>Errata slip inserted.</note>
+  <note type="language">Spanish and English.</note>
+  <subject>
+    <geographicCode authority="marcgac">cc-----</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Men</topic>
+    <geographic>Caribbean Area</geographic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Caribbean Area</geographic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PR9265.9.P65 K3718 1993</classification>
+  <classification authority="ddc" edition="20">813</classification>
+  <identifier type="isbn">9590400043</identifier>
+  <identifier type="isbn">9789590400049</identifier>
+  <identifier type="lccn">93152275</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">930511</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606165750.8</recordChangeDate>
+    <recordIdentifier>1113785</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Think on these things</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Beavon, Velma,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">gau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2011</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Ringgold, Ga :</placeTerm>
+    </place>
+    <agent>
+      <namePart>TEACH Services, Inc. Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2011]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x, 232 pages ; 23 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Velma Beavon.</note>
+  <note>Minimal Level Cataloging Plus. DLC</note>
+  <note>"From Grandma's HeartPrints by Velma Beavon,"--T.p.</note>
+  <subject authority="lcsh">
+    <topic>Spirituality</topic>
+    <topic>Christianity</topic>
+  </subject>
+  <classification authority="lcc">MLCM 2018/44803 (B)</classification>
+  <identifier type="isbn">9781572587052</identifier>
+  <identifier type="isbn">9781572587069</identifier>
+  <identifier type="isbn">9781572587076</identifier>
+  <identifier type="lccn">2011932572</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180524</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607090233.6</recordChangeDate>
+    <recordIdentifier>20509680</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Station</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Velmas (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2006</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, NY</placeTerm>
+    </place>
+    <agent>
+      <namePart>City Canyons Records</namePart>
+    </agent>
+    <dateIssued>p2006</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">One more day (3:58) -- This time (2:42) -- Turning (4:03) -- Tell her I love her (4:08) -- Silenced (3:50) -- Would it matter (4:09) -- Midnight (2:26) -- Now for a then (2:33) -- Where'd she go (3:44) -- Forever with me (Emily's song) (3:19) -- Out there (3:01) -- Past tense (3:37) -- Hello (2:31).</tableOfContents>
+  <note type="statement of responsibility">The Velmas.</note>
+  <note>Descriptive metadata provided in part by All Media Guide, LLC.</note>
+  <note>Compact disc.</note>
+  <note>Lyrics on container insert.</note>
+  <note type="performers">The Velmas.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <classification authority="lcc">SDB 65757</classification>
+  <identifier type="lccn">2007656118</identifier>
+  <identifier type="issue number">VMS-010 City Canyons Records</identifier>
+  <identifier type="upc">881017001026</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">070912</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607021951.1</recordChangeDate>
+    <recordIdentifier>15004858</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Nutrition and diet therapy</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kerschner, Velma L.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1983</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Philadelphia</placeTerm>
+    </place>
+    <agent>
+      <namePart>F.A. Davis</namePart>
+    </agent>
+    <dateIssued>c1983</dateIssued>
+    <edition>Ed. 3.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xii, 438 p. ; 26 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Velma L. Kerschner.</note>
+  <note>Rev. ed. of: Nutrition and diet therapy for practical nurses. Ed. 2. c1976.</note>
+  <note type="bibliography">Includes bibliographies and index.</note>
+  <subject authority="lcsh">
+    <topic>Diet therapy</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Nutrition</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Nursing</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Diet therapy</topic>
+    <topic>Nursing texts</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Nutrition</topic>
+    <topic>Nursing texts</topic>
+  </subject>
+  <classification authority="lcc">RM216 .K557 1983</classification>
+  <classification authority="nlm">WB 400 K41s</classification>
+  <classification authority="ddc" edition="19">615.8/54</classification>
+  <identifier type="isbn">0803653026 (pbk.) :</identifier>
+  <identifier type="isbn">9780803653023</identifier>
+  <identifier type="lccn">82022120</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821110</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607154827.3</recordChangeDate>
+    <recordIdentifier>3751800</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Common sense &amp; common ground</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Common sense and common ground</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cozzutto, Velma.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">wau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1995</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Aberdeen, WA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Trulife Books</namePart>
+    </agent>
+    <dateIssued>c1995</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>175 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Velma Cozzutto.</note>
+  <classification authority="lcc">PN4874.C77 C66 1995</classification>
+  <classification authority="ddc" edition="20">814/.54</classification>
+  <identifier type="isbn">0964564300</identifier>
+  <identifier type="isbn">9780964564305</identifier>
+  <identifier type="lccn">95197703</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">950830</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607165717.8</recordChangeDate>
+    <recordIdentifier>4463119</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Stars for Cristy</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hunt, Mabel Leigh,</namePart>
+    <namePart type="date">1892-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Ilsley, Velma,</namePart>
+    <role>
+      <roleTerm type="text">illus</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1956</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Philadelphia</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lippincott</namePart>
+    </agent>
+    <dateIssued>[1956]</dateIssued>
+    <edition>[1st ed.]</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>141 p. illus. 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">An eleven-year-old city girl spends two weeks on a farm, earns gold stars in a summer reading program, and takes a course in baby care at the settlement house.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">illustrated by Velma Ilsley.</note>
+  <subject authority="lcshac">
+    <topic>City and town life</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ7.H916 St</classification>
+  <classification authority="ddc">[Fic]</classification>
+  <identifier type="lccn">56010725</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850826</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608012552.6</recordChangeDate>
+    <recordIdentifier>748878</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Selected documents</title>
+  </titleInfo>
+  <name type="conference">
+    <namePart>Paris Peace Conference (1946)</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Cassidy, Velma Hastings,</namePart>
+    <role>
+      <roleTerm type="text">ed</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">conference publication</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1947</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Washington</placeTerm>
+    </place>
+    <agent>
+      <namePart>U.S. Govt. Print. Off.</namePart>
+    </agent>
+    <dateIssued>[1947]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xvi, 1442 p. 27 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[ed. by Velma H. Cassidy]</note>
+  <note>"The documents ... were selected from a set compiled at the conference for the use of Mr. Byrnes and corrected by pen in accordance with documentary corrigenda issued there."</note>
+  <subject authority="lcsh">
+    <topic>World War, 1939-1945</topic>
+    <topic>Peace</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1939-1945</topic>
+    <genre>Treaties</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1939-1945</topic>
+    <genre>Sources</genre>
+  </subject>
+  <classification authority="lcc">D814.565 .A5</classification>
+  <classification authority="ddc">940.53141</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Conference series</title>
+      <partNumber>103</partNumber>
+    </titleInfo>
+    <name type="corporate">
+      <namePart>Voice of America (Organization).</namePart>
+      <namePart/>
+    </name>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Department of State publication</title>
+      <partNumber>2868</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">48045521</identifier>
+  <identifier type="oclc">355330</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">720713</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608020303.5</recordChangeDate>
+    <recordIdentifier>7887410</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Heart to heart</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Thomas, Velma.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oku</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2011</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Mustang, OK</placeTerm>
+    </place>
+    <agent>
+      <namePart>Tate Music Group</namePart>
+    </agent>
+    <dateIssued>[2011]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc (34 min.) : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Heart to heart -- I know Your love -- Living waters -- I praise and worship You -- Trust in me -- Praise the Lord -- Speak over me Lord -- You'll never know.</tableOfContents>
+  <note type="statement of responsibility">Velma Thomas.</note>
+  <note>Compact disc.</note>
+  <note>Lyrics on insert.</note>
+  <note type="performers">Velma Thomas, vocals ; with various performers.</note>
+  <subject authority="lcsh">
+    <topic>Gospel music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Contemporary Christian music</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00945026">
+    <topic>Gospel music</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00876620">
+    <topic>Contemporary Christian music</topic>
+  </subject>
+  <classification authority="lcc">SDC 68063</classification>
+  <identifier type="lccn">2016622305</identifier>
+  <identifier type="issue number">TMG-13582 Tate Music Group</identifier>
+  <identifier type="oclc">743238083</identifier>
+  <identifier type="upc">812517019495</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">IEP</recordContentSource>
+    <recordCreationDate encoding="marc">160629</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607071715.5</recordChangeDate>
+    <recordIdentifier>19157757</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>These are our ancestors</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bosworth, Velma Hockett,</namePart>
+    <namePart type="date">1904-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">wau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Lacey, Wash.] (314 Chambers Lake Dr., Lacey 98503)</placeTerm>
+    </place>
+    <agent>
+      <namePart>V.H. Bosworth</namePart>
+    </agent>
+    <dateIssued>1985</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>2 v. : ill. ; 28 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Incomplete contents">pt. 1. Bosworth -- pt. 2. Hockett.</tableOfContents>
+  <note type="statement of responsibility">Velma Hockett Bosworth.</note>
+  <note>Includes bibliographies and indexes.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Bosworth family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Hockett family.</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">CS71.B748  1985a</classification>
+  <classification authority="ddc" edition="19">929/.2/0973</classification>
+  <identifier type="lccn">86141340</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">860407</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607155549.8</recordChangeDate>
+    <recordIdentifier>3829548</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>She, the adventuress</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Crayder, Dorothy.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Ilsley, Velma,</namePart>
+    <role>
+      <roleTerm type="text">illus</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Atheneum</namePart>
+    </agent>
+    <dateIssued>1973</dateIssued>
+    <edition>[1st ed.]</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>188 p. illus. 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">The experiences of Maggie's ten days on a ship as she travels from the United States to Italy to visit her aunt.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Illustrated by Velma Ilsley.</note>
+  <subject authority="lcshac">
+    <topic>Voyages and travels</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ7.C8597 Sh</classification>
+  <classification authority="ddc">[Fic]</classification>
+  <identifier type="lccn">72086931</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">730523</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607104439.4</recordChangeDate>
+    <recordIdentifier>2188626</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Tobuk, reindeer herder</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kvale, Velma R.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1968</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Minneapolis</placeTerm>
+    </place>
+    <agent>
+      <namePart>T. S. Denison</namePart>
+    </agent>
+    <dateIssued>[1968]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>112 p. illus. 25 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">An Alaskan Eskimo boy works with his father, grandfather, and older brother herding the reindeer, moving their home, and fighting wolves, and visits family friends from whom he learns about life near the sea.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Velma R. Kvale.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ak</geographicCode>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Eskimos</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>Alaska</geographic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ7.K974 To</classification>
+  <classification authority="ddc">[Fic]</classification>
+  <identifier type="lccn">68018117</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850910</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607140143.2</recordChangeDate>
+    <recordIdentifier>2648314</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Time for Lissa</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Caudill, Rebecca,</namePart>
+    <namePart type="date">1899-1985</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Ilsley, Velma,</namePart>
+    <role>
+      <roleTerm type="text">illus</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1959</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>T. Nelson</namePart>
+    </agent>
+    <dateIssued>[1959]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>139 p. illus. 23 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">A nine-year-old orphan has been promised that her week with the president of the orphanage board will be better than her favorite fairy tale, but everything starts out badly, until she meets a grandma "with all sorts of wonderful attachments."</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Drawings by Velma Ilsley.</note>
+  <subject authority="lcshac">
+    <topic>Orphans</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ7.C274 Ti</classification>
+  <classification authority="ddc">[Fic]</classification>
+  <identifier type="lccn">59010495</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850828</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608012628.1</recordChangeDate>
+    <recordIdentifier>749633</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>After weeping, a song</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Stevens, Velma Darbo.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">tnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1980</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Nashville, Tenn</placeTerm>
+    </place>
+    <agent>
+      <namePart>Broadman Press</namePart>
+    </agent>
+    <dateIssued>c1980</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>164 p. ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Velma Darbo Brown.</note>
+  <note type="bibliography">Bibliography: p. 163-164.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Stevens, Velma Darbo.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Bereavement</topic>
+    <topic>Religious aspects</topic>
+    <topic>Christianity</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Grief</topic>
+    <topic>Religious aspects</topic>
+    <topic>Christianity</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Consolation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Widows</topic>
+    <geographic>United States</geographic>
+    <topic>Biography</topic>
+  </subject>
+  <classification authority="lcc">BV4905.2 .S727 1980</classification>
+  <classification authority="ddc" edition="19">155.9/37</classification>
+  <identifier type="isbn" invalid="yes">080545424X</identifier>
+  <identifier type="lccn">79053321</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">800829</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607115629.1</recordChangeDate>
+    <recordIdentifier>2282576</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sing out, Charley!</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hodges, Margaret,</namePart>
+    <namePart type="date">1911-2005</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Ilsley, Velma,</namePart>
+    <role>
+      <roleTerm type="text">illus</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1968</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Farrar, Straus &amp; Giroux</namePart>
+    </agent>
+    <dateIssued>[1968]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>93 p. illus. 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Charley's choice of Christmas gifts helps him to find the true spirit of the holiday season.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Illustrated by Velma Ilsley.</note>
+  <subject authority="lcshac">
+    <topic>Christmas</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ7.H664 Si</classification>
+  <classification authority="ddc">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>An Ariel book</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">68023752</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850926</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607170441.5</recordChangeDate>
+    <recordIdentifier>4540208</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>What's a cousin?</title>
+    <subTitle>Illustrated by Velma Ilsley</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Olds, Helen Diehl,</namePart>
+    <namePart type="date">1895-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1962</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Knopf</namePart>
+    </agent>
+    <dateIssued>[1962]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) illus. 22 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">PZ7.O46 Wk</classification>
+  <identifier type="lccn">62009466</identifier>
+  <identifier type="oclc">1353517</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">750523</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608033815.9</recordChangeDate>
+    <recordIdentifier>8906718</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Where the River Shannon flows ; Velma - Capriccio</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Where the River Shannon flows</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Velma - Capriccio</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">19uu</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">United States : </placeTerm>
+    </place>
+    <agent>
+      <namePart>Edison</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc :  analog, 78 rpm, mono. ;  10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">shellac</form>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">78 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">coarse groove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">mono</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Where the River Shannon flows /  James I. Russell (Bohumir Kryl; Paul Suerth, harpist)  (Coronet solo) --  Velma - Capriccio /  Leon Rosebrook (Rudy Wiedoeft)  (Saxophone w/orch.).</tableOfContents>
+  <note>MARC record derived from legacy system without cataloger review.</note>
+  <note type="performers">Bohumir Kryl; Paul Suerth, harpist ; Rudy Wiedoeft</note>
+  <classification authority="lcc">Edison 80578</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Where the River Shannon flows</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Velma - Capriccio</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2026610989</identifier>
+  <identifier type="issue number">80578 Edison</identifier>
+  <identifier type="matrix number">6103-C-1 Edison</identifier>
+  <identifier type="matrix number">7376-A-1 Edison</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">260522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260522165017.4</recordChangeDate>
+    <recordIdentifier>in00024732818</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Martin legacy</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Vollmer, Velma Martin,</namePart>
+    <namePart type="date">1930-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1986</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Hibbing, MN (R.R. 1, Hibbing 55746)</placeTerm>
+    </place>
+    <agent>
+      <namePart>V.M. Vollmer</namePart>
+    </agent>
+    <dateIssued>c1986</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>289 p. : ill. ; 28 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Velma Martin Vollmer.</note>
+  <note type="bibliography">Bibliography: p. 284.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+    <geographicCode authority="marcgac">e-ur---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Martin family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Soviet Union</geographic>
+    <topic>Genealogy</topic>
+  </subject>
+  <classification authority="lcc">CS71.M38  1986a</classification>
+  <classification authority="ddc" edition="19">929/.2/0973</classification>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/toc/fy0709/87107391.html</url>
+  </location>
+  <identifier type="lccn">87107391</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">870128</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607134011.5</recordChangeDate>
+    <recordIdentifier>2425446</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Shakespeare, Catholicism, and romance</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Richmond, Velma Bourgeois.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2000</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Continuum,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2000.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (242 pages) : illustrations.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Velma Bourgeois Richmond.</note>
+  <note type="bibliography">Includes bibliographical references (pages [225]-229) and index.</note>
+  <note>Description based on print version record; resource not viewed.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-uk-en</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Shakespeare, William,</namePart>
+      <namePart type="date">1564-1616</namePart>
+    </name>
+    <topic>Tragicomedies</topic>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Shakespeare, William,</namePart>
+      <namePart type="date">1564-1616</namePart>
+    </name>
+    <topic>Religion</topic>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Catholic Church</namePart>
+    </name>
+    <topic>In literature</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Christianity and literature</topic>
+    <geographic>England</geographic>
+    <topic>History</topic>
+    <temporal>16th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Christianity and literature</topic>
+    <geographic>England</geographic>
+    <topic>History</topic>
+    <temporal>17th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Christian drama, English</topic>
+    <topic>History and criticism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Medievalism</topic>
+    <geographic>England</geographic>
+    <topic>History</topic>
+    <temporal>16th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Medievalism</topic>
+    <geographic>England</geographic>
+    <topic>History</topic>
+    <temporal>17th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Catholics</topic>
+    <geographic>England</geographic>
+    <topic>History</topic>
+    <temporal>16th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Catholics</topic>
+    <geographic>England</geographic>
+    <topic>History</topic>
+    <temporal>17th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Catholics</topic>
+    <geographic>England</geographic>
+    <topic>Intellectual life</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Romances, English</topic>
+    <topic>History and criticism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Tragicomedy</topic>
+    <topic>History and criticism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Catholics in literature</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Religion in literature</topic>
+  </subject>
+  <classification authority="lcc">PR2981.5</classification>
+  <classification authority="ddc" edition="21">822.3/3</classification>
+  <relatedItem type="otherFormat" otherType="Print Version:" displayLabel="Print Version:">
+    <titleInfo>
+      <title>Shakespeare, Catholicism, and romance</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Continuum, 2000</publisher>
+    </originInfo>
+    <identifier type="isbn">0826412092</identifier>
+    <identifier type="local">(DLC) 99040184</identifier>
+  </relatedItem>
+  <identifier type="isbn">9781474247498</identifier>
+  <identifier type="isbn" invalid="yes">0826412092</identifier>
+  <identifier type="lccn">2024728285</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240826</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607132204.4</recordChangeDate>
+    <recordIdentifier>23979602</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Miss Jellytot's visit</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hunt, Mabel Leigh,</namePart>
+    <namePart type="date">1892-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Ilsley, Velma,</namePart>
+    <role>
+      <roleTerm type="text">illus</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1955</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Philadelphia</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lippincott</namePart>
+    </agent>
+    <dateIssued>[c1955]</dateIssued>
+    <edition>[1st ed.]</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>126 p. illus. 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Envious of the treatment her parents give to their guests, a nine-year-old girl arranges to be Miss Jellytot, a thirty-year-old college chum on a six-day visit, but wishes the whole time that she were nine-year-old Katie.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Illustrated by Velma Ilsley.</note>
+  <subject authority="lcshac">
+    <topic>Family life</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ7.H916 Mj</classification>
+  <classification authority="ddc">[Fic]</classification>
+  <identifier type="lccn">55005647</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850809</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607140036.6</recordChangeDate>
+    <recordIdentifier>2637800</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Shakespeare, Catholicism, and romance</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Richmond, Velma Bourgeois.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Continuum</namePart>
+    </agent>
+    <dateIssued>2000</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>242 p. : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Velma Bourgeois Richmond.</note>
+  <note type="bibliography">Includes bibliographical references (p. [225]-229) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-uk-en</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Shakespeare, William,</namePart>
+      <namePart type="date">1564-1616</namePart>
+    </name>
+    <topic>Tragicomedies</topic>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Shakespeare, William,</namePart>
+      <namePart type="date">1564-1616</namePart>
+    </name>
+    <topic>Religion</topic>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Catholic Church</namePart>
+    </name>
+    <topic>In literature</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Christianity and literature</topic>
+    <geographic>England</geographic>
+    <topic>History</topic>
+    <temporal>16th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Christianity and literature</topic>
+    <geographic>England</geographic>
+    <topic>History</topic>
+    <temporal>17th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Christian drama, English</topic>
+    <topic>History and criticism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Medievalism</topic>
+    <geographic>England</geographic>
+    <topic>History</topic>
+    <temporal>16th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Medievalism</topic>
+    <geographic>England</geographic>
+    <topic>History</topic>
+    <temporal>17th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Catholics</topic>
+    <geographic>England</geographic>
+    <topic>History</topic>
+    <temporal>16th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Catholics</topic>
+    <geographic>England</geographic>
+    <topic>History</topic>
+    <temporal>17th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Catholics</topic>
+    <geographic>England</geographic>
+    <topic>Intellectual life</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Romances, English</topic>
+    <topic>History and criticism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Tragicomedy</topic>
+    <topic>History and criticism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Catholics in literature</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Religion in literature</topic>
+  </subject>
+  <classification authority="lcc">PR2981.5 .R53 2000</classification>
+  <classification authority="ddc" edition="21">822.3/3</classification>
+  <identifier type="isbn">0826412092</identifier>
+  <identifier type="isbn">9780826412096</identifier>
+  <identifier type="lccn">99040184</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">990804</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175947.9</recordChangeDate>
+    <recordIdentifier>11768819</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Velma"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

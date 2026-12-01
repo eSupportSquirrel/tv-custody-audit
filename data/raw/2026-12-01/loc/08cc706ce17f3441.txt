@@ -1,0 +1,3141 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>13662</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kellogg, Stephen.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Sixers (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2009</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Santa Monica, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Vanguard</namePart>
+    </agent>
+    <dateIssued>p2009</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">The bear -- A (with love) -- Shady Esperanto and the young hearts -- See yourself -- Oh Adeline -- Dying wish of a teenager -- All part of the show -- Satisfied man -- My old man -- Do -- Lonely in Columbus -- Mabeline -- Born in the spring.</tableOfContents>
+  <note type="statement of responsibility">Stephen Kellogg and the Sixers.</note>
+  <note>Compact disc.</note>
+  <note type="performers">Stephen Kellogg, vocals, guitar ; Sixers.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Folk-rock music</topic>
+  </subject>
+  <classification authority="lcc">SDC 11207</classification>
+  <identifier type="lccn">2012616768</identifier>
+  <identifier type="issue number">79902-2 Vanguard</identifier>
+  <identifier type="oclc">440804325</identifier>
+  <identifier type="upc">015707990226</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">IMD</recordContentSource>
+    <recordCreationDate encoding="marc">120202</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607045502.9</recordChangeDate>
+    <recordIdentifier>17146617</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Briggs, Raymond.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Random House</namePart>
+    </agent>
+    <dateIssued>1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill. ; 37 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Tilly has an exhausting day when an enormous white bear, which no-one else can see, comes to live with her.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Raymond Briggs.</note>
+  <subject authority="lcshac">
+    <topic>Bears</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Imagination</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ7.B7646 Be 1994</classification>
+  <classification authority="ddc" edition="20">[E]</classification>
+  <identifier type="isbn">0679869441</identifier>
+  <identifier type="isbn">9780679869443</identifier>
+  <identifier type="lccn">94008734</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/random057/94008734.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/random0410/94008734.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">940224</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607033022.0</recordChangeDate>
+    <recordIdentifier>1595760</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Krivak, Andrew,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Bellevue Literary Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2020.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>221 pages ; 20 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"In an Edenic future, a girl and her father live close to the land in the shadow of a lone mountain. They possess a few remnants of civilization: some books, a pane of glass, a set of flint and steel, a comb. The father teaches the girl how to fish and hunt, the secrets of the seasons and the stars. He is preparing her for an adulthood in harmony with nature, for they are the last two left. But when the girl suddenly finds herself alone in an unknown landscape, it is a bear that will lead her back home through a vast wilderness, which offers the greatest lessons of all, if she can only learn to listen. A cautionary tale of human fragility, of love and loss, The Bear is a stunning tribute to the beauty of nature's dominion"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Andrew Kriva&#x301;k.</note>
+  <classification authority="lcc">PS3561.R569 B43 2020</classification>
+  <classification authority="ddc" edition="23">813/.54</classification>
+  <identifier type="isbn">9781942658702</identifier>
+  <identifier type="isbn" invalid="yes">9781942658719</identifier>
+  <identifier type="lccn">2018061687</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190104</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607092245.8</recordChangeDate>
+    <recordIdentifier>20799594</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Camp, Joaqui&#x301;n,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2027</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Concord :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Barefoot Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2027.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"When a teddy bear named Oscar accidentally falls into a lake during a boat trip, his friends fear he is lost forever - but he's actually been pulled into an adventure with mermaids, skeleton pirates, a sea monster, and a trident-wielding king!"-- Provided by publisher.</abstract>
+  <targetAudience displayLabel="Audience">Ages 3-5 Barefoot Books</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Joaqui&#x301;n Camp.</note>
+  <identifier type="isbn">9798898593841</identifier>
+  <identifier type="isbn">9798898594053</identifier>
+  <identifier type="isbn" invalid="yes">9798898594114</identifier>
+  <identifier type="lccn">2026949099</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260808</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260808165928.2</recordChangeDate>
+    <recordIdentifier>in00024826304</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Bear &amp; Mr. Bear</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Mr. Bear &amp; the bear</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Bear and Mr. Bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Thomas, Frances,</namePart>
+    <namePart type="date">1943-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Brown, Ruth,</namePart>
+    <namePart type="date">1941-</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dutton Children's Books</namePart>
+    </agent>
+    <dateIssued>1995</dateIssued>
+    <edition>1st American ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill. ; 27 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">A grumpy old man, nicknamed Mr. Bear, discovers a dancing bear in a carnival.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Frances Thomas ; pictures by Ruth Brown.</note>
+  <note>"Originally published in Great Britain 1994 by Andersen Press Ltd., London"--Page facing t.p.</note>
+  <note>Originally published as: Mr. Bear &amp; the bear.</note>
+  <subject authority="lcshac">
+    <topic>Bears</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Animal welfare</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.T36665 Be 1995</classification>
+  <classification authority="ddc" edition="20">[E]</classification>
+  <identifier type="isbn">0525453628</identifier>
+  <identifier type="isbn">9780525453628</identifier>
+  <identifier type="lccn">94013076</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">940524</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607152243.5</recordChangeDate>
+    <recordIdentifier>3486277</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ranger, Robin,</namePart>
+    <namePart type="date">1827-1900</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Methodist Episcopal Church.</namePart>
+    <namePart>Sunday School Union,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rbgenr">Juvenile literature-1866.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1866</dateIssued>
+    <copyrightDate encoding="marc">1866</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Sunday-School Union, 200 Mulberry-Street,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1866]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>64 pages : illustrations ; 11 cm</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Robin Ranger.</note>
+  <note type="ownership">LC copy is a copyright deposit: Mar. 16, 1861. DLC</note>
+  <subject authority="lcsh">
+    <topic>Bears</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">QL795.B4 F8</classification>
+  <identifier type="lccn">04034019</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821208</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608010457.7</recordChangeDate>
+    <recordIdentifier>7265424</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Woodley, Richard.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1984</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pocket Books</namePart>
+    </agent>
+    <dateIssued>c1984</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>222 p. ; 17 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Richard Woodley.</note>
+  <note>Based on a motion picture written by Michael Kane.</note>
+  <classification authority="lcc">CPB Box no. 1277 vol. 14</classification>
+  <identifier type="isbn">0671542818</identifier>
+  <identifier type="isbn">9780671542818</identifier>
+  <identifier type="lccn">98816703</identifier>
+  <identifier type="oclc">11274826</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">MOS</recordContentSource>
+    <recordCreationDate encoding="marc">841017</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040219.5</recordChangeDate>
+    <recordIdentifier>16402710</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Barghusen, Laura,</namePart>
+    <namePart type="date">1964-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1999</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">San Diego, Calif</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lucent Books</namePart>
+    </agent>
+    <dateIssued>c1999</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>96 p. : ill., maps ; 24 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Discusses the bears of the world and threats to their existence, such as hunting and international trade, habitat destruction, and captivity, as well as the future of bears.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Laura Barghusen.</note>
+  <note type="bibliography">Includes bibliographical references (p. 87-92) and index.</note>
+  <subject authority="lcsh">
+    <topic>Bears</topic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Endangered species</topic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Bears</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Endangered species</topic>
+  </subject>
+  <classification authority="lcc">QL737.C27 B357 1999</classification>
+  <classification authority="ddc" edition="21">599.78</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Endangered animals &amp; habitats</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Lucent overview series</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">1560063947</identifier>
+  <identifier type="isbn">9781560063940</identifier>
+  <identifier type="lccn">98050214</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">981113</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607042524.3</recordChangeDate>
+    <recordIdentifier>1673072</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Latty, Wendy,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Fiction.</genre>
+  <genre authority="fast">Juvenile works.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <copyrightDate encoding="marc">2014</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Mechanicsburg, Pa. :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Speckled Egg Press, Inc,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2018]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : color illustrations ; 28 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Wendy Latty's beautifully illustrated tale of a hungry black bear's adventure to find food  -- from the bear's perspective ..." --Page [4] of cover.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">illustrated by Wendy Latty.</note>
+  <note>First published in 2014.</note>
+  <subject authority="lcsh">
+    <topic>Bears</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00829302">
+    <topic>Bears</topic>
+  </subject>
+  <classification authority="lcc">PZ7.1.L3785 Be 2018</classification>
+  <classification authority="ddc" edition="23">[E]</classification>
+  <identifier type="isbn">9781620063958</identifier>
+  <identifier type="isbn">1620063956</identifier>
+  <identifier type="lccn">2020430139</identifier>
+  <identifier type="oclc">974490256</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">PHA</recordContentSource>
+    <recordCreationDate encoding="marc">210318</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607104914.3</recordChangeDate>
+    <recordIdentifier>21949463</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>bear</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Ours. English</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Pouyanne, The&#x301;re&#x300;se.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Oxenham, Patrick,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">flu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1983</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Windermere, FL</placeTerm>
+    </place>
+    <agent>
+      <namePart>Rourke Enterprises</namePart>
+    </agent>
+    <dateIssued>c1983</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[28] p. : col. ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Follows the life of a brown bear cub from his birth in his mother's den during the winter to their hibernation together during his second winter.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">illustrated by Patrick Oxenham.</note>
+  <note>Translation of: L'ours.</note>
+  <note>Reprint. Originally published: London : Macdonald Educational, 1978.</note>
+  <subject authority="lcsh">
+    <topic>Brown bear</topic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Brown bears</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Bears</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Animal infancy</topic>
+  </subject>
+  <classification authority="lcc">QL737.C27 P65513 1983</classification>
+  <classification authority="ddc" edition="19">599.74/446</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Animal world</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0865928657</identifier>
+  <identifier type="isbn">9780865928657</identifier>
+  <identifier type="lccn">83011014</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830524</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606220925.4</recordChangeDate>
+    <recordIdentifier>1405996</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Salvatore, R. A.,</namePart>
+    <namePart type="date">1959-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Fantasy fiction, American.</genre>
+  <genre authority="gsafd">Fantasy fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Tor</namePart>
+    </agent>
+    <dateIssued>2010</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>447 p. : maps ; 25 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">The war of Honce drags on, and the roads and seas are littered with bodies. Trapped, Dame Gwydre and Father Artolivan concoct a desperate plot to join forces with Laird Ethelbert and Bransen seeks to extricate himself from the selfish goals of all the combatants, including his old nemesis, Bannagran--the Bear of Honce and the man who slew his adoptive father.</abstract>
+  <note type="statement of responsibility">R.A. Salvatore.</note>
+  <note>"A Tom Doherty Associates book."</note>
+  <subject authority="lcsh">
+    <topic>Imaginary wars and battles</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3569.A462345 B43 2010</classification>
+  <classification authority="ddc" edition="22">813/.54</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Saga of the first king</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Salvatore, R. A.,</namePart>
+      <namePart type="date">1959-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780765317919</identifier>
+  <identifier type="isbn">0765317915</identifier>
+  <identifier type="lccn">2010032593</identifier>
+  <identifier type="oclc">471818791</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">100805</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040023.8</recordChangeDate>
+    <recordIdentifier>16377830</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Walton, William,</namePart>
+    <namePart type="date">1902-1983</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Dehn, Paul,</namePart>
+    <namePart type="date">1912-1976</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">lbt</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Jones, Della.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Opie, Alan.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Shirley-Quirk, John.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Hickox, Richard,</namePart>
+    <namePart type="date">1948-2008</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">cnd</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Northern Sinfonia.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1993</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Colchester, Essex, England</placeTerm>
+    </place>
+    <agent>
+      <namePart>Chandos</namePart>
+    </agent>
+    <dateIssued>p1993</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="accompanying material">
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <language objectPart="accompanying material">
+    <languageTerm authority="iso639-2b" type="code">ger</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc (53 min., 18 sec.) : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">William Walton.</note>
+  <note>Libretto by Paul Dehn; based on The bear by Anton Chekhov.</note>
+  <note>Compact disc.</note>
+  <note>Text in English and program notes in English with French and German translations (27 p.) inserted in container.</note>
+  <note type="performers">Della Jones, mezzo-soprano ; Alan Opie, baritone ; John Shirley-Quirk, bass ; Northern Sinfonia ; Richard Hickox, conductor.</note>
+  <note type="venue">Recorded in St. Nicholas' Hospital, Gosforth, Mar. 14-15, 1993.</note>
+  <subject authority="lcsh">
+    <topic>Operas</topic>
+  </subject>
+  <classification authority="lcc">SDC 04976</classification>
+  <relatedItem>
+    <titleInfo>
+      <title>Medved&#x2B9;</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Chekhov, Anton Pavlovich,</namePart>
+      <namePart type="date">1860-1904</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Works. 1990</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Walton, William,</namePart>
+      <namePart type="date">1902-1983</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">94774824</identifier>
+  <identifier type="issue number">CHAN 9245 Chandos</identifier>
+  <identifier type="oclc">30093725</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">ODa</recordContentSource>
+    <recordCreationDate encoding="marc">940406</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607224207.0</recordChangeDate>
+    <recordIdentifier>5731889</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Big bear, little bear</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Brave (Motion picture</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Amerikaner, Susan.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Disney Storybook Artists.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Film novelizations.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Random House</namePart>
+    </agent>
+    <dateIssued>c2012</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>32 p. : col. ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Princess Merida sees big bears and little bears. What opposites do you see?"--P. [4] of cover.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Susan Amerikaner ; illustrated by the Disney Storybook Artists.</note>
+  <note>At head of title: Disney/Pixar Brave.</note>
+  <subject authority="lcsh">
+    <topic>Princesses</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Polarity</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.A4997 Bi 2012</classification>
+  <classification authority="ddc" edition="23">[E]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Step into reading. Step 1, ready to read</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0329924680</identifier>
+  <identifier type="isbn">9780329924683</identifier>
+  <identifier type="isbn">0736429158</identifier>
+  <identifier type="isbn">9780736429153</identifier>
+  <identifier type="isbn">0736481087</identifier>
+  <identifier type="isbn">9780736481083</identifier>
+  <identifier type="lccn">2011287824</identifier>
+  <identifier type="oclc">753624383</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">120706</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607051131.2</recordChangeDate>
+    <recordIdentifier>17375896</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Salvatore, R. A.,</namePart>
+    <namePart type="date">1959-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Dettweiler, Johann.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">drt</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">adp</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-nonmusical</typeOfResource>
+  <genre authority="marcgt">fiction</genre>
+  <genre authority="rdacontent">spoken word</genre>
+  <genre authority="gsafd">Fantasy fiction.</genre>
+  <genre authority="lcgft">Audiobooks.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mdu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Bethesda, MD]</placeTerm>
+    </place>
+    <agent>
+      <namePart>GraphicAudio</namePart>
+    </agent>
+    <dateIssued>p2012</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>8 sound discs (8 hr.) : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <abstract type="Summary">The war of Honce drags on, and the roads and seas are littered with bodies. Dame Gwydre and Father Artolivan concoct a desperate plot to join forces with Laird Ethelbert, the lesser of two vicious evils. But Ethelbert's paid assassins slew Sequin and nearly did the same to Bransen. Bannagran is the Bear of Honce and the man who slew his adoptive father, a darker image of his own heart. Allies and battle lines become tangled, as old friends become enemies and old enemies become allies.</abstract>
+  <note type="statement of responsibility">R. A. Salvatore.</note>
+  <note>Unabridged.</note>
+  <note>Compact discs.</note>
+  <note>In container (14 x 17 cm.).</note>
+  <note type="creation/production credits">Directed by Johann Dettweiler ; producers, Richard Rohan and Duane Beeman ; book adapted by Johann Dettweiler.</note>
+  <note type="performers">Read by a full cast.</note>
+  <subject authority="lcsh">
+    <topic>Imaginary wars and battles</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">RZC 2790</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The saga of the first king</title>
+      <partNumber>4</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781599509167</identifier>
+  <identifier type="isbn">1599509164</identifier>
+  <identifier type="lccn">2013621681</identifier>
+  <identifier type="oclc">811859159</identifier>
+  <identifier type="upc">882185011237</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">TEFMT</recordContentSource>
+    <recordCreationDate encoding="marc">130702</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607054234.4</recordChangeDate>
+    <recordIdentifier>17799713</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Walton, William,</namePart>
+    <namePart type="date">1902-1983</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Dehn, Paul.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Sinclair, Monica,</namePart>
+    <namePart type="date">1925-2002</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Shaw, John,</namePart>
+    <namePart type="date">1924-2003</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Lumsden, Norman.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Lockhart, James,</namePart>
+    <namePart type="date">1930-</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">cnd</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>English Chamber Orchestra.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1967</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Middlesex, England]</placeTerm>
+    </place>
+    <agent>
+      <namePart>EMI His Master's Voice</namePart>
+    </agent>
+    <dateIssued>p1967</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : analog, 33 1/3 rpm, stereo. ; 12 in. + 1 pamphlet ([3] p. : ill. ; 29 cm.)</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Walton ; Tchekov adapted Dehn.</note>
+  <note>Opera in one act.</note>
+  <note>Program notes on container by Paul Dehn and English libretto inserted in container.</note>
+  <note type="performers">Monica Sinclair, mezzo-soprano ; John Shaw, baritone ; Norman Lumsden, bass ; English Chamber Orchestra ; James Lockhart, conductor.</note>
+  <subject authority="lcsh">
+    <topic>Operas</topic>
+  </subject>
+  <classification authority="lcc">EMI His Master's Voice SAN 192</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Angel series</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem>
+    <titleInfo>
+      <title>Medved&#x2B9;</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Chekhov, Anton Pavlovich,</namePart>
+      <namePart type="date">1860-1904</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">99577802</identifier>
+  <identifier type="issue number">SAN 192 EMI His Master's Voice</identifier>
+  <identifier type="oclc">18132577</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">LDL</recordContentSource>
+    <recordCreationDate encoding="marc">880624</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606182426.6</recordChangeDate>
+    <recordIdentifier>12055388</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mr Bear &amp; the bear</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Mr Bear and the bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Thomas, Frances,</namePart>
+    <namePart type="date">1943-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Brown, Ruth,</namePart>
+    <namePart type="date">1941-</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Andersen Press</namePart>
+    </agent>
+    <dateIssued>1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill. ; 28 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">A grumpy old man rescues a dancing bear from a horrid life and takes him home to live on his large estate, thereby making life better for both of them.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">story by Frances Thomas ; pictures by Ruth Brown.</note>
+  <subject authority="lcshac">
+    <topic>Bears</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Animal welfare</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.T36665 Mr 1994</classification>
+  <classification authority="ddc" edition="20">[E]</classification>
+  <identifier type="isbn">0862645042</identifier>
+  <identifier type="isbn">9780862645045</identifier>
+  <identifier type="lccn">95227476</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">951128</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607152550.5</recordChangeDate>
+    <recordIdentifier>3519250</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Crewe, Sabrina.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Morton, Robert,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">txu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1997</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Austin, Tex</placeTerm>
+    </place>
+    <agent>
+      <namePart>Raintree Steck-Vaughn</namePart>
+    </agent>
+    <dateIssued>c1997</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>32 p. : col. ill., col. map ; 21 x 24 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Describes the habitat, food, and life cycle of the black bear.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Sabrina Crewe ; [illustrated by Robert Morton].</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Bears</topic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Black bear</topic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Bears</topic>
+    <topic>Life cycles</topic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Black bear</topic>
+    <topic>Life cycles</topic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>American black bears</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Bears</topic>
+  </subject>
+  <classification authority="lcc">QL737.C27 C745 1997</classification>
+  <classification authority="ddc" edition="20">599.74/446</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Life cycles</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Crewe, Sabrina.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">0817243674</identifier>
+  <identifier type="isbn">081726230X</identifier>
+  <identifier type="isbn">9780817243678</identifier>
+  <identifier type="lccn">96004845</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960118</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606174534.5</recordChangeDate>
+    <recordIdentifier>1160872</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Berenstain Bears big bear, small bear</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Big bear, small bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Berenstain, Stan,</namePart>
+    <namePart type="date">1923-2005</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Berenstain, Jan,</namePart>
+    <namePart type="date">1923-2012</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Random House</namePart>
+    </agent>
+    <dateIssued>2003</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>32 p. : col. ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Papa and Brother Bear demonstrate the difference between big and small with a variety of objects from hats and heads to suits of clothes.</abstract>
+  <targetAudience authority="marctarget">preschool</targetAudience>
+  <note type="statement of responsibility">The Berenstains.</note>
+  <subject authority="lcshac">
+    <topic>Size</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Bears</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.B4483 Bemjf 2003</classification>
+  <classification authority="ddc" edition="21">[E]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Step into reading</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0679887172</identifier>
+  <identifier type="isbn">0679987177</identifier>
+  <identifier type="isbn">9780679887171</identifier>
+  <identifier type="isbn">9780679987178</identifier>
+  <identifier type="lccn">2002013338</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0612/2002013338-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0612/2002013338-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020820</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606194138.4</recordChangeDate>
+    <recordIdentifier>12901077</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>bear</title>
+    <subTitle>The clown</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Clown</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rebikov, Vladimir.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mou</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1964</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Saint Louis</placeTerm>
+    </place>
+    <agent>
+      <namePart>Art Publication Society</namePart>
+    </agent>
+    <dateIssued>[1964]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[5] p. cm.</extent>
+  </physicalDescription>
+  <note>For piano.</note>
+  <subject authority="lcsh">
+    <topic>Piano music</topic>
+    <genre>Teaching pieces</genre>
+    <genre>Juvenile</genre>
+  </subject>
+  <classification authority="lcc">MT245 .A823 no. 430-2</classification>
+  <relatedItem>
+    <titleInfo>
+      <title>Clown</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Rebikov, Vladimir.</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Progressive series compositions</title>
+      <partNumber>430-2</partNumber>
+    </titleInfo>
+    <name type="corporate">
+      <namePart>Art Publication Society.</namePart>
+      <namePart/>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">unk84101125</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">841115</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608001715.9</recordChangeDate>
+    <recordIdentifier>6753050</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rylant, Cynthia,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>McDaniels, Preston,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Beach Lane Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2018]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>47 pages : illustrations ; 24 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">After a long winter, the mice Whistler and Lila invite a sleepy bear to have breakfast at the lighthouse, but when he falls asleep in the garden for forty-three days, they realize he might not be done hibernating.</abstract>
+  <targetAudience displayLabel="Interest age level">Ages 6-10.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Cynthia Rylant ; illustrated by Preston McDaniels.</note>
+  <subject authority="lcshac">
+    <topic>Bears</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Hibernation</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Animals</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Lighthouses</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Seashore</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Animals / Mice, Hamsters, Guinea Pigs, etc</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Family / General (see also headings under Social Issues)</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Action &amp; Adventure / General</topic>
+  </subject>
+  <classification authority="lcc">PZ7.R982 Be 2018</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <classification authority="bisacsh">JUV002180 JUV013000 JUV001000</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The lighthouse family</title>
+      <partNumber>8</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781481460286</identifier>
+  <identifier type="isbn" invalid="yes">9781481460309 (e-book)</identifier>
+  <identifier type="lccn">2017015041</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170613</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607075656.8</recordChangeDate>
+    <recordIdentifier>19705203</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rylant, Cynthia,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>McDaniels, Preston,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Beach Lane Books paperback edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York,</placeTerm>
+    </place>
+    <agent>
+      <namePart>Beach Lane Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2019.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>47 pages : illustrations ; 20 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">After a long winter, the mice Whistler and Lila invite a sleepy bear to have breakfast at the lighthouse, but when he falls asleep in the garden for forty-three days, they realize he might not be done hibernating.</abstract>
+  <targetAudience displayLabel="Interest age level">Ages 6-10.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Cynthia Rylant ; illustrated by Preston McDaniels.</note>
+  <subject authority="lcshac">
+    <topic>Bears</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Hibernation</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Animals</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Lighthouses</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Seashore</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.R982 Be 2019</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The lighthouse family</title>
+      <partNumber>8</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781481460293</identifier>
+  <identifier type="isbn">1481460293</identifier>
+  <identifier type="lccn">2019299883</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190705</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607094019.1</recordChangeDate>
+    <recordIdentifier>21054715</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Bear</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1984</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">motion picture</form>
+    <extent>6 reels : sd., col. ; 35 mm. ref print.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">produced by Larry G. Spangler ; directed by Richard C. Sarafian.</note>
+  <note>Copyright: PUB 28Sep84; REG 15Mar85; PA252-453.</note>
+  <note>Copyright notice on film: "The Bear" Productions, Inc. ; 1984.</note>
+  <note>Reference source used: copyright data sheet.</note>
+  <note type="acquisition">Received: 08/08/85; ref print; copyright deposit--no agree.; Copyright Collection.</note>
+  <classification authority="lcc">CGA 3744-3749 (ref print)</classification>
+  <identifier type="lccn">91721653</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">910415</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606174056.9</recordChangeDate>
+    <recordIdentifier>11559668</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Bear with me: the teddy bear</title>
+    <subTitle>a symposium</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bull, Peter,</namePart>
+    <namePart type="date">1912-1984</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hutchinson</namePart>
+    </agent>
+    <dateIssued>1969</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>200 p., 8 plates. illus., ports. 22 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Teddy bears</topic>
+  </subject>
+  <classification authority="lcc">GV1220.7 .B83</classification>
+  <classification authority="ddc">745.59/24</classification>
+  <identifier type="isbn">0090987306</identifier>
+  <identifier type="isbn">9780090987306</identifier>
+  <identifier type="lccn">70442272</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">700219</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607170523.1</recordChangeDate>
+    <recordIdentifier>4547189</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>collected stories of Greg Bear</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Short stories. Selections</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Bear, Greg,</namePart>
+    <namePart type="date">1951-2022</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Tor</namePart>
+    </agent>
+    <dateIssued>2002</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>653 p. ; 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Greg Bear.</note>
+  <note>"A Tom Doherty Associates book."</note>
+  <subject authority="lcsh">
+    <topic>Science fiction, American</topic>
+  </subject>
+  <classification authority="lcc">PS3552.E157 A6 2002</classification>
+  <classification authority="ddc" edition="21">813/.54</classification>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/hol051/2002020466.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/hol031/2002020466.html</url>
+  </location>
+  <location>
+    <url displayLabel="Table of contents" usage="primary display">http://www.loc.gov/catdir/toc/hol031/2002020466.html</url>
+  </location>
+  <identifier type="isbn">0765301601</identifier>
+  <identifier type="isbn">9780765301604</identifier>
+  <identifier type="lccn">2002020466</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/hol051/2002020466.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/hol031/2002020466.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020518</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606193059.6</recordChangeDate>
+    <recordIdentifier>12781004</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panda Bear meets the Grim Reaper</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Meets the Grim Reaper</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Title on container:">
+    <title>PB vs GR</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Panda Bear,</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Brooklyn, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Domino Recording,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2015]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc (52 min.) : digital : 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Sequential circuits -- Mr. Noah -- Davy Jones' locker -- Crosswords -- Butcher baker candlestick maker -- Boys latin -- Come to your senses -- Tropic of Cancer -- Shadow of the colossus -- Lonely wanderer -- Principe real -- Selfish gene -- Acid wash.</tableOfContents>
+  <note type="statement of responsibility">Panda Bear.</note>
+  <note>Compact disc.</note>
+  <note type="creation/production credits">Produced by Panda Bear &amp; Sonic Boom.</note>
+  <note type="performers">Panda Bear ; with accompanying musicians.</note>
+  <subject authority="lcsh">
+    <topic>Alternative rock music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Electronic music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Dub (Music)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Synthesizer music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Electronic dance music</topic>
+  </subject>
+  <classification authority="lcc">SDC 80336</classification>
+  <identifier type="lccn">2017618706</identifier>
+  <identifier type="issue number">WIGCD345 Domino</identifier>
+  <identifier type="oclc">897789972</identifier>
+  <identifier type="upc">887828034529</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">170307</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607074508.5</recordChangeDate>
+    <recordIdentifier>19542976</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>[Drawings of the Berenstain Bears--Papa Bear, Brother Bear and Sister Bear]</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Berenstain, Mike,</namePart>
+    <namePart type="date">1951-</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource collection="yes">still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <issuance>monographic</issuance>
+    <dateIssued>2003</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>6 drawings : porous point pen or Magic Marker on paper.</extent>
+  </physicalDescription>
+  <accessCondition type="restriction on access">Served by appointment (Unprocessed), To make a request, see "Access to Unprocessed Materials,"</accessCondition>
+  <accessCondition type="use and reproduction">Publication may be restricted. For general information see Copyright and Other Restrictions...,</accessCondition>
+  <note>Collection stored on site. Containers include: 1 MCD size container (partial).</note>
+  <note>This catalog record contains preliminary data.</note>
+  <note>Title devised by Library staff.</note>
+  <note type="acquisition">Gift; c/o Melanie S. Donovan Berenstain, Michael; (PR 13 CN 2003:145)</note>
+  <classification authority="lcc">Unprocessed in PR 13 CN 2003:145</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <identifier type="lccn">2010635052</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">100312</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607035345.2</recordChangeDate>
+    <recordIdentifier>16289378</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Bear essential</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1993</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Semiannual</frequency>
+    <place>
+      <placeTerm type="text">Portland, OR</placeTerm>
+    </place>
+    <agent>
+      <namePart>Orlo</namePart>
+    </agent>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+  </physicalDescription>
+  <identifier type="issn">1074-2700</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordCreationDate encoding="marc">941122</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175751.4</recordChangeDate>
+    <recordIdentifier>11737945</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Arkansaw bear</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Arkansaw bear and Elsie</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Paine, Albert Bigelow,</namePart>
+    <namePart type="date">1861-1937</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Ver Beck, Frank,</namePart>
+    <namePart type="date">1858-1933</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1929</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Philadelphia</placeTerm>
+    </place>
+    <agent>
+      <namePart>Henry Altemus company</namePart>
+    </agent>
+    <dateIssued>[c1929]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>p. cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">PZ7.P161 Ar12</classification>
+  <identifier type="lccn">29010439</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">810316</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608011153.8</recordChangeDate>
+    <recordIdentifier>7338653</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Bear Wesleyan</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Wesley foundation, California university.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Completely irregular</frequency>
+    <place>
+      <placeTerm type="text">Berkeley, Calif</placeTerm>
+    </place>
+    <dateIssued>[c1927-</dateIssued>
+    <frequency>Unknown</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v. illus. (incl. ports.) 22 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">BX8205 .B35</classification>
+  <identifier type="lccn">ca 27000242</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">900810</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606164442.6</recordChangeDate>
+    <recordIdentifier>10881935</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>bear book</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Pfloog, Jan.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1965</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Golden Press</namePart>
+    </agent>
+    <dateIssued>c1965</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[24] p. col. illus. 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Pictures and brief descriptions of black bears who eat blueberries, grizzly bears who like to fish, and polar bears who like to swim.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <subject authority="lcshac">
+    <topic>Bears</topic>
+  </subject>
+  <classification authority="lcc">PZ7.P4486 Be</classification>
+  <classification authority="ddc">[E]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>A Golden book for kindergarten</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">66009493</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850805</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607161824.1</recordChangeDate>
+    <recordIdentifier>4060140</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>dancing bear</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>[Composer unknown or not mentioned]</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>[n.p.[ c1910</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>p. cm.</extent>
+  </physicalDescription>
+  <note>Typewritten.</note>
+  <classification authority="lcc">ML50.Z99 D18 1910</classification>
+  <identifier type="lccn">unk84044592</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">841105</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606162436.7</recordChangeDate>
+    <recordIdentifier>10494586</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Boris the bear</title>
+  </titleInfo>
+  <typeOfResource collection="yes">text</typeOfResource>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1986</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+  </physicalDescription>
+  <recordInfo>
+    <recordCreationDate encoding="marc">260415</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260416130311.3</recordChangeDate>
+    <recordIdentifier>in00024551154</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Smokey the bear</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Comics (Graphic works)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1955</dateIssued>
+    <dateIssued encoding="marc" point="end">1958</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Completely irregular</frequency>
+    <place>
+      <placeTerm type="text">New York, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dell Pub. Co.</namePart>
+    </agent>
+    <dateIssued>1955-</dateIssued>
+    <frequency>Irregular</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>volumes : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustration</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Color content">polychrome</form>
+  </physicalDescription>
+  <note type="date/sequential designation">No. 653-</note>
+  <note type="date/sequential designation">Ceased in 1958?</note>
+  <note>Title from indicia.</note>
+  <note type="numbering">Four-color series designation appears after the indicia title without the Four-color series title in issues &lt;653, 708, 754, 818, 932&gt;.</note>
+  <subject authority="lcsh">
+    <topic>Smokey Bear</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Forest fires</topic>
+    <topic>Prevention and control</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00932156">
+    <topic>Forest fires</topic>
+    <topic>Prevention and control</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01121688">
+    <topic>Smokey Bear</topic>
+  </subject>
+  <classification authority="lcc">Comic Book 04124</classification>
+  <relatedItem type="succeeding">
+    <titleInfo>
+      <title>Smokey the Bear nature stories</title>
+    </titleInfo>
+    <identifier type="local">(DLC)sf 96093359</identifier>
+    <identifier type="local">(OCoLC)35000994</identifier>
+  </relatedItem>
+  <identifier type="lccn">sf 96093358</identifier>
+  <identifier type="oclc">31120287</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">EEM</recordContentSource>
+    <recordCreationDate encoding="marc">940915</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260830104835.8</recordChangeDate>
+    <recordIdentifier>11463583</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Grizzly bear</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">wau</placeTerm>
+    </place>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Completely irregular</frequency>
+    <place>
+      <placeTerm type="text">Bremerton</placeTerm>
+    </place>
+    <dateIssued>1921-</dateIssued>
+    <frequency>Unknown</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>p. cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">VA65.C3 A62</classification>
+  <identifier type="lccn">unk82036081</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">911207</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606164735.5</recordChangeDate>
+    <recordIdentifier>10942947</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>bear book</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Pfloog, Jan.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Golden Pleasure Books</namePart>
+    </agent>
+    <dateIssued>1966</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[24] p. col. illus. 21 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">PZ10.3.P342 Be2</classification>
+  <identifier type="lccn">66078546</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">810430</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608034141.9</recordChangeDate>
+    <recordIdentifier>8943316</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>flaming bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>McCracken, Harold,</namePart>
+    <namePart type="date">1894-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1951</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Philadelphia</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lippincott</namePart>
+    </agent>
+    <dateIssued>[1951]</dateIssued>
+    <edition>[1st ed.]</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>222 p. illus. 21 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">PZ10.3.M138 Fl</classification>
+  <identifier type="lccn">51011173</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">060129</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607161748.5</recordChangeDate>
+    <recordIdentifier>4055527</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>begging bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Allen, Philip Schuyler,</namePart>
+    <namePart type="date">1871-1937</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1932</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Chichago, Ill</placeTerm>
+    </place>
+    <agent>
+      <namePart>Reilly &amp; Lee company</namePart>
+    </agent>
+    <dateIssued>[c1932]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 p. l., 9-60 p. col. front., illus. (part col.) col. pl. 25 x 31 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">PZ10.3.A428 Be</classification>
+  <identifier type="lccn">32029689</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">810430</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608011256.9</recordChangeDate>
+    <recordIdentifier>7350000</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Arkansaw bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Paine, Albert Bigelow,</namePart>
+    <namePart type="date">1861-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1902</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Philadelphia</placeTerm>
+    </place>
+    <agent>
+      <namePart>H. Altemus company</namePart>
+    </agent>
+    <dateIssued>[1902]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiii p., 1 l., 17-255 p. incl. front., illus., pl. 19 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="additional physical form">Also available in digital form.</note>
+  <classification authority="lcc">PZ7.P161 Ar4</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.gdc/scd0001.00020701729</url>
+  </location>
+  <identifier type="lccn">03001988</identifier>
+  <identifier type="hdl">hdl:loc.gdc/scd0001.00020701729</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821208</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607225354.9</recordChangeDate>
+    <recordIdentifier>5855395</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>bear hunt</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Garis, Howard Roger,</namePart>
+    <namePart type="date">1873-1962</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1930</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Springfield, Mass</placeTerm>
+    </place>
+    <agent>
+      <namePart>McLoughlin bros., inc.</namePart>
+    </agent>
+    <dateIssued>[c1930]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>2 p. l., 260 p. front., plates. 20 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">PZ7.G182 Di no. 3</classification>
+  <identifier type="lccn">30009489</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">810430</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608011208.2</recordChangeDate>
+    <recordIdentifier>7341525</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Snow Bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ainsworth, Ruth.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1956</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Heinemann</namePart>
+    </agent>
+    <dateIssued>[1956]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>79 p. illus. 19 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">PZ8.A27 Sn</classification>
+  <identifier type="lccn">56031363</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830505</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608050200.1</recordChangeDate>
+    <recordIdentifier>9806575</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>bear scare</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1957</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">motion picture</form>
+    <extent>1 reel : sd., col. ; 16 mm. ref print.</extent>
+  </physicalDescription>
+  <note>Copyright: PUB 31Dec57; REG 24Aug84; PA225-588.</note>
+  <note>Copyright notice on film: UPA Pictures, Inc. ; 1957.</note>
+  <note>Reference source used: copyright data sheet.</note>
+  <note type="acquisition">Received: 11/07/84; ref print; copyright deposit--RNR; Copyright Collection.</note>
+  <classification authority="lcc">FAB 6006 (ref print)</classification>
+  <identifier type="lccn">91783663</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">910729</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606174249.3</recordChangeDate>
+    <recordIdentifier>11579622</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>friendly bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bright, Robert,</namePart>
+    <namePart type="date">1902-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1957</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Garden City, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Doubleday</namePart>
+    </agent>
+    <dateIssued>[1957]</dateIssued>
+    <edition>[1st ed.] </edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>unpaged. illus. 22 x 27 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">PZ7.B765 Fr</classification>
+  <identifier type="lccn">57008087</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830111</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608025122.8</recordChangeDate>
+    <recordIdentifier>8405794</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Great Bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cohen, Lester,</namePart>
+    <namePart type="date">1901-1963</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Boni &amp; Liveright</namePart>
+    </agent>
+    <dateIssued>1927</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii p., 1 l., 7-357 p. 20 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.C6615 Gr</classification>
+  <identifier type="lccn">27023449</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821218</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608011125.0</recordChangeDate>
+    <recordIdentifier>7334204</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Teddy bear</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1984</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">chi</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette (Beta) : sd., col. ; 1/2 in viewing copy.</extent>
+  </physicalDescription>
+  <note>Copyright: PUB 13Oct84; REG 30Nov84; PA234-545.</note>
+  <note>Copyright notice on film: IAVC, Inc. ; 1984.</note>
+  <note>Reference source used: copyright data sheet.</note>
+  <note type="acquisition">Received: 02/01/85; viewing copy; copyright deposit--no agree.; Copyright Collection.</note>
+  <classification authority="lcc">VAA 2131 (viewing copy)</classification>
+  <relatedItem type="original">
+    <titleInfo>
+      <title>The Teddy bear</title>
+    </titleInfo>
+    <note>AVCMS</note>
+    <identifier type="local">(DLC) 2037692</identifier>
+  </relatedItem>
+  <identifier type="lccn">91725670</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">910509</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606174115.1</recordChangeDate>
+    <recordIdentifier>11563433</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>beneficent bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Goldoni, Carlo,</namePart>
+    <namePart type="date">1707-1793</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Clark, Barrett H. (Barrett Harper),</namePart>
+    <namePart type="date">1890-1953</namePart>
+    <role>
+      <roleTerm type="text">tr</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1915</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>S. French; [etc., etc.</namePart>
+    </agent>
+    <dateIssued>c1915]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>2 p. l., 3-51 p. 19 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PQ4695.E5 B7</classification>
+  <identifier type="lccn">15020969</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">810427</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608010830.8</recordChangeDate>
+    <recordIdentifier>7303410</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Floating bear</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Di Prima, Diane,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Baraka, Amiri,</namePart>
+    <namePart type="date">1934-2014</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+    <nameIdentifier>https://id.oclc.org/worldcat/entity/E39PBJjHhYTKgk4dW4bTfPmyBP</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Facsimiles.</genre>
+  <genre authority="fast">Periodicals.</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026139">Periodicals.</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026099">Facsimiles.</genre>
+  <genre authority="rbgenr">Little magazines-United States.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1961</dateIssued>
+    <dateIssued encoding="marc" point="end">1969</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Unknown</frequency>
+    <place>
+      <placeTerm type="text">La Jolla, Calif</placeTerm>
+    </place>
+    <agent>
+      <namePart>L. McGilvery</namePart>
+    </agent>
+    <dateIssued>1973</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>37 no. in 1 volume illustrations 29 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustration</form>
+  </physicalDescription>
+  <note type="date/sequential designation">no. 1-37; 1961-69.</note>
+  <note>Reprint, with introduction and new material added, of a newsletter published in New York and edited by D. Di Prima, 1961-69 (with L. Jones, 1961-62).</note>
+  <note>Includes a special number published in the summer of 1971 called "The Intrepid-Bear issue: Intrepid 20/Floating Bear 38."</note>
+  <subject authority="fast">
+    <temporal>1900-1999</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>American literature</topic>
+    <temporal>20th century</temporal>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00807113">
+    <topic>American literature</topic>
+  </subject>
+  <classification authority="lcc">PS501 .F57</classification>
+  <classification authority="ddc">810/.8/0054</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Intrepid-Bear issue: Intrepid 20/Floating Bear 38</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherVersion">
+    <titleInfo>
+      <title>Floating bear</title>
+    </titleInfo>
+    <originInfo>
+      <place>
+        <placeTerm type="code" authority="marcgac">nyu</placeTerm>
+      </place>
+    </originInfo>
+    <identifier type="local">(OCoLC)1569373</identifier>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Floating bear</title>
+    </titleInfo>
+    <identifier type="local">(OCoLC)649269842</identifier>
+  </relatedItem>
+  <identifier type="lccn">74648009</identifier>
+  <identifier type="oclc">3704931</identifier>
+  <identifier type="stock number">P.O. Box 852, Ca. 92037</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">780311</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260809104913.0</recordChangeDate>
+    <recordIdentifier>11183193</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Smokey, the bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Watson, Jane Werner,</namePart>
+    <namePart type="date">1915-2004</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1955</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon and Schuster</namePart>
+    </agent>
+    <dateIssued>[1955]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>unpaged. illus. 21 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">PZ10.3.W3269 Sm</classification>
+  <identifier type="lccn">55014368</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830325</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607231227.8</recordChangeDate>
+    <recordIdentifier>6052502</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Jack the Bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>McCall, Dan.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Garden City, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Doubleday</namePart>
+    </agent>
+    <dateIssued>1974</dateIssued>
+    <edition>[1st ed.]</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>191 p. 22 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ4.M12217 Jac</classification>
+  <classification authority="lcc">PS3563.A257</classification>
+  <classification authority="ddc">813/.5/4</classification>
+  <identifier type="isbn">0385025459</identifier>
+  <identifier type="isbn">9780385025454</identifier>
+  <identifier type="lccn">73010809</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">740429</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607050134.2</recordChangeDate>
+    <recordIdentifier>1723581</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Smokey the bear</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rollins, Jack,</namePart>
+    <namePart type="date">1906-1973</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Nelson, Steve,</namePart>
+    <namePart type="date">1907-1981</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">n.p</placeTerm>
+    </place>
+    <dateIssued>n.d.]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>p. cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">M1978.F38 R</classification>
+  <identifier type="lccn">unk84081011</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">841113</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608022748.2</recordChangeDate>
+    <recordIdentifier>8156345</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Boris the bear</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="fast">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1986</dateIssued>
+    <dateIssued encoding="marc" point="end">1991</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <place>
+      <placeTerm type="text">Portland, Or</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dark Horse Comics</namePart>
+    </agent>
+    <dateIssued>c1986-</dateIssued>
+    <frequency>Monthly</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <extent>34 numbers : ill. ; 26 cm.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustration</form>
+  </physicalDescription>
+  <note type="date/sequential designation">No. 1-</note>
+  <note type="date/sequential designation">Ceased with #34 (November, 1991).</note>
+  <note>Imprint varies: Beaverton, OR, Nov. 1987-</note>
+  <note>Publisher varies: Nicotat Comics, Nov. 1987-</note>
+  <note>Title from indicia.</note>
+  <note>Latest issue consulted: #24 (July 1989).</note>
+  <subject authority="lcsh">
+    <topic>Bears</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00829302">
+    <topic>Bears</topic>
+  </subject>
+  <classification authority="lcc">Comic Book 03507</classification>
+  <classification authority="lcc">PN6728.5.D34 B66</classification>
+  <identifier type="lccn">sf 97091022</identifier>
+  <identifier type="lccn" invalid="yes">sn 91013246</identifier>
+  <identifier type="oclc">15244693</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">EEM</recordContentSource>
+    <recordCreationDate encoding="marc">870226</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20261115105222.6</recordChangeDate>
+    <recordIdentifier>11478140</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="The Bear"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

@@ -1,0 +1,3365 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>20932</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Pearse, Sarah,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Detective and mystery fiction.</genre>
+  <genre authority="lcgft">Thrillers (Fiction)</genre>
+  <genre authority="lcgft">Novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <copyrightDate encoding="marc">2024</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>First United States edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[New York, New York] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pamela Dorman Books/Viking,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2024.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Detective Elin Warner unravels the mystery behind the disappearance of a young woman in a propulsive new thriller from the New York Times bestselling author of The Sanatorium Since the dark events that scarred her childhood, Kier Templer escaped her hometown to live life on the road. She and her twin have never lost contact until, on a trip to a Portuguese national park, Kier vanishes without a trace. Detective Elin Warner arrives in the same park ready to immerse herself in its vast wilderness - only to hear about Kier's disappearance, and discover a disturbing map she left behind. The few strangers at an isolated campsite close ranks against Elin's questions, and the park's wild beauty starts to turn sinister. Elin must untangle the clues to find out what really happened to Kier. But when you follow a trail, you have to be careful to watch your back... Sarah Pearse brilliantly introduced readers to Elin Warner in The Sanatorium, with her exploits continuing in The Retreat; here, the series concludes with The Wilds, where the unanswered questions plaguing Elin are finally resolved"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Sarah Pearse.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <classification authority="lcc">PR6116.E169</classification>
+  <classification authority="ddc" edition="23/eng/20240311">823/.92</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Wilds</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>[New York, New York] : Pamela Dorman Books/Viking, 2024</publisher>
+      <edition>First United States edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9780593654040</identifier>
+    <identifier type="local">(DLC) 2024010536</identifier>
+    <name>
+      <namePart>Pearse, Sarah.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780593654057</identifier>
+  <identifier type="isbn" invalid="yes">9780593654040</identifier>
+  <identifier type="lccn">2024010537</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240311</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607125546.5</recordChangeDate>
+    <recordIdentifier>23612000</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Teweles, Claude.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Horror fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dell</namePart>
+    </agent>
+    <dateIssued>1989</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>213 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Claude Teweles.</note>
+  <classification authority="lcc">CPB Box no. 1806 vol. 2</classification>
+  <identifier type="isbn">0440203937 :</identifier>
+  <identifier type="isbn">9780440203933</identifier>
+  <identifier type="lccn">2001554348</identifier>
+  <identifier type="oclc">20305081</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OHI</recordContentSource>
+    <recordCreationDate encoding="marc">890906</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606191400.6</recordChangeDate>
+    <recordIdentifier>12596377</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Pearse, Sarah,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Detective and mystery fiction.</genre>
+  <genre authority="lcgft">Thrillers (Fiction)</genre>
+  <genre authority="lcgft">Novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <copyrightDate encoding="marc">2024</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>First United States edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[New York, New York] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pamela Dorman Books/Viking,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2024.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>384 pages ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Detective Elin Warner unravels the mystery behind the disappearance of a young woman in a propulsive new thriller from the New York Times bestselling author of The Sanatorium Since the dark events that scarred her childhood, Kier Templer escaped her hometown to live life on the road. She and her twin have never lost contact until, on a trip to a Portuguese national park, Kier vanishes without a trace. Detective Elin Warner arrives in the same park ready to immerse herself in its vast wilderness - only to hear about Kier's disappearance, and discover a disturbing map she left behind. The few strangers at an isolated campsite close ranks against Elin's questions, and the park's wild beauty starts to turn sinister. Elin must untangle the clues to find out what really happened to Kier. But when you follow a trail, you have to be careful to watch your back... Sarah Pearse brilliantly introduced readers to Elin Warner in The Sanatorium, with her exploits continuing in The Retreat; here, the series concludes with The Wilds, where the unanswered questions plaguing Elin are finally resolved"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Sarah Pearse.</note>
+  <classification authority="lcc">PR6116.E169 W55 2024</classification>
+  <classification authority="ddc" edition="23/eng/20240311">823/.92</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Wilds</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Pamela Dorman Books/Viking, 2024</publisher>
+      <edition>First United States edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9780593654057</identifier>
+    <identifier type="local">(DLC) 2024010537</identifier>
+    <name>
+      <namePart>Pearse, Sarah.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780593654040</identifier>
+  <identifier type="isbn">9780593654064</identifier>
+  <identifier type="isbn" invalid="yes">9780593654057</identifier>
+  <identifier type="lccn">2024010536</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240311</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250902200028.9</recordChangeDate>
+    <recordIdentifier>23601812</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Levine, Mark,</namePart>
+    <namePart type="date">1965-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2006</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Berkeley</placeTerm>
+    </place>
+    <agent>
+      <namePart>University of California Press</namePart>
+    </agent>
+    <dateIssued>c2006</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>ix, 65 p. ; cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Mark Levine.</note>
+  <classification authority="lcc">PS3562.E8978 W55 2006</classification>
+  <classification authority="ddc" edition="22">811/.54</classification>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/toc/ecip0514/2005016387.html</url>
+  </location>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0622/2005016387-b.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0622/2005016387-d.html</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>New California poetry</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0520240405</identifier>
+  <identifier type="isbn">0520240413</identifier>
+  <identifier type="isbn">9780520240407</identifier>
+  <identifier type="isbn">9780520240414</identifier>
+  <identifier type="lccn">2005016387</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0622/2005016387-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0622/2005016387-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">050607</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606220014.6</recordChangeDate>
+    <recordIdentifier>13993831</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Jones, Russell,</namePart>
+    <namePart type="date">1984-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Lockwood, Aimee,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Poetry.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">stk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Tarland, Aberdeenshire :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Tapsalteerie,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2021.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : chiefly color illustrations ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Struggling with the death of a parent, a teenage girl runs away from home and escapes into a fantastical Scottish wilderness where she learns to survive and better understand her grief with the help of an unusual friend" -- back cover.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Russell Jones, Aimee Lockwood.</note>
+  <subject authority="lcsh">
+    <topic>Children's poetry, English</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>English poetry</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Grief</topic>
+    <genre>Juvenile poetry</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Grief</topic>
+    <genre>Poetry</genre>
+  </subject>
+  <classification authority="lcc">PR6110.O637 W55 2021</classification>
+  <classification authority="ddc" edition="23/eng/20230913">823/.92</classification>
+  <identifier type="isbn">9781916214842</identifier>
+  <identifier type="isbn">1916214843</identifier>
+  <identifier type="lccn">2021387359</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230110</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607120330.4</recordChangeDate>
+    <recordIdentifier>22924144</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Scenic byways of the Pennsylvania Wilds</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Pennsylvania Wilds Tourism Marketing Corporation.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Pennsylvania.</namePart>
+    <namePart>Department of Transportation.</namePart>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <genre authority="lcgft">Road maps.</genre>
+  <genre authority="lcgft">Tourist maps.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2009</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Brookville, Pa.?]</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Harrisburg?] : Pa. Dept. of Transportation [distributor</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pennsylvania Wilds</namePart>
+    </agent>
+    <dateIssued>2009?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">map</form>
+    <form authority="marcsmd">map</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>4 maps on 1 sheet : both sides, col. ; 18 x 28 cm. or smaller, sheet 68 x 75 cm., folded to 23 x 10 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Kinzua Bridge Scenic Byway -- Longhouse National Scenic Byway -- Bucktail Trail (Route 120) Scenic Byway -- High Plateau (Route 144) Scenic Byway.</tableOfContents>
+  <note type="statement of responsibility">Pennsylvania Wilds.</note>
+  <note>Regional road maps of scenic routes in the Pennsylvania Wilds (Allegheny National Forest region and the Endless Mountains).</note>
+  <note>Title from panel.</note>
+  <note>Includes text, 4 location maps, address directory of tourism agencies, and col. ill.</note>
+  <subject>
+    <cartographics>
+      <scale>Scale not given.</scale>
+    </cartographics>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Scenic byways</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Allegheny National Forest Region</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Scenic byways</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Endless Mountains</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Roads</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Allegheny National Forest Region</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Roads</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Endless Mountains</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Wilderness areas</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Allegheny National Forest Region</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Wilderness areas</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Endless Mountains</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Allegheny National Forest Region (Pa.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Endless Mountains (Pa.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <classification authority="lcc">G3822.A4P2 2009 .P4</classification>
+  <identifier type="lccn">2009584090</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">090523</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607031524.2</recordChangeDate>
+    <recordIdentifier>15749576</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>vaster wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Groff, Lauren,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Riverhead Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Woman's colonial narrative, North America. Fiction"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Lauren Groff.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <classification authority="lcc">PS3607.R6344</classification>
+  <classification authority="ddc" edition="23/eng/20220831">813/.6</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Vaster wilds</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Riverhead Books, 2023</publisher>
+    </originInfo>
+    <identifier type="isbn">9780593418390</identifier>
+    <identifier type="local">(DLC) 2022039817</identifier>
+    <name>
+      <namePart>Groff, Lauren.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780593418413</identifier>
+  <identifier type="isbn" invalid="yes">9780593418390</identifier>
+  <identifier type="isbn" invalid="yes">9780593715864</identifier>
+  <identifier type="lccn">2022039818</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220831</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607115229.2</recordChangeDate>
+    <recordIdentifier>22772941</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>wilds</title>
+    <subTitle>stories</subTitle>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Short stories. Selections</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Elliott, Julia,</namePart>
+    <namePart type="date">1968-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">short story</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First US edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Portland, Oregon ; Brooklyn, New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Tin House Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2014.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>370 pages ; 20 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"At an obscure South Carolina nursing home, a lost world reemerges as a disabled elderly woman undergoes newfangled brain-restoration procedures and begins to explore her environment with the assistance of strap-on robot legs. At a deluxe medical spa on a nameless Caribbean island, a middle-aged woman hopes to revitalize her fading youth with grotesque rejuvenating therapies that combine cutting-edge medical technologies with holistic approaches and the pseudo-religious dogma of Zen-infused self-help. And in a rinky-dink mill town, an adolescent girl is unexpectedly inspired by the ravings and miraculous levitation of her fundamentalist friend's weird grandmother. These are only a few of the scenarios readers encounter in Julia Elliott's debut collection, The Wilds. In these genre-bending stories, teetering between the ridiculous and the sublime, Elliott's language-driven fiction uses outlandish tropes to capture poignant moments in her humble characters' lives. Without abandoning the tenets of classic storytelling, Elliott revels in lush lyricism, dark humor, and experimental play. "-- Provided by publisher.</abstract>
+  <tableOfContents>Machine generated contents note: The Whipping (first published in the Georgia Review and Best American Fantasy 2007) -- LIMBs (first published in Tin House) -- Feral (first published in Conjunctions) -- Jaws (first published in the Mississippi Review) -- The Wilds (first published in Tin House and in Fantastic Women: 18 Tales of the Surreal and Sublime from Tin House) -- Regeneration at Mukti (first published in Conjunctions and The Pushcart Prize XXXVII: Best of the Small Presses) -- Freak Magnet (first published in Conjunctions) -- The Love Machine -- Rapture (first published in the Georgia Review) -- Caveman Diet -- Organisms (first published in Conjunctions) -- The End of the World (first published in Conjunctions).</tableOfContents>
+  <note type="statement of responsibility">by Julia Elliott.</note>
+  <subject authority="bisacsh">
+    <topic>FICTION / Short Stories (single author)</topic>
+  </subject>
+  <classification authority="lcc">PS3605.L4477 A6 2014</classification>
+  <classification authority="ddc" edition="23">813/.6</classification>
+  <classification authority="bisacsh">FIC029000</classification>
+  <identifier type="isbn">9781935639923</identifier>
+  <identifier type="lccn">2014011906</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140603</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060948.6</recordChangeDate>
+    <recordIdentifier>18175209</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>vaster wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Groff, Lauren,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Riverhead Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>256 pages ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Woman's colonial narrative, North America. Fiction"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Lauren Groff.</note>
+  <classification authority="lcc">PS3607.R6344 V37 2023</classification>
+  <classification authority="ddc" edition="23/eng/20220831">813/.6</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Vaster wilds</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Riverhead Books, 2023</publisher>
+      <edition>Hardcover.</edition>
+    </originInfo>
+    <identifier type="isbn">9780593418413</identifier>
+    <identifier type="local">(DLC) 2022039818</identifier>
+    <name>
+      <namePart>Groff, Lauren.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780593418390</identifier>
+  <identifier type="isbn">9780593715864</identifier>
+  <identifier type="isbn" invalid="yes">9780593418413</identifier>
+  <identifier type="lccn">2022039817</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220831</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607115245.3</recordChangeDate>
+    <recordIdentifier>22771575</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>beastly wilds</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Not for me the wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Carr, Barbara,</namePart>
+    <namePart type="date">1920-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Allan Wingate-Baker Ltd.</namePart>
+    </agent>
+    <dateIssued>1969</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>256 p., 9 plates. illus., port. 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Barbara Carr.</note>
+  <note>Originally published as Not for me the wilds. Cape Town, H. Timmins, 1963.</note>
+  <subject>
+    <geographicCode authority="marcgac">f------</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Hunting</topic>
+    <geographic>Africa</geographic>
+  </subject>
+  <classification authority="lcc">SK251 .C28 1969</classification>
+  <classification authority="ddc" edition="19">916.894</classification>
+  <identifier type="isbn">0093051409</identifier>
+  <identifier type="isbn">9780093051400</identifier>
+  <identifier type="lccn">72857850</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">711105</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607153450.9</recordChangeDate>
+    <recordIdentifier>3612516</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Russian wilds</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Howlin' Rain (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">S.l.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>American Recordings</namePart>
+    </agent>
+    <dateIssued>p2012</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc (61 min., 28 sec.) : digital, stereo. ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Self made man (8:02) -- Phantom in the valley (7:19) -- Can't satisfy me now (6:21) -- Cherokee werewolf (5:28) -- Strange thunder (8:55) -- Plex reception (0:38) -- Dark side (5:20) -- Beneath wild wings (4:18) -- Collage (5:03) -- Walking through stone (6:55) -- --Still walking, still stone (3:09).</tableOfContents>
+  <note type="statement of responsibility">Howlin Rain.</note>
+  <note>Compact disc.</note>
+  <note>Lyrics on container insert.</note>
+  <note type="performers">Howlin' Rain (Ethan Miller, vocals, guitar ; Joel Robinow, keyboards, guitar, vocals ; Raj Ojha, drums, percussion ; Cyrus Comiskey, bass ; Isiah Mitchell, guitar, vocals).</note>
+  <note type="venue">Recorded at Louder, Fantasy and Trilogy Studios in 2010-2011.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <classification authority="lcc">SDC 41911</classification>
+  <identifier type="lccn">2014624062</identifier>
+  <identifier type="issue number">88691 91777 4 American Recordings</identifier>
+  <identifier type="oclc">775802236</identifier>
+  <identifier type="upc">886919177749</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">TEFMT</recordContentSource>
+    <recordCreationDate encoding="marc">141006</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607062007.0</recordChangeDate>
+    <recordIdentifier>18325834</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Urban wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Tanner, Ogden.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Time-Life Books.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1975</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Time-Life Books</namePart>
+    </agent>
+    <dateIssued>c1975</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>184 p. : col. ill. ; 27 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Ogden Tanner and the editors of Time-Life Books.</note>
+  <note>Includes index.</note>
+  <note type="bibliography">Bibliography: p. 180.</note>
+  <subject authority="lcsh">
+    <topic>Urban ecology (Biology)</topic>
+  </subject>
+  <classification authority="lcc">QH541.5.C6 T36</classification>
+  <classification authority="ddc">574.9747/1</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The American wilderness</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">75004116</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">751120</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607145114.0</recordChangeDate>
+    <recordIdentifier>3160729</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>wilds of London</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Greenwood, James,</namePart>
+    <namePart type="date">1832-1929</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Chatto and Windus</namePart>
+    </agent>
+    <dateIssued>1874</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">microfilm</form>
+    <form type="media" authority="rdamedia">microform</form>
+    <form type="carrier" authority="rdacarrier">microfilm reel</form>
+    <extent>viii, 364 p. front., plates. 19 cm.</extent>
+  </physicalDescription>
+  <note type="action">Replace; LC copy replaced by preservation microfilm DLC</note>
+  <subject>
+    <geographicCode authority="marcgac">e-uk-en</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Poor</topic>
+    <geographic>England</geographic>
+    <geographic>London</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>London (England)</geographic>
+    <topic>Social life and customs</topic>
+  </subject>
+  <classification authority="lcc">HV4088.L8 G78</classification>
+  <classification authority="lcc">Microfilm 18486 HV</classification>
+  <identifier type="lccn">03013145</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">841207</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607233721.1</recordChangeDate>
+    <recordIdentifier>6324221</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Lure of the wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Karn, Esther (Nelson),</namePart>
+    <namePart type="termsOfAddress">Mrs.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1925</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Four seas company</namePart>
+    </agent>
+    <dateIssued>[c1925]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>107 p. front., plates. 20 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PS3521.A53 L8 1925</classification>
+  <identifier type="lccn">25008091</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821202</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608015417.0</recordChangeDate>
+    <recordIdentifier>7795753</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Creatures of the wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Parker, Ernest Walter,</namePart>
+    <namePart type="date">1896-</namePart>
+    <role>
+      <roleTerm type="text">comp</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1943</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Longmans, Green, 1934 [i. e.</namePart>
+    </agent>
+    <dateIssued>1943]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>132 p. illus. 18 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Animal behavior</topic>
+  </subject>
+  <classification authority="lcc">QL791 .P22</classification>
+  <identifier type="lccn">53049340</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820308</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608041654.9</recordChangeDate>
+    <recordIdentifier>9320897</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">"The  </nonSort>
+    <title>blues and the wilds."</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>"K' Boys.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1918</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">n.p.]</placeTerm>
+    </place>
+    <dateIssued>c1918</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>p. cm.</extent>
+  </physicalDescription>
+  <note>Typewritten. Manuscript.</note>
+  <classification authority="lcc">ML50.K114 B5 1918</classification>
+  <identifier type="lccn">unk84148015</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">841120</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608001743.7</recordChangeDate>
+    <recordIdentifier>6757253</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>man from the wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bindloss, Harold,</namePart>
+    <namePart type="date">1866-1945</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London and Melbourne</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ward, Lock &amp; co., limtied</namePart>
+    </agent>
+    <dateIssued>1921</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>319 p. 19 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.B511 Man</classification>
+  <classification authority="lcc">PR6003.I67</classification>
+  <identifier type="lccn">22017560</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830210</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608040508.1</recordChangeDate>
+    <recordIdentifier>9194028</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>wilds of the West</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Preuss, A. W.</namePart>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1858</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New-York</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Horace Waters, 333 Broadway</namePart>
+    </agent>
+    <agent>
+      <namePart>O. Ditson &amp; co., 277 Washinton st.</namePart>
+    </agent>
+    <dateIssued>c1858</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <extent>5 p. 36 cm.</extent>
+  </physicalDescription>
+  <note>Song, pfte. acc.</note>
+  <classification authority="lcc">M1.A13 P</classification>
+  <identifier type="lccn">unk84094662</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">841115</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606162459.1</recordChangeDate>
+    <recordIdentifier>10499298</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>school in the wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Baldwin, May.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1928</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London [etc.]</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Philadelphia</placeTerm>
+    </place>
+    <agent>
+      <namePart>W. &amp; R. Chambers, Limited</namePart>
+    </agent>
+    <agent>
+      <namePart>J. B. Lippincott Company</namePart>
+    </agent>
+    <dateIssued>[1928]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>2 p.l., 9-320 p. front., plates. 20 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">PZ7.B196 Sc</classification>
+  <identifier type="lccn">27027926</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830608</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608032221.2</recordChangeDate>
+    <recordIdentifier>8739257</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>wilds of Norway</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Keystone View Company,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Stereographs-1890-1900.</genre>
+  <genre authority="gmgpc">Photographic prints-1890-1900.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1897</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[1897]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">photoprint</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 photograph : print ; mount 9 x 18 cm (stereograph format)</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title from title.</note>
+  <note>No. 2917.</note>
+  <subject>
+    <geographic>Norway</geographic>
+    <temporal>1890-1900</temporal>
+  </subject>
+  <classification authority="lcc">STEREO FOREIGN GEOG FILE - Norway--Miscellaneous--Scenes [item]</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original" usage="primary display">http://hdl.loc.gov/loc.pnp/stereo.1s34715</url>
+  </location>
+  <location>
+    <url displayLabel="digital file from original">http://hdl.loc.gov/loc.pnp/stereo.2s34715</url>
+  </location>
+  <identifier type="lccn">2021640765</identifier>
+  <identifier type="stock number">LC-DIG-stereo-1s34715 DLC</identifier>
+  <identifier type="stock number">LC-DIG-stereo-2s34715 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/stereo.1s34715</identifier>
+  <identifier type="hdl">hdl:loc.pnp/stereo.2s34715</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210519</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607105600.8</recordChangeDate>
+    <recordIdentifier>22040769</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>wilds of London</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Greenwood, James,</namePart>
+    <namePart type="date">1832-1929</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Garland Pub.</namePart>
+    </agent>
+    <dateIssued>1985</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 364 p., [11] leaves of plates : ill. ; 19 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">James Greenwood.</note>
+  <note>Reprint. Originally published: London : Chatto and Windus, 1874.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-uk-en</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Poor</topic>
+    <geographic>England</geographic>
+    <geographic>London</geographic>
+    <topic>History</topic>
+    <temporal>19th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>London (England)</geographic>
+    <topic>Social conditions</topic>
+  </subject>
+  <classification authority="lcc">HV4086.L66 G74 1985</classification>
+  <classification authority="ddc" edition="19">305.5/69/09421</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The Rise of urban Britain</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0824062701 (alk. paper) :</identifier>
+  <identifier type="isbn">9780824062705</identifier>
+  <identifier type="lccn">84048268</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850529</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607173059.3</recordChangeDate>
+    <recordIdentifier>481243</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>wilds of Canada</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cadiz, John.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">onc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1995</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Toronto, Ontario</placeTerm>
+    </place>
+    <agent>
+      <namePart>Doubleday Canada</namePart>
+    </agent>
+    <dateIssued>c1995</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : chiefly ill. (some col.) ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">John Cadiz.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-cn---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>National characteristics, Canadian</topic>
+    <topic>Caricatures and cartoons</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Canadian wit and humor, Pictorial</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Canada</geographic>
+    <topic>Social life and customs</topic>
+    <temporal>1945-</temporal>
+    <topic>Caricatures and cartoons</topic>
+  </subject>
+  <classification authority="lcc">F1021.2 .C33 1995</classification>
+  <identifier type="isbn">0385255373 :</identifier>
+  <identifier type="isbn">9780385255370</identifier>
+  <identifier type="lccn">96141877</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960426</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607144129.0</recordChangeDate>
+    <recordIdentifier>3059753</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>In the wilds of Siberia</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Diakoff, N. A.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Bangkok</placeTerm>
+    </place>
+    <agent>
+      <namePart>Printed at Cheang Heng Long Press</namePart>
+    </agent>
+    <dateIssued>1931</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>109 p. 20 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <geographic>Siberia (Russia)</geographic>
+    <topic>Description and travel</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Soviet Union</geographic>
+    <topic>History</topic>
+    <temporal>Revolution, 1917-1921</temporal>
+    <topic>Personal narratives</topic>
+  </subject>
+  <classification authority="lcc">DK265 .D48</classification>
+  <classification authority="ddc">915.7</classification>
+  <identifier type="lccn">50042712</identifier>
+  <identifier type="oclc">3160090</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">770804</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606160004.8</recordChangeDate>
+    <recordIdentifier>10239449</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>lonely-wilds</title>
+    <subTitle>poems</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Breese, Elizabeth.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ohu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Kent, Ohio</placeTerm>
+    </place>
+    <agent>
+      <namePart>Kent State University Press</namePart>
+    </agent>
+    <dateIssued>2011</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>ix, 21 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Elizabeth Breese.</note>
+  <classification authority="lcc">PS3602.R4435 l66 2011</classification>
+  <classification authority="ddc" edition="22">811/.6</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Wick poetry chapbook series four</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781606350706</identifier>
+  <identifier type="lccn">2010036310</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">100901</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040518.2</recordChangeDate>
+    <recordIdentifier>16442911</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>wilds of Maoriland</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bell, James Mackintosh,</namePart>
+    <namePart type="date">1877-1934</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Macmillan and co., limited</namePart>
+    </agent>
+    <dateIssued>1914</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiii, 256, [1] p. col. front., plates (part col.) maps (2 fold.) 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by James Mackintosh Bell.</note>
+  <subject>
+    <geographicCode authority="marcgac">u-nz---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>New Zealand</geographic>
+    <topic>Description and travel</topic>
+  </subject>
+  <classification authority="lcc">DU411 .B4</classification>
+  <identifier type="lccn">14012106</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830617</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608031902.6</recordChangeDate>
+    <recordIdentifier>8705028</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>mating in the wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Binns, Ottwell,</namePart>
+    <namePart type="date">1872-1935</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London [etc.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ward, Lock &amp; co., ltd.</namePart>
+    </agent>
+    <dateIssued>1920</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>320 p. 20 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.B516 Ma</classification>
+  <classification authority="lcc">PR6003.I736</classification>
+  <identifier type="lccn">20015514</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830210</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608002613.2</recordChangeDate>
+    <recordIdentifier>6847578</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>New England wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Tanner, Ogden.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Time-Life Books.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1974</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Time-Life Books</namePart>
+    </agent>
+    <dateIssued>[1974]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>184 p. illus. (part col.) 27 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Ogden Tanner and the editors of Time-Life Books.</note>
+  <note type="bibliography">Bibliography: p. 180.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-usn--</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Natural history</topic>
+    <geographic>New England</geographic>
+    <topic>Pictorial works</topic>
+  </subject>
+  <classification authority="lcc">QH104.5.N4 T36 1974</classification>
+  <classification authority="ddc">500.9/74</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The American wilderness</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">73092887</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">740511</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607140350.7</recordChangeDate>
+    <recordIdentifier>2671013</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>In the wilds of the canyon</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Spalding, Henry S. (Henry Stanislaus),</namePart>
+    <namePart type="date">1865-1934</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Cincinnati [etc.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Benziger brothers</namePart>
+    </agent>
+    <dateIssued>1923</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>192 p. front. 19 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">PZ7.S734 In</classification>
+  <identifier type="lccn">23013103</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821020</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608044839.9</recordChangeDate>
+    <recordIdentifier>9664623</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>wanderer's guide to the wilds</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Almendrala, Donna.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Lutes, Jason.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Small Press Expo Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2017</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Unknown</frequency>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Richmond, CA] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Mad Macaques Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2017-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form authority="marcsmd">regular print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>numbers : black-and-white illustrations ; 14 cm</extent>
+  </physicalDescription>
+  <abstract xmlns:xlink="http://www.w3.org/1999/xlink" type="Summary" xlink:href="https://store.madmacaques.com/item/wanderers-guide-to-the-wilds">"Documenting creatures encountered, person's met and places explored while journeying through the wilds."--publisher's website, viewed April 1, 2019.</abstract>
+  <note type="date/sequential designation">Began with vol. 1 (2017).</note>
+  <note>By Donna Almendrala. Author statement derived from publisher's website.</note>
+  <note>"All creatures and persons were created using the Perilous Wilds by Jason Lutes."--page [2] of cover.</note>
+  <note>Description based on: Vol. 1 (2017); title from indicia.</note>
+  <note>Latest issue consulted: Vol. 1 (2017).</note>
+  <classification authority="lcc">Comic Book 15744</classification>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190401</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607093007.0</recordChangeDate>
+    <recordIdentifier>20912505</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>weird in the Wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Caletti, Deb,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>G.P. Putnam's Sons,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2020]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>256 pages : illustrations, map ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"When their village's evil leader, Vlad Luxor, turns the class bully into a stinky gerenuk, Henry, Jo, Apollo, and Pirate Girl must once again put their spell breaking talents to the test on another extraordinary adventure"-- Provided by publisher.</abstract>
+  <targetAudience displayLabel="Interest age level">Ages 8-12. G. P. Putnam's Sons.</targetAudience>
+  <targetAudience displayLabel="Interest grade level">Grades 4-6. G. P. Putnam's Sons.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Deb Caletti.</note>
+  <subject authority="lcshac">
+    <topic>Magic</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Friendship</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Good and evil</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Kings, queens, rulers, etc</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Adventure and adventurers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.C127437 We 2020</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Tales of triumph and disaster!</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>The weird in the wilds</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : G.P. Putnam's Sons, [2020]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781984813091</identifier>
+    <identifier type="local">(DLC) 2019058183</identifier>
+    <name>
+      <namePart>Caletti, Deb.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781984813084</identifier>
+  <identifier type="isbn" invalid="yes">9781984813091</identifier>
+  <identifier type="lccn">2019058182</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">191230</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607100348.6</recordChangeDate>
+    <recordIdentifier>21347675</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Not for me the wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Carr, Barbara,</namePart>
+    <namePart type="date">1920-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">sa</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Cape Town</placeTerm>
+    </place>
+    <agent>
+      <namePart>H. Timmins</namePart>
+    </agent>
+    <dateIssued>1963</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>253 p. 22 cm.</extent>
+  </physicalDescription>
+  <note>Autobiographical.</note>
+  <note>Later ed. published in 1969 under title: The beastly wilds.</note>
+  <subject>
+    <geographicCode authority="marcgac">f-mw---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Carr, Barbara,</namePart>
+      <namePart type="date">1920-</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Malawi</geographic>
+    <topic>Description and travel</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Malawi</geographic>
+    <topic>Biography</topic>
+  </subject>
+  <classification authority="lcc">DT862 .C3</classification>
+  <classification authority="ddc" edition="19">968.97</classification>
+  <identifier type="lccn">64039468</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">800915</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607141550.7</recordChangeDate>
+    <recordIdentifier>279505</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Nemarluk, king of the wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Idriess, Ion L. (Ion Llewellyn),</namePart>
+    <namePart type="date">1890-1979</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">at</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1951</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Sydney</placeTerm>
+    </place>
+    <agent>
+      <namePart>Angus and Robertson</namePart>
+    </agent>
+    <dateIssued>[1951]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>128 p. illus. 20 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">PZ7.I22 Ne</classification>
+  <identifier type="lccn">51034008</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830210</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607231028.6</recordChangeDate>
+    <recordIdentifier>6030235</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Shawnee</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wilds, Mary,</namePart>
+    <namePart type="date">1960-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2003</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">San Diego</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lucent Books</namePart>
+    </agent>
+    <dateIssued>c2003</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>112 p. : ill., maps ; 24 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Discusses the origins, ceremonies, festivals, and leadership of the Shawnee people, as well as their relationships with European settlers.</abstract>
+  <tableOfContents type="Contents">Introduction -- Wanderers and warriors -- Becoming Shawnee -- Spirits and shamans -- Homecoming and loss -- Tecumseh, the prophet, and exile in the West -- A nation continues.</tableOfContents>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Mary C. Wilds.</note>
+  <note type="bibliography">Includes bibliographical references (p. 99-102) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-use--</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Shawnee Indians</topic>
+    <topic>History</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Shawnee Indians</topic>
+    <topic>Social life and customs</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Shawnee Indians</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Indians of North America</topic>
+    <geographic>East (U.S.)</geographic>
+  </subject>
+  <classification authority="lcc">E99.S35 W55 2003</classification>
+  <classification authority="ddc" edition="21">974.004/973</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Indigenous peoples of North America</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">1590180909</identifier>
+  <identifier type="isbn">9781590180907</identifier>
+  <identifier type="lccn">2003000411</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030109</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606195636.8</recordChangeDate>
+    <recordIdentifier>13053089</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Fury, son of the wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Peel, Hazel M. (Hazel Mary)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1959</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>F. Watts</namePart>
+    </agent>
+    <dateIssued>[1959]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>152 p. illus. 21 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">PZ10.3.P2987 Fu</classification>
+  <identifier type="lccn">59013689</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830111</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608012514.9</recordChangeDate>
+    <recordIdentifier>7482505</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>will and the wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Holmberg, Charlie N.,</namePart>
+    <namePart type="date">1988-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">novel</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Fantasy fiction.</genre>
+  <genre authority="fast">Fiction.</genre>
+  <genre authority="fast">Science fiction.</genre>
+  <genre authority="lcgft">Fantasy fiction.</genre>
+  <genre authority="lcgft">Science fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">wau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <copyrightDate encoding="marc">2020</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Seattle :</placeTerm>
+    </place>
+    <agent>
+      <namePart>47North,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2020]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>251 pages : music ; 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A story of truce and trickery from the Wall Street Journal bestselling author of The Paper Magician series. Enna knows to fear the mystings that roam the wildwood near her home. When one tries to kill her to obtain an enchanted stone, Enna takes a huge risk: fighting back with a mysting of her own. Maekallus's help isn't free. His price? A kiss. One with the power to steal her soul. But their deal leaves Maekallus bound to the mortal realm, which begins eating him alive. Only Enna's kiss, given willingly, can save him from immediate destruction. It's a temporary salvation for Maekallus and a lingering doom for Enna. Part of her soul now burns bright inside Maekallus, making him feel for the first time. Enna shares Maekallus's suffering, but her small sacrifice won't last long. If she and Maekallus can't break the spell binding him to the mortal realm, Maekallus will be consumed completely-and Enna's soul with him."--POublisher.</abstract>
+  <note type="statement of responsibility">Charlie N. Holmberg.</note>
+  <note>"Author of The Paper Magician"--Cover.</note>
+  <subject authority="lcsh">
+    <topic>Magic</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Tricksters</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Immortalism</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Magic</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Monsters</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Good and evil</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Imaginary places</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>FICTION / Fantasy / Romantic</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>YOUNG ADULT FICTION / Fantasy</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00967851">
+    <topic>Immortalism</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01005468">
+    <topic>Magic</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01156644">
+    <topic>Tricksters</topic>
+  </subject>
+  <classification authority="lcc">PS3608.O494327 W55 2020</classification>
+  <classification authority="ddc" edition="23">813/.6</classification>
+  <identifier type="isbn">9781542005005</identifier>
+  <identifier type="isbn">1542005000</identifier>
+  <identifier type="lccn">2020304728</identifier>
+  <identifier type="oclc">1134481696</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NZLEP</recordContentSource>
+    <recordCreationDate encoding="marc">201228</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607104218.4</recordChangeDate>
+    <recordIdentifier>21853479</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>weird in the Wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Caletti, Deb,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>G. P. Putnam's Sons,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2020]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"When their village's evil leader, Vlad Luxor, turns the class bully into a stinky gerenuk, Henry, Jo, Apollo, and Pirate Girl must once again put their spell breaking talents to the test on another extraordinary adventure"-- Provided by publisher.</abstract>
+  <targetAudience displayLabel="Interest age level">Ages 8-12. G. P. Putnam's Sons.</targetAudience>
+  <targetAudience displayLabel="Interest grade level">Grades 4-6. G. P. Putnam's Sons.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Deb Caletti.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject authority="lcshac">
+    <topic>Magic</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Friendship</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Good and evil</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Kings, queens, rulers, etc</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Adventure and adventurers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.C127437</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Tales of triumph and disaster!</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>The weird in the Wilds</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : G. P. Putnam's Sons, [2020]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781984813084</identifier>
+    <identifier type="local">(DLC) 2019058182</identifier>
+    <name>
+      <namePart>Caletti, Deb.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781984813091</identifier>
+  <identifier type="isbn" invalid="yes">9781984813084</identifier>
+  <identifier type="lccn">2019058183</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">191230</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607100354.0</recordChangeDate>
+    <recordIdentifier>21349258</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>man from the wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bindloss, Harold,</namePart>
+    <namePart type="date">1866-1945</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1922</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Frederick A. Stokes Company</namePart>
+    </agent>
+    <dateIssued>[c1922]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 p. l., 3-331 p. 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Harold Bindloss ...</note>
+  <classification authority="lcc">PZ3.B511 Man3</classification>
+  <classification authority="lcc">PR6003.I67</classification>
+  <identifier type="lccn">22002316</identifier>
+  <identifier type="oclc">10935039</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">840711</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608032052.8</recordChangeDate>
+    <recordIdentifier>8724243</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>wilds of Idaho</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>McCray, J. M.,</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Strong, Harold E.,</namePart>
+    <role>
+      <roleTerm type="text">arranger of music</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">wau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1918</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Seattle, Wash. :</placeTerm>
+    </place>
+    <agent>
+      <namePart>J.M. McCray,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1918]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (3 pages) ; 35 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">words and music by J.M. McCray ; arranged by Harold E. Strong.</note>
+  <note>For voice and piano.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+    <geographicCode authority="marcgac">n-us-id</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Loggers</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Idaho</geographic>
+    <genre>Songs and music</genre>
+  </subject>
+  <classification authority="lcc">M1646 .M</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2014562830</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Performing Arts Encyclopedia</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2014562830</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060345.7</recordChangeDate>
+    <recordIdentifier>18091821</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>breath of the wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Foran, W. Robert (William Robert),</namePart>
+    <namePart type="date">1882-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1958</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>R. Hale</namePart>
+    </agent>
+    <dateIssued>[1958]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>206 p. illus. 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Foreword by Prince Bernhard of the Netherlands.</note>
+  <note type="bibliography">Includes bibliography.</note>
+  <subject authority="lcsh">
+    <topic>Zoology</topic>
+    <geographic>Africa</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Animal behavior</topic>
+  </subject>
+  <classification authority="lcc">QL336 .F6 1958</classification>
+  <classification authority="ddc">591.96</classification>
+  <identifier type="lccn">58037344</identifier>
+  <identifier type="oclc">8091120</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820125</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608004130.4</recordChangeDate>
+    <recordIdentifier>7009873</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Artisan trail in the Pennsylvania Wilds</title>
+    <subTitle>[Northern Tier and Endless Mountains, Pennsylvania]</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Pennsylvania Wilds Tourism Marketing Corporation.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Northern Tier Cultural Alliance (Mansfield, Pa.)</namePart>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <genre authority="lcgft">Tourist maps.</genre>
+  <genre authority="lcgft">Road maps.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2009</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Brookville, Pa.?]</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Mansfield, Pa.?]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pennsylvania Wilds</namePart>
+    </agent>
+    <agent>
+      <namePart>Northern Tier Cultural Alliance</namePart>
+    </agent>
+    <dateIssued>[2009?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">map</form>
+    <form authority="marcsmd">map</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 map : col. ; 20 x 29 cm., folded to 23 x 11 cm. + text/index (12 p. : col. ill., descriptive index ; 23 cm.)</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Pennsylvania Wilds.</note>
+  <note>Regional map of artisan-related points of interest and other cultural attractions in the Pennsylvania Wilds region (northern Pennsylvania).</note>
+  <note>Does not show designated highway trail route.</note>
+  <note>Title from panel.</note>
+  <note>Includes text, table of contents, location map, and coverage map.</note>
+  <note>Text, address directory of participating tourism promotion agencies, and col. ill. on verso.</note>
+  <subject>
+    <cartographics>
+      <scale>Scale not given.</scale>
+    </cartographics>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artisans</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Northern Tier</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artisans</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Endless Mountains</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artists' studios</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Northern Tier</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artists' studios</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Engless Mountains</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Roads</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Northern Tier</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Roads</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Endless Mountains</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Northern Tier (Pa.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Endless Mountains (Pa.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <classification authority="lcc">G3822.N7E642 2009 .P4</classification>
+  <identifier type="lccn">2010588190</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">100413</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607034625.8</recordChangeDate>
+    <recordIdentifier>16184941</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>way of the wilds</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Lontohetki&#x308;a. English</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Hautala, Hannu.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Lappalainen, Markku.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026111">Illustrated works.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">fi</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Helsinki</placeTerm>
+    </place>
+    <agent>
+      <namePart>Otava Pub. Co. Ltd.</namePart>
+    </agent>
+    <dateIssued>c1999</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">fin</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>117 p. : col. ill. ; 26 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Hannu Hautala, Markku Lappalainen ; [translated by Tim Steffa].</note>
+  <subject authority="lcsh">
+    <topic>Birds</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Birds</topic>
+    <genre>Pictorial works</genre>
+  </subject>
+  <classification authority="lcc">QL673 .H3313 1999</classification>
+  <classification authority="ddc" edition="21">598/.094897</classification>
+  <identifier type="isbn">9511161393</identifier>
+  <identifier type="isbn">9789511161394</identifier>
+  <identifier type="lccn">00297824</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">000223</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606181246.2</recordChangeDate>
+    <recordIdentifier>11919344</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Into the windwracked wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Baker, A. Deborah,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Fantasy fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Tom Doherty Associates,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2022.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>213 pages ; 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Adventurous readers of Kelly Barnhill and Cat Valente's Fairyland books will be sure to soar among the dark marvels that can be found in Into the Windwracked Wilds, by Seanan McGuire's latest open pseudonym, A. Deborah Baker. When the improbable road leaves Avery and Zib in the land of Air and at the mercy of the Queen of Swords, escape without becoming monsters may be impossible. But with the aid of the Queen's son, the unpredictable Jack Daw, they may emerge with enough of their humanity to someday make it home. Their journey is not yet over; the dangers are no less great"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">A. Deborah Baker.</note>
+  <classification authority="lcc">PS3607.R36395 I59 2022</classification>
+  <classification authority="ddc" edition="23/eng/20220420">813/.6</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The up-and-under</title>
+      <partNumber>3</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Into the windwracked wilds</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Tom Doherty Associates, 2022</publisher>
+      <edition>First edition</edition>
+    </originInfo>
+    <identifier type="isbn">9781250848437</identifier>
+    <identifier type="local">(DLC) 2022019346</identifier>
+    <name>
+      <namePart>Baker, A. Deborah.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781250848444</identifier>
+  <identifier type="isbn" invalid="yes">9781250848437</identifier>
+  <identifier type="lccn">2022019345</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220420</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607113148.3</recordChangeDate>
+    <recordIdentifier>22515850</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Lands</title>
+    <subTitle>taming the wilds</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Casper, Julie Kerr.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2007</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Chelsea House</namePart>
+    </agent>
+    <dateIssued>c2007</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiii, 226 p. : ill. (chiefly col.), col. maps ; 24 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Julie Kerr Casper.</note>
+  <note type="bibliography">Includes bibliographical references (p. 215-217) and index.</note>
+  <subject authority="lcsh">
+    <topic>Land use</topic>
+    <topic>Environmental aspects</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">HD108.3 .C37 2007</classification>
+  <classification authority="ddc" edition="22">333.73</classification>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/toc/ecip075/2006037262.html</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Natural resources</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780816063567</identifier>
+  <identifier type="isbn">0816063567</identifier>
+  <identifier type="lccn">2006037262</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">061108</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607014934.4</recordChangeDate>
+    <recordIdentifier>14628782</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Summoned to the wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/no2024022447">
+    <namePart>Caggiano, A. K.</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2024022447</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026516">Romance fiction</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026333">Fantasy fiction</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026320">Erotic fiction</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026339">Fiction</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2015026020">Novels</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Naperville, IL :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Sourcebooks Casablanca,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"She's sworn to protect the realm. Her heart has other plans. Lady Ammalie Avington, Baroness of Faebarrow, knows it's not safe to pine after the son of a demon. Especially not the blood mage who threatened and abducted her and now intends to bring ruin to the realm. The very realm she is sworn to serve. It's just a terribly inconvenient fact because, well...he's rather cute. Despite her best efforts, Amma can't seem to get him out of her mind, not whilst locked up in a tower surrounded by infernal beings, nor trapped below ground in a den of beguiling vampires, and definitely not in the heart of a wild jungle under the tutelage of esoteric witches. She just can't help herself around Damien Maleficus Bloodthorne, danger be damned. And what danger is there? Damien's heart, the one he swears to not have, has been softening right before her eyes. Perhaps with her guidance, Damien won't rain chaos and destruction down on the world. Perhaps she can even save them both as Damien searches for a way to magically unlink them on their quest to fulfill their destinies. So, when Amma learns she may have ancient, innate magical powers of her own, why not use them to do exactly as she pleases?"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">A. K. Caggiano.</note>
+  <note>Originally self-published in 2022 by A.K. Caggiano.</note>
+  <classification authority="lcc">PS3603.A37756 S86 2026</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Villains &amp; virtues</title>
+      <partNumber>book 2</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781464250637</identifier>
+  <identifier type="lccn">2026003544</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260126</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260126213551.6</recordChangeDate>
+    <recordIdentifier source="DLC">in00024421197</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loose to the wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>McMurtrey, Martin.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1976</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Harper &amp; Row</namePart>
+    </agent>
+    <dateIssued>c1976</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>162 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">A boy's close relationship with his aunt leads him to an understanding of the mystical union between people and nature.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Martin McMurtrey.</note>
+  <subject authority="lcshac">
+    <topic>Aunts</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ7.M2322 Lo</classification>
+  <classification authority="ddc">[Fic]</classification>
+  <identifier type="isbn">0060241586 :</identifier>
+  <identifier type="isbn">9780060241582</identifier>
+  <identifier type="isbn">9780060241599</identifier>
+  <identifier type="lccn">76007101</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">760616</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607111751.4</recordChangeDate>
+    <recordIdentifier>2232987</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Into the windwracked wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Baker, A. Deborah,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Fantasy fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Tom Doherty Associates,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2022.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Adventurous readers of Kelly Barnhill and Cat Valente's Fairyland books will be sure to soar among the dark marvels that can be found in Into the Windwracked Wilds, by Seanan McGuire's latest open pseudonym, A. Deborah Baker. When the improbable road leaves Avery and Zib in the land of Air and at the mercy of the Queen of Swords, escape without becoming monsters may be impossible. But with the aid of the Queen's son, the unpredictable Jack Daw, they may emerge with enough of their humanity to someday make it home. Their journey is not yet over; the dangers are no less great"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">A. Deborah Baker.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <classification authority="lcc">PS3607.R36395</classification>
+  <classification authority="ddc" edition="23/eng/20220420">813/.6</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The up-and-under</title>
+      <partNumber>3</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Into the windwracked wilds</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Tom Doherty Associates, 2022</publisher>
+      <edition>First edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9781250848444</identifier>
+    <identifier type="local">(DLC) 2022019345</identifier>
+    <name>
+      <namePart>Baker, A. Deborah.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781250848437</identifier>
+  <identifier type="isbn" invalid="yes">9781250848444</identifier>
+  <identifier type="lccn">2022019346</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220420</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607113159.9</recordChangeDate>
+    <recordIdentifier>22516842</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>We're singing in the wilds</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Garlock, Frank.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Hamilton, Ron</namePart>
+    <namePart type="termsOfAddress">(Vocalist)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">scu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1977</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Greenville, S.C</placeTerm>
+    </place>
+    <agent>
+      <namePart>: Hemlock Hills Christian Association</namePart>
+    </agent>
+    <dateIssued>c1977</dateIssued>
+    <edition>3d ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>97 p. cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">M2198 .W4882 1977</classification>
+  <identifier type="lccn">unk84155883</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">841204</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606154006.3</recordChangeDate>
+    <recordIdentifier>10036446</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mastering Minecraft</title>
+    <subTitle>taming the wilds!</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Taming the wilds!</title>
+    <subTitle>mastering Minecraft</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Taming the wilds!</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lummis, Michael,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Tibbles, Daz,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">handbook</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Handbooks and manuals.</genre>
+  <genre authority="lcgft">Handbooks and manuals.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">inu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <copyrightDate encoding="marc">2018</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>Fourth edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Indianapolis, IN :</placeTerm>
+    </place>
+    <agent>
+      <namePart>DK/Prima Games, a division of Penguin Random House LLC,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2018]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>206 pages : color illustrations ; 28 cm</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Welcome to Minecraft -- Using this guide -- A brief history of Minecraft -- Before we start -- Let's begin with the basics -- You can do anything with a little practice. Farming ; Creating mines ; Building up and out ; Landscaping ; Forming and using landmarks ; Biomes ; Special areas ; How time passes ; The way monsters are born ; Threats to your survival ; The intricacies of combat ; Death and rebirth ; Traps and defenses ; Modern conveniences ; Thinking outside the blocks ; Redstone ; Enchantment and using experience ; Brewing ; Traveling the world ; Trading ; The nether ; The end ; Advancements -- Tools, resources, and consumables. Blocks and structures ; Common items ; Crafting ; Food and food ingredients ; Potions ; Tools ; Weapons and armor -- Creatures big and small -- Building bigger and better things. Other people's cool projects.</tableOfContents>
+  <note type="statement of responsibility">written by Michael Lummis ; interior illustrations by Daz Tibbles.</note>
+  <note>Based on a game rated E by the ESRB.</note>
+  <note>"Covers the entire game! Includes the world of color update!--Cover.</note>
+  <subject authority="lcsh">
+    <topic>Minecraft (Game)</topic>
+    <genre>Handbooks, manuals, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Video games</topic>
+    <genre>Handbooks, manuals, etc</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01166421">
+    <topic>Video games</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01894597">
+    <topic>Minecraft (Game)</topic>
+  </subject>
+  <classification authority="lcc">MLCM 2020/48457</classification>
+  <classification authority="ddc" edition="23">794</classification>
+  <identifier type="isbn">9780744018912</identifier>
+  <identifier type="isbn">0744018919</identifier>
+  <identifier type="lccn">2018286643</identifier>
+  <identifier type="oclc">1031406401</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">CLE</recordContentSource>
+    <recordCreationDate encoding="marc">180815</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607091100.0</recordChangeDate>
+    <recordIdentifier>20631727</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Heroes of the wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Fraser, Chelsea Curtis,</namePart>
+    <namePart type="date">1876-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1923</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Thomas Y. Crowell company</namePart>
+    </agent>
+    <dateIssued>[c1923]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x, [2], 372 p. front., plates, ports. 21 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">The lumberjack.--The forest ranger.--The Texas ranger.--The cowboy.--The surveyor.--The explorer.--The big-game hunter.--The wild-life photographer.--The trapper.</tableOfContents>
+  <note type="statement of responsibility">by Chelsea Fraser ...</note>
+  <note type="additional physical form">Also available in digital form.</note>
+  <subject authority="lcsh">
+    <topic>Hazardous occupations</topic>
+  </subject>
+  <classification authority="lcc">PZ7.F863 He</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.gdc/scd0001.00020653231</url>
+  </location>
+  <identifier type="lccn">23011084</identifier>
+  <identifier type="oclc">4047300</identifier>
+  <identifier type="hdl">hdl:loc.gdc/scd0001.00020653231</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">780712</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608002646.9</recordChangeDate>
+    <recordIdentifier>6854404</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Lost in the wilds</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ellis, Edward Sylvester,</namePart>
+    <namePart type="date">1840-1916</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Cassell &amp; Company,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rbgenr">Juvenile literature-1886.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1886</dateIssued>
+    <copyrightDate encoding="marc">1886</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Cassell &amp; Company, Limited, 739 &amp; 741 Broadway,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1886]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>331 pages, 4 unnumbered leaves of plates : illustrations ; 18 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Edward S. Ellis, author of A youths' history of the United States, Young pioneer series, Log cabin series, Deerfoot series, etc., etc.</note>
+  <note>LC copy imperfect: title page wanting. Rebound. DLC</note>
+  <classification authority="lcc">PZ7.E47 Losw</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Great river series</title>
+      <partNumber>no. 3</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">14001815</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821210</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607234057.9</recordChangeDate>
+    <recordIdentifier>6362723</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="The Wilds"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

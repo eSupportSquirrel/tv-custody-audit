@@ -1,0 +1,821 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>11</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>I know what you did last summer</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Duncan, Lois,</namePart>
+    <namePart type="date">1934-2016</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1973</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little Brown</namePart>
+    </agent>
+    <dateIssued>[1973]</dateIssued>
+    <edition>[1st ed.]</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>199 p. 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Four teen-agers who have desperately tried to conceal their responsibility for a hit-and-run accident are pursued by a mystery figure seeking revenge.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <subject authority="lcshac">
+    <topic>Mystery and detective stories</topic>
+  </subject>
+  <classification authority="lcc">PZ7.D9117 Iak</classification>
+  <classification authority="ddc">[Fic]</classification>
+  <identifier type="isbn">0316195464</identifier>
+  <identifier type="isbn">9780316195461</identifier>
+  <identifier type="lccn">73008829</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">730523</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607050119.9</recordChangeDate>
+    <recordIdentifier>1723430</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>I know what you did last summer</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Duncan, Lois,</namePart>
+    <namePart type="date">1934-2016</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown</namePart>
+    </agent>
+    <dateIssued>2010</dateIssued>
+    <edition>Revised pbk. ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>200 p. 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Four teen-agers who have desperately tried to conceal their responsibility for a hit-and-run accident are pursued by a mystery figure seeking revenge.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Lois Duncan.</note>
+  <subject authority="lcshac">
+    <topic>Mystery and detective stories</topic>
+  </subject>
+  <classification authority="lcc">PZ7.D9117 Iak 2010</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <identifier type="isbn">9780316098991</identifier>
+  <identifier type="lccn">2012392549</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120615</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607050935.0</recordChangeDate>
+    <recordIdentifier>17348744</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>I know what you did last summer</title>
+    <subTitle>the album</subTitle>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>I know what you did last summer (Motion picture</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Cohen, Adam,</namePart>
+    <namePart type="date">1972-</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Goatboy.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Kula Shaker (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Type O Negative (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Offspring (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Green Apple Quick Step (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>L7 (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Soul Asylum (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Toad the Wet Sprocket (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Southern Culture on the Skids (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Din Pedals (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Our Lady Peace (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Flick (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Hooverphonic (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Korn (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="marcmuscomp" type="musical composition">rc-mp</genre>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Rock music.</genre>
+  <genre authority="lcgft">Motion picture music</genre>
+  <genre authority="lcgft">Songs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1997</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Sony Music Soundtrax</namePart>
+    </agent>
+    <agent>
+      <namePart>Manufactured by Columbia</namePart>
+    </agent>
+    <dateIssued>p1997</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Hush (Kula Shaker) -- Summer breeze (Type O Negative) -- D.U.I. (The Offspring) -- Kid (Green Apple Quick Step) -- This ain't the summer of love (L7) -- Losin' it (Soul Asylum) -- Hey bulldog (Toad the Wet Sprocket) -- My baby's got the strangest ways (Southern Culture on the Skids) -- Waterfall (The Din Pedals) -- Clumsy (Our Lady Peace) -- One hundred days (Flick) -- Great life (Goatboy) -- 2wicky (Hooverphonic) -- Don't mean anything (Adam Cohen) -- Proud (Korn).</tableOfContents>
+  <note>Compact disc.</note>
+  <note type="performers">Various artists.</note>
+  <subject authority="fast">
+    <temporal>1991 - 2000</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Motion picture music</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01027201">
+    <topic>Motion picture music</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01099204">
+    <topic>Rock music</topic>
+  </subject>
+  <classification authority="lcc">SDC 59314</classification>
+  <classification authority="ddc">781.66</classification>
+  <identifier type="lccn">2015629475</identifier>
+  <identifier type="issue number">CK 68696 Columbia</identifier>
+  <identifier type="oclc">37795018</identifier>
+  <identifier type="upc">074646869628</identifier>
+  <identifier type="upc">7464686962</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">JED</recordContentSource>
+    <recordCreationDate encoding="marc">151117</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607065709.7</recordChangeDate>
+    <recordIdentifier>18862646</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>I still know what you did last summer</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="migfg">Feature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">motion picture</form>
+    <form authority="marcsmd">film reel</form>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">projected</form>
+    <form type="carrier" authority="rdacarrier">film reel</form>
+    <extent>12 film reels of 12 on 5 : sd., col. ; 35 mm. viewing print.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">director, Danny Cannon.</note>
+  <note>Copyright: Global Entertainment Productions, Gmbh &amp; Co. Medien, KG. PREV: Motion picture entitled I know what you did last summer prev. reg. 1997, PA864-839; some music prev. reg.; some musical compositions and sound recordings prev. pub. NM: all other cinematographic material. PREV.: Motion picture entitled I know what you did last summer prev. reg. 1997, PA864-839; some music prev. reg.; some musical compostions and sound recordings prev. pub. DCR 1998; PUB 13Nov98; REG 31Dec98; PA915-441.</note>
+  <note>Sources used: copyright data base; copyright data sheet.</note>
+  <note type="acquisition">Received: 2/1/1999; viewing print; copyright deposit--MPA; Copyright Collection.</note>
+  <classification authority="lcc">CGD 7762-7766 (viewing print)</classification>
+  <identifier type="lccn">2002641432</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020828</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606194216.6</recordChangeDate>
+    <recordIdentifier>12909046</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>I still know what you did last summer</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>I know what you did last summer</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Callaway, Trey.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Duncan, Lois,</namePart>
+    <namePart type="date">1934-2016</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Mystery fiction.</genre>
+  <genre authority="gsafd">Movie novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pocket Books</namePart>
+    </agent>
+    <dateIssued>c1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>168 p. : ill. ; 17 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">written by Trey Callaway.</note>
+  <note>"An Archway paperback."</note>
+  <note>"Based on characters created by Lois Duncan."</note>
+  <note>Written in script form.</note>
+  <classification authority="lcc">CPB Box no. 1779 vol. 29</classification>
+  <identifier type="isbn">0671034561</identifier>
+  <identifier type="isbn">9780671034566</identifier>
+  <identifier type="lccn">2002559254</identifier>
+  <identifier type="oclc">40463586</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">WRS</recordContentSource>
+    <recordCreationDate encoding="marc">981209</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606191833.2</recordChangeDate>
+    <recordIdentifier>12646083</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Supernatural</title>
+    <partName>I know what you did last summer</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>I know what you did last summer</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Horror television programs.</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2008</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>2008-11-13</dateIssued>
+    <dateCaptured>20081113</dateCaptured>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>1 videocassette of 1 (Betacam SP) (60 min.) : sd., col. ; 1/2 in. viewing copy.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">directed by Charles Beeson ; written by Sera Gamble.</note>
+  <note>Production no. 3T7509.</note>
+  <note>Sources used: video container; Copyright catalog online; Copyright description; Wikipedia WWW site, viewed April 9, 2013.</note>
+  <note type="performers">Jared Padalecki, Jensen Ackles.</note>
+  <classification authority="lcc">VBW 2323 (viewing copy)</classification>
+  <identifier type="lccn">2013602954</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">130409</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251231142032.2</recordChangeDate>
+    <recordIdentifier>17690309</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Lois Duncan</title>
+    <subTitle>author of I know what you did last summer</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Campbell, Kimberly,</namePart>
+    <namePart type="date">1971-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nju</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2009</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Berkeley Heights, NJ</placeTerm>
+    </place>
+    <agent>
+      <namePart>Enslow Publishers</namePart>
+    </agent>
+    <dateIssued>c2009</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>104 p. : col. ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A biography of American author Lois Duncan"--Provided by publisher.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Kimberly Campbell.</note>
+  <note type="bibliography">Includes bibliographical references (p. 99) and index.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Duncan, Lois,</namePart>
+      <namePart type="date">1934-2016</namePart>
+    </name>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Authors, American</topic>
+    <temporal>20th century</temporal>
+    <genre>Biography</genre>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Children's stories</topic>
+    <topic>Authorship</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">PS3554.U464 Z625 2009</classification>
+  <classification authority="ddc" edition="22">813/.54 B</classification>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/toc/ecip0814/2008013874.html</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Authors teens love</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780766029637</identifier>
+  <identifier type="isbn">0766029638</identifier>
+  <identifier type="lccn">2008013874</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">080326</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607023652.0</recordChangeDate>
+    <recordIdentifier>15233941</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>vampire diaries</title>
+    <partName>I know what you did last summer</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>I know what you did last summer</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Teen television programs.</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2013</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>2013-10-03</dateIssued>
+    <dateCaptured>20131003</dateCaptured>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy 1 videocassette of 1 (Digital Betacam) (60 min.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">directed by Lance Anderson ; written by Caroline Dries.</note>
+  <note>Production no. 2J7501.</note>
+  <note>Sources used: video container; Copyright catalog online; Copyright description; Wikipedia WWW site, viewed May 19, 2014.</note>
+  <note type="performers">Nina Dobrev, Paul Wesley, Ian Somerhalder.</note>
+  <classification authority="lcc">VBW 9426 (viewing copy)</classification>
+  <identifier type="lccn">2014603126</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140519</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250908145854.8</recordChangeDate>
+    <recordIdentifier>18156634</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>I'll always know what you did last summer</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Moritz, Neal H.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Feig, Erik.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Weiss, Michael.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>White, Sylvain.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Nevin, Brooke,</namePart>
+    <namePart type="date">1982-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Paetkau, David,</namePart>
+    <namePart type="date">1972-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>DeVitto, Torrey,</namePart>
+    <namePart type="date">1984-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Easter, Ben,</namePart>
+    <namePart type="date">1979-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Shanks, Don,</namePart>
+    <namePart type="date">1950-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Katz, Stephen M.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Burnett, Justin,</namePart>
+    <namePart type="date">1973-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Duncan, Lois,</namePart>
+    <namePart type="date">1934-2016</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Destination Films.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Original Film (Firm)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Mandalay Pictures.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Sony Pictures Home Entertainment (Firm)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Horror films.</genre>
+  <genre authority="lcgft">Feature films.</genre>
+  <genre authority="lcgft">Fiction films.</genre>
+  <genre authority="lcgft">Video recordings for the hearing impaired.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2006</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Culver City, Calif</placeTerm>
+    </place>
+    <agent>
+      <namePart>Sony Pictures Home Entertainment</namePart>
+    </agent>
+    <dateIssued>c2006</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videodisc</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videodisc</form>
+    <extent>1 videodisc (ca. 91 min.) : sd., col. ; 4 3/4 in. viewing copy.</extent>
+  </physicalDescription>
+  <abstract type="Summary">What seemed like an innocent July 4th prank turns deadly for a group of teenagers. While the friends make a pact to keep their crime a secret, someone knows what they did, and will stop at nothing to remind them.</abstract>
+  <targetAudience>MPAA rating: R; for horror violence.</targetAudience>
+  <targetAudience authority="marctarget">adult</targetAudience>
+  <note type="statement of responsibility">Destination Films presents an Original Film production ; a Mandalay Pictures production ; produced by Neal H. Moritz and Erik Feig ; written by Michael Weiss ; directed by Sylvain White.</note>
+  <note>Based on the characters created by Lois Duncan.</note>
+  <note>Special features: "Making-of" featurette; Director's commentary.</note>
+  <note type="creation/production credits">Casting by Ulrich/Dawson/Kritzer Casting, Shawn Dawson ; music consultant, Mary Ramos ; music by Justin Burnett ; edited by David Checel ; production designer, Eric Weiler ; director of photography, Stephen M. Katz ; executive producer, Jefferson Richard ; co-producers, Nancy Kirhoffer, Amanda Cohen.</note>
+  <note type="performers">Brooke Nevin, David Paetkau, Torrey DeVitto, Ben Easter, Don Shanks.</note>
+  <note type="system details">DVD; region 1; anamorphic widescreen (1.85:1) presentation; Dolby Digital 5.1 surround.</note>
+  <note type="language">English or dubbed French dialogue, English or French subtitles; closed-captioned.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Teenagers</topic>
+    <geographic>United States</geographic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Practical jokes</topic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Homicide</topic>
+    <genre>Drama</genre>
+  </subject>
+  <classification authority="lcc">DVC 5850 (viewing copy)</classification>
+  <classification authority="ddc" edition="22">791.43/72</classification>
+  <identifier type="isbn">1424806895</identifier>
+  <identifier type="isbn">9781424806898</identifier>
+  <identifier type="lccn">2011604633</identifier>
+  <identifier type="videorecording identifier">14159 Sony Pictures Home Entertainment</identifier>
+  <identifier type="oclc">70787441</identifier>
+  <identifier type="stock number">Midwest Tape</identifier>
+  <identifier type="upc">043396141599</identifier>
+  <identifier type="upc">043396141612</identifier>
+  <relatedItem>
+    <location>
+      <url note="Internet Movie Database Summary and Reviews">http://www.imdb.com/title/tt0469111/</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">TEFMT</recordContentSource>
+    <recordCreationDate encoding="marc">110330</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607042415.0</recordChangeDate>
+    <recordIdentifier>16713236</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Music from the motion picture, I still know what you did last summer</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Santa Monica, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>143 Records</namePart>
+    </agent>
+    <dateIssued>p1998</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <classification authority="lcc">SDA 04037</classification>
+  <identifier type="lccn">99611863</identifier>
+  <identifier type="issue number">9 47276-2 143 Records/Warner Bros</identifier>
+  <identifier type="upc">093624727620</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">991105</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606180547.9</recordChangeDate>
+    <recordIdentifier>11836830</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Scary movie</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Alternate title:">
+    <title>Scream if you know what I did last Halloween</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Alternate title:">
+    <title>Last summer I screamed because Friday the 13th fell on Halloween</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="migfg">Youth-Feature.</genre>
+  <genre authority="lcgft">Comedy films.</genre>
+  <genre authority="lcgft">Horror films.</genre>
+  <genre authority="lcgft">Parody films.</genre>
+  <genre authority="lcgft">Feature films.</genre>
+  <genre authority="lcgft">Fiction films.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dimension Films</namePart>
+    </agent>
+    <dateIssued>2000</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">motion picture</form>
+    <extent>10 film reels of 10 on 5 (ca. 88 min., 7,920 ft.) : sd., col. ; 35 mm. viewing print.</extent>
+  </physicalDescription>
+  <abstract type="Summary">After the murder of a beautiful classmate, a group of misguided teens discover there is a killer among them. Cindy Campbell and her clique of clueless friends, including Buffy, Brenda, Bobby, Greg, Shorty and Ray, must all protect themselves from danger... and that pesky reporter Gail Hailstom will just not leave them alone!</abstract>
+  <note type="statement of responsibility">directed by Keenen Ivory Wayans ; producers Eric L. Gold and Lee R. Mayes ; screenplay, Shawn Wayans, Marlon Wayans, Buddy Johnson, Phil Beauman, Jason Friedberg and Aaron Seltzer.</note>
+  <note>Copyright: Miramax Film Corporation. DCR 2000; PUB 27Jun00; REG 31Aug00; PA1-003-346.</note>
+  <note>Summary taken from Baseline document.</note>
+  <note>Sources used: copyright database ; Baseline database, 12/10/01.</note>
+  <note type="creation/production credits">Editor, Mark Helfrich ; music, conductor, David Kitay ; director of photography, Francis Kenny.</note>
+  <note type="performers">Carmen Electra, Shawn Wayans, Marlon Wayans, Shannon Elizabeth, Cheri Oteri, Dave Sheridan.</note>
+  <note type="acquisition">Received: 11/6/2001; viewing print; copyright deposit--MPA; Copyright Collection.</note>
+  <classification authority="lcc">CGD 2071-2075 (viewing print)</classification>
+  <identifier type="lccn">2001645269</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">011210</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606191545.3</recordChangeDate>
+    <recordIdentifier>12615670</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="I Know What You Did Last Summer"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

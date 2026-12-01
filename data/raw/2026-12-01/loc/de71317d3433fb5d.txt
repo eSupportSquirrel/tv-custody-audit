@@ -1,0 +1,334 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>4</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Silvester Stallone billboard advertises "Tulsa King." 1540 Broadway, Manhattan</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Vergara, Camilo J.,</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Digital photographs-2020-2030.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>September 3, 2024</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">picture</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 photograph : digital, tiff file, color.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">Publication may be restricted. For information see: "Camilo Vergara...,"</accessCondition>
+  <note>Title, date, and keywords based on information provided by photographer.</note>
+  <note type="acquisition">Gift; Camilo J. Vergara; 2023; (DLC/PP-2023:113-5)</note>
+  <note xmlns:xlink="http://www.w3.org/1999/xlink" type="biographical/historical" xlink:href="https://www.nbm.org/exhibition/documenting-crossroads/">Vergara's early coverage of the COVID-19 pandemic is in the N.B.M. exhibition "Documenting Crossroads: The Coronavirus in Poor, Minority Communities," https://www.nbm.org/exhibition/documenting-crossroads/</note>
+  <note>Forms part of the Vergara Photograph Collection (Library of Congress).</note>
+  <subject>
+    <topic>Billboards</topic>
+    <topic>Times Square</topic>
+    <topic>Fashions</topic>
+    <topic>Photography</topic>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>New York (State)</state>
+      <city>New York</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">LC-DIG-vrg- 21967</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="original digital file" usage="primary display">https://hdl.loc.gov/loc.pnp/vrg.21967</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Vergara Photograph Collection</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 2014647417</identifier>
+    <name>
+      <namePart>Vergara, Camilo J.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">2024641190</identifier>
+  <identifier type="stock number">LC-DIG-vrg-21967 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240927</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607131512.9</recordChangeDate>
+    <recordIdentifier>23878815</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Oklahoma tough</title>
+    <subTitle>my father, king of the Tulsa bootleggers</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Padgett, Ron,</namePart>
+    <namePart type="date">1942-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oku</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Norman</placeTerm>
+    </place>
+    <agent>
+      <namePart>University of Oklahoma Press</namePart>
+    </agent>
+    <dateIssued>2003</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xvi, 265 p. : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Ron Padgett.</note>
+  <note type="bibliography">Includes bibliographical references (p. 263-265).</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ok</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Padgett, Wayne Merriott,</namePart>
+      <namePart type="date">1922-1991</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Criminals</topic>
+    <geographic>Oklahoma</geographic>
+    <geographic>Tulsa</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Organized crime</topic>
+    <geographic>Oklahoma</geographic>
+    <geographic>Tulsa</geographic>
+  </subject>
+  <classification authority="lcc">HV6248.P234 A3 2003</classification>
+  <classification authority="ddc" edition="21">364.1/092 B</classification>
+  <identifier type="isbn">0806135093</identifier>
+  <identifier type="isbn">9780806135090</identifier>
+  <identifier type="lccn">2002026715</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020619</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606193442.1</recordChangeDate>
+    <recordIdentifier>12823897</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mural touting the historic U.S. Route 66 as it winds through Tulsa, Oklahoma, as well as the famous Nat King Cole "Get Your Kicks" song about it</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Highsmith, Carol M.,</namePart>
+    <namePart type="date">1946-</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Digital photographs-Color-2020.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>2020-11-29</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">picture</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 photograph : digital, tiff file, color.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title, date, keywords, and additional description details based on information provided by the photographer.</note>
+  <note>Called "The Mother Road" by its aficionados, Route 66 was the original paved, mostly two-lane highway that ran from Chicago, Illinois, to Santa Monica, California during the "Golden Age of Driving" in the 20th Century.</note>
+  <note>Mural by Amtek.</note>
+  <note type="acquisition">Purchase; Carol M. Highsmith Photography, Inc.; 2020; (DLC/PP-2020:133).</note>
+  <note>Forms part of Carol M. Highsmith's America Project in the Carol M. Highsmith Archive.</note>
+  <subject>
+    <topic>America</topic>
+    <topic>Route 66</topic>
+    <topic>Mother Road</topic>
+    <topic>Get your Kicks song</topic>
+    <topic>Nat King Cole</topic>
+    <topic>Murals</topic>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>Oklahoma</state>
+      <county>Tulsa County</county>
+      <city>Tulsa</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">LC-DIG-highsm- 65535</classification>
+  <location>
+    <physicalLocation>Library of Congress   Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="original digital file" usage="primary display">https://hdl.loc.gov/loc.pnp/highsm.65535</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Carol M. Highsmith Archive</title>
+    </titleInfo>
+    <identifier type="local">(DLC)  00650024</identifier>
+    <name>
+      <namePart>Highsmith, Carol M., 1946-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">2020743703</identifier>
+  <identifier type="stock number">LC-DIG-highsm-65535 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210707</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607110253.1</recordChangeDate>
+    <recordIdentifier>22129984</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Wieghorst, dean of Western painters</title>
+    <subTitle>an exhibition at Gilcrease Museum, Tulsa, Oklahoma, November 20, 1982-January 30, 1983</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wieghorst, Olaf,</namePart>
+    <namePart type="date">1899-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Renner, Ginger K.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Peterson, Martin E.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Myers, Fred A.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>King, Jeanne Snodgrass,</namePart>
+    <namePart type="date">1927-</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Thomas Gilcrease Institute of American History and Art.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oku</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1982</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Tulsa, Okla</placeTerm>
+    </place>
+    <agent>
+      <namePart>Thomas Gilcrease Museum Association</namePart>
+    </agent>
+    <dateIssued>c1982</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>92 p. : col. ill. ; 23 x 28 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">catalogue essays by Ginger K. Renner (edited by Frederic G. Renner), Martin E. Peterson ; catalogue edited by Fred A. Myers, Jeanne Snodgrass King.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+    <geographicCode authority="marcgac">n-usp--</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Wieghorst, Olaf,</namePart>
+      <namePart type="date">1899-</namePart>
+    </name>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Indians of North America</topic>
+    <topic>Pictorial works</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>West (U.S.)</geographic>
+    <genre>In art</genre>
+    <genre>Exhibitions</genre>
+  </subject>
+  <classification authority="lcc">ND237.W64 A4 1982</classification>
+  <classification authority="ddc" edition="19">759.13</classification>
+  <identifier type="lccn">82243193</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">840920</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607163520.5</recordChangeDate>
+    <recordIdentifier>4237499</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Tulsa King"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

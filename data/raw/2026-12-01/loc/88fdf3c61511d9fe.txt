@@ -1,0 +1,322 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>5</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>art of Solar opposites</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gallopo, Scott,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Milwaukie, OR :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dark Horse Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"This book will bring you all new behind the scenes art for the world and characters featured in the first two seasons of Solar Opposites! Featuring never before seen art of Korvo, Terry, Yumyulack, and Jesse, as well as the inhabitants of The Wall! Explore this behind the scenes look at the development and process of the hit series, detailing aspects you can find nowhere else!"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">captions by Scott Gallopo.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Solar opposites (Television program)</title>
+    </titleInfo>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Animated television programs</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">PN1992.77.S639436 G35 2023</classification>
+  <classification authority="ddc" edition="23/eng/20221011">791.45/72</classification>
+  <identifier type="isbn">9781506730806</identifier>
+  <identifier type="isbn" invalid="yes">9781506730813</identifier>
+  <identifier type="lccn">2022048440</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">221011</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607115543.0</recordChangeDate>
+    <recordIdentifier>22817947</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>solar parallax from the meridian observations of Mars at the opposition in 1877</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Eastman, John R. (John Robie),</namePart>
+    <namePart type="date">1836-1913</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Washington</placeTerm>
+    </place>
+    <dateIssued>1881</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>43 p. 30 cm.</extent>
+  </physicalDescription>
+  <subject>
+    <geographicCode authority="marcgac">z-su---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Parallax</topic>
+    <geographic>Sun</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Mars (Planet)</geographic>
+    <temporal>Opposition, 1877</temporal>
+  </subject>
+  <classification authority="lcc">QB4 .W31 1877 app. 3</classification>
+  <identifier type="lccn">08028707</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830325</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608023331.4</recordChangeDate>
+    <recordIdentifier>8217338</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>value of the solar parallax from meridian observations of Mars at the opposition in 1877</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Eastman, John R. (John Robie),</namePart>
+    <namePart type="date">1836-1913</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Washington</placeTerm>
+    </place>
+    <agent>
+      <namePart>Govt. print. off.</namePart>
+    </agent>
+    <dateIssued>1881</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>43 p. 30 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Parallax</topic>
+    <geographic>Sun</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Mars (Planet)</geographic>
+    <temporal>Opposition, 1877</temporal>
+  </subject>
+  <classification authority="lcc">QB516 .E2</classification>
+  <identifier type="lccn">08028708</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830608</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607225550.0</recordChangeDate>
+    <recordIdentifier>5876068</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Photographic observations of Eros near the opposition of 1931 and a preliminary determination of the solar parallax</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Stearns, Carl Leo,</namePart>
+    <namePart type="date">1892-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ctu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Middletown, Conn</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Ann Arbor, Mich</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lithoprinted by Edwards brothers, inc.]</namePart>
+    </agent>
+    <dateIssued>1939</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>2 p.l., 33 p. incl. 5 tab. 28 cm.</extent>
+  </physicalDescription>
+  <subject>
+    <geographicCode authority="marcgac">zs-----</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Parallax</topic>
+    <geographic>Sun</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Eros (Asteroid)</geographic>
+  </subject>
+  <classification authority="lcc">QB4 .V25 vol. 2</classification>
+  <identifier type="lccn">no 40000001</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830118</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608015859.5</recordChangeDate>
+    <recordIdentifier>7845063</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>solar panel array helps power the Mountaire Farms poultry-processing operation in Veron, Delaware, near the Maryland border. This is the nation's seventh-largest processed-chicken producer, serving markets from as far away as Arizona on the opposite U.S. coast, and Japan a continent away</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Highsmith, Carol M.,</namePart>
+    <namePart type="date">1946-</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Digital photographs-Color-2010-2020.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>2018-09-06</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">picture</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 photograph : digital, tiff file, color.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title, date and keywords based on information provided by the photographer.</note>
+  <note type="preferred citation">Credit line: Photographs in the Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division.</note>
+  <note type="acquisition">Purchase; Carol M. Highsmith Photography, Inc.; 2018; (DLC/PP-2018:052-1)</note>
+  <note>Forms part of Carol M. Highsmith's America Project in the Carol M. Highsmith Archive.</note>
+  <subject>
+    <topic>America</topic>
+    <topic>Cornfields</topic>
+    <topic>Crawler sprinklers</topic>
+    <topic>Mountaire farms</topic>
+    <topic>Poultry processors</topic>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>Delaware</state>
+      <city>Vernon</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">LC-DIG-highsm- 53271</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="original digital file" usage="primary display">https://hdl.loc.gov/loc.pnp/highsm.53271</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Carol M. Highsmith Archive</title>
+    </titleInfo>
+    <identifier type="local">(DLC)   00650024</identifier>
+    <name>
+      <namePart>Highsmith, Carol M., 1946-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">2018701347</identifier>
+  <identifier type="stock number">LC-DIG-highsm-53271 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607093902.9</recordChangeDate>
+    <recordIdentifier>21038976</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Solar Opposites"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

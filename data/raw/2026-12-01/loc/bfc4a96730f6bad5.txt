@@ -1,0 +1,4075 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>76</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="lcgft">Children's television programs.</genre>
+  <genre authority="lcgft">Animated television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1991</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>13 videoreels of 13 ; sd., ; 1 in. master.</extent>
+  </physicalDescription>
+  <note>Copyright: MIV Networks, a division of Viacom International, Inc. [DCR, PUB, REG, PA unknown].</note>
+  <note>Animated.</note>
+  <note>Episodes 101-109; 10-13.</note>
+  <note>Sources used: copyright data sheet.</note>
+  <note type="acquisition">Received: 4/1991; master; copyright deposit--RNR; Copyright Collection.</note>
+  <classification authority="lcc">VTB 2042-2054 (master)</classification>
+  <identifier type="lccn">98511033</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">980713</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175605.7</recordChangeDate>
+    <recordIdentifier>11717932</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title:">
+    <title>Nickelodeon</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Brown, Box,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Naujokaitis, Pranas T.,</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>DuBois, Lisa,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Di Meo, Mattia,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Catalani, Ilaria,</namePart>
+    <namePart type="date">1989-</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Cristobal, Esdras,</namePart>
+    <namePart type="date">1979-</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Bruni, Eleonora,</namePart>
+    <role>
+      <roleTerm type="text">colourist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Campbell, Jim</namePart>
+    <namePart type="termsOfAddress">(Letterer),</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="Library of Congress Subject Headings">Graphic novels.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2018</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Los Angeles, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Kaboom!, a division of Boom Entertainment, Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2018-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>volumes : chiefly color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">v. 1. Rugrats / written by Box Brown ; illustrated by Lisa DuBois -- Desperately seeking Cynthia / written by Pranas T. Naujokaitis ; illustrated by Jorge Monlongo.</tableOfContents>
+  <tableOfContents type="Contents">v. 2. Rugrats / written by Box Brown ; chapter five illustrated by Lisa DuBois &amp; Mattia Di Meo, chapters six &amp; seven illustrated by Ilaria Catalani-- Mud pie / written by Pranas T. Naujokaitis ; illustrated by Esdras Cristobal.</tableOfContents>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">written by Box Brown, Pranas T. Naujokaitis ; illustrated by Lisa DuBois ; colors by Eleonora Bruni ; letters by Jim Campbell.</note>
+  <note>Description based on volume 2.</note>
+  <note>v. 2. "Originally published in single magazine form as RUGRATS #5-8."</note>
+  <subject authority="lcshac">
+    <topic>Graphic novels</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Babies</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Siblings</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Family life</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Humorous stories</topic>
+  </subject>
+  <classification authority="lcc">PZ7.7.B777 Rug 2018</classification>
+  <classification authority="ddc" edition="23">741.5/973</classification>
+  <identifier type="isbn">9781684151769</identifier>
+  <identifier type="isbn">1684151767</identifier>
+  <identifier type="isbn">9781684152568</identifier>
+  <identifier type="isbn">1684152569</identifier>
+  <identifier type="isbn" invalid="yes">9781613989913</identifier>
+  <identifier type="lccn">2018275247</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190304</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607092743.7</recordChangeDate>
+    <recordIdentifier>20874927</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats comic adventures</title>
+  </titleInfo>
+  <titleInfo type="abbreviated">
+    <title>Rugrats comic adventures</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Rugrats</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Nickelodeon Rugrats comic adventures</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1997</dateIssued>
+    <dateIssued encoding="marc" point="end">2000</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <place>
+      <placeTerm type="text">New York, NY</placeTerm>
+    </place>
+    <agent>
+      <namePart>Nickelodeon Magazines</namePart>
+    </agent>
+    <dateIssued>1997-</dateIssued>
+    <frequency>Monthly</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>volumes</extent>
+  </physicalDescription>
+  <note type="date/sequential designation">Vol. 1, no. 1-</note>
+  <note type="date/sequential designation">Ceased with v. 3, no. 10 published in 2000.</note>
+  <note>Title from caption.</note>
+  <classification authority="lcc">Comic Book 05626</classification>
+  <classification authority="ddc" edition="13">741</classification>
+  <identifier type="issn">1097-8267</identifier>
+  <identifier type="lccn">sn 98005973</identifier>
+  <identifier type="oclc">38308381</identifier>
+  <identifier type="stock number">Nickelodeon Magazines, 1515 Broadway, New York, NY 10036</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">NSD</recordContentSource>
+    <recordCreationDate encoding="marc">980203</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251107153000.3</recordChangeDate>
+    <recordIdentifier>11800367</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>rugrats movie</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Kovalyov, Igor,</namePart>
+    <role>
+      <roleTerm type="text">direction</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Virgien, Norton,</namePart>
+    <role>
+      <roleTerm type="text">direction</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Weiss, David N.,</namePart>
+    <role>
+      <roleTerm type="text">writing</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Stem, J. David,</namePart>
+    <role>
+      <roleTerm type="text">writing</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Daily, Elizabeth,</namePart>
+    <role>
+      <roleTerm type="text">voice</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Cavanaugh, Christine,</namePart>
+    <role>
+      <roleTerm type="text">voice</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Soucie, Kath,</namePart>
+    <role>
+      <roleTerm type="text">voice</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="lcgft">Children's films.</genre>
+  <genre authority="lcgft">Comedy films.</genre>
+  <genre authority="lcgft">Animated films.</genre>
+  <genre authority="lcgft">Feature  films.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States</placeTerm>
+    </place>
+    <agent>
+      <namePart>Paramount Pictures</namePart>
+    </agent>
+    <dateIssued>1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">motion picture</form>
+    <extent>9 reels of 9 on 5 (7,200 ft.) : sd., col. ; 35 mm. ref print.</extent>
+  </physicalDescription>
+  <abstract type="Summary">The Rugrats Movie focuses on the misadventures of precocious toddlers, ranging in age from 1 to 3, in a suburban neighborhood. Tommy, the unofficial leader of the group, is a plucky little fellow who appears perfectly cast in the opening fantasy sequence as Okie-Dokie Jones, the whip-cracking raider of a lost ark. When playtime is over, however, Tommy must face the real-life challenge of coping with a new baby brother, Dil.</abstract>
+  <note type="statement of responsibility">Paramount Pictures and Nickelodeon Movies presents ; directed by Norton Virgien and Igor Kovalyov ; produced by Arlene Klasky, Gabor Csupo and Nickelodenon Movies ; screenplay, J. David Stem, David N. Weiss.</note>
+  <note>Copyright: Paramount Pictures Corporation. DCR 1998; PUB 4Nov98; REG 30Mar99; PA935-642.</note>
+  <note>Summary taken partly from Variety 11-16-1998.</note>
+  <note>Sources used: Internet database, 10-12-99; Variety 4-19-1999 ; copyright database.</note>
+  <note type="creation/production credits">Executive producer, Debbie Beece, Albie Hecht ; editor, John Bryant ; music, Mark Mothersbaugh.</note>
+  <note type="performers">Voices: E.G. Daily (Tommy Pickles), Christine Cavanaugh (Chuckie Finster), Kathie Soucie (Phil/Lil/Betty Deville).</note>
+  <note type="acquisition">Received: 5-4-1999; ref print; copyright deposit--RNR; Copyright Collection.</note>
+  <classification authority="lcc">CGC 8152-8156 (ref print)</classification>
+  <identifier type="lccn">99469220</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">991013</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606180325.6</recordChangeDate>
+    <recordIdentifier>11808921</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>Rugrats Chanukah</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gyllenhaal, Rebecca,</namePart>
+    <role>
+      <roleTerm type="text">adapter</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Smith, Kim,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Picture books.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Philadelphia :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Quirk Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2021.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : color illustrations ; 29 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">On the eighth night of Chanukah the Rugrats go to synagogue to see Grandpa Boris in the holiday play and learn the meaning of Chanukah.</abstract>
+  <targetAudience displayLabel="Audience">Ages Ages 4-8; grades preschool to 3 Quirk Books</targetAudience>
+  <targetAudience displayLabel="Audience">Grades K-1 Quirk Books.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">story adapted by Rebecca Gyllenhaal ; illustrated by Kim Smith.</note>
+  <note>"Based on the series created by Arlene Klasky, Ga&#x301;bor Csupo&#x301;, and Paul Germain and the episode "A Rugrats Chanukah" written by J. David Stem and David N. Weiss."</note>
+  <subject authority="lcshac">
+    <topic>Family life</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Hanukkah</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.1.G95 Ru 2021</classification>
+  <classification authority="ddc" edition="23">[E]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Pop classics</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781683692867</identifier>
+  <identifier type="lccn">2021901615</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210126</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607104408.3</recordChangeDate>
+    <recordIdentifier>21879609</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats rock</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Rugrats (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">onc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1983</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Scarborough, Ont</placeTerm>
+    </place>
+    <agent>
+      <namePart>A &amp; M</namePart>
+    </agent>
+    <dateIssued>p1983</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc (35 min.) : analog, 33 1/3 rpm ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Rock around the nursery -- Rugrats on the farm -- Rugrats love to eat -- Rain or shine -- Rugrats on the road -- Silly rugrat songs -- Rugrats' favourite numbers -- Rugrat romp -- Goodnight.</tableOfContents>
+  <note>Children's songs.</note>
+  <note>"Rugrats colouring book enclosed" ([4 p.]).</note>
+  <note type="venue">Recorded at Manta Sound and Studio 306, Toronto.</note>
+  <subject authority="lcsh">
+    <topic>Children's songs</topic>
+  </subject>
+  <classification authority="lcc">A &amp; M SP 9095</classification>
+  <identifier type="lccn">92770329</identifier>
+  <identifier type="issue number">SP 9095 A &amp; M</identifier>
+  <identifier type="oclc">25529705</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OBgU</recordContentSource>
+    <recordCreationDate encoding="marc">920918</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607223506.3</recordChangeDate>
+    <recordIdentifier>5658880</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats theme</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nju</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2003</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Kenilworth, NJ</placeTerm>
+    </place>
+    <agent>
+      <namePart>Turn Up the Music</namePart>
+    </agent>
+    <dateIssued>p2003</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <note>Compact disc.</note>
+  <classification authority="lcc">SDA 67274</classification>
+  <identifier type="lccn">2003581920</identifier>
+  <identifier type="issue number">TUTM 1438-2 Turn Up the Music</identifier>
+  <identifier type="upc">790617143824</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030603</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606201344.7</recordChangeDate>
+    <recordIdentifier>13222855</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats</title>
+    <subTitle>a baby's work is never done : a Rugrats comic strip collection</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Baby's work is never done</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Comic strip). Selections</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Television program</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Andrews McMeel Publishing.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">comic strip</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Comic books, strips, etc.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mou</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2005</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Kansas City, Mo</placeTerm>
+    </place>
+    <agent>
+      <namePart>Andrews McMeel</namePart>
+    </agent>
+    <dateIssued>c2005</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>127 p. : chiefly ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <note>"Volume 2."</note>
+  <note>Collection of previously published comic strips.</note>
+  <note>Based on the television series Rugrats.</note>
+  <classification authority="lcc">PN6728.R86 R83 2005</classification>
+  <classification authority="ddc" edition="22">741.5/973</classification>
+  <identifier type="isbn">0740754491</identifier>
+  <identifier type="isbn">9780740754494</identifier>
+  <identifier type="lccn">2005925663</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0630/2005925663-d.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0740/2005925663-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">050411</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606215007.6</recordChangeDate>
+    <recordIdentifier>13925925</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats go wild</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>2003</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>8 film reels of 8 on 4 : sd., col. ; 35 mm. viewing copy.</extent>
+    <extent>Compact disc in a can : digital sd. ; 4 3/4 trk.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Paramount Pictures and Nickelodeon Movies present a Klasky Csupo production.</note>
+  <note>Copyright: Paramount Pictures Corporation and Viacom International, Inc. DCR 2003; PUB 13Jun03; REG 11Aug03; PA 1-143-873.</note>
+  <note>Digital sound track (DTS) on compact disc stored in film can CGD 4896). DLC</note>
+  <note>Sources used: copyright data base; copyright data sheet.</note>
+  <note type="acquisition">Received: 9/08/2003; viewing print; copyright deposit--RNR; Copyright Collection.</note>
+  <classification authority="lcc">CGD 4892-4895 (viewing print)</classification>
+  <classification authority="lcc">CGD 4896 (trk)</classification>
+  <identifier type="lccn">2003641497</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">031114</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606203553.1</recordChangeDate>
+    <recordIdentifier>13403723</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Rugrats' first Kwanzaa</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Greene, Stephanie.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Hall, Lisa D.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Gorey, Jill.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Herndon, Barbara.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Garci&#x301;a, Segundo,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2001</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Spotlight/Nickelodeon</namePart>
+    </agent>
+    <dateIssued>c2001</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill. ; 21 x 26 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">adapted by Stephanie Greene ; from the script by Lisa D. Hall, Jill Gorey, and Barbara Herndon ; illustrated by Segundo Garcia.</note>
+  <note>Based on the TV series Rugrats created by Arlene Klasky, Gabor Csupo, and Paul Germain as seen on Nickelodeon.</note>
+  <subject authority="lcshac">
+    <topic>Kwanzaa</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Self-esteem</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Family life</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>African Americans</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Babies</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.G8434 Ru 2001</classification>
+  <classification authority="ddc" edition="22">[Fic]</classification>
+  <identifier type="isbn">0689841914</identifier>
+  <identifier type="isbn">9780689841910</identifier>
+  <identifier type="lccn">2002277336</identifier>
+  <identifier type="oclc">48164751</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon052/2002277336.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">HQB</recordContentSource>
+    <recordCreationDate encoding="marc">020306</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606192248.2</recordChangeDate>
+    <recordIdentifier>12694258</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats</title>
+    <partName>Reptar returns!</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Reptar returns</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Television program). Selections</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Klasky, Arlene,</namePart>
+    <role>
+      <roleTerm type="text">creator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Csupo, Gabor,</namePart>
+    <role>
+      <roleTerm type="text">creator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Germain, Paul,</namePart>
+    <namePart type="date">1959-</namePart>
+    <role>
+      <roleTerm type="text">creator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Daily, E. G.,</namePart>
+    <role>
+      <roleTerm type="text">voice actor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Soucie, Kath,</namePart>
+    <role>
+      <roleTerm type="text">voice actor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Chartoff, Melanie,</namePart>
+    <role>
+      <roleTerm type="text">voice actor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Klasky-Csupo, Inc.,</namePart>
+    <role>
+      <roleTerm type="text">production company</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Nickelodeon (Television network)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Paramount Home Media Distribution,</namePart>
+    <role>
+      <roleTerm type="text">film distributor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Children's television programs.</genre>
+  <genre authority="lcgft">Animated television programs.</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <genre authority="lcgft">Video recordings for the hearing impaired.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <copyrightDate encoding="marc">2014</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="distribution">
+    <place>
+      <placeTerm type="text">Hollywood, California :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Paramount,</namePart>
+      <role>
+        <roleTerm>distributor</roleTerm>
+      </role>
+    </agent>
+    <dateOther type="distribution">[2014]</dateOther>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videodisc</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videodisc</form>
+    <extent>viewing copy 1 videodisc (72 min.) : sound, color ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+    <form type="Recording medium">optical</form>
+    <form type="Configuration of playback channels">stereo</form>
+    <form type="Special playback characteristics">Dolby</form>
+  </physicalDescription>
+  <abstract type="Summary">Rugrats is goin' green, with three outrageous adventures featuring the one and only giant green T-Rex, Reptar!</abstract>
+  <tableOfContents type="Contents">Runaway reptar -- Reptar 2010 -- The big showdown.</tableOfContents>
+  <note type="statement of responsibility">Klasky Csupo Inc. ; Nickelodeon ; created by Arlene Klasky, Gabor Csupo, Paul Germain.</note>
+  <note>Full screen.</note>
+  <note>Episodes originally broadcast on television by Nickelodeon in 1993-1999.</note>
+  <note>Title from container.</note>
+  <note>Sources used: videodisc container; Copyright catalog online; Amazon WWW site, viewed October 12, 2018; Wikipedia WWW site, viewed October 12, 2018.</note>
+  <note type="performers">Voices: E.G. Daily, Kath Soucie, Melanie Chartoff.</note>
+  <note type="language">Closed-captioned.</note>
+  <subject authority="lcsh">
+    <topic>Rugrats (Fictitious characters)</topic>
+    <genre>Juvenile films</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Tyrannosaurus rex</topic>
+    <genre>Juvenile films</genre>
+  </subject>
+  <classification authority="lcc">DVE 3078 (viewing copy)</classification>
+  <identifier type="isbn">1415780110</identifier>
+  <identifier type="isbn">9781415780114</identifier>
+  <identifier type="lccn">2018601797</identifier>
+  <identifier type="videorecording identifier">80700 Paramount</identifier>
+  <identifier type="oclc">1017979365</identifier>
+  <identifier type="stock number">Midwest Tape</identifier>
+  <identifier type="upc">097368070042</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">181012</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607091612.4</recordChangeDate>
+    <recordIdentifier>20703176</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats, it's a jungle gym out there</title>
+    <subTitle>a Rugrats comic strip collection</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>It's a jungle gym out there</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>It is a jungle gym out there</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Comic strip). Selections</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Television program</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Andrews McMeel Publishing.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">comic strip</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Comic books, strips, etc.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mou</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2004</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Kansas City, Mo</placeTerm>
+    </place>
+    <agent>
+      <namePart>Andrews McMeel Pub.</namePart>
+    </agent>
+    <dateIssued>c2004</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>127 p. : chiefly ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PN6728.R86 R84 2004</classification>
+  <classification authority="ddc" edition="22">791.45/72</classification>
+  <identifier type="isbn">0740746677</identifier>
+  <identifier type="isbn">9780740746673</identifier>
+  <identifier type="lccn">2004103574</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/simon054/2004103574.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon051/2004103574.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">040308</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606205153.3</recordChangeDate>
+    <recordIdentifier>13515404</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats</title>
+    <subTitle>the newspaper strips</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Rugrats newspaper strips</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Comic strip). Selections</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Television program</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Gray, Scott (W. Scott),</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Kent, Gordon,</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Nordling, Lee,</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Kim, Chuck,</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Roberts, Scott,</namePart>
+    <namePart type="date">1956-</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Torres, J.,</namePart>
+    <namePart type="date">1969-</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Bilgrey, Marc,</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Zakour, John,</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Moran, Rob,</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Crespo, Steve,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Blyberg, Will,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Fields, Gary,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Baker, Kyle,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Rodrigues,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Harkins, Tim,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Giarrano, Vince,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Nickelodeon (Television network)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <genre authority="fast">Comics (Graphic works)</genre>
+  <genre authority="fast">Humorous comics.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Los Angeles, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>KaBOOM!, a division of Boom Entertainment, Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2019.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>357 pages : chiefly illustrations (some color) ; 26 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Collecting a selection of newspaper dailies and Sundays from 1998 to 2003"--Page 4 of cover</abstract>
+  <note type="statement of responsibility">writers, Scott Gray, Gordon Kent, Lee Nordling, Chuck Kim, Scott Roberts, J. Torres, Mark Bilgrey, John Zakour, Rob Moran ; artists, Steve Crespo, Will Blyberg, Gary Fields, Kyle Baker, Rodrigues, Tim Harkins, Vince Giarrano, Scott Roberts.</note>
+  <note>"Nickelodeon"--Cover</note>
+  <note>Storylines drawn and based on the characters and themes of the animated series Rugrats, originally broadcast on the Nickelodeon television network.</note>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00972103">
+    <topic>Infants</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01101146">
+    <topic>Rugrats (Fictitious characters)</topic>
+  </subject>
+  <classification authority="lcc">PN6728.R86 R88 2019</classification>
+  <classification authority="ddc" edition="23">741.5/6973</classification>
+  <identifier type="isbn">9781684154616</identifier>
+  <identifier type="isbn">1684154618</identifier>
+  <identifier type="isbn" invalid="yes">9781641445788</identifier>
+  <identifier type="lccn">2020285062</identifier>
+  <identifier type="oclc">1111643183</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">211005</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607111252.2</recordChangeDate>
+    <recordIdentifier>22263313</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Rugrats' joke book</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lewman, David.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026110">Humor.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Spotlight/Nickelodeon</namePart>
+    </agent>
+    <dateIssued>c1998</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>48 p. : ill. ; 20 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">A collection of ninety knock-knock jokes, riddles and jokes about the Rugrats babies and their friends.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by David Lewman.</note>
+  <subject authority="lcsh">
+    <topic>Wit and humor, Juvenile</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Babies</topic>
+    <genre>Humor</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Siblings</topic>
+    <genre>Humor</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Riddles</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Jokes</topic>
+  </subject>
+  <classification authority="lcc">PN6163 .L496 1998</classification>
+  <classification authority="ddc" edition="21">818/.5402</classification>
+  <identifier type="isbn">0689820372</identifier>
+  <identifier type="isbn">9780689820373</identifier>
+  <identifier type="lccn">00711899</identifier>
+  <identifier type="oclc">39201267</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">IMF</recordContentSource>
+    <recordCreationDate encoding="marc">001129</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606184040.3</recordChangeDate>
+    <recordIdentifier>12243894</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats blast off!</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>St. Pierre, Stephanie.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Ulrich, George,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1997</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little Simon/Nickeldeon</namePart>
+    </agent>
+    <dateIssued>c1997</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill. ; 21 cm.</extent>
+  </physicalDescription>
+  <targetAudience displayLabel="Interest age level">"Ages 3-7"--P. [4] of cover.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Stephanie St. Pierre ; illustrated by George Ulrich.</note>
+  <note>"A Simon Spotlight book."</note>
+  <note>"Nickelodeon."</note>
+  <note>"Rugrats."</note>
+  <note>"Based on the TV series Rugrats created by Klasky/Cuspo Inc. and Paul Germain as seen on Nickelodeon"--T.p. verso.</note>
+  <subject authority="lcshac">
+    <topic>Automobile travel</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Imagination</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Toddlers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.S14355 Ru 1997</classification>
+  <classification authority="ddc" edition="21">[E]</classification>
+  <identifier type="isbn">0689812752</identifier>
+  <identifier type="isbn">9780689812750</identifier>
+  <identifier type="lccn">96080104</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon032/96080104.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">970109</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040043.2</recordChangeDate>
+    <recordIdentifier>1638410</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats</title>
+    <partName>Outdoor shenanigans!</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Outdoor shenanigans!</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Television program). Selections</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Klasky, Arlene,</namePart>
+    <role>
+      <roleTerm type="text">creator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Csupo, Gabor,</namePart>
+    <role>
+      <roleTerm type="text">creator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Germain, Paul,</namePart>
+    <namePart type="date">1959-</namePart>
+    <role>
+      <roleTerm type="text">creator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Daily, E. G.,</namePart>
+    <role>
+      <roleTerm type="text">voice actor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Soucie, Kath,</namePart>
+    <role>
+      <roleTerm type="text">voice actor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Chartoff, Melanie,</namePart>
+    <role>
+      <roleTerm type="text">voice actor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Klasky-Csupo, Inc.,</namePart>
+    <role>
+      <roleTerm type="text">production company</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Nickelodeon (Television network)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Paramount Home Media Distribution,</namePart>
+    <role>
+      <roleTerm type="text">film distributor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Children's television programs.</genre>
+  <genre authority="lcgft">Animated television programs.</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <genre authority="lcgft">Video recordings for people with visual disabilities.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <copyrightDate encoding="marc">2014</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="distribution">
+    <place>
+      <placeTerm type="text">Hollywood, California :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Paramount,</namePart>
+      <role>
+        <roleTerm>distributor</roleTerm>
+      </role>
+    </agent>
+    <dateOther type="distribution">[2014]</dateOther>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videodisc</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videodisc</form>
+    <extent>viewing copy 1 videodisc (71 min.) : sound, color ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+    <form type="Recording medium">optical</form>
+    <form type="Configuration of playback channels">stereo</form>
+    <form type="Special playback characteristics">Dolby</form>
+  </physicalDescription>
+  <abstract type="Summary">Reunite with the Rugrats in these five exciting outdoor adventures that include a trip across America, a search for a moose, a hunt for buried treasure, and more!</abstract>
+  <tableOfContents type="Contents">Discovering America -- Barbeque story -- Moose country -- Sand ho! -- Gold rush.</tableOfContents>
+  <note type="statement of responsibility">Klasky Csupo Inc. ; Nickelodeon ; created by Arlene Klasky, Gabor Csupo, Paul Germain.</note>
+  <note>Full screen.</note>
+  <note>Episodes originally broadcast on television by Nickelodeon in 1991-2000.</note>
+  <note>Title from container.</note>
+  <note>Sources used: videodisc container; Copyright catalog online; Amazon WWW site, viewed October 12, 2018; Wikipedia WWW site, viewed October 12, 2018.</note>
+  <note type="performers">Voices: E.G. Daily, Kath Soucie, Melanie Chartoff.</note>
+  <note type="language">Closed captioned.</note>
+  <subject authority="lcsh">
+    <topic>Rugrats (Fictitious characters)</topic>
+    <genre>Juvenile films</genre>
+  </subject>
+  <classification authority="lcc">DVE 3077 (viewing copy)</classification>
+  <location>
+    <url displayLabel="View cover art" usage="primary display">http://midwesttapes.com/images/movies/000/000/000/011/074/000000000011074521.gif</url>
+  </location>
+  <identifier type="isbn">1415780099</identifier>
+  <identifier type="isbn">9781415780091</identifier>
+  <identifier type="lccn">2018601796</identifier>
+  <identifier type="videorecording identifier">80699 Paramount</identifier>
+  <identifier type="oclc">880174764</identifier>
+  <identifier type="stock number">Midwest Tape</identifier>
+  <identifier type="upc">097368069947</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">181012</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607091611.8</recordChangeDate>
+    <recordIdentifier>20703144</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats</title>
+    <partName>Return of Reptar</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Return of Reptar</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="lcgft">Children's television programs.</genre>
+  <genre authority="lcgft">Animated television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1997</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette of 1 (VHS) : sd., col. ; 1/2 in. viewing copy.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">At the movies -- Reptar's revenge / directed by Dan Thompson -- Reptar on ice -- Candy bar creep show / directed by Howard E. Baker -- Reptar 2010 / directed by Norton Virgien.</tableOfContents>
+  <note>Copyright: Viacom International, Inc. DCR 1997; PUB Feb97; REG 15Jun98; PA891-515.</note>
+  <note>Animated.</note>
+  <note>Sources used: copyright data base; copyright data sheet; videocassette box.</note>
+  <note type="acquisition">Received: 7/24/1998; viewing copy; copyright deposit--RNR; Copyright Collection.</note>
+  <classification authority="lcc">VAF 9310 (viewing copy)</classification>
+  <identifier type="lccn">98519479</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">981204</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175651.2</recordChangeDate>
+    <recordIdentifier>11725592</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats in the ring</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Willson, Sarah.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2002</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Spotlight/Nickelodeon</namePart>
+    </agent>
+    <dateIssued>c2002</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>64 p. ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Sarah Willson ; illustrated by BKN Studios.</note>
+  <classification authority="lcc">MLCS 2006/42212</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Rugrats chapter book</title>
+      <partNumber>#13</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0689845855</identifier>
+  <identifier type="isbn">9780689845857</identifier>
+  <identifier type="lccn">2001093062</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon031/2001093062.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">010626</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606185853.2</recordChangeDate>
+    <recordIdentifier>12452897</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats in the ring</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Willson, Sarah.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>BKN Studios.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2002</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Spotlight/Nickelodeon</namePart>
+    </agent>
+    <dateIssued>c2002</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>64 p. : ill. ; 20 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Sarah Willson ; illustrated by BKN Studios.</note>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Rugrats chapter book</title>
+      <partNumber>#13</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0689845855</identifier>
+  <identifier type="isbn">9780689845857</identifier>
+  <identifier type="lccn">2001090122</identifier>
+  <identifier type="oclc">48916168</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OCO</recordContentSource>
+    <recordCreationDate encoding="marc">060819</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607014003.2</recordChangeDate>
+    <recordIdentifier>14508191</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats' favorite funnies</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kowitt, Holly.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2003</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Spotlight/Nickelodeon</namePart>
+    </agent>
+    <dateIssued>c2003</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[48] p. : ill. ; 20 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Holly Kowitt.</note>
+  <note>"Nickelodeon Rugrats"--T.p.</note>
+  <subject authority="lcsh">
+    <topic>Wit and humor, Juvenile</topic>
+  </subject>
+  <classification authority="lcc">PN6166 .K74 2003</classification>
+  <identifier type="isbn">0689861664</identifier>
+  <identifier type="isbn">9780689861666</identifier>
+  <identifier type="lccn">2004270761</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon052/2004270761.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">040322</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606205437.3</recordChangeDate>
+    <recordIdentifier>13532455</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Rugrats go wild</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dubowski, Cathy East.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2003</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Spotlight/Nickelodeon</namePart>
+    </agent>
+    <dateIssued>c2003</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>142 p. : col. ill. ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Cathy East Dubowsk ; based on the screenplay written by Kate Boutilier.</note>
+  <note>"A novelization of the hit movie!"--Cover.</note>
+  <classification authority="lcc">MLCS 2006/12707 (P)</classification>
+  <identifier type="isbn">0689854315</identifier>
+  <identifier type="isbn">9780689854316</identifier>
+  <identifier type="lccn">2002113620</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon033/2002113620.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020925</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606194609.7</recordChangeDate>
+    <recordIdentifier>12944166</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats</title>
+    <partName>Building blocks</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Building blocks</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Andelfinger, Nicole,</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Kibblesmith, Daniel,</namePart>
+    <namePart type="date">1983-</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Crawford, Cullen,</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Cristobal, Esdras,</namePart>
+    <namePart type="date">1979-</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Sherron, Kate,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Catalani, Ilaria,</namePart>
+    <namePart type="date">1989-</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Campbell, Jim</namePart>
+    <namePart type="termsOfAddress">(Letterer),</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="Library of Congress Subject Headings">Graphic novels.</genre>
+  <genre authority="fast">Graphic novels.</genre>
+  <genre authority="lcgft">Humorous comics.</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Graphic novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Los Angeles, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>KaBOOM!,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2019.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : chiefly color illustrations ; 26 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"The babies go head to head for who can tell the best tale of the mighty Reptar and Grandpa Boris tries to delight with the story of Chanukah. But when his memory fails him, it's up to Tommy and the gang to save the holiday."--Page [4] of cover.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">written by Nicole Andelfinger, Daniel Kibblesmith &amp; Cullen Crawford ; illustrated by Esdras Cristobal, Kate Sherron, Ilaria Catalani [and 6 others] ; lettered by Jim Campbell.</note>
+  <note>At head of title: Nickelodeon.</note>
+  <note>"Originally published in single magazine form as RUGRATS: R IS FOR REPTAR No. 1, AND RUGRATS: C IS FOR CHANUKAH, No. 1."--Colophon.</note>
+  <subject authority="lcshac">
+    <topic>Graphic novels</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Cartoons and comics</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00856654">
+    <topic>Children's stories, American</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01101146">
+    <topic>Rugrats (Fictitious characters)</topic>
+  </subject>
+  <classification authority="lcc">PZ7.7.A4726 Rug 2019</classification>
+  <classification authority="ddc" edition="23">741.5/973</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Rugrats</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781684154609</identifier>
+  <identifier type="isbn">168415460X</identifier>
+  <identifier type="lccn">2020289858</identifier>
+  <identifier type="oclc">1112371285</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UKMGB</recordContentSource>
+    <recordCreationDate encoding="marc">200511</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607101705.0</recordChangeDate>
+    <recordIdentifier>21526397</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Rugrats' Easter surprise</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Easter surprise</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Willson, Sarah.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Roper, Robert (Robert C.)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Easter stories.</genre>
+  <genre authority="gsafd">Love stories.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2002</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Spotlight/Nickelodeon</namePart>
+    </agent>
+    <dateIssued>c2002</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[32] p. : col. ill. ; 21 x 26 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"It's springtime and love is in the air!  Even Tommy's dog, Spike, has fallen for Kimi's dog, Fifi..."</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">adapted by Sarah Willson ; from the screenplay by Scott Gray ; illustrated by Robert Roper.</note>
+  <note>"Nicklodeon Rugrats"--Cover.</note>
+  <subject authority="lcsh">
+    <topic>Infants</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Puppies</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.W6845 Rue 2002</classification>
+  <identifier type="isbn">0689847424</identifier>
+  <identifier type="isbn">9780689847424</identifier>
+  <identifier type="lccn">2003270676</identifier>
+  <identifier type="oclc">48786957</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon041/2003270676.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">IMF</recordContentSource>
+    <recordCreationDate encoding="marc">030702</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606201741.8</recordChangeDate>
+    <recordIdentifier>13261318</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Rugrats movie storybook</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Motion picture</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Willson, Sarah.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Kurtz, John,</namePart>
+    <namePart type="date">1955-</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Kurtz, Sandrina,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Spotlight/Nickelodeon</namePart>
+    </agent>
+    <dateIssued>c1998</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill. ; 21 x 26 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">The Rugrats take a riotous ride on Stu Pickles's brand-new Reptar wagon and journey through deep, dark woods populated by a pack of newly escaped circus monkeys.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Sarah Willson ; illustrated by John Kurtz and Sandrina Kurtz.</note>
+  <note>"The Rugrats movie."</note>
+  <subject authority="lcshac">
+    <topic>Babies</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Siblings</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.W6845 Rv 1998</classification>
+  <classification authority="ddc" edition="21">[E]</classification>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon033/00268222.html</url>
+  </location>
+  <location>
+    <url displayLabel="electronic resource">http://www.nick.com</url>
+  </location>
+  <identifier type="isbn">068982128X</identifier>
+  <identifier type="lccn">00268222</identifier>
+  <identifier type="oclc">40329422</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon033/00268222.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">CPG</recordContentSource>
+    <recordCreationDate encoding="marc">000615</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606182307.5</recordChangeDate>
+    <recordIdentifier>12042326</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Merry Christmas, Rugrats!</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Richards, Kitty.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Goldberg, Barry,</namePart>
+    <namePart type="date">1960-</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Spotlight</namePart>
+    </agent>
+    <dateIssued>c1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[10] p. : col. ill. ; 28 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">preschool</targetAudience>
+  <note type="statement of responsibility">by Kitty Richards ; illustrated by Barry Goldberg.</note>
+  <note>On board pages.</note>
+  <note>"A lift-the-flap book with 54 flaps!"</note>
+  <note>"Nickelodeon."</note>
+  <subject authority="lcsh">
+    <topic>Christmas stories</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Christmas decorations</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Toy and movable books</topic>
+    <genre>Specimens</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Christmas</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Toy and movable books</topic>
+  </subject>
+  <classification authority="lcc">PZ7.R387 Me 1998</classification>
+  <classification authority="ddc" edition="21">[E]</classification>
+  <identifier type="isbn">0689821794 :</identifier>
+  <identifier type="isbn">9780689821790</identifier>
+  <identifier type="lccn">00268236</identifier>
+  <identifier type="oclc">40197110</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon032/00268236.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">CPP</recordContentSource>
+    <recordCreationDate encoding="marc">000620</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606182523.4</recordChangeDate>
+    <recordIdentifier>12065301</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Rugrats and the zombies</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Willson, Sarah.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Goldberg, Barry,</namePart>
+    <namePart type="date">1960-</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Spotlight/Nickelodeon</namePart>
+    </agent>
+    <dateIssued>c1998</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill. ; 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Tommy is afraid that his parents are turning into zombies when they start acting strangely following several sleepless nights.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Sarah Willson ; illustrated by Barry Goldberg.</note>
+  <note>"Nickelodeon."</note>
+  <note>"Based on the TV series Rugrats"--T.p. verso.</note>
+  <subject authority="lcshac">
+    <topic>Zombies</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Naps (Sleep)</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.W6845 Rt 1998</classification>
+  <classification authority="ddc" edition="21">[E]</classification>
+  <identifier type="isbn">0689821255</identifier>
+  <identifier type="isbn">9780689821257</identifier>
+  <identifier type="lccn">00268221</identifier>
+  <identifier type="oclc">39639144</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon032/00268221.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url>http://www.simonsayskids.com</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">IHI</recordContentSource>
+    <recordCreationDate encoding="marc">000616</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606182316.0</recordChangeDate>
+    <recordIdentifier>12044063</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Rugrats versus the monkeys</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Motion picture</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>David, Luke.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Kurtz, John,</namePart>
+    <namePart type="date">1955-</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Kurtz, Sandrina,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Spotlight/Nickelodeon</namePart>
+    </agent>
+    <dateIssued>c1998</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill. ; 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">When Tommy and the rest of the babies get lost in the forest, they encounter some escaped circus monkeys.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Luke David ; illustrated by John Kurtz and Sandrina Kurtz.</note>
+  <note>"The Rugrats movie."</note>
+  <subject authority="lcshac">
+    <topic>Monkeys</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Lost children</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Toddlers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.D282325 Ru 1998</classification>
+  <classification authority="ddc" edition="22">[E]</classification>
+  <identifier type="isbn">0689821425</identifier>
+  <identifier type="isbn">9780689821424</identifier>
+  <identifier type="lccn">2001272083</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon033/2001272083.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">010724</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606190127.7</recordChangeDate>
+    <recordIdentifier>12480494</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Rugrats movie</title>
+    <subTitle>a novelization</subTitle>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Motion picture</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dubowski, Cathy East.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Dubowski, Mark.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcsh">Children's stories.</genre>
+  <genre authority="gsafd">Movie novels.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pocket Books</namePart>
+    </agent>
+    <dateIssued>c1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>137 p., [8] p. of plates : col. ill. ; 19 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Tommy has a new baby brother named Dil. Even though baby Dil is a big pain, Tommy doesn't want his friends to take him back to the baby store, but before they know it they are on an adventure in the Reptar Wagon. While Tommy's parents are looking for them, Tommy's friends are about to trade Dil for a baby money.</abstract>
+  <targetAudience displayLabel="Reading grade level">"RL: 4"--P. [4] of cover.</targetAudience>
+  <targetAudience displayLabel="Interest age level">"007-011"--P. [4] of cover.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Cathy East Dubowski and Mark Dubowski ; based on the screenplay written by David N. Weiss &amp; J. David Stem.</note>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Rugrats (Motion picture)</title>
+    </titleInfo>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Infants</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Siblings</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Siblings</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">CPB Box no. 1465 vol. 24</classification>
+  <classification authority="ddc" edition="21">813/.54 [Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Nickelodeon</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>A Minstrel paperback original</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0671021060 (pbk.) :</identifier>
+  <identifier type="isbn">9780671021061</identifier>
+  <identifier type="lccn">99611394</identifier>
+  <identifier type="oclc">40101193</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OCO</recordContentSource>
+    <recordCreationDate encoding="marc">981013</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040336.0</recordChangeDate>
+    <recordIdentifier>16417499</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Nickeldeon Rugrats rainy day adventure</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Rugrats rainy day adventure</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Rainy day adventure</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2001</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Lincolnwood, Ill</placeTerm>
+    </place>
+    <agent>
+      <namePart>Publications International</namePart>
+    </agent>
+    <dateIssued>c2001</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill. ; 26 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">MLCM 2006/08372 (P)</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Play-a-Sound</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0785348077</identifier>
+  <identifier type="isbn">9780785348078</identifier>
+  <identifier type="lccn">2003267466</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030402</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606200543.3</recordChangeDate>
+    <recordIdentifier>13146085</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats</title>
+    <subTitle>a live adventure</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Title on container spine:">
+    <title>Music of Rugrats, a live adventure</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title:">
+    <title>Nickelodeon</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Rugrats. Selections</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Mothersbaugh, Mark.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Cooksey, Jon.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Matheson, Ali Marie.</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026097">Excerpts.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2011026126">Children's sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Hollywood, Calif.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Interscope</namePart>
+    </agent>
+    <dateIssued>p1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">The movers' rap (3:28) -- Rugrats theme (1:01) -- Nothing to be escared of (3:04) -- A great idea can change the world (1:56) -- Shine your light (2:07) -- Princess of the world - part 1 (2:44) -- If I could count to two (5:52) -- He's Reptar!(2:08) -- Everybody say (2:51) -- Shine your light - Gospel reprise (1:51) -- Bee samba (2:08) -- Princess of the world - part 2 (3:06) -- If I could count to two - reprise (1:03).</tableOfContents>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">[music by Mark Mothersbaugh ; written by Jon Cooksey &amp; Ali Marie Matheson].</note>
+  <note>Compact disc.</note>
+  <note>Program notes included in container.</note>
+  <note type="performers">All songs performed by Mark Mothersbaugh.</note>
+  <note type="performers">Original cast: Dianne Alrich, Chuckie; R. Nation Boothe, Hammer, baby mobile; Todd Bowers, Dance captain, Grandpa Lou, Bee, baby mobile; Layton Campbell, Mr. Flashlight, Alien puppeteer; Cari Daly, Astoria; Maggie da Silva, Didi; Samantha DeCerce, 40's singer, baby mobile; Alayna Dekelbaum, Female Swing; Angel Feliciano, Larry; Jenine Galante, Tommy; Jaimie Hollmer, Lil, Bee, baby mobile; Staci LaRue, Chuckie, baby mobile; Kara McKee, Angelica, Bee, Nuts n'Bolts; Nanette Michele, Lil; Melissa Muniz, Angelica; Michael A. O'Gwin, Stu; John Paolilo, Steve; Tamara Paulina, Phil, Queen Bee, baby mobile; Di Ana Pisarri, Phil; Thea Rachel, Tommy, baby mobile; Jennifer Rapp, baby mobile, Alien puppeteer; Tammy Samuels, Susie, Walking kitty toy; Jason Swauger, Opera diva, Tin snips; Phil Jelatis, musical director, keyboards; Phoenix Rivera, percussion, drums.</note>
+  <note type="venue">Recorded January 1998 at Mutato Muzika, West Hollywood.</note>
+  <subject authority="lcsh">
+    <topic>Musicals</topic>
+    <genre>Excerpts</genre>
+    <genre>Juvenile sound recordings</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Children's songs</topic>
+    <genre>Juvenile sound recordings</genre>
+  </subject>
+  <classification authority="lcc">SDA 91916</classification>
+  <identifier type="lccn">2004576820</identifier>
+  <identifier type="issue number">INTD 90190 Interscope</identifier>
+  <identifier type="issue number">INTD 90190 Interscope Records</identifier>
+  <identifier type="oclc">39107944</identifier>
+  <identifier type="upc">606949019020</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">SXP</recordContentSource>
+    <recordCreationDate encoding="marc">040317</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606205328.0</recordChangeDate>
+    <recordIdentifier>13526218</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats guide to adulting</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Guide to adulting</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title:">
+    <title>Nickelodeon</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bozek, Rachel,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Handbooks and manuals.</genre>
+  <genre authority="fast">Trivia and miscellanea.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026201">Trivia and miscellanea.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <copyrightDate encoding="marc">2018</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>First American edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>DK Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2018.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>64 pages : color illustrations ; 19 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Are you technically a grown-up, but still feel like a dumb baby? Ever find yourself toddling through life while everyone around you is winning at self-care, work and relationships? The Rugrats are here to help you face the daily struggle and be your best self.</abstract>
+  <note type="statement of responsibility">written by Rachel Bozek.</note>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Rugrats (Television program)</title>
+    </titleInfo>
+    <genre>Miscellanea</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01388280">
+    <titleInfo>
+      <title>Rugrats (Television program)</title>
+    </titleInfo>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Rugrats (Fictitious characters)</topic>
+    <genre>Miscellanea</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Adulthood</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Life skills</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Conduct of life</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Self-actualization (Psychology)</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00797400">
+    <topic>Adulthood</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00874563">
+    <topic>Conduct of life</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00998359">
+    <topic>Life skills</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01101146">
+    <topic>Rugrats (Fictitious characters)</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01111481">
+    <topic>Self-actualization (Psychology)</topic>
+  </subject>
+  <classification authority="lcc">PN1992.77.R84 B69 2018</classification>
+  <identifier type="isbn">9781465475503</identifier>
+  <identifier type="isbn">1465475508</identifier>
+  <identifier type="lccn">2018289609</identifier>
+  <identifier type="oclc">1066694851</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">EYB</recordContentSource>
+    <recordCreationDate encoding="marc">190304</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607092743.1</recordChangeDate>
+    <recordIdentifier>20874757</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>Rugrats night before Christmas</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lewman, David.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Cuan, Sergio,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Klasky, Arlene.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Csupo, Gabor.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Germain, Paul.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1999</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Spotlight/Nickelodeon</namePart>
+    </agent>
+    <dateIssued>c1999</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill. ; 29 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Upon hearing strange noises on Christmas Eve, the Rugrats sneak downstairs and meet Santa Claus, who encourages Angelica to share.</abstract>
+  <targetAudience authority="marctarget">preschool</targetAudience>
+  <note type="statement of responsibility">by David Lewman ; illustrated by Sergio Cuan.</note>
+  <note>"Based on the TV series Rugrats created by Arlene Klasky, Gabor Csupo, and Paul Germain"--p. preceding t.p.</note>
+  <subject authority="lcshac">
+    <name type="personal">
+      <namePart>Santa Claus</namePart>
+    </name>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Christmas</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Stories in rhyme</topic>
+  </subject>
+  <classification authority="lcc">PZ8.3.L5925 Ru 1999</classification>
+  <classification authority="ddc" edition="21">[E]</classification>
+  <relatedItem>
+    <titleInfo>
+      <title>Night before Christmas</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Moore, Clement Clarke,</namePart>
+      <namePart type="date">1779-1863</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">0689828543</identifier>
+  <identifier type="isbn">9780689828546</identifier>
+  <identifier type="lccn">99071390</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon032/99071390.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">990624</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607091315.7</recordChangeDate>
+    <recordIdentifier>206654</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>ultimate Rugrats fan book</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Graham, Jefferson.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Spotlight</namePart>
+    </agent>
+    <dateIssued>c1998</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>64 p. : col.ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Jefferson Graham.</note>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Rugrats (Television program)</title>
+    </titleInfo>
+  </subject>
+  <classification authority="lcc">PN1992.77.R84 G73 1998</classification>
+  <classification authority="ddc" edition="21">791.45/72</classification>
+  <identifier type="isbn">0689816782</identifier>
+  <identifier type="isbn">9780689816789</identifier>
+  <identifier type="lccn">98060084</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon032/98060084.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">981105</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606221404.5</recordChangeDate>
+    <recordIdentifier>140932</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Nickelodeon Rugrats</title>
+    <subTitle>holiday classics!</subTitle>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2004</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, NY</placeTerm>
+    </place>
+    <agent>
+      <namePart>Nick Records</namePart>
+    </agent>
+    <dateIssued>p2004</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Twelve days of Rugrats (inspired by twelve days of Christmas) -- Jingle babies (inspired by jingle bells) -- Tommy's silent night (inspired by silent night) -- Heck, why is Santa always jolly? -- Toys for the girls (inspired by joy to the world) -- Feliz Navidad -- We wish dat today was Christmas (inspired by we wish you a Merry Christmas) -- The cradle song (inspired by the dreidel song) -- Oops Santa got stuck! (inspired by up on the house top) -- I saw mommy kissing Santa Claus -- Rugrats chanukah (inspired by chanukah, oh chanukah) -- Rudolph the red-nosed reindeer.</tableOfContents>
+  <note>Compact disc.</note>
+  <note>Brief record.</note>
+  <classification authority="lcc">SDB 34454</classification>
+  <identifier type="lccn">2006574059</identifier>
+  <identifier type="issue number">82876-64698-2 Nick Records</identifier>
+  <identifier type="upc">828766469820</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">060404</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607012537.5</recordChangeDate>
+    <recordIdentifier>14327915</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats</title>
+    <subTitle>the last token</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Last token</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Naujokaitis, Pranas T.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Levine, Matthew,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Rubino, Maurizia,</namePart>
+    <namePart type="date">1977-</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Fiorentino, Mike,</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Nickelodeon (Television network)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Comic books, strips, etc.</genre>
+  <genre authority="fast">Comics (Graphic works)</genre>
+  <genre authority="fast">Graphic novels.</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Graphic novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <copyrightDate encoding="marc">2019</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Los Angeles, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>KaBOOM!,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2019]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : color illustrations ; 23 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Stu and Drew have taken the babies to the local arcade for a relaxing day of pizza and games. But when the arcade's token stock goes down to one, a frenzy breaks loose. Every is out for the golden coin and the final game. It is up to Tommy and the gang to march the one token across the floor to the fabled volcano arcade machine, told to yield a stream of tokens if you win."--Back cover.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">written by Pranas T. Naujokaitis ; editor, Matthew Levine ; illustrated by Maurizia Rubino ; lettered by Mike Fiorentino.</note>
+  <subject authority="lcsh">
+    <topic>Video arcades</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Cartoon characters</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00848070">
+    <topic>Cartoon characters</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01747314">
+    <topic>Video arcades</topic>
+  </subject>
+  <classification authority="lcc">PZ7.7.B78 Ru 2019</classification>
+  <classification authority="ddc" edition="23">741.5</classification>
+  <identifier type="isbn">9781684154623</identifier>
+  <identifier type="isbn">1684154626</identifier>
+  <identifier type="isbn" invalid="yes">9781641445795</identifier>
+  <identifier type="lccn">2019456016</identifier>
+  <identifier type="oclc">1099198609</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">200131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607100852.1</recordChangeDate>
+    <recordIdentifier>21411111</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Rugrats' book of Chanukah</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Willson, Sarah.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Goldberg, Barry,</namePart>
+    <namePart type="date">1960-</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1997</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, NY</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Spotlight</namePart>
+    </agent>
+    <dateIssued>c1997</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[32] p. : col. ill. ; 21 x 26 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Before the Rugrats see Grandpa Boris in the annual Chanukah pageant, they become involved in exciting action backstage.</abstract>
+  <targetAudience displayLabel="Interest age level">"Ages 4-8"--P. [4] of cover.</targetAudience>
+  <targetAudience authority="marctarget">preschool</targetAudience>
+  <note type="statement of responsibility">by Sarah Willson ; illustrations by Barry Goldberg.</note>
+  <note>"Based on the TV series Rugrats ... as seen on Nickelodeon" --P. [4] of cover.</note>
+  <subject authority="lcshac">
+    <topic>Hanukkah</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Jews</topic>
+    <geographic>United States</geographic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ7.W6845 Ru 1997</classification>
+  <classification authority="ddc" edition="21">[E]</classification>
+  <identifier type="isbn">0689816766 :</identifier>
+  <identifier type="isbn">9780689816765</identifier>
+  <identifier type="lccn">97065546</identifier>
+  <identifier type="oclc">37821881</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon031/97065546.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">MoIM</recordContentSource>
+    <recordCreationDate encoding="marc">970822</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607152826.7</recordChangeDate>
+    <recordIdentifier>3546198</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Rugrats movie sing along</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound cassette</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audiocassette</form>
+    <extent>1 sound cassette : analog.</extent>
+  </physicalDescription>
+  <classification authority="lcc">RYI 1604</classification>
+  <identifier type="lccn">00583434</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">000509</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606181942.1</recordChangeDate>
+    <recordIdentifier>12002327</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Space mission!</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Rugrats</title>
+    <subTitle>space mission!</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Carbone, Courtney,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Doescher, Erik,</namePart>
+    <role>
+      <roleTerm type="text">ilustrator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>D'Elia, Jeff,</namePart>
+    <role>
+      <roleTerm type="text">screenwriter</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="Library of Congress Subject Headings">Readers.</genre>
+  <genre authority="Library of Congress Subject Headings">Children's stories.</genre>
+  <genre authority="Source not specified">Independent readers.</genre>
+  <genre authority="fast">Fiction.</genre>
+  <genre authority="fast">Juvenile works.</genre>
+  <genre authority="lcgft">Readers (Publications)</genre>
+  <genre authority="lcgft">Picture books.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <copyrightDate encoding="marc">2023</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Random House Children's Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2023]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>32 pages : color illustrations ; 23 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Susie, Chuckie, and Tommy are ready for a fun day at a sci-fi convention with their dads. But when they think they find a famous space villain, they end up having an out-of-this-world adventure.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Courtney Carbone ; illustrated by Erik Doescher.</note>
+  <note>"Based on the teleplay by Jeff D'Elia."</note>
+  <subject authority="lcsh">
+    <topic>Rugrats (Fictitious characters)</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Science fiction conventions</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Villains</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Readers (Elementary)</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Rugrats (Fictitious characters)</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Science fiction conventions</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Villains</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Adventure and adventurers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Picture books</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst02010074">
+    <topic>Science fiction conventions</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01101146">
+    <topic>Rugrats (Fictitious characters)</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01723444">
+    <topic>Villains</topic>
+  </subject>
+  <classification authority="ddc" edition="23">[E]</classification>
+  <relatedItem otherType="Based on the (work):" type="constituent">
+    <titleInfo>
+      <title>Rugrats (Television program)</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Step into reading</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780593431818</identifier>
+  <identifier type="isbn">9780593431825</identifier>
+  <identifier type="isbn">9781518284151</identifier>
+  <identifier type="lccn">2023288112</identifier>
+  <identifier type="oclc">1351866409</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">LPU</recordContentSource>
+    <recordCreationDate encoding="marc">230427</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607121506.2</recordChangeDate>
+    <recordIdentifier>23084251</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>All grown up?</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Rugrats, all grown up?</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Nickelodeon Rugrats, all grown up?</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>All grown up (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Carbone, Courtney,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Monlongo, Jorge,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Fiction.</genre>
+  <genre authority="fast">Juvenile works.</genre>
+  <genre authority="lcgft">Picture books.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <copyrightDate encoding="marc">2019</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>A Golden Book,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2019]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : color illustrations ; 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Fans of Nickelodeon's Rugrats will love this Little Golden Book about growing up! Angelica is excited about her birthday--until she learns that becoming a big girl means more responsibility. Horrified by the thought of growing up, she takes desperate measures to ward off the weight of adulthood. A laugh-out-loud read for anyone nostalgic for the days of zero obligation"--Amazon.com.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">adapted by Courtney Carbone ; illustrated by Jorge Monlongo.</note>
+  <note>"Based on the teleplay 'Angelica's birthday' by Andy Houts."</note>
+  <note>At head of title: Nickelodeon Rugrats.</note>
+  <subject authority="lcsh">
+    <topic>Rugrats (Fictitious characters)</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Birthdays</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Growth</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Maturation (Psychology)</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Babies</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Birthdays</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Growth</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Parties</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Humorous Stories</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Media Tie-In</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Social Themes / Emotions &amp; Feelings</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00833277">
+    <topic>Birthdays</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00948571">
+    <topic>Growth</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01012494">
+    <topic>Maturation (Psychology)</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01101146">
+    <topic>Rugrats (Fictitious characters)</topic>
+  </subject>
+  <classification authority="lcc">PZ7.C1863 All 2019</classification>
+  <classification authority="ddc" edition="23">[E]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Little golden books</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0525707670</identifier>
+  <identifier type="isbn">9780525707677</identifier>
+  <identifier type="isbn">9781544420936</identifier>
+  <identifier type="isbn">1544420935</identifier>
+  <identifier type="lccn">2018287621</identifier>
+  <identifier type="oclc">1041766586</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">190326</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607092941.7</recordChangeDate>
+    <recordIdentifier>20905442</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats in Paris</title>
+    <subTitle>the movie</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="lcgft">Children's films.</genre>
+  <genre authority="lcgft">Animated films.</genre>
+  <genre authority="lcgft">Feature films.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>2000</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">motion picture</form>
+    <extent>10 film reels of 10 on 5 : sd., col. ; 35 mm. viewing print.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Paramount Pictures and Nickelodeon Movies present a Klasky, Csupo production ; directed by Stig Bergqvist, Paul DeMeyer.</note>
+  <note>Copyright: MM MFP Munich Film Partners GmbH &amp; Co. Rugrats Productions KG. Prev. reg.: Some musical compositions prev. reg. NM: dramatic, musical, literary &amp; all other cinematographic material. DCR 2000; PUB 17Nov00; REG 19Apr01; PA1-033-451.</note>
+  <note>Animation.</note>
+  <note>Sources used: copyright data base; copyright data sheet.</note>
+  <note type="acquisition">Received: 5/31/2001; viewing print; copyright deposit--RNR; Copyright Collection.</note>
+  <classification authority="lcc">CGD 1285-1289 (viewing print)</classification>
+  <identifier type="lccn">2002635000</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020108</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606191759.3</recordChangeDate>
+    <recordIdentifier>12638362</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats in Paris</title>
+    <subTitle>the movie</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title:">
+    <title>Prima's official strategy guide</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Odom, Mel.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2000</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Roseville, CA]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Prima Games</namePart>
+    </agent>
+    <dateIssued>[c2000]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>111 p. : col. ill. ; 28 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Mel Odom.</note>
+  <note>Cover title.</note>
+  <note>"Platforms: Nintendo 64, PlayStation game console, Game Boy Color"--P. [4] of cover.</note>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Rugrats (Motion picture)</title>
+    </titleInfo>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Video games</topic>
+  </subject>
+  <classification authority="lcc">GV1469.37 .O35 2000</classification>
+  <classification authority="ddc" edition="21">793.93/25369</classification>
+  <identifier type="isbn">0761531696</identifier>
+  <identifier type="isbn">9780761531692</identifier>
+  <identifier type="lccn">00105714</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">000615</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606182305.8</recordChangeDate>
+    <recordIdentifier>12042008</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">An  </nonSort>
+    <title>unauthorized guide to Rugrats collectibles</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lindenberger, Jan.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026057">Catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1999</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Atglen, PA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Schiffer Pub.</namePart>
+    </agent>
+    <dateIssued>c1999</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>159, [1] p. : chiefly col. ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Jan Lindenberger.</note>
+  <note>"With price guide"--Cover.</note>
+  <note type="bibliography">Includes bibliographical references (p. [160]).</note>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Rugrats (Television program)</title>
+    </titleInfo>
+    <topic>Collectibles</topic>
+    <genre>Catalogs</genre>
+  </subject>
+  <classification authority="lcc">PN1992.77.R84 L56 1999</classification>
+  <classification authority="ddc" edition="21">791.45/72</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>A Schiffer book for collectors</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0764308777</identifier>
+  <identifier type="isbn">9780764308772</identifier>
+  <identifier type="lccn">99061131</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">990216</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607083436.2</recordChangeDate>
+    <recordIdentifier>201538</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats in Paris</title>
+    <subTitle>the movie</subTitle>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dubowski, Cathy East.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Dubowski, Mark.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Weiss, David N.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Stem, J. David.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Gorey, Jill.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Herndon, Barbara.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Boutilier, Kate.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2000</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Spotlight/Nickelodeon</namePart>
+    </agent>
+    <dateIssued>c2000</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>141 p., [8] p. col. plates : ill. (some col.) ; 20 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">When Stu Pickles's reptar invention for the Reptarland amusement park in Paris breaks, he must personally fix it.  Once Stu and the entire Rugrats crew jet off, the City of Light will never be the same!</abstract>
+  <targetAudience>"Ages 8-12"--Cover p. [4].</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">adapted by Cathy East Dubowski and Mark Dubowski ; based on the script by David N. Weiss &amp; J. David Stem and Jill Gorey &amp; Barbara Herndon and Kate Boutilier.</note>
+  <note>"Nickelodeon."</note>
+  <note>"A novelization of the hit movie."--cover.</note>
+  <subject authority="lcshac">
+    <topic>Babies</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>Paris (France)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>France</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.D8544 Ru 2000</classification>
+  <classification authority="ddc" edition="21">[Fic]</classification>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon032/2001269341.html</url>
+  </location>
+  <location>
+    <url displayLabel="electronic resource">http://www.rugratsinparis.com</url>
+  </location>
+  <identifier type="isbn">0689833946</identifier>
+  <identifier type="isbn">9780689833946</identifier>
+  <identifier type="lccn">2001269341</identifier>
+  <identifier type="oclc">45146361</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon032/2001269341.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">HQB</recordContentSource>
+    <recordCreationDate encoding="marc">010515</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606185519.3</recordChangeDate>
+    <recordIdentifier>12408700</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats in Paris</title>
+    <subTitle>the movie : the official magazine</subTitle>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2000</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">S.l.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Nickelodeon</namePart>
+    </agent>
+    <dateIssued>c2000</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>60 p. ; 27 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">*</classification>
+  <identifier type="lccn">2002514331</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020930</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606194641.4</recordChangeDate>
+    <recordIdentifier>12951364</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats</title>
+    <partNumber>Volume 1</partNumber>
+    <partName>Tales from the crib</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Tales from the crib</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="lcgft">Children's television programs.</genre>
+  <genre authority="lcgft">Animated television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1993</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette of 1 : sd., col. ; 1/2 in. viewing copy.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Beach blanket babies -- Toy palace -- Real or robot? -- Inside out boy.</tableOfContents>
+  <note>Copyright: MTV Networks, a division of Viacom International, Inc. NM: remainder of motion picture, artwork, compilation. DCR 1993; PUB 31Aug93; REG 26Nov93; PA675-611.</note>
+  <note>Animated.</note>
+  <note>Sources used: copyright data base; copyright data sheet; videocassette box.</note>
+  <note type="acquisition">Received: 2/9/1994 viewing copy; copyright deposit--RNR; Copyright Collection.</note>
+  <classification authority="lcc">VAD 1942 (viewing copy)</classification>
+  <identifier type="lccn">98511731</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">980720</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175608.8</recordChangeDate>
+    <recordIdentifier>11718582</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Babies in Toyland</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Willson, Sarah.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Roper, Robert (Robert C.)</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Casemiro, Eryk.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Ostrom, Bob.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2002</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Spotlight/Nickelodeon</namePart>
+    </agent>
+    <dateIssued>c2002</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[30] p. : col. ill. ; 21 x 26 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">adapted by Sarah Willson ; based on the teleplay by Eryk Casemiro ; illustrated by Robert Roper and Bob Ostrom.</note>
+  <note>"It's Christmas Eve, and Stu Pickles is giving his family and friends a tour of the Christmasland theme park. But when Angelica gets too greedy, Santa Claus calls it quits ..."--P. [4] of cover.</note>
+  <note>"Based on the Rugrats Christmas Special."</note>
+  <subject authority="lcshac">
+    <topic>Babies</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Christmas</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.W6845 Baai 2002</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Rugrats (Series)</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2003272577</identifier>
+  <identifier type="oclc">50742851</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon053/2003272577.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">IMF</recordContentSource>
+    <recordCreationDate encoding="marc">030819</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606202356.6</recordChangeDate>
+    <recordIdentifier>13317454</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>house that Chuckie built</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Willson, Sarah.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Panas, Peter,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon &amp; Schuster</namePart>
+    </agent>
+    <dateIssued>c1998</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill. ; 18 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">preschool</targetAudience>
+  <note type="statement of responsibility">[by Sarah Willson ; illustrated by Peter Panas].</note>
+  <note>Cover title.</note>
+  <note>"Simon Spotlight"</note>
+  <note>"Nickelodeon."</note>
+  <note>On board pages.</note>
+  <note>"Based on the TV series Rugrats created by Klasky/Csupo Inc. and Paul Germain as seen on Nickelodeon."--Cover p. [4].</note>
+  <classification authority="lcc">PZ7.W6845 Ho 1998</classification>
+  <classification authority="ddc" edition="21">[E]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Rugrats (Series)</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0689819889</identifier>
+  <identifier type="isbn">9780689819889</identifier>
+  <identifier type="lccn">00698960</identifier>
+  <identifier type="oclc">39100535</identifier>
+  <relatedItem>
+    <location>
+      <url>http://www.simonsayskids.com</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0631/00698960-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">JDP</recordContentSource>
+    <recordCreationDate encoding="marc">000807</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606183114.9</recordChangeDate>
+    <recordIdentifier>12133698</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats in Paris the movie storybook</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats in Paris (Motion picture</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Thorpe, Kiki.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Cuan, Sergio.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2000</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Spotlight/Nickelodeon</namePart>
+    </agent>
+    <dateIssued>c2000</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : ill. ; 29 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Kiki Thorpe ; illustrated by Sergio Cuan.</note>
+  <classification authority="lcc">PZ7.T3974 Ru 2000b</classification>
+  <identifier type="isbn">068983392X</identifier>
+  <identifier type="lccn">2001269220</identifier>
+  <identifier type="oclc">45251195</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon031/2001269220.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OCO</recordContentSource>
+    <recordCreationDate encoding="marc">010508</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606185444.4</recordChangeDate>
+    <recordIdentifier>12402435</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Welcome to Treeville</title>
+    <subTitle>a Rugrats Christmas</subTitle>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Miglis, Jenny.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Ross, Sharon,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Gallegly, Kevin,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2004</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Spotlight/Nickelodeon</namePart>
+    </agent>
+    <dateIssued>c2004</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>32 p. : col. ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">When the Rugrats go to buy a Christmas tree, they run into Santa and his elves.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Jenny Miglis ; illustrated by Sharon Ross and Kevin Gallegly.</note>
+  <note>At head of title: Nickelodeon/Rugrats.</note>
+  <note>"Based on the TV series Rugrats created by Arlene Klasky, Gabor Csupo, and Paul German as seen on Nickelodeon."--T.p. verso.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Santa Claus</namePart>
+    </name>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <name type="personal">
+      <namePart>Santa Claus</namePart>
+    </name>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Christmas trees</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Christmas</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.M5917 We 2004</classification>
+  <classification authority="ddc" edition="22">[E]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Ready-to-read. Level 2, reading independently</title>
+      <partNumber>#15</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0689868332</identifier>
+  <identifier type="isbn">9780689868337</identifier>
+  <identifier type="lccn">2004005584</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon051/2004005584.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">040323</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606205441.0</recordChangeDate>
+    <recordIdentifier>13534099</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rugrats in Paris, the movie storybook</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Rugrats in Paris (Motion picture</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Thorpe, Kiki.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Cuan, Sergio,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2000</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon Spotlight/Nickelodeon</namePart>
+    </agent>
+    <dateIssued>c2000</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill. ; 29 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Chuckie dreams that he will have a mother again and that she will be a princess, but while in Paris Chas decides to marry a woman who is mean and it is up to Chuckie and the other babies--and Reptar--to stop him.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Kiki Thorpe ; illustrated by Sergio Cuan.</note>
+  <subject authority="lcshac">
+    <topic>Babies</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Amusement parks</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Remarriage</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>Paris (France)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>France</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.T3974 Ru 2000</classification>
+  <classification authority="ddc" edition="21">[E]</classification>
+  <identifier type="isbn">068983392X</identifier>
+  <identifier type="lccn">2001269329</identifier>
+  <identifier type="oclc">45251195</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OCO</recordContentSource>
+    <recordCreationDate encoding="marc">010514</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606185514.4</recordChangeDate>
+    <recordIdentifier>12407495</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Rugrats"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

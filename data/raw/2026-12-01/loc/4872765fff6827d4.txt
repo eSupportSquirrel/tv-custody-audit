@@ -1,0 +1,628 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>8</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>How good we had it</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Hollywood, Calif.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Shrill Band</namePart>
+    </agent>
+    <dateIssued>[2010]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">The mourning sun -- --To the dogs -- Sleep -- Papers -- My name -- 5 lives -- Afterglow -- Back to hope -- Awake -- How good we had it.</tableOfContents>
+  <note type="statement of responsibility">the Shrill.</note>
+  <note>Compact disc.</note>
+  <note>Lyrics on insert.</note>
+  <note>Brief record.</note>
+  <note type="performers">The Shrill.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <classification authority="lcc">SDC 19090</classification>
+  <identifier type="lccn">2012625077</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">121022</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607052053.6</recordChangeDate>
+    <recordIdentifier>17504987</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Shrill</title>
+    <subTitle>notes from a loud woman</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>West, Lindy,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026110">Humor.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hachette Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2016.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 260 pages ; 21 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Lindy West.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>West, Lindy</namePart>
+    </name>
+    <genre>Humor</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women journalists</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Feminists</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women</topic>
+    <genre>Humor</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Conduct of life</topic>
+    <genre>Humor</genre>
+  </subject>
+  <classification authority="lcc">PN4874.W425 A3 2016</classification>
+  <classification authority="ddc" edition="23">818/.602</classification>
+  <identifier type="isbn">9780316348409</identifier>
+  <identifier type="isbn" invalid="yes">9781478964872 (audio cd)</identifier>
+  <identifier type="isbn" invalid="yes">9781478909309 (audio download)</identifier>
+  <identifier type="isbn" invalid="yes">9780316348478 (ebook)</identifier>
+  <identifier type="lccn">2016001577</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">160122</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607070309.0</recordChangeDate>
+    <recordIdentifier>18946317</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>When the lark's shrill song is hushed</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Forbes, J. Winchell.</namePart>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1882</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Cincinnati :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Church &amp; Co., John,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1882.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">notated music</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (1 score)</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">J. Winchell Forbes.</note>
+  <note>Record created through migration from the Performing Arts Encyclopedia Database.</note>
+  <location>
+    <physicalLocation>c-Music</physicalLocation>
+    <shelfLocator>Electronic resource</shelfLocator>
+  </location>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.music/sm1882.15978</url>
+  </location>
+  <relatedItem>
+    <titleInfo>
+      <title>Music for the nation : American sheet music</title>
+    </titleInfo>
+    <identifier type="local">(DLC)  98703496</identifier>
+  </relatedItem>
+  <identifier type="lccn">2023844922</identifier>
+  <identifier type="hdl">hdl:loc.music/sm1882.15978</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">231115</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607124337.4</recordChangeDate>
+    <recordIdentifier>23459886</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>taking tree</title>
+    <subTitle>a selfish parody</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Travesty, Shrill.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Cummins, Lucy Ruth,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon &amp; Schuster Books for Young Readers</namePart>
+    </agent>
+    <dateIssued>c2010</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill. ; 27 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">The Taking Tree is not happy when the boy takes first its twigs, then its apples, and then its branches to build a house he burns for the insurance money, and when the boy asks for even more, the Tree decides it is time to get even.</abstract>
+  <targetAudience displayLabel="Interest age level">004-008.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Shrill Travesty ; illustrated by Lucy Ruth Cummins.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Silverstein, Shel.</namePart>
+    </name>
+    <titleInfo>
+      <title>Giving tree</title>
+    </titleInfo>
+    <genre>Parodies, imitations, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Boys</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Trees</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3620.R375 T35 2010</classification>
+  <classification authority="ddc" edition="22">[E]</classification>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1116/2009043104-d.html</url>
+  </location>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1303/2009043104-b.html</url>
+  </location>
+  <location>
+    <url displayLabel="Sample text" usage="primary display">http://www.loc.gov/catdir/enhancements/fy1303/2009043104-s.html</url>
+  </location>
+  <identifier type="isbn">9781442407633</identifier>
+  <identifier type="isbn">1442407638</identifier>
+  <identifier type="lccn">2009043104</identifier>
+  <identifier type="oclc">457010556</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1116/2009043104-d.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1303/2009043104-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">091016</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607032940.8</recordChangeDate>
+    <recordIdentifier>15947516</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>"In case of attack I'll make an unusually shrill speech"</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Block, Herbert,</namePart>
+    <namePart type="date">1909-2001</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Drawings-American.</genre>
+  <genre authority="gmgpc">Editorial cartoons-American.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1951</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>7-12-[19]51</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">drawing</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 drawing.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">Publication may be restricted. For information see "Herbert Block ("Herblock") Rights and Restrictions,"</accessCondition>
+  <note>Forms part of: Herbert L. Block (Herblock) collection (Library of Congress).</note>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Congress.</namePart>
+    </name>
+  </subject>
+  <subject>
+    <topic>National security</topic>
+    <topic>Economic policy</topic>
+    <topic>Refuse</topic>
+    <topic>Wastebaskets</topic>
+    <topic>Offices</topic>
+  </subject>
+  <classification authority="lcc">BLOCK, no. 2826</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original drawing" usage="primary display">http://hdl.loc.gov/loc.pnp/hlb.02826</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Herbert L. Block (Herblock) collection (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC)  2009632507</identifier>
+    <name>
+      <namePart>Block, Herbert, 1909-2001.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">2012632089</identifier>
+  <identifier type="stock number">LC-DIG-hlb-02826 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/hlb.02826</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120621</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260626211120.4</recordChangeDate>
+    <recordIdentifier>17491119</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Shrill hurrahs</title>
+    <subTitle>women, gender, and racial violence in South Carolina, 1865-1900</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gillin, Kate Co&#x302;te&#x301;&#x301;</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">scu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2013</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Columbia, South Carolina :</placeTerm>
+    </place>
+    <agent>
+      <namePart>University of South Carolina Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2013.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>170 pages : illustrations, map ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"In From Eager Lips Came Shrill Hurrahs, Kate F. C. Gillin presents a new perspective on gender roles and racial violence in South Carolina during Reconstruction and the decades after the 1876 election of Wade Hampton as governor. In the aftermath of the Civil War, southerners struggled to either adapt or resist changes to their way of life. Gillin accurately perceives racial violence as an attempt by white southern men to reassert their masculinity, weakened by the war and emancipation, and as an attempt by white southern women to preserve their antebellum privileges. As she reevaluates relationships between genders, Gillin also explores relations within the female gender. She has demonstrated that white women often exacerbated racial and gender violence alongside men, even when other white women were victims of that violence. Through the nineteenth century, few bridges of sisterhood were built between black and white women. Black women asserted their rights as mothers, wives, and independent free women in the postwar years, while white women often opposed these assertions of black female autonomy. Ironically even black women participated in acts of intimidation and racial violence in an attempt to safeguard their rights. In the turmoil of an era that extinguished slavery and redefined black citizenship, race, not gender, often determined the relationships that black and white women displayed in the defeated South. By canvassing and documenting numerous incidents of racial violence, from lynching of black men to assaults on white women, Gillin proposes a new view of postwar South Carolina. Tensions grew over controversies including the struggle for land and labor, black politicization, the creation of the Ku Klux Klan, the election of 1876, and the rise of lynching. Gillin addresses these issues and more as she focusses on black women's asserted independence and white women's role in racial violence. Despite the white women's reactionary activism, the powerful presence of black women and their bravery in the face of white violence reshaped southern gender roles forever"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Kate Co&#x302;te&#x301;&#x301; Gillin.</note>
+  <note type="bibliography">Includes bibliographical references (pages 151-158)  and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-sc</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>African American women</topic>
+    <geographic>South Carolina</geographic>
+    <topic>Social conditions</topic>
+    <temporal>19th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>African American women</topic>
+    <topic>Violence against</topic>
+    <geographic>South Carolina</geographic>
+    <topic>History</topic>
+    <temporal>19th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sex role</topic>
+    <geographic>South Carolina</geographic>
+    <topic>History</topic>
+    <temporal>19th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Reconstruction (U.S. history, 1865-1877)</topic>
+    <topic>Social aspects</topic>
+    <geographic>South Carolina</geographic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>HISTORY / United States / State &amp; Local / South (AL, AR, FL, GA, KY, LA, MS, NC, SC, TN, VA, WV)</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>SOCIAL SCIENCE / Women's Studies</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>South Carolina</geographic>
+    <topic>Race relations</topic>
+    <topic>History</topic>
+    <temporal>19th century</temporal>
+  </subject>
+  <classification authority="lcc">E185.93.S7 G55 2013</classification>
+  <classification authority="ddc" edition="23">305.48/896073075709034</classification>
+  <classification authority="bisacsh">HIS036120 SOC028000 SOC001000</classification>
+  <identifier type="isbn">9781611172911</identifier>
+  <identifier type="isbn" invalid="yes">9781611172928 (ebook)</identifier>
+  <identifier type="lccn">2013014150</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">130430</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607053639.6</recordChangeDate>
+    <recordIdentifier>17718569</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>"Help!"</title>
+    <subTitle>A shrill call from the Atlantic charter in the form of an open letter "To whom it may concern," with addenda</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Fitzgerald, John Joseph,</namePart>
+    <namePart type="date">1892-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">onc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1944</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Sault Ste. Marie, Ont</placeTerm>
+    </place>
+    <agent>
+      <namePart>Cliffe Printing Company, Limited</namePart>
+    </agent>
+    <dateIssued>1944]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 p. l., 33, [1] p. 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by John J. Fitzgerald ...</note>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Atlantic Charter (1941)</title>
+    </titleInfo>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1939-1945</topic>
+    <topic>Territorial questions</topic>
+    <geographic>Poland</geographic>
+  </subject>
+  <classification authority="lcc">D821.P7 F5</classification>
+  <classification authority="ddc">940.531</classification>
+  <identifier type="lccn">44047653</identifier>
+  <identifier type="oclc">22249590</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">900821</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608045554.0</recordChangeDate>
+    <recordIdentifier>9741127</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>How the news of the peace reached the Amer. in the Base Hosp. at Dartford, near London. As the Red Cross car dashed thru the streets of the hosp there was a great response from all sides. Men in beds allowed out thus on sunny antics; men confined to wheel charis forgot their crutches and danced about. The Red Cross with a young Amer girl standing high on the front seat and shrilling the news, sped down thru the main streets of the camp, and then back and forth thru the little side streets, until everybody had heard the news</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Glass negatives.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1918</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>December 1918</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">photonegative</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 negative : glass ; 5 x 7 in.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication. For information, see "American National Red Cross photograph collection,"</accessCondition>
+  <note>Title and note information from Red Cross caption card.</note>
+  <note>Group title: Hospital, Eng.</note>
+  <note>On caption card: D-392</note>
+  <note>Data: Mr. Redding, S.W. New Eng. Gulf, Pa. Lake, Mt Div. 12/18</note>
+  <note type="acquisition">Gift; American National Red Cross 1944 and 1952.</note>
+  <note xmlns:xlink="http://www.w3.org/1999/xlink" type="biographical/historical" xlink:href="http://hdl.loc.gov/loc.pnp/pp.anrc">General information about the American National Red Cross photograph collection is available at http://hdl.loc.gov/loc.pnp/pp.anrc</note>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>American Red Cross.</namePart>
+    </name>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>England</country>
+      <city>Dartford</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">LC-A6196- 55974</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original" usage="primary display">http://hdl.loc.gov/loc.pnp/anrc.10271</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>American National Red Cross photograph collection (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 2009632518</identifier>
+  </relatedItem>
+  <identifier type="lccn">2017676026</identifier>
+  <identifier type="stock number">LC-DIG-anrc-10271 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/anrc.10271</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">161207</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607074251.5</recordChangeDate>
+    <recordIdentifier>19515346</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Shrill"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

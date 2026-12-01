@@ -1,0 +1,3199 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>363</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Full Circle (Musical group)</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1988</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Columbia</namePart>
+    </agent>
+    <dateIssued>p1988</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Sorcerer's apprentice -- Con leche -- Croton Drive -- San Sebastian -- Castle hill -- Panj panj -- Sunrise in the garden.</tableOfContents>
+  <note type="statement of responsibility">Full Circle.</note>
+  <note>Compact disc.</note>
+  <note type="performers">Full Circle is: Karl Lundeberg, Anders Bostrom, Terje Gewelt, Russ Gold, Philip Hamilton.</note>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>1981-1990</temporal>
+  </subject>
+  <classification authority="lcc">SDB 07157</classification>
+  <classification authority="lcc">M1366.F79 F8 1988</classification>
+  <identifier type="lccn">91759807</identifier>
+  <identifier type="issue number">CK 40966 Columbia</identifier>
+  <identifier type="oclc">20968723</identifier>
+  <identifier type="upc">074644096620</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">IC</recordContentSource>
+    <recordCreationDate encoding="marc">911028</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607223305.2</recordChangeDate>
+    <recordIdentifier>5638576</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Full circle (Boston, Mass.)</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2003</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Semiannual</frequency>
+    <place>
+      <placeTerm type="text">Boston, Mass</placeTerm>
+    </place>
+    <agent>
+      <namePart>Full Circle</namePart>
+    </agent>
+    <dateIssued>&#xA9;2003-</dateIssued>
+    <frequency>Two no. a year</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>volumes ; 22 cm</extent>
+  </physicalDescription>
+  <note type="date/sequential designation">Vol. 1, issue 1 (spring/summer 2003)-</note>
+  <note type="additional physical form">Also issued online.</note>
+  <classification authority="lcc">WMLC 2003/02079</classification>
+  <classification authority="ddc" edition="13">810</classification>
+  <relatedItem type="otherFormat">
+    <titleInfo>
+      <title>Full circle (Boston, Mass. : Online)</title>
+    </titleInfo>
+    <identifier type="issn">1542-1988</identifier>
+    <identifier type="local">(DLC)  2002215344</identifier>
+  </relatedItem>
+  <identifier type="issn">1542-197X</identifier>
+  <identifier type="lccn">2002215343</identifier>
+  <identifier type="oclc">50821179</identifier>
+  <identifier type="stock number">Full Circle, P.O. Box 15554, Boston, MA 02215</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">NSD</recordContentSource>
+    <recordCreationDate encoding="marc">021022</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251107122214.8</recordChangeDate>
+    <recordIdentifier>12977058</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lewis, Hilda,</namePart>
+    <namePart type="date">1896-1974</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1935</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hurst &amp; Blackett, ltd.</namePart>
+    </agent>
+    <dateIssued>[1935]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>287 p. 19 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.L5865 Fu</classification>
+  <classification authority="lcc">PR6023.E955</classification>
+  <identifier type="lccn">35036775</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821229</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607234658.5</recordChangeDate>
+    <recordIdentifier>6425602</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lumpkin, Grace,</namePart>
+    <namePart type="date">1892?-1980</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1962</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Western Islands</namePart>
+    </agent>
+    <dateIssued>[c1962]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>312 p. 21 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.L9712 Fu</classification>
+  <classification authority="lcc">PS3523.U54</classification>
+  <identifier type="lccn">63000212</identifier>
+  <identifier type="oclc">2304834</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">760709</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606160738.8</recordChangeDate>
+    <recordIdentifier>10316789</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Andersson, Bibi,</namePart>
+    <namePart type="date">1935-2019</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Nimoy, Leonard.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Preminger, Otto.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Stevens, Roger L.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Stone, Peter,</namePart>
+    <namePart type="date">1930-2003</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Coe, Richard L. (Richard Livingstone),</namePart>
+    <namePart type="date">1914-1995</namePart>
+    <role>
+      <roleTerm type="text">annotator</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>John F. Kennedy Center for the Performing Arts (U.S.)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Richard L. Coe Theater Programs Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rbgenr">Theater programs-Washington (D.C.)</genre>
+  <genre authority="rbgenr">Theater programs-1973.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1973</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (theater program).</extent>
+  </physicalDescription>
+  <abstract type="Summary">The John F. Kennedy Center for the Performing Arts, Eisenhower Theater, The John F. Kennedy Center presents an Otto Preminger production Bibi Andersson, Leonard Nimoy in "Full Circle," a play by Erich Maria Remarque, as adapted by Peter Stone, co-starring Josef Sommer, Linda Carlson, James Tolkan, David Ackroyd, Max Brandt, Stan Wiklin, Peter Weller, scenic design Robin Wagner, lighting design Jules Fisher, sound Gary Harris, costumes Hope Bryce, associate producer Bud Rosenthal, directed by Otto Preminger, produced for Kennedy Center Productions by Roger L. Stevens.</abstract>
+  <note>John F. Kennedy Center for the Performing Arts, October 1973.</note>
+  <note>Title devised by Library staff.</note>
+  <note>"Stagebill. Vol. II, No. 2, October 1973"--p. 5.</note>
+  <note>Cast: Bibi Andersson, Linda Carlson, Max Brandt, Leonard Nimoy, Stan Wilkin, Peter Weller, Josef Sommer, James Tolkan, Stan Wiklin, Peter Weller, David Ackroyd.</note>
+  <note>LC copy has notations by Coe. DLC</note>
+  <note>In: Richard L. Coe Theater Programs Collection (Library of Congress).</note>
+  <subject>
+    <hierarchicalGeographic>
+      <country>United States</country>
+      <state>District of Columbia</state>
+      <city>Washington</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">PN2093 .C64 1995 no. F96</classification>
+  <relatedItem>
+    <titleInfo>
+      <title>Letzte Station</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Remarque, Erich Maria,</namePart>
+      <namePart type="date">1898-1970</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">2009657375</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960424</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607032042.3</recordChangeDate>
+    <recordIdentifier>15821893</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Collier, John,</namePart>
+    <namePart type="date">1901-1980</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>D. Appleton &amp; company</namePart>
+    </agent>
+    <dateIssued>1933</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vi p., 1 l., 290, [1] p. 20 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.C6903 Fu</classification>
+  <classification authority="lcc">PR6005.O36</classification>
+  <identifier type="lccn">33010978</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830111</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607230239.6</recordChangeDate>
+    <recordIdentifier>5947408</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Hoffman, Dustin,</namePart>
+    <namePart type="date">1937-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Mann, Theodore.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Uris, Harold D.,</namePart>
+    <namePart type="date">1905-1982</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Coe, Richard L. (Richard Livingstone),</namePart>
+    <namePart type="date">1914-1995</namePart>
+    <role>
+      <roleTerm type="text">annotator</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Circle in the Square (Organization : New York, N.Y.)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Richard L. Coe Theater Programs Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rbgenr">Theater programs-New York (State)-New York.</genre>
+  <genre authority="rbgenr">Theater programs-1972.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1972</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (theater program).</extent>
+  </physicalDescription>
+  <abstract type="Summary">In honor of Harold D. Uris, Circle in the Square presents "Full Circle," an evening of highlights from past productions. Introduction by Theodore Mann, Alton G. Marshall, Honorable John V. Lindsay. Includes scenes from: "Our Town" by Thornton Wilder, "Grass Harp" by Truman Capote, "Io son L'Umile" by Cilea, "Under Milkwood" by Dylan Thomas, "Desire under the Elms" by Eugene O'Neill, "Othello" by William Shakespeare, "A Moon for the Misbegotten" by Eugene O'Neill, "F. Jasmine Addams" by Carson McCullers and G. Wood, "Ah! Wilderness" by Eugene O'Neill, and "Little Murders" by Jules Feiffer.</abstract>
+  <note>Circle in the Square, Joseph E. Levine Theatre, Thursday, October 26th, 1972.</note>
+  <note>Title devised by Library staff.</note>
+  <note>Cast: Dustin Hoffman, narrator. Moses Gunn, Patricia Brooks, Donald Davis, Colleen Dewhurst and Alan Mixon, James Earl Jones, Salome Jens, Theresa Merritt, Geraldine Fitzgerald and Donald Davis, Vincent Gardenia. Liza Redfied at the piano.</note>
+  <note>LC copy has notations by Coe.</note>
+  <note>In: Richard L. Coe Theater Programs Collection (Library of Congress).</note>
+  <subject>
+    <hierarchicalGeographic>
+      <country>United States</country>
+      <state>New York</state>
+      <city>New York</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">PN2093 .C64 1995 no. F97</classification>
+  <identifier type="lccn">2009657376</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960424</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607032042.4</recordChangeDate>
+    <recordIdentifier>15821939</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wilcox, Collin.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Detective and mystery stories.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Forge</namePart>
+    </agent>
+    <dateIssued>1994</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>352 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Collin Wilcox.</note>
+  <note>Sequel to the series' first novel: Bernhardt's edge.</note>
+  <note>"A Tom Doherty Associates book."</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ca</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Bernhardt, Alan</namePart>
+      <namePart type="termsOfAddress">(Fictitious character)</namePart>
+    </name>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Private investigators</topic>
+    <geographic>California</geographic>
+    <geographic>San Francisco</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>San Francisco (Calif.)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3573.I395 F85 1994</classification>
+  <classification authority="ddc" edition="20">813/.54</classification>
+  <identifier type="isbn">0312855214 (acid-free paper) :</identifier>
+  <identifier type="isbn">9780312855215</identifier>
+  <identifier type="lccn">94032703</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">940726</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607165431.6</recordChangeDate>
+    <recordIdentifier>4434176</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Zolnowski, Robert,</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft">Scores.</genre>
+  <genre authority="lcgft">Art music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nju</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2011</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Asbury Park :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Keyboard Percussion Publications,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2011]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">zxx</languageTerm>
+  </language>
+  <language objectPart="accompanying material">
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (9 pages) ; 31 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Robert Zolnowski.</note>
+  <note>For solo marimba.</note>
+  <note>Program and performance notes in English.</note>
+  <note type="language">Staff notation.</note>
+  <subject authority="lcsh">
+    <topic>Marimba music</topic>
+  </subject>
+  <classification authority="lcc">M175.X6 Z</classification>
+  <identifier type="lccn">2016564332</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170202</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607073958.9</recordChangeDate>
+    <recordIdentifier>19476706</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Johnson, John E</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1964</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ballantine Books</namePart>
+    </agent>
+    <dateIssued>[1964]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>282 p. illus. 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[by] John E. Johnson.</note>
+  <subject authority="lcsh">
+    <topic>Air warfare</topic>
+  </subject>
+  <classification authority="lcc">D600 .J63 1964</classification>
+  <classification authority="ddc">358.4</classification>
+  <identifier type="lccn">64005230</identifier>
+  <identifier type="oclc">2946613</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">770506</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608042302.9</recordChangeDate>
+    <recordIdentifier>9388758</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hamilton, Mary Agnes,</namePart>
+    <namePart type="date">1884-1966</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1919</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>W. Collins sons &amp; co., ltd.</namePart>
+    </agent>
+    <dateIssued>[c1919]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 p.l., 3-384 p. 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Mary Agnes Hamilton ...</note>
+  <classification authority="lcc">PZ3.H1858 Fu</classification>
+  <classification authority="lcc">PR6015.A46427</classification>
+  <identifier type="lccn">19019855</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">950112</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607234225.6</recordChangeDate>
+    <recordIdentifier>6377645</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">msu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2005</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Jackson, MS</placeTerm>
+    </place>
+    <agent>
+      <namePart>Malaco Records</namePart>
+    </agent>
+    <dateIssued>p2005</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Going crazy -- If you ever get lonely (call me) -- Stay together -- All my love -- Playing your game baby -- Can we talk -- I'll make it good to you -- Take it 2 da club -- It's a good feeling -- Meet me tonight -- Georgia on my mind -- Hold me.</tableOfContents>
+  <note type="statement of responsibility">Willie Clayton.</note>
+  <note>Compact disc.</note>
+  <note>Brief record.</note>
+  <classification authority="lcc">SDB 30467</classification>
+  <identifier type="lccn">2005590034</identifier>
+  <identifier type="issue number">MCD 7521 Malaco Records</identifier>
+  <identifier type="upc">048021752126</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">051207</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606222733.6</recordChangeDate>
+    <recordIdentifier>14191520</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Baylor, Helen.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">tnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2006</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Nashville, TN</placeTerm>
+    </place>
+    <agent>
+      <namePart>MCG Records</namePart>
+    </agent>
+    <dateIssued>p2006</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">We give You praise -- No quittin' -- Oasis -- Another soldier down -- At the altar -- I miss my time with you -- I find rest -- He's still God -- Breakthrough -- More time with You -- Everything is gonna be alright -- Just worship.</tableOfContents>
+  <note type="statement of responsibility">Helen Baylor.</note>
+  <note>Compact disc.</note>
+  <note>Lyrics on insert.</note>
+  <note type="performers">Helen Baylor, vocals ; with assisting musicians.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Gospel music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Contemporary Christian music</topic>
+  </subject>
+  <classification authority="lcc">SDC 05627</classification>
+  <identifier type="lccn">2011622162</identifier>
+  <identifier type="issue number">MCG7035 MCG Records</identifier>
+  <identifier type="oclc">83599706</identifier>
+  <identifier type="upc">647867703523</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">ZS3</recordContentSource>
+    <recordCreationDate encoding="marc">110808</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607043746.3</recordChangeDate>
+    <recordIdentifier>16908210</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Xzibit</namePart>
+    <namePart type="termsOfAddress">(Musician)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2006</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, NY</placeTerm>
+    </place>
+    <agent>
+      <namePart>Koch Records</namePart>
+    </agent>
+    <dateIssued>p2006</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in. + 1 bonus disc</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Invade my space (feat. Jelly Roll) -- Rollin' (feat. Jelly Roll) -- Ram part division -- Say it to my face (feat. Kurupt &amp; Don Blaze) -- The Donnel Rawlings Show (skit) -- Scandalous b****** -- Concentrate -- On bail (feat. The Game, Daz &amp; T-Pain) -- Family values -- Black &amp; brown (feat. Jelly Roll) -- The whole world -- Poppin' off (feat. DJ Quik &amp; King T) -- Movin' in your chucks (feat. Too Short &amp; Kurupt) -- Thank you -- Bonus CD: Concentrate (San Quinn remix) -- Rollin' (West side remix) -- A minute to pray.</tableOfContents>
+  <note type="statement of responsibility">Xzibit.</note>
+  <note>"Parental advisory; explicit content"--Container.</note>
+  <note>"Available exclusively from Best Buy. Not to be sold separately; for promotional use only"--Bonus CD.</note>
+  <note>Compact discs.</note>
+  <note type="performers">Xzibit with featured artists.</note>
+  <subject authority="lcsh">
+    <topic>Rap (Music)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <classification authority="lcc">SDB 74080</classification>
+  <identifier type="lccn">2008641296</identifier>
+  <identifier type="issue number">KOC-CD-4181 Koch Records</identifier>
+  <identifier type="issue number">KOC-CD-4181A Koch Records</identifier>
+  <identifier type="oclc">76960632</identifier>
+  <identifier type="upc">099923418122</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">IMF</recordContentSource>
+    <recordCreationDate encoding="marc">080825</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607025133.3</recordChangeDate>
+    <recordIdentifier>15426343</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Riggs, Paula Detmer.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Love stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1989</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Silhouette Books</namePart>
+    </agent>
+    <dateIssued>c1989</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>250 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Paula Detmer Riggs.</note>
+  <note>America's Publisher of Contemporary Romance.</note>
+  <classification authority="lcc">CPB Box no. 573 vol. 26</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Silhouette intimate moments</title>
+      <partNumber>303</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0373073038 (pbk.) :</identifier>
+  <identifier type="isbn">9780373073030</identifier>
+  <identifier type="lccn">97809891</identifier>
+  <identifier type="oclc">20377476</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OCO</recordContentSource>
+    <recordCreationDate encoding="marc">890921</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040308.0</recordChangeDate>
+    <recordIdentifier>16411522</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Iya Terra (Musical group),</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Reggae music.</genre>
+  <genre authority="lcgft">Songs.</genre>
+  <genre authority="lcgft">Dub (Music)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Los Angeles, Calif.?] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>[Iya Terra],</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2015]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Iya lovin' -- Nice it up -- Blessup (feat Karim Israel &amp; Kennedy Peneueta-PeaPea) -- Full circle -- Real sensi (feat New Kingston) -- Stand strong (feat Vince Villagomez) -- Hemp cultivation acoustic -- Nice it dub (feat Corey Draskovich) -- Stand strong in dub (feat Dub Architect) -- Iya lovin' dub (feat Joey "The Haw[a]iiantist" Muraoka).</tableOfContents>
+  <note type="statement of responsibility">Iya Terra.</note>
+  <note>Title from container.</note>
+  <note type="performers">Iya Terra (Luis Tovar, keyboards ; Nathan Feinstein, vocals, guitar ; Danny Monar, percussion ; Blake Bartz, drums ; Nick Loporchio, bass) ; with featured performers.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Reggae music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Dub (Music)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <classification authority="lcc">SDD 39131</classification>
+  <identifier type="lccn">2020621851</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">200930</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607103326.4</recordChangeDate>
+    <recordIdentifier>21740502</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Moolman, Kobus.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026297">Drama.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">sa</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Sandton, South Africa</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dye Hard Press</namePart>
+    </agent>
+    <dateIssued>2007</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>122 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Kobus Moolman.</note>
+  <subject authority="lcsh">
+    <geographic>South Africa</geographic>
+    <genre>Drama</genre>
+  </subject>
+  <classification authority="lcc">MLCS 2008/45141 (P)</classification>
+  <identifier type="isbn">9780620392709</identifier>
+  <identifier type="lccn">2008556815</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">080411</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607023836.5</recordChangeDate>
+    <recordIdentifier>15257958</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2006</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Somers, NY</placeTerm>
+    </place>
+    <agent>
+      <namePart>Aquatarius Records</namePart>
+    </agent>
+    <dateIssued>p2006</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Deep blue ocean -- Happy -- In the wake of a restless dream -- Ain't no livin' without you -- Out of the blue -- With me anyway -- Worth the wait -- The need in me (remix) -- The red thread (remix).</tableOfContents>
+  <note type="statement of responsibility">Lisa Meri.</note>
+  <note>Recordable compact disc.</note>
+  <note>Brief record.</note>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <classification authority="lcc">ICD 32614</classification>
+  <identifier type="lccn">2007658029</identifier>
+  <identifier type="issue number">AQ1008 Aquatarius Records</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">071010</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607022235.9</recordChangeDate>
+    <recordIdentifier>15039382</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nvu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2005</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Silver Springs, NV</placeTerm>
+    </place>
+    <agent>
+      <namePart>7th Note Entertainment</namePart>
+    </agent>
+    <dateIssued>[2005]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Funkborne -- Why not -- Vocalistic -- Full circle -- Footsteps -- Night riders -- Mystic journey -- Gypsy -- Face off -- When Jadon smiles -- Night riders (Jeff Lorber remix).</tableOfContents>
+  <note>Compact disc.</note>
+  <note>Brief record.</note>
+  <note type="performers">Andre Delano.</note>
+  <classification authority="lcc">SDB 19408</classification>
+  <identifier type="lccn">2005587490</identifier>
+  <identifier type="issue number">7333-2 7th Note Entertainment</identifier>
+  <identifier type="upc">689076733328</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">050609</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606220031.0</recordChangeDate>
+    <recordIdentifier>13997322</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ross, Nedra.</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1978</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Freeville, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>New Song</namePart>
+    </agent>
+    <dateIssued>p1978</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc (42 min.) : analog, 33 1/3 rpm ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Full circle -- You write the songs -- Without Him -- I don't want to fall away from you -- Sunrise to sunset -- Gonna keep my mind (stayed on you) -- Unchanging love for you -- With every bit of strength -- I know I love you -- Lean on me.</tableOfContents>
+  <note type="statement of responsibility">Nedra Ross.</note>
+  <note>Contemporary Christian music.</note>
+  <note>Lyrics included on inner liner.</note>
+  <note>Durations on label.</note>
+  <note type="performers">Performed by Nedra Ross, vocals ; with acc.</note>
+  <subject authority="lcsh">
+    <topic>Contemporary Christian music</topic>
+  </subject>
+  <classification authority="lcc">New Song NS-005</classification>
+  <identifier type="lccn">95773747</identifier>
+  <identifier type="issue number">NS-005 New Song</identifier>
+  <identifier type="oclc">30380521</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">IElgJ</recordContentSource>
+    <recordCreationDate encoding="marc">940504</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607224348.0</recordChangeDate>
+    <recordIdentifier>5748911</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>McAlister, Trudy,</namePart>
+    <namePart type="date">1913-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2006</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Salem, Or</placeTerm>
+    </place>
+    <agent>
+      <namePart>Opal Creek Press</namePart>
+    </agent>
+    <dateIssued>c2006</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>178 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">The families -- Aberdeen -- Mr. Abraham's farm -- The move to town -- Summer and the hops fields -- High school and college -- On to the capitol -- Off to Washington -- A glamourous job -- Daisy and sons -- The plot thickens -- Wedding bells -- A visit to Daisy -- The end of an era : Trudy has her say -- The westerner -- The whooping cough -- Come fly with me -- Uncertainty and loss -- On the road again -- A terrifying paralysis -- North to Alaska -- Stuart -- Full circle -- Text of Glamour article -- Transcript of Mary Mason interview -- Fall tradition and Halloween : a class project.</tableOfContents>
+  <note type="statement of responsibility">Trudy McAlister.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-or</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>McAlister, Trudy,</namePart>
+      <namePart type="date">1913-</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>McAlister, Trudy,</namePart>
+      <namePart type="date">1913-</namePart>
+    </name>
+    <topic>Travel</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Oregon</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">CT275.M465314 A3 2006</classification>
+  <classification authority="ddc" edition="22">979.5/043092 B</classification>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/toc/ecip0618/2006025239.html</url>
+  </location>
+  <identifier type="isbn">1931105073</identifier>
+  <identifier type="isbn">9781931105071</identifier>
+  <identifier type="lccn">2006025239</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">060731</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607013734.4</recordChangeDate>
+    <recordIdentifier>14475177</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rafferty, Carin.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Love stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">onc</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Toronto</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Harlequin Books</namePart>
+    </agent>
+    <dateIssued>1989</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>253 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Carin Rafferty.</note>
+  <classification authority="lcc">CPB Box no. 1335 vol. 25</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Harlequin American romance</title>
+      <partNumber>320</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0373163207 (pbk.) :</identifier>
+  <identifier type="isbn">9780373163205</identifier>
+  <identifier type="lccn">98817260</identifier>
+  <identifier type="oclc">20606262</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OCO</recordContentSource>
+    <recordCreationDate encoding="marc">891107</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040332.1</recordChangeDate>
+    <recordIdentifier>16416674</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Batgirl (New York, N.Y. : 2017</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Benson, Julie</namePart>
+    <namePart type="termsOfAddress">(Comic book writer),</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Benson, Shawna,</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Antonio, Roge,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Takara, Marcio,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Maiolo, Marcelo,</namePart>
+    <role>
+      <roleTerm type="text">colourist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Boyd, Jordan,</namePart>
+    <role>
+      <roleTerm type="text">colourist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Temofonte, Saida,</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Reed, Josh,</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Dodson, Terry,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Dodson, Rachel,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="Library of Congress Subject Headings">Comic books, strips, etc.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Burbank, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>DC Comics,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2018]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : chiefly color illustrations ; 26 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Oracle's past entanglements with Gotham City's underworld have gotten the Birds in deep trouble as Calculator, Catwoman and Poison Ivy all pull the team into their own dark agendas! Even if they can get themselves out of this mess, the question remains: Does Oracle really belong with the Birds of Prey, or is he a criminal at heart?"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Julie Benson, Shawna Benson, writers ; Roge Antonio, Marcio Takara, artists ; Marcelo Maiolo, Jordan Boyd, colorists ; Saida Temofonte, Josh Reed [and others], letterers ; Terry and Rachel Dodson, collection cover artists.</note>
+  <note>"Batman created by Bob Kane with Bill Finger - Huntress created Paul Levitz, Bob Layton and Joe Staton - Calculator created by Bob Rozakis and Mike Grell"</note>
+  <note>"Originally published in single magazine form in BATGIRL AND THE BIRDS OF PREY 14-22."--Title page verso.</note>
+  <subject authority="bisacsh">
+    <topic>COMICS &amp; GRAPHIC NOVELS / Superheroes</topic>
+  </subject>
+  <classification authority="lcc">PN6728.B358 B49 2018</classification>
+  <classification authority="ddc" edition="23">741.5/973</classification>
+  <classification authority="bisacsh">CGN004080</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Batgirl &amp; the Birds of Prey</title>
+      <partNumber>Vol. 3</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>DC Universe Rebirth</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781401277819</identifier>
+  <identifier type="lccn">2018031259</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180628</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607090604.8</recordChangeDate>
+    <recordIdentifier>20560650</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>FullCircle</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Pilhofer Jazz Quartet.</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ctu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2001</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Stamford, CT</placeTerm>
+    </place>
+    <agent>
+      <namePart>Digital Music Products</namePart>
+    </agent>
+    <dateIssued>p2001</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc (52 min., 25 sec.) : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Full circle / H. Pilhofer -- After you've gone / Creamer &amp; Layton -- Sorta rondo / H. Pilhofer -- Yesterdays / J. Kern -- Swedish pastry / S. Hasselgard -- There will never be another you / H. Warren -- Gymnopedie #1 / E. Satie -- Bernie's tune / B. Miller -- I'll take romance / B. Oakland -- Bach's lunch / H. Pilhofer -- Bodas de sanque / M. Valle -- Nicollet Avenue breakdown / H. Pilhofer.</tableOfContents>
+  <note type="statement of responsibility">Pilhofer Jazz Quartet.</note>
+  <note>Compact disc.</note>
+  <note type="performers">Pilhofer Jazz Quartet: Herb Pilhofer (piano), Gordy Johnson (bass), Michael Pilhofer (drums), Steve Yeager (vibes).</note>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <classification authority="lcc">SDA 60480</classification>
+  <identifier type="lccn">2003563252</identifier>
+  <identifier type="issue number">CD-531 Digital Music Products</identifier>
+  <identifier type="oclc">49858235</identifier>
+  <identifier type="upc">089672053125</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">HCO</recordContentSource>
+    <recordCreationDate encoding="marc">030212</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606195953.8</recordChangeDate>
+    <recordIdentifier>13090223</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Furtado, Tony.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1994</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Cambridge, Mass</placeTerm>
+    </place>
+    <agent>
+      <namePart>Rounder</namePart>
+    </agent>
+    <dateIssued>p1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">The hoedown polka -- Willow John -- Down Greasy Creek -- If I had a boat (Ben Demerath, vocals) -- Jeff Sturgeon ; Indian squaw -- Full circle -- Man of constant sorrow (Tim O'Brien, vocals) -- Jenny's wedding ; Rakish Paddy -- Esperanza -- Emigrant gap -- Trouble in mind (John Jackson, vocals) -- Turned around.</tableOfContents>
+  <note type="statement of responsibility">Tony Furtado.</note>
+  <note>Compact disc.</note>
+  <note type="performers">Tony Furtado, banjo ; with vocal and instrumental acc.</note>
+  <subject authority="lcsh">
+    <topic>Bluegrass music</topic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Banjo music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Folk music</topic>
+  </subject>
+  <classification authority="lcc">SDB 87777</classification>
+  <identifier type="lccn">94766216</identifier>
+  <identifier type="issue number">CD 0323 Rounder</identifier>
+  <identifier type="oclc">31506306</identifier>
+  <identifier type="upc">011661032323</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">941123</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607224129.8</recordChangeDate>
+    <recordIdentifier>5724568</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>J3.</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2002</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States]</placeTerm>
+    </place>
+    <agent>
+      <namePart>J3 Music</namePart>
+    </agent>
+    <dateIssued>p2002</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Forthcoming -- Power to believe -- Sweet Jesus -- etc.</tableOfContents>
+  <note type="statement of responsibility">J3.</note>
+  <note>Compact disc.</note>
+  <classification authority="lcc">SDA 51309</classification>
+  <identifier type="lccn">2002592210</identifier>
+  <identifier type="issue number">J36458 J3 Music</identifier>
+  <identifier type="upc">656613645826</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020917</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606194453.4</recordChangeDate>
+    <recordIdentifier>12933199</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Benoit, David.</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcsh">Compact discs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2003</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Beverly Hills, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Peak Records</namePart>
+    </agent>
+    <dateIssued>p2006</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">zxx</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Cape Rio (4:18) -- First day of school (4:08) -- Water to drink (Agua de beber) (3:57) -- Beat street (4:15) -- Six PM (4:39) -- Chasing the tides (4:52) -- Neat with a twist (5:16) -- Katrina's little bear (3:47) -- Yusuke the ghost (3:36) -- Monster in the attic (4:36).</tableOfContents>
+  <targetAudience authority="marctarget">general</targetAudience>
+  <note type="statement of responsibility">David Benoit.</note>
+  <note>Compact disc.</note>
+  <note type="performers">David Benoit, piano ; with various performers.</note>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Piano music (Jazz)</topic>
+  </subject>
+  <classification authority="lcc">SDB 86531</classification>
+  <identifier type="lccn">2009605997</identifier>
+  <identifier type="issue number">PKD-30015-2 Peak</identifier>
+  <identifier type="oclc">70154056</identifier>
+  <identifier type="stock number">MZ00860984 BWI</identifier>
+  <identifier type="upc">888072300156</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BKX</recordContentSource>
+    <recordCreationDate encoding="marc">090929</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607032804.8</recordChangeDate>
+    <recordIdentifier>15926827</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wenyika, Plaxedes.</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">rh</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Harare, Zimbabwe</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lacede International</namePart>
+    </agent>
+    <dateIssued>2012</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">sna</languageTerm>
+  </language>
+  <language objectPart="sung or spoken text">
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Rudo rwako -- Nguva yekudanana -- Batisisa -- Vangavhunzane -- Love -- Lost in you -- Tsungirira -- Ndinewe -- Uri wangu -- Rudo rwako -- Ndakaropafadzwa -- Lost in you.</tableOfContents>
+  <note type="statement of responsibility">Plaxedes Wenyika.</note>
+  <note>Afro soul music.</note>
+  <note>Compact disc.</note>
+  <note>Production level cataloging.</note>
+  <note type="language">Sung in Shona with some English.</note>
+  <identifier type="lccn">2012314155</identifier>
+  <identifier type="issue number">LCPW0003 Lacede International</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120619</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607050947.2</recordChangeDate>
+    <recordIdentifier>17351965</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rush, R. Timothy,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Historical fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Boston MA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>GemmaMedia,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2017.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages ; cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">R. Timothy Rush.</note>
+  <subject authority="lcsh">
+    <topic>Arapaho Indians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>White people</topic>
+    <topic>Relations with Indians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3618.U7425 F85 2017</classification>
+  <classification authority="ddc" edition="23">813/.6</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Full circle</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Boston MA : GemmaMedia, 2017</publisher>
+    </originInfo>
+    <identifier type="isbn">9781936846610</identifier>
+    <identifier type="local">(DLC) 2017051017</identifier>
+    <name>
+      <namePart>Rush, R. Timothy, author.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781936846603</identifier>
+  <identifier type="lccn">2017039044</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">171023</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607082915.8</recordChangeDate>
+    <recordIdentifier>20087354</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Pilhofer Jazz Quartet.</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ctu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2001</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Stamford, CT</placeTerm>
+    </place>
+    <agent>
+      <namePart>Digital Music Productions</namePart>
+    </agent>
+    <dateIssued>p2001</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital, stereo ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Full circle -- After you've gone -- Sorta rondo -- etc.</tableOfContents>
+  <note type="statement of responsibility">Pilhofer Jazz Quartet.</note>
+  <note>Compact disc.</note>
+  <classification authority="lcc">SDA 64102</classification>
+  <identifier type="lccn">2003577690</identifier>
+  <identifier type="issue number">SACD-14 Digital Music Productions</identifier>
+  <identifier type="upc">089672001423</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030417</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606200759.1</recordChangeDate>
+    <recordIdentifier>13166301</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">gw</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1995</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Hamburg</placeTerm>
+    </place>
+    <agent>
+      <namePart>Nagel Heyer</namePart>
+    </agent>
+    <dateIssued>p1995</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital, stereo. ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Incomplete contents">Amazing grace -- [Etc.]</tableOfContents>
+  <note>Compact disc.</note>
+  <note type="performers">Christopher Murrell ; Robert Irving III.</note>
+  <classification authority="lcc">SDA 80284</classification>
+  <identifier type="lccn">2003602034</identifier>
+  <identifier type="issue number">NHR SP3 Nagel Heyer</identifier>
+  <identifier type="upc">645347100329</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">031020</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606203224.0</recordChangeDate>
+    <recordIdentifier>13378102</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Morgan Heritage (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2005</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Jamiaca, NY</placeTerm>
+    </place>
+    <agent>
+      <namePart>VP Records</namePart>
+    </agent>
+    <dateIssued>p2005</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Jah comes first -- Armageddon calls -- One day -- Move on -- Hail up the lion (uncomfortable) -- Hail Rastafari -- I'm still the same -- Your best friend (feat. L.M.S.) -- Girlz 'round the world (feat. Damion "Jr. Gong" Marley) -- Enough is enough (feat. Cobra) -- I'm coming home -- Gangsta groupie -- Propaganda -- Mek wi try (feat. Bushman) -- So much to come -- Tell me how come -- U've got me (remix) (feat. Bounty Killa, Sizzla, &amp; L.M.S.).</tableOfContents>
+  <note type="statement of responsibility">Morgan Heritage.</note>
+  <note>Compact disc.</note>
+  <note type="performers">Morgan Heritage.</note>
+  <subject>
+    <geographicCode authority="marcgac">nwjm---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>Jamaica</geographic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Reggae music</topic>
+  </subject>
+  <classification authority="lcc">SDB 37029</classification>
+  <identifier type="lccn">2006574541</identifier>
+  <identifier type="issue number">VPCD1685-2 VP Records</identifier>
+  <identifier type="upc">054645168526</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">060328</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607012451.4</recordChangeDate>
+    <recordIdentifier>14318348</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Filmakers Library, Inc.</namePart>
+    </agent>
+    <dateIssued>1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form authority="gmd">videorecording</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>1 videocassette (VHS) : sd, col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">a film by Paul Rothman.</note>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">040909</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250904200044.4</recordChangeDate>
+    <recordIdentifier>13714248</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">txu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2007</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">San Antonio, TX</placeTerm>
+    </place>
+    <agent>
+      <namePart>Countdown City Enterprizes</namePart>
+    </agent>
+    <dateIssued>[2007]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Coulda shoulda woulda (4:41) -- Believe in me (feat. Ebony) (3:41) -- Countdown City (feat. J-Rod) (4:56) (4:56) -- Storm (4:15) -- Wish I knew (feat. J-Dubb) (4:49) -- Who dat' talkin' down (5:27) -- Hollin' bout' nothin' (4:28) -- Hard times (feat. Dirty Bama Boy, Breze &amp; Royal-T) (5:43) -- Empty (3:58) -- Is what it is (feat. Lo-Key &amp; Breze) (4:01) -- Sunshine (feat. J-Rod &amp; J-Dubb) (4:05) -- Stand (feat. Dirty Bama Boy &amp; Breze) (4:34) -- How we kick it (feat. J-Rod) (3:54) -- Speed of light (feat. Ebony) (3:41) -- Drive on (feat. Royal-T) (3:40) -- My name is (feat. Lil T, CJ, J-Rod, Royal-T, Lo-Key, Breze &amp; PRO) (10:00).</tableOfContents>
+  <note type="statement of responsibility">1223.</note>
+  <note>Descriptive metadata provided in part by All Media Guide, LLC.</note>
+  <note>"Parental advisory: explicit content"--Container.</note>
+  <note>Compact disc.</note>
+  <note>Brief record.</note>
+  <note type="performers">1223 (John John, Mr. Sylk).</note>
+  <subject authority="lcsh">
+    <topic>Rap (Music)</topic>
+  </subject>
+  <classification authority="lcc">SDB 78716</classification>
+  <identifier type="lccn">2008655182</identifier>
+  <identifier type="upc">634479523618</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">081121</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607025933.5</recordChangeDate>
+    <recordIdentifier>15531898</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>"Full circle"</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Clark, Gene,</namePart>
+    <namePart type="date">1944-1991</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft">Lead sheets.</genre>
+  <genre authority="lcgft">Popular music.</genre>
+  <genre authority="lcgft">Songs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1973</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="production">
+    <place>
+      <placeTerm type="text"/>
+    </place>
+    <dateOther type="production">[1973]</dateOther>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 lead sheet (2 unnumbered leaves) ; 28 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">words &amp; music by: Gene Clark.</note>
+  <note>Title from caption.</note>
+  <note>Reproduced from manuscript.</note>
+  <note type="language">English words.</note>
+  <note type="language">Staff notation.</note>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>1971-1980</temporal>
+  </subject>
+  <classification authority="lcc">M1630.2 .C</classification>
+  <identifier type="lccn">2019561735</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190821</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607094756.8</recordChangeDate>
+    <recordIdentifier>21151438</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Trouble man</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Grapes on the vine</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Which way do I go (now that I'm gone)</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Yoyos, bozos, bimbos and heroes</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>It goes with the territory</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>How much is it worth to live in L.A</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Hey Willie</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>You put the soul in the song</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>G.I. Joe</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Woman I hate it</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Jennings, Waylon.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1988</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Universal City, Calif</placeTerm>
+    </place>
+    <agent>
+      <namePart>MCA Records</namePart>
+    </agent>
+    <dateIssued>p1988</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc (33 min.) : analog, 33 1/3 rpm ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Trouble man -- Grapes on the vine -- Which way do I go (now that I'm gone) -- Yoyos, bozos, bimbos and heroes -- It goes with the territory --How much is it worth to live in L.A. -- Hey Willie -- You put the soul in the song -- G.I. Joe -- Woman I hate it.</tableOfContents>
+  <note type="statement of responsibility">Waylon Jennings.</note>
+  <note>Country songs.</note>
+  <note type="performers">Waylon Jennings, vocals and electric guitar ; with instrumental acc.</note>
+  <note type="venue">Recorded at Soundstage Studios.</note>
+  <subject authority="lcsh">
+    <topic>Country music</topic>
+    <temporal>1981-1990</temporal>
+  </subject>
+  <classification authority="lcc">MCA Records MCA-42222</classification>
+  <identifier type="lccn">94761913</identifier>
+  <identifier type="issue number">MCA 42222 MCA Records</identifier>
+  <identifier type="oclc">18570472</identifier>
+  <identifier type="upc">7674222221</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">IQ</recordContentSource>
+    <recordCreationDate encoding="marc">881005</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607224102.2</recordChangeDate>
+    <recordIdentifier>5720555</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Creed (Rock group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2009</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">N[ew] Y[ork] C[ity]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Wind-Up</namePart>
+    </agent>
+    <dateIssued>p2009</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Overcome (3:47) -- Bread of shame (3:56) -- A thousand faces (4:54) -- Suddenly (3:31) -- Rain (3:28) -- Away in silence (4:40) -- Fear (4:05) -- On my sleeve (4:14) -- Full circle (4:08) -- Time (5:55) -- Good fight (3:55) -- The song you sing (4:08).</tableOfContents>
+  <note type="statement of responsibility">Creed.</note>
+  <note>All songs written by Tremonti, Stapp.</note>
+  <note>Compact disc.</note>
+  <note>Lyrics on insert.</note>
+  <note type="creation/production credits">Produced by Howard Benson.</note>
+  <note type="performers">Creed (Scott Stapp, vocals ; Brian Marshall, bass ; Scott Phillips, drums ; Mark Tremonti, guitar).</note>
+  <note type="venue">Recorded at Bay T Studios, Valley Village and Sparky Dark Studio, Calabasas, CA.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <classification authority="lcc">SDC 11657</classification>
+  <identifier type="lccn">2012616987</identifier>
+  <identifier type="issue number">60150-13187-2 Wind-Up</identifier>
+  <identifier type="oclc">436221248</identifier>
+  <identifier type="upc">601501318726</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">TEFMT</recordContentSource>
+    <recordCreationDate encoding="marc">120214</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607045626.0</recordChangeDate>
+    <recordIdentifier>17164902</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Jazz/Concord</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Alden, Howard.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Bruno, Jimmy.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Ellis, Herb,</namePart>
+    <namePart type="date">1921-2010</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Pass, Joe,</namePart>
+    <namePart type="date">1929-1994</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Concord, Calif</placeTerm>
+    </place>
+    <agent>
+      <namePart>Concord Jazz</namePart>
+    </agent>
+    <dateIssued>pc1998</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>2 sound discs (65 min.) : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Disc 1. Full circle: Benedetto blues -- I'm glad there is you -- Something Latin for Patterson -- Polkadots and moonbeams -- Terrie's tune - - Always -- Jaguar -- Manoir des mes reves -- Crushed pepper -- I can't give you anything but love -- Sixty four bars on Wilshire.</tableOfContents>
+  <tableOfContents type="Contents">Disc 2. Jazz/Concord: Look for the silver lining -- The shadow of your smile -- Good news blues -- Honeysuckle rose -- Happiness is the Concord Jazz Festival -- Stuffy -- Georgia on my mind -- Love for sale -- Bad news blues.</tableOfContents>
+  <note type="statement of responsibility">Howard Alden, Jimmy Bruno ; Jazz/Concord / Herb Ellis, Joe Pass.</note>
+  <note>Compact disc.</note>
+  <note>Jazz/Concord originally released in 1973, the first album issued by the Concord Jazz label.</note>
+  <note type="creation/production credits">Both albums produced by Carl E. Jefferson.</note>
+  <note type="performers">Personnel on Full circle: Howard Alden, guitar ; Jimmy Bruno, guitar ; Michael Moore, bass ; Alan Dawson, drums. On Jazz/Concord: Herb Ellis, guitar ; Joe Pass, guitar ; Ray Brown, bass ; Jake Hanna, drums.</note>
+  <note type="venue">Full circle: recorded at Sound on Sound, New York City, March 20 &amp; 21, 1995. Jazz/Concord: recorded at Wally Heider Studios, Los Angeles.</note>
+  <subject authority="lcsh">
+    <topic>Guitar music (Jazz)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>1971-1980</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Compact discs</topic>
+  </subject>
+  <classification authority="lcc">SDB 06696</classification>
+  <identifier type="lccn">2004593890</identifier>
+  <identifier type="issue number">CCD2-4788-2 Concord Jazz</identifier>
+  <identifier type="issue number">CCD2-4788-2 Concord Jazz</identifier>
+  <identifier type="oclc">38743850</identifier>
+  <identifier type="upc">1343147882</identifier>
+  <identifier type="upc">013431478829</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">JQJ</recordContentSource>
+    <recordCreationDate encoding="marc">040923</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606212221.3</recordChangeDate>
+    <recordIdentifier>13728770</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Mayer, Jon,</namePart>
+    <namePart type="date">1938-</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Reid, Rufus.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Lewis, Victor,</namePart>
+    <namePart type="date">1950-</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2002</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Kingston, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Reservoir Music</namePart>
+    </agent>
+    <dateIssued>p2002</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc (56 min., 47 sec.) : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Round up the usual suspects (5:30) -- Night and day (5:37) -- Day dream (7:03) -- For all we know (4:43) -- From now on (4:55) -- Full circle (6:35) -- Stolen moments (7:09) -- Falling in love with love (4:48) -- Lament (3:07) -- I should care (7:20).</tableOfContents>
+  <note type="statement of responsibility">Jon Mayer.</note>
+  <note>Compact disc.</note>
+  <note>Program notes by George Fendel in container.</note>
+  <note type="performers">Jon Mayer, piano ; Rufus Reid, bass ; Victor Lewis, drums.</note>
+  <note type="venue">Recorded at Avatar Studios, New York City, on August 21, 2001.</note>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+  </subject>
+  <classification authority="lcc">SDA 57098</classification>
+  <identifier type="lccn">2002609939</identifier>
+  <identifier type="issue number">RSR CD 169 Reservoir Music</identifier>
+  <identifier type="issue number">RSR CD 169 Reservoir</identifier>
+  <identifier type="oclc">51481398</identifier>
+  <identifier type="upc">747985016922</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">IMD</recordContentSource>
+    <recordCreationDate encoding="marc">021125</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606195239.9</recordChangeDate>
+    <recordIdentifier>13012964</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Fugate, Stephen.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Western stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Manor Books</namePart>
+    </agent>
+    <dateIssued>1979</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>256 p. ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Stephen E. Fugate.</note>
+  <classification authority="lcc">CPB Box no. 812 vol. 11</classification>
+  <classification authority="ddc" edition="20">813/.54</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Gunsmoke westerns</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0532154010</identifier>
+  <identifier type="isbn">9780532154013</identifier>
+  <identifier type="lccn">97821086</identifier>
+  <identifier type="oclc">21102772</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">JBF</recordContentSource>
+    <recordCreationDate encoding="marc">900221</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040330.8</recordChangeDate>
+    <recordIdentifier>16416390</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2005</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Chicago, Ill.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Vision</namePart>
+    </agent>
+    <dateIssued>[2005]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Last breath -- Wings -- Paradise -- Sacrifice -- Fly on high.</tableOfContents>
+  <note type="statement of responsibility">Vision.</note>
+  <note>Recordable compact disc.</note>
+  <note>Brief record.</note>
+  <note type="performers">Vision: David English, vocals, guitars, bass; Kaleb Barkley, drums, percussion.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <classification authority="lcc">ICD 34707</classification>
+  <identifier type="lccn">2008648182</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">080507</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607024104.7</recordChangeDate>
+    <recordIdentifier>15291420</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Smalltown blues</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Get out of my way</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Rain from my shoulders</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Lost in the city</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Home</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Those who've flown away</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Prayin' for rain</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Heal yourself</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Fight</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Foster, Ruthie,</namePart>
+    <role>
+      <roleTerm type="text">audio producer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="marcmuscomp" type="musical composition">bl-rc-fm</genre>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Blues (Music)</genre>
+  <genre authority="lcgft">Blues-rock music.</genre>
+  <genre authority="lcgft">Soul music.</genre>
+  <genre authority="lcgft">Songs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">txu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1997</dateIssued>
+    <copyrightDate encoding="marc">1997</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Texas] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>M.O.D. Records,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1997]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Smalltown blues (3:48) -- Get out of my way (4:03) -- Rain from my shoulders (2:58) -- Lost in the city (5:20) -- Home (4:42) -- Those who've flown away (2:25) -- Prayin' for rain (4:56) -- Full circle (5:39) -- Heal yourself (4:03) -- The fight (4:08).</tableOfContents>
+  <note type="statement of responsibility">Ruthie Foster.</note>
+  <note>Title from disc label.</note>
+  <note>Lyrics (1 folded sheet ([8] pages) : portraits) inserted in container.</note>
+  <note type="creation/production credits">Produced by Ruthie Foster.</note>
+  <note type="performers">Ruthie Foster, vocals, acoustic guitar, 12-string guitar, piano ; with, Greg Phelps, electric guitar ; Manny Lopez, bass ; Tony Walker, drums ; David Feagan, percussion ; Ralph Moncivais, saxophone ; Steve Carr, electric and acoustic guitars, backup vocals ; Cyd Cassone, percussion ; Randy Wasserman, drums ; Kevin Duff, electric guitar.</note>
+  <note type="venue">Recorded and mixed Harry O's, Wheelock, Texas.</note>
+  <note type="venue">recorded Studio 900, New York.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-tx</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Blues (Music)</topic>
+    <geographic>Texas</geographic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Soul music</topic>
+    <geographic>Texas</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Blues-rock music</topic>
+    <geographic>Texas</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Music by African American women composers</topic>
+    <geographic>Texas</geographic>
+  </subject>
+  <classification authority="lcc">SDD 50686</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Smalltown blues</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Get out of my way</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Rain from my shoulders</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Lost in the city</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Home</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Those who've flown away</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Prayin' for rain</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Heal yourself</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Fight</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2022620046</identifier>
+  <identifier type="oclc">52523102</identifier>
+  <identifier type="upc">791022057928</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">TXI</recordContentSource>
+    <recordCreationDate encoding="marc">220125</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607112248.3</recordChangeDate>
+    <recordIdentifier>22395356</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hall, Samantha,</namePart>
+    <namePart type="date">1926-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Love stories.</genre>
+  <genre authority="lcsh">Domestic fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">sa</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Johannesburg</placeTerm>
+    </place>
+    <agent>
+      <namePart>Covos Day</namePart>
+    </agent>
+    <dateIssued>2001</dateIssued>
+    <edition>2nd ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>311 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Samantha Hall.</note>
+  <classification authority="lcc">PR9369.3.H3 F85 2001</classification>
+  <classification authority="ddc" edition="21">823/.914</classification>
+  <identifier type="isbn">1919874046</identifier>
+  <identifier type="isbn">9781919874043</identifier>
+  <identifier type="lccn">2002403448</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020523</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606193132.1</recordChangeDate>
+    <recordIdentifier>12786811</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Perrys (Musical group)</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">tnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1994</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Goodlettsville, TN</placeTerm>
+    </place>
+    <agent>
+      <namePart>MorningStar Records</namePart>
+    </agent>
+    <dateIssued>[1994]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound cassette</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audiocassette</form>
+    <extent>1 sound cassette : analog, dolby processed.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">I have a reason -- Full circle -- This is the last mile -- The Lord sent an angel -- This could be the day -- I'm bound for a city -- Send the blood -- He's all I need -- Jacob's well -- My mountain.</tableOfContents>
+  <note>Brief record.</note>
+  <note type="performers">The Perrys.</note>
+  <subject authority="lcsh">
+    <topic>Gospel music</topic>
+  </subject>
+  <classification authority="lcc">RYC 2908</classification>
+  <identifier type="lccn">96792722</identifier>
+  <identifier type="issue number">MSC-4193 MorningStar</identifier>
+  <identifier type="oclc">34612811</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960423</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607224650.3</recordChangeDate>
+    <recordIdentifier>5778801</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Dixie Dregs (Musical group)</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Morse, Steve.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Goodman, Jerry.</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">tnu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Nashville, TN</placeTerm>
+    </place>
+    <agent>
+      <namePart>Capricorn Records</namePart>
+    </agent>
+    <dateIssued>1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Aftershock -- Perpetual reality -- Calcutta -- Goin' to town -- Pompous circumstances -- Shapes of things -- Sleeveless in Seattle -- Good intentions -- Yeolde -- Ionized.</tableOfContents>
+  <note type="statement of responsibility">Dixie Dregs.</note>
+  <note type="performers">Steve Morse, guitar ; Rod Morgenstein, drums ; T. Lavitz, keyboards ; Dave Larue, bass ; Jerry Goodman, violin.</note>
+  <note type="venue">Recorded at M.O.R. and Morrisound Studios, Tampa, FL.</note>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <classification authority="lcc">SDB 57876</classification>
+  <identifier type="lccn">99590112</identifier>
+  <identifier type="issue number">2-42021 Capricorn Records.</identifier>
+  <identifier type="oclc">32000584</identifier>
+  <identifier type="upc">789394200127</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OFA</recordContentSource>
+    <recordCreationDate encoding="marc">950216</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606182612.8</recordChangeDate>
+    <recordIdentifier>12074283</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Bruce Forman Quartet.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Hutcherson, Bobby.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1984</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Concord, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Concord Jazz</namePart>
+    </agent>
+    <dateIssued>p1984</dateIssued>
+    <dateCaptured>198405--</dateCaptured>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : analog, 33 1/3 rpm ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Marshall arts / Eddie Marshall (6:08) -- Helen's song / George Cables (4:34) -- On the sunny side of the street / Jimmy McHugh, Dorothy Fields (5:18) -- Skylark / Hoagy Carmichael, Johnny Mercer (6:13) -- Circular / Bruce Forman (6:13) -- Giant steps / John Coltrane (3:58) -- Desert rain / Bruce Forman (6:56) -- Summertime / Dubose Heyward, George Gershwin (5:36).</tableOfContents>
+  <note type="statement of responsibility">Bruce Forman Quartet.</note>
+  <note>Jazz duos, trios, quartets, and quintets.</note>
+  <note type="performers">Bruce Forman Quartet (guitar, piano, bass, drums) in part with Bobby Hutcherson, vibraphone.</note>
+  <note type="venue">Recorded May 1984 at Coast Recorders, San Francisco, Calif.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>1981-1990</temporal>
+  </subject>
+  <classification authority="lcc">M1366</classification>
+  <classification authority="lcc">Concord Jazz CJ-251</classification>
+  <identifier type="lccn">85750339</identifier>
+  <identifier type="issue number">CJ-251 Concord Jazz</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850202</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607222820.6</recordChangeDate>
+    <recordIdentifier>5590994</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bittner, Rosanne,</namePart>
+    <namePart type="date">1945-</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Historical fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Zebra Books</namePart>
+    </agent>
+    <dateIssued>1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>508 p.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Rosanne Bittner.</note>
+  <classification authority="lcc">CPB Box no. 463 vol. 5</classification>
+  <identifier type="isbn">0821747118</identifier>
+  <identifier type="isbn">9780821747117</identifier>
+  <identifier type="lccn">97813608</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">971211</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040101.3</recordChangeDate>
+    <recordIdentifier>16387595</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Steel, Danielle.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcsh">Domestic fiction.</genre>
+  <genre authority="gsafd">Love stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1984</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Delacorte Press</namePart>
+    </agent>
+    <dateIssued>c1984</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>323 p. ; 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Danielle Steel.</note>
+  <subject authority="lcsh">
+    <topic>Mothers and daughters</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PS3569.T33828 F8 1984</classification>
+  <classification authority="ddc" edition="19">813/.54</classification>
+  <location>
+    <url displayLabel="Sample text" usage="primary display">http://www.loc.gov/catdir/samples/random041/83023237.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/random043/83023237.html</url>
+  </location>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0728/83023237-b.html</url>
+  </location>
+  <identifier type="isbn">0385293267</identifier>
+  <identifier type="isbn">9780385293266</identifier>
+  <identifier type="lccn">83023237</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/random043/83023237.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0728/83023237-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">831031</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607141840.3</recordChangeDate>
+    <recordIdentifier>2824433</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Freeman, Pamela.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Fantasy fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Orbit</namePart>
+    </agent>
+    <dateIssued>2009</dateIssued>
+    <edition>1st North American Orbit ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>386 p. : map ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Pamela Freeman.</note>
+  <classification authority="lcc">PR9619.4.F78 F85 2009</classification>
+  <classification authority="ddc" edition="22">823/.92</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The castings trilogy</title>
+      <partNumber>bk. 3</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780316035620</identifier>
+  <identifier type="lccn">2009934728</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">090811</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607032349.3</recordChangeDate>
+    <recordIdentifier>15864334</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Full circle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wirtz, Billy C.,</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Country music.</genre>
+  <genre authority="lcgft">Humorous songs.</genre>
+  <genre authority="fast">Country music.</genre>
+  <genre authority="fast">Humorous songs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <copyrightDate encoding="marc">2016</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[United States] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Eller Soul Records,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2016]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Too old -- Smokie part 2 -- One point five -- Mama was a Deadhead -- Rockin' u to Gloryland -- Your last goodbye -- Daddy passed away -- Breakup -- Who dat? (The Rev's theme) -- I'm a senior -- Daddy was a sensitive man -- Wine spo-dee-o-dee -- Mennonite surf party -- The Hand of the Almighty -- Reprise (Smokie part 2.5).</tableOfContents>
+  <note type="statement of responsibility">Rev. Billy C. Wirtz.</note>
+  <note>Title from disc label.</note>
+  <note>Compact disc.</note>
+  <note type="performers">Billy C. Wirtz, piano, vocals ; with accompaniment.</note>
+  <subject authority="fast">
+    <temporal>2011-2020</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Country music</topic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00881424">
+    <topic>Country music</topic>
+  </subject>
+  <classification authority="lcc">SDD 04181</classification>
+  <identifier type="lccn">2018625888</identifier>
+  <identifier type="oclc">953989175</identifier>
+  <identifier type="upc">700261444000</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">180818</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607091121.9</recordChangeDate>
+    <recordIdentifier>20636437</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Full Circle"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

@@ -1,0 +1,254 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>3</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Meet Lu &amp; the Bally Bunch</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Random House Children's Books.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="aat">board books.</genre>
+  <genre authority="lcgft">Board books.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Random House Books for Young Readers,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>16 pages : color illustrations ; 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Lu loves going to Shell School and playing with her friends Biba Butterfly, Barnaby Bumblebee, Declan Ground Beetle, Elodie Word, and Gus Greenfly.</abstract>
+  <targetAudience displayLabel="Interest age level">00-03.</targetAudience>
+  <targetAudience displayLabel="Interest grade level">P-P.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <subject authority="lcsh">
+    <topic>Insects</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.1 .M+</classification>
+  <classification authority="ddc" edition="23">[E]</classification>
+  <identifier type="isbn">9798217121632</identifier>
+  <identifier type="lccn">2026362815</identifier>
+  <identifier type="oclc">1543485937</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">IG#</recordContentSource>
+    <recordCreationDate encoding="marc">251006</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260717185518.2</recordChangeDate>
+    <recordIdentifier>in00024803190</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Color and Play with Lu</title>
+    <subTitle>and the Bally Bunch</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Nakamura, Mei,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Golden Books, an imprint of Random House Children's Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>48 pages ; illustrations (color), 28 cm</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Mei Nakamura.</note>
+  <identifier type="isbn">9798217025329</identifier>
+  <identifier type="lccn">2025444860</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260319</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260505192335.0</recordChangeDate>
+    <recordIdentifier>in00024499744</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Bug hugs</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Lu &amp; the Bally Bunch</title>
+    <subTitle>bug hugs</subTitle>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Lu &amp; the Bally Bunch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Phelan, Nicky,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <nameIdentifier>https://id.oclc.org/worldcat/entity/E39PBJxd4dcqQ7Jy6BQ4kyvj4q</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Picture books.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Random House,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2025]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : color illustrations ; 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">What is better than a hug? A bug hug, of course! But what happens when a bug doesn't want a hug? Find out with Lu &amp; The Bally Bunch as they have a bug-tastic time!</abstract>
+  <targetAudience displayLabel="Interest age level">03-07.</targetAudience>
+  <targetAudience displayLabel="Interest grade level">P-02.</targetAudience>
+  <targetAudience authority="marctarget">preschool</targetAudience>
+  <note type="statement of responsibility">written by Nicky Phelan.</note>
+  <note>"A Random House PICTUREBACK book"--Title page.</note>
+  <subject authority="lcsh">
+    <topic>Insects</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Snails</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Hugging</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Personal space</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Consent (Law)</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Respect for persons</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Boundaries (Psychology)</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Social psychology</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Interpersonal relations</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Hugging</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Insects</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Personal space</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Respect</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Snails</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="ddc" edition="23">[E]</classification>
+  <identifier type="isbn">9798217025305</identifier>
+  <identifier type="isbn">9781223275505</identifier>
+  <identifier type="isbn">1223275507</identifier>
+  <identifier type="lccn">2026343139</identifier>
+  <identifier type="oclc">1526049827</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">IG#</recordContentSource>
+    <recordCreationDate encoding="marc">250630</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260414161004.0</recordChangeDate>
+    <recordIdentifier>in00024462190</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Lu &amp; the Bally Bunch"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

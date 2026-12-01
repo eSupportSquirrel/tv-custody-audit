@@ -1,0 +1,1730 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>17</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Star Trek: Picard</title>
+    <partName>Countdown</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Countdown</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Star trek: Picard (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Beyer, Kirsten,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Johnson, Mike</namePart>
+    <namePart type="termsOfAddress">(Comic book author),</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Hernandez, Angel</namePart>
+    <namePart type="termsOfAddress">(Comic book artist),</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Lafuente, Joana,</namePart>
+    <role>
+      <roleTerm type="text">colorist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Uyetake, Neil,</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Science fiction comics.</genre>
+  <genre authority="fast">Graphic novels.</genre>
+  <genre authority="fast">Comics (Graphic works)</genre>
+  <genre authority="fast">Star Trek fiction.</genre>
+  <genre authority="lcgft">Science fiction comics.</genre>
+  <genre authority="lcgft">Graphic novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <copyrightDate encoding="marc">2020</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">San Diego, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>IDW Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2020]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Witness the events leading to the new CBS All Access series Picard in this graphic novel where new characters are introduced and secrets will be revealed. Before he retired to his vineyard, Jean-Luc Picard was the most decorated admiral in Starfleet. Then one mission changed his life forever. The Countdown starts here!"--Provided by publisher.</abstract>
+  <note type="statement of responsibility">written by Kirsten Beyer &amp; Mike Johnson ; art by Angel Hernandez ; colors by Joana Lafuente ; letters by Neil Uyetake.</note>
+  <note>"Originally published as Star Trek: Picard: Countdown issues #1-3"--Indicia.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Picard, Jean-Luc</namePart>
+      <namePart type="termsOfAddress">(Fictitious character),</namePart>
+      <namePart type="date">2305-2399</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Picard, Jean-Luc</namePart>
+      <namePart type="termsOfAddress">(Fictitious character),</namePart>
+      <namePart type="date">2305-2399</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Star Trek fiction</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Retired military personnel</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Evacuation of civilians</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Interstellar travel</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01131555">
+    <topic>Star Trek fiction</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01096238">
+    <topic>Retired military personnel</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00977550">
+    <topic>Interstellar travel</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01353078">
+    <topic>Exploration of outer space</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00916969">
+    <topic>Evacuation of civilians</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Outer space</geographic>
+    <topic>Exploration</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01243437">
+    <geographic>Outer space</geographic>
+  </subject>
+  <classification authority="lcc">PS3602.E934 S73 2020</classification>
+  <classification authority="ddc" edition="23">741.5/973</classification>
+  <identifier type="isbn">9781684056941</identifier>
+  <identifier type="isbn">1684056942</identifier>
+  <identifier type="lccn">2021285945</identifier>
+  <identifier type="oclc">1152000115</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UKMGB</recordContentSource>
+    <recordCreationDate encoding="marc">210729</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607110450.6</recordChangeDate>
+    <recordIdentifier>22156416</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Star Trek : Picard</title>
+    <subTitle>Firewall</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>CBS Studios, Inc. (New York, New York),</namePart>
+    <role>
+      <roleTerm type="text">other</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Gallery Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A thrilling prequel adventure based on the acclaimed TV series Star Trek: Picard!"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">CBS Studios, Inc..</note>
+  <identifier type="isbn">9781668046364</identifier>
+  <identifier type="isbn" invalid="yes">9781668046371</identifier>
+  <identifier type="lccn">2024952323</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">241217</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607132014.3</recordChangeDate>
+    <recordIdentifier>23956236</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Star trek: Picard</title>
+    <partName>Remembrance</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Remembrance</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Science fiction television programs.</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>2020</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy 1 videocassette of 1 (Digital Betacam) (44 min., 14 sec.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">creators, Akiva Goldsman, Michael Chabon, Kirsten Beyer and Alex Kurtzman ; director, Hanelle M. Culpepper ; teleplay, Akiva Goldsman and James Duff ; story, Akiva Goldsman, Michael Chabon, Kirsten Beyer, Alex Kurtzman and James Duff.</note>
+  <note>Originally released through CBS All Access streaming service on January 23, 2020.</note>
+  <note>Episode no. 101.</note>
+  <note>Sources used: video container; Copyright catalog online; Copyright description; Wikipedia WWW site, viewed August 16, 2021.</note>
+  <note type="performers">Patrick Stewart, Alison Pill, Isa Briones.</note>
+  <classification authority="lcc">VBZ 3384 (viewing copy)</classification>
+  <identifier type="lccn">2021600584</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210816</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260107151711.0</recordChangeDate>
+    <recordIdentifier>22178914</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Psychoanalysis of Star Trek</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Picard, Thomas H.,</namePart>
+    <namePart type="date">1959-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Algora Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2018]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Live long and prosper -- Projection -- Make it so -- Captain Kirk's magic -- Paradise -- Splitting -- Good and evil -- Unruly kids -- Conscience -- Oedipus Rex meets Edith Keeler -- It is better to have loved and lost -- Pon Farr -- Kolinahr -- The wrath of Khan -- All grown up.</tableOfContents>
+  <note type="statement of responsibility">Thomas H. Picard.</note>
+  <note>Includes index.</note>
+  <note>Description based on print version record and CIP data provided by publisher.</note>
+  <subject authority="lcsh">
+    <topic>Star Trek television programs</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Psychoanalysis and television</topic>
+  </subject>
+  <classification authority="lcc">PN1992 .8 S74</classification>
+  <classification authority="ddc" edition="23">791.45/75</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Psychoanalysis of Star Trek</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Algora Publishing, [2018]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781628943276</identifier>
+    <identifier type="local">(DLC)  2018015142</identifier>
+    <name>
+      <namePart>Picard, Thomas H., 1959- author.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781628943290</identifier>
+  <identifier type="isbn" invalid="yes">9781628943276 (soft cover : alk. paper)</identifier>
+  <identifier type="isbn" invalid="yes">9781628943283 (hard cover: alk. paper)</identifier>
+  <identifier type="lccn">2018028264</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180611</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607090442.6</recordChangeDate>
+    <recordIdentifier>20537579</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Star Trek : Picard</title>
+    <subTitle>the dark veil</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Picard</title>
+    <subTitle>the dark veil</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Dark veil</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Star trek, the next generation (Television program</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Star trek: Picard (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/nb2001012942">
+    <namePart>Swallow, James</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/nb2001012942</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026339">Fiction</genre>
+  <genre authority="fast" valueURI="http://id.worldcat.org/fast/1423787">Fiction</genre>
+  <genre authority="fast" valueURI="http://id.worldcat.org/fast/1726489">Science fiction</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026529">Science fiction</genre>
+  <genre authority="gsafd">Science fiction</genre>
+  <genre authority="gsafd">Radio and television novels</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <copyrightDate encoding="marc">2021</copyrightDate>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+    <edition>First Gallery Books hardcover edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Gallery Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2021.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>321 pages 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Within the United Federation of Planets, a terrorist strike on the shipyards of Mars has led to the shutdown of all relief efforts for millions of Romulans facing certain doom from an impending super&#xAD;nova. When the USS Titan is drawn into a catastrophic incident on the Romulan-Federation border, Captain William Riker, his family, and his crew find themselves caught between the shocking secrets of an enigmatic alien species and the deadly agenda of a ruthless Tal Shiar operative. Forced into a wary alliance with a Romulan starship commander, Riker and the Titan crew must uncover the truth to stop a devastating attack-- but one wrong move could plunge the entire sector into open conflict!"--Provided by publisher.</abstract>
+  <note type="statement of responsibility">James Swallow.</note>
+  <note>"Based upon Star Trek: The next generation created by Gene Roddenberry and Star Trek: Picard created by Akiva Goldsman &amp; Michael Chabon &amp; Kirsten Beyer &amp; Alex Kurtzman."</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Riker, William T.,</namePart>
+      <namePart type="date">2335-</namePart>
+      <nameIdentifier>http://id.loc.gov/rwo/agents/no2015076491</nameIdentifier>
+    </name>
+  </subject>
+  <subject authority="fast">
+    <name type="personal" valueURI="http://id.worldcat.org/fast/1950105">
+      <namePart>Riker, William T.,</namePart>
+      <namePart type="date">2335-</namePart>
+    </name>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85125954">
+    <topic>Space ships</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh2007000255">
+    <topic>Extraterrestrial beings</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh96002203">
+    <topic>Human-alien encounters</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85076830">
+    <topic>Life on other planets</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85038299">
+    <topic>Disaster relief</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85134112">
+    <topic>Terrorism</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh95002478">
+    <topic>Star Trek fiction</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00894731">
+    <topic>Disaster relief</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01742248">
+    <topic>Extraterrestrial beings</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00963475">
+    <topic>Human-alien encounters</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00998301">
+    <topic>Life on other planets</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01127844">
+    <topic>Space ships</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01131555">
+    <topic>Star Trek fiction</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01148101">
+    <topic>Terrorism</topic>
+  </subject>
+  <classification authority="lcc">PR6119.W355 D37 2021</classification>
+  <classification authority="ddc" edition="23">823.92</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Star trek : Picard</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Picard</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781982154066</identifier>
+  <identifier type="lccn">2025398854</identifier>
+  <identifier type="oclc">1260102185</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">B@L</recordContentSource>
+    <recordCreationDate encoding="marc">201103</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260722193320.9</recordChangeDate>
+    <recordIdentifier source="DLC">in00024342972</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Picard : the classic chronicles</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title:">
+    <title>Star Trek</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Titan Books (Firm)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Titan Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2019.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>175 pages : color illustrations ; 28 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Picard, Jean-Luc</namePart>
+      <namePart type="termsOfAddress">(Fictitious character),</namePart>
+      <namePart type="date">2305-2399</namePart>
+    </name>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Picard, Jean-Luc</namePart>
+      <namePart type="termsOfAddress">(Fictitious character),</namePart>
+      <namePart type="date">2305-2399</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Star trek, the next generation (Television program)</title>
+    </titleInfo>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Star Trek films</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01131556">
+    <topic>Star Trek films</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01131562">
+    <topic>Star Trek television programs</topic>
+  </subject>
+  <classification authority="lcc">PN1992.77.S732 P53 2019</classification>
+  <classification authority="ddc" edition="23">791.45/75</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Star Trek</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781787731875</identifier>
+  <identifier type="isbn">1787731871</identifier>
+  <identifier type="lccn">2019285881</identifier>
+  <identifier type="oclc">1122177069</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UKMGB</recordContentSource>
+    <recordCreationDate encoding="marc">200107</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607100421.7</recordChangeDate>
+    <recordIdentifier>21356135</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Star trek</title>
+    <subTitle>the wisdom of Picard</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Carter, Chip,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026201">Trivia and miscellanea.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026159">Quotations.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Adams Media hardcover edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Adams Media,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2020.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>207 pages : illustrations ; 16 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Any Star Trek fan knows that Captain Jean-Luc Picard is renowned for his impressive oratory skills, preferring negotiation and diplomacy over violence and destruction. Now, you can finally ponder all of his wisdom in one place-from his thoughts on leadership and sense of duty to justice and the limitlessness of exploration-in Star Trek: The Wisdom of Picard. Journey with the Starfleet captain through his seven seasons on Star Trek: The Next Generation to the Star Trek movies to the current series Star Trek: Picard. Star Trek: The Wisdom of Picard boldly goes where no book has gone before to log Picard's timeless advice in one impressive collection, perfect for Star Trek fans everywhere! Make it so!"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">edited by Chip Carter.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Picard, Jean-Luc</namePart>
+      <namePart type="termsOfAddress">(Fictitious character),</namePart>
+      <namePart type="date">2305-2399</namePart>
+    </name>
+    <genre>Quotations</genre>
+  </subject>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Star trek, the next generation (Television program)</title>
+    </titleInfo>
+    <genre>Miscellanea</genre>
+  </subject>
+  <classification authority="lcc">PN1992.77.S732 S78</classification>
+  <classification authority="ddc" edition="23">791.45/72</classification>
+  <identifier type="isbn">9781507214732</identifier>
+  <identifier type="isbn" invalid="yes">9781507214749</identifier>
+  <identifier type="lccn">2020034588</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">200806</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607102643.8</recordChangeDate>
+    <recordIdentifier>21654880</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Star trek: Picard</title>
+    <partName>Maps and legends</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Maps and legends</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Science fiction television programs.</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>2020</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy 1 videocassette of 1 (Digital Betacam) (43 min., 27 sec.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">creators, Akiva Goldsman, Michael Chabon, Kirsten Beyer and Alex Kurtzman ; director, Hanelle M. Culpepper ; writers, Michael Chabon and Akiva Goldsman.</note>
+  <note>Originally released through CBS All Access streaming service on January 30, 2020.</note>
+  <note>Episode no. 102.</note>
+  <note>Sources used: video container; Copyright catalog online; Copyright description; Wikipedia WWW site, viewed October 27, 2021.</note>
+  <note type="performers">Patrick Stewart, Alison Pill, Isa Briones.</note>
+  <classification authority="lcc">VBZ 3165 (viewing copy)</classification>
+  <identifier type="lccn">2021605990</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">211027</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251114145533.3</recordChangeDate>
+    <recordIdentifier>22288145</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>To defy fate</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Star Trek Picard</title>
+    <partName>To defy fate</partName>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Star trek: Picard (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ward, Dayton,</namePart>
+    <namePart type="date">1967-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>https://isni.org/isni/0000000122112992</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2015026020">Novels</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026339">Fiction</genre>
+  <genre authority="Library of Congress Subject Headings">Star Trek fiction</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+    <edition>First Gallery Boooks hardcover edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Gallery Books, an imprint of Simon &amp; Schuster LLC,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>339 pages 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">2401: Just weeks after defeating a devastating joint attack by rogue Changelings and remnants of the Borg Collective, Starfleet and the Federation face a long period of recovery that requires replacing lost personnel and ships. While touring the U.S.S. Titan-A, which is just beginning an extensive repair-and-refit process that will take nearly a year to complete, newly promoted Captain Seven of Nine and her first officer, Commander Raffi Musiker, experience a bizarre temporal event which renders them both unconscious and sends Seven into a deep coma. In the aftermath of this inexplicable attack, Admirals Jean-Luc Picard and Beverly Crusher are surprised by the appearance of Crusher's son, Wesley. Now a Traveler capable of traversing through all of space and time, he warns them that forces he cannot identify are working to disrupt time for unknown and potentially catastrophic reasons. Reality as they know it is in jeopardy and, despite their initial best efforts, the effects are not contained but instead continue to escalate. Picard, Crusher, and Musiker join Wesley in hunting through time to stop whoever or whatever seems hellbent on rewriting history. But what is their unknown adversary's ultimate objective? Left unchecked, their efforts might well erase from existence those Picard and his friends hold most dear. What could justify attempting to defy fate itself?</abstract>
+  <note type="statement of responsibility">Dayton Ward.</note>
+  <note>Based on Star Trek and Star Trek: the next generation and Star Trek: Picard.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Picard, Jean-Luc</namePart>
+      <namePart type="termsOfAddress">(Fictitious character),</namePart>
+      <namePart type="date">2305-2399</namePart>
+      <nameIdentifier>http://id.loc.gov/rwo/agents/n2020043758</nameIdentifier>
+    </name>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85125954">
+    <topic>Space ships</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85067530">
+    <topic>Interstellar travel</topic>
+  </subject>
+  <classification authority="lcc">PS3623.A7317</classification>
+  <classification authority="ddc" edition="23">813.6</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Star Trek. Picard</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781668097793</identifier>
+  <identifier type="isbn">1668097796</identifier>
+  <identifier>CIPO000356855</identifier>
+  <identifier type="lccn">2026932771</identifier>
+  <identifier type="oclc">on1586886955</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">OQX</recordContentSource>
+    <recordCreationDate encoding="marc">260721</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260721130306.4</recordChangeDate>
+    <recordIdentifier source="DLC">in00024420984</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>last best hope</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title:">
+    <title>Star Trek Picard</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>McCormack, Una,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Roddenberry, Gene,</namePart>
+    <role>
+      <roleTerm type="text">other</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Science fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Gallery Books trade paperback edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Gallery Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2020.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>322 pages ; 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"An original novel based on the new Star Trek TV series! A thrilling novel leading into the new CBS series, Una McCormack's The Last Best Hope introduces you to brand new characters featured in the life of beloved Star Trek captain Jean-Luc Picard-widely considered to be one of the most popular and recognizable characters in all of science fiction"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Una McCormack ; based upon Star Trek created by Gene Roddenberry and Star Trek: Picard created by Akiva Goldsman &amp; Michael Chabon &amp; Kirsten Beyer &amp; Alex Kurtzman.</note>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Star trek: Picard (Television program)</title>
+    </titleInfo>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PR6113.C3742 S73 2020</classification>
+  <classification authority="ddc" edition="23">823/.92</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Star Trek: Picard</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>The last best hope</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Gallery Books, 2020</publisher>
+    </originInfo>
+    <identifier type="isbn">9781982139452</identifier>
+    <identifier type="local">(DLC) 2019054642</identifier>
+    <name>
+      <namePart>McCormack, Una.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781982139445</identifier>
+  <identifier type="isbn">9781982142186</identifier>
+  <identifier type="isbn" invalid="yes">9781982139452</identifier>
+  <identifier type="lccn">2019054641</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">191202</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607100126.4</recordChangeDate>
+    <recordIdentifier>21316459</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>What would Captain Picard do?</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title:">
+    <title>Star trek, the next generation</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Star trek, the next generation What would Captain Picard do?</title>
+    <subTitle>captain's orders from the U.S.S. Enterprise</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Snider, Brandon T.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Fiction.</genre>
+  <genre authority="fast">Juvenile works.</genre>
+  <genre authority="fast">Miscellanea.</genre>
+  <genre authority="fast">Quotations.</genre>
+  <genre authority="gsafd">Science fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026159">Quotations.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026201">Trivia and miscellanea.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Penguin Young Reader's Licenses, an imprint of Penguin Random House,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2017]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : color illustrations ; 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Fans of Captain Jean Luc Picard from Star Trek, the Next Generation explore a galaxy of advice in this fun pop philosophy book narrated by the character and filled with full-color photos from the television show. The universe is filled with a great many wonders-- filled with mysteries, uncharted worlds, bizarre life forms, dangers, and unique challenges only the most experienced leader can handle. Within all of us is the raw potential to rise above our meager beginnings and excel beyond the stars. Keep an open mind as you navigate through this collection of scenarios as Captain Picard teaches you how to handle even the most challenging situations. Remain determined against all odds and stay the course with wisdom from U.S.S. Enterprise captain Jean-Luc Picard.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Brandon T. Snider.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Picard, Jean-Luc</namePart>
+      <namePart type="termsOfAddress">(Fictitious character),</namePart>
+      <namePart type="date">2305-2399</namePart>
+    </name>
+    <genre>Quotations</genre>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Picard, Jean-Luc</namePart>
+      <namePart type="termsOfAddress">(Fictitious character),</namePart>
+      <namePart type="date">2305-2399</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Star trek, the next generation (Television program)</title>
+    </titleInfo>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01373328">
+    <titleInfo>
+      <title>Star trek, the next generation (Television program)</title>
+    </titleInfo>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Star Trek television programs</topic>
+    <genre>Miscellanea</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Star Trek television programs</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Philosophy</topic>
+    <genre>Quotations, maxims, etc</genre>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Conduct of life</topic>
+    <genre>Quotations, maxims, etc</genre>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Interplanetary voyages</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Interstellar travel</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Human-alien encounters</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Life on other planets</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Extraterrestrial beings</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Space ships</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Space warfare</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Star Trek fiction</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00874563">
+    <topic>Conduct of life</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01353078">
+    <topic>Exploration of outer space</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01742248">
+    <topic>Extraterrestrial beings</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00963475">
+    <topic>Human-alien encounters</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00977455">
+    <topic>Interplanetary voyages</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00977550">
+    <topic>Interstellar travel</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00998301">
+    <topic>Life on other planets</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01060777">
+    <topic>Philosophy</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01127844">
+    <topic>Space ships</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01128112">
+    <topic>Space warfare</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01131555">
+    <topic>Star Trek fiction</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01131562">
+    <topic>Star Trek television programs</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Outer space</geographic>
+    <topic>Exploration</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01243437">
+    <geographic>Outer space</geographic>
+  </subject>
+  <classification authority="lcc">PN6231.S42 S65 2017</classification>
+  <classification authority="ddc" edition="23">791.45/72 [Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Star trek, the next generation</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780515157147</identifier>
+  <identifier type="isbn">0515157147</identifier>
+  <identifier type="lccn">2017296951</identifier>
+  <identifier type="oclc">957302021</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">170928</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607082528.4</recordChangeDate>
+    <recordIdentifier>20040104</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>The last best hope</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title:">
+    <title>Star Trek Picard</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>McCormack, Una,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Roddenberry, Gene,</namePart>
+    <role>
+      <roleTerm type="text">other</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Science fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Gallery Books hardcover edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Gallery Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2020.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"An original novel based on the new Star Trek TV series! A thrilling novel leading into the new CBS series, Una McCormack's The Last Best Hope introduces you to brand new characters featured in the life of beloved Star Trek captain Jean-Luc Picard-widely considered to be one of the most popular and recognizable characters in all of science fiction"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Una McCormack ; based upon Star Trek created by Gene Roddenberry and Star Trek: Picard created by Akiva Goldsman &amp; Michael Chabon &amp; Kirsten Beyer &amp; Alex Kurtzman and James Duff.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Star trek: Picard (Television program)</title>
+    </titleInfo>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PR6113.C3742</classification>
+  <classification authority="ddc" edition="23">823/.92</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Star Trek: Picard</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>The last best hope</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Gallery Books, 2020</publisher>
+      <edition>First Gallery Books hardcover edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9781982139445</identifier>
+    <identifier type="local">(DLC) 2019054641</identifier>
+    <name>
+      <namePart>McCormack, Una.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781982139452</identifier>
+  <identifier type="isbn" invalid="yes">9781982139445</identifier>
+  <identifier type="isbn" invalid="yes">9781982142186</identifier>
+  <identifier type="lccn">2019054642</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">191202</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607100250.5</recordChangeDate>
+    <recordIdentifier>21333666</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>No man's land</title>
+    <subTitle>the script of the thrilling original audio drama</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="at head of title:">
+    <title>Star Trek Picard</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Star trek (Television program</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Star trek, Voyager (Television program</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Star trek: Picard (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Beyer, Kirsten,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <nameIdentifier>https://id.oclc.org/worldcat/entity/E39PBJgcXr4x4w76qx8x7tdhHC</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Johnson, Mike</namePart>
+    <namePart type="termsOfAddress">(Comic book author),</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Science fiction.</genre>
+  <genre authority="lcgft">Drama.</genre>
+  <genre authority="lcgft">Science fiction.</genre>
+  <genre authority="lcgft">Space operas (Fiction)</genre>
+  <genre authority="lcgft">Bisexual fiction.</genre>
+  <genre authority="rvmgf">The&#x301;a&#x302;tre.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <copyrightDate encoding="marc">2024</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>First Gallery Books trade paperback edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Gallery Books, an imprint of Simon &amp; Schuster, LLC,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2024.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>147 pages ; 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">No Man's Land picks up right after the action-packed season one conclusion of Star Trek: Picard. While Raffi and Seven of Nine are enjoying some much-needed R&amp;R in Raffi's remote hideaway, their downtime is interrupted by an urgent cry for help: a distant, beleaguered planet has enlisted the Fenris Rangers to save an embattled evacuation effort. As Raffi and Seven team up to rescue a mysteriously ageless professor whose infinity-shaped talisman has placed him in the deadly sights of a vicious Romulan warlord, they take tentative steps to explore the attraction depicted in the final moments of Picard. Fans can now read this riveting script featuring these two beloved characters.</abstract>
+  <note type="statement of responsibility">Kirsten Beyer &amp; Mike Johnson.</note>
+  <note>"Based upon Star Trek created by Gene Roddenberry and Star Trek: Voyager created by Rick Berman &amp; Michael Piller &amp; Jeri Taylor and Star Trek Picard created by Akiva Goldsman &amp; Michael Chabon &amp; Kirsten Beyer &amp; Alex Kurtzman"--Title page.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Seven,</namePart>
+      <namePart type="termsOfAddress">of Nine (Fictitious character)</namePart>
+    </name>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Bisexual women</topic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Interplanetary voyages</topic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Space rescue operations</topic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Interpersonal attraction</topic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Woman-woman relationships</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Star Trek fiction</topic>
+  </subject>
+  <classification authority="lcc">PS3602.E934</classification>
+  <identifier type="isbn">9781668066133</identifier>
+  <identifier type="isbn">1668066130</identifier>
+  <identifier type="lccn">2024939797</identifier>
+  <identifier type="oclc">1461773258</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UUC</recordContentSource>
+    <recordCreationDate encoding="marc">240531</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607130300.9</recordChangeDate>
+    <recordIdentifier>23714137</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rogue elements</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Star trek: Picard (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Miller, John Jackson,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Star Trek fiction.</genre>
+  <genre authority="fast">Star Trek fiction</genre>
+  <genre authority="fast">Fiction</genre>
+  <genre authority="fast">Science fiction</genre>
+  <genre authority="gsafd">Radio and television novels.</genre>
+  <genre authority="lcgft">Science fiction.</genre>
+  <genre authority="rvmgf">Romans.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <copyrightDate encoding="marc">2021</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>First Gallery books hardcover edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Gallery Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2021.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>406 pages ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">The captain of La Sirena, Cristo&#x301;bal Rios, on the run from outlaws, fortune seekers, power brokers and relic hunters, learns that a good crew is hard to find as he draws on a Starfleet legend's experiences when he stumbles upon a mystery.</abstract>
+  <abstract type="Summary">Starfleet was everything for Cristo&#x301;bal Rios-- once. Now aimless and adrift, he grasps at a chance for a future as an independent freighter captain in an area betrayed by the Federation, the border region with the former Romulan Empire. His greatest desire: to be left alone. As captain of La Sirena, Rios falls into debt to a roving gang of hoodlums from a planet whose society is based on Prohibition-era Earth. He learns the hard way that good crewmembers are hard to find, even when you can create your own. And while his meeting with Jean-Luc Picard is years away, Rios finds himself drawing on the Starfleet legend's experiences when he discovers a mystery that began on one of the galaxy's most important days.</abstract>
+  <note type="statement of responsibility">John Jackson Miller.</note>
+  <note>At head of title: Star trek Picard.</note>
+  <note>Sequel to: The dark veil / by James Swallow.</note>
+  <note>"Based on Star trek: the next generation created by Gene Roddenberry and Star trek: Picard created by Akiva Goldsman &amp; Michael Chabon &amp; Kirsten Beyer &amp; Alex Kurtzman."</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Picard, Jean-Luc</namePart>
+      <namePart type="termsOfAddress">(Fictitious character),</namePart>
+      <namePart type="date">2305-2399</namePart>
+    </name>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Picard, Jean-Luc</namePart>
+      <namePart type="termsOfAddress">(Fictitious character),</namePart>
+      <namePart type="date">2305-2399</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Life on other planets</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Extraterrestrial beings</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Human-alien encounters</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Star Trek fiction</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Vie extraterrestre</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Extraterrestres</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Rencontres avec les extraterrestres</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Star Trek (Romans)</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Extraterrestrial beings</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Human-alien encounters</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Life on other planets</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Star Trek fiction</topic>
+  </subject>
+  <classification authority="ddc" edition="23">813/.6</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Star trek</title>
+      <partName>Picard</partName>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781982175191</identifier>
+  <identifier type="isbn">1982175192</identifier>
+  <identifier type="isbn" invalid="yes">9781982175214</identifier>
+  <identifier type="lccn">2026374091</identifier>
+  <identifier type="oclc">1263178686</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">IEP</recordContentSource>
+    <recordCreationDate encoding="marc">210809</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260807142838.5</recordChangeDate>
+    <recordIdentifier>in00024814643</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Exploring Picard's galaxy</title>
+    <subTitle>essays on Star Trek : The Next Generation</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Lee, Peter W.,</namePart>
+    <namePart type="date">1980-</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ncu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Jefferson, North Carolina :</placeTerm>
+    </place>
+    <agent>
+      <namePart>McFarland &amp; Company, Inc., Publishers,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2018]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 254 pages ; 25 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"This collection of new essays explores both the series' characters and its themes. Topics include the Federation's philosophy concerning technocracy, sexuality and biopolitics; foreign policy shifts in the Prime Directive; key characters including Jean-Luc Picard, Data, Deanna Troi, Beverly Crusher and Tasha Yar; and Klingon martial arts"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">edited by Peter W. Lee.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Star trek, the next generation (Television program)</title>
+    </titleInfo>
+  </subject>
+  <classification authority="lcc">PN1992.77.S732 E97 2018</classification>
+  <classification authority="ddc" edition="23">791.45/72</classification>
+  <identifier type="isbn">9781476666617</identifier>
+  <identifier type="isbn" invalid="yes">9781476630960 (ebook)</identifier>
+  <identifier type="lccn">2018010759</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180507</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607090107.8</recordChangeDate>
+    <recordIdentifier>20486458</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Second self</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>McCormack, Una,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Schlesinger, Ed,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Science fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Gallery Books trade paperback edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Gallery Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>305 pages ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Now in paperback-the thrilling adventure based on the acclaimed Star Trek: Picard TV series!"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Una McCormack.</note>
+  <note>At head of title: Star trek Picard.</note>
+  <classification authority="lcc">PR6113.C3742 S43 2023</classification>
+  <classification authority="ddc" edition="23/eng/20240826">823/.92</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Star trek. Picard</title>
+      <partNumber>4</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781982194833</identifier>
+  <identifier type="isbn">9781982194826</identifier>
+  <identifier type="isbn" invalid="yes">9781982194840</identifier>
+  <identifier type="lccn">2023930037</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230104</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20261006155729.4</recordChangeDate>
+    <recordIdentifier>22916653</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Dujonian's Hoard</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Star trek, the next generation, the captains's table, Dujonian's Hoard</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Captain's table, Dujonian's Hoard</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Friedman, Michael Jan.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Science fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pocket Books</namePart>
+    </agent>
+    <dateIssued>c1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>272 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Jean-Luc Picard as recorded by Michael Jan Friedman.</note>
+  <note>"The Captain's table concept by John J. Ordover and Dean Wesley Smith."</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Picard, Jean-Luc</namePart>
+      <namePart type="termsOfAddress">(Fictitious character),</namePart>
+      <namePart type="date">2305-2399</namePart>
+    </name>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Star Trek fiction</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Interplanetary voyages</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject>
+    <topic>Antiquities</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject>
+    <topic>Space flight</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject>
+    <topic>Treasure-trove</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject>
+    <topic>Missing persons</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">CPB Box no. 1484 vol. 5</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Captain's table</title>
+      <partNumber>bk. 2</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Star trek, the next generation (Series)</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">067101465X :</identifier>
+  <identifier type="lccn">99610978</identifier>
+  <identifier type="oclc">39120201</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">SVP</recordContentSource>
+    <recordCreationDate encoding="marc">980514</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040215.0</recordChangeDate>
+    <recordIdentifier>16401651</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Star Trek: Picard"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

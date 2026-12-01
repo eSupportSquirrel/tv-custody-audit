@@ -1,0 +1,4132 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>130</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Sasquatch (Musical group),</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Rock music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2004</dateIssued>
+    <copyrightDate encoding="marc">2004</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Detroit, MI :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Small Stone Records,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2004]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Chemical lady -- Roller -- Dragonfly -- Believe it -- Cracks in the pavement -- Knuckle down -- Money man -- Boss hog -- Cyrus -- Yetti.</tableOfContents>
+  <note>Title from disc label.</note>
+  <note>13 tracks total, including 1 Intro and 2 Soundbites.</note>
+  <note type="performers">Sasquatch (Keith Gibbs, vocals, guitar ; Rick Ferrante, drums ; Clayton Charles, bass) ; with accompaniment.</note>
+  <note type="venue">Recorded at Mad Dog Studios, Burbank, CA.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <classification authority="lcc">SDD 39190</classification>
+  <identifier type="lccn">2020623181</identifier>
+  <identifier type="issue number">SS-044 Small Stone Records</identifier>
+  <identifier type="upc">709764104428</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">200930</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607103240.8</recordChangeDate>
+    <recordIdentifier>21732215</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hunter, Don,</namePart>
+    <namePart type="date">1937-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Dahinden, Rene&#x301;.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">onc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1973</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Toronto]</placeTerm>
+    </place>
+    <agent>
+      <namePart>McClelland and Stewart</namePart>
+    </agent>
+    <dateIssued>[1973]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>192 p. illus. 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Don Hunter with Rene&#x301; Dahinden.</note>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+  </subject>
+  <classification authority="lcc">QL89.2.S2 H86</classification>
+  <classification authority="ddc">001.9/44</classification>
+  <identifier type="isbn">0771042973</identifier>
+  <identifier type="isbn">9780771042973</identifier>
+  <identifier type="lccn">74182739</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">741030</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607051227.9</recordChangeDate>
+    <recordIdentifier>1738883</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Smith, Roland,</namePart>
+    <namePart type="date">1951-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hyperion Books for Children</namePart>
+    </agent>
+    <dateIssued>c1998</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>188 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Thirteen-year-old Dylan follows his father into the woods on the slopes of Mount St. Helens, which is on the brink of another eruption, in an attempt to protect the resident Sasquatch from ruthless hunters.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Roland Smith.</note>
+  <subject authority="lcshac">
+    <topic>Sasquatch</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Volcanoes</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>Saint Helens, Mount (Wash.)</geographic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ7.S65766 Sas 1998</classification>
+  <classification authority="ddc" edition="21">[Fic]</classification>
+  <identifier type="isbn">0786803681</identifier>
+  <identifier type="isbn">0786823151</identifier>
+  <identifier type="isbn">9780786803682</identifier>
+  <identifier type="isbn">9780786823154</identifier>
+  <identifier type="lccn">97039650</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">970825</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607161411.9</recordChangeDate>
+    <recordIdentifier>4018114</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dingess, Chris,</namePart>
+    <namePart type="date">1974-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Roberts, Matthew,</namePart>
+    <namePart type="date">1971-</namePart>
+    <role>
+      <roleTerm type="text">penciller</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Akins, Tony,</namePart>
+    <role>
+      <roleTerm type="text">inker</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Gaudiano, Stefano,</namePart>
+    <role>
+      <roleTerm type="text">inker</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Gieni, Owen,</namePart>
+    <role>
+      <roleTerm type="text">colourist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Brosseau, Pat,</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="Library of Congress Subject Headings">Comic books, strips, etc.</genre>
+  <genre authority="lcgft">Fantasy comics.</genre>
+  <genre authority="lcgft">Horror comics.</genre>
+  <genre authority="lcgft">Historical comics.</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Graphic novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <copyrightDate encoding="marc">2016</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Berkeley, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Image Comics, Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2016]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>128 unnumbered pages : chiefly color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Lewis &amp; Clark didn't lead the first expedition west... nor were they the first to encounter the biggest mammal in all the land: Sasquatch. As they track the beast and unravel the mystery of the crew that came before them, one rule becomes clear: don't bother shooting, just run.</abstract>
+  <targetAudience>Rated M, mature.</targetAudience>
+  <note type="statement of responsibility">Chris Dingess, writer ; Matthew Roberts, penciler ; Tony Akins &amp; Stefano Gaudiano, inkers ; Owen Gieni, colorist ; Pat Brosseau, letterer.</note>
+  <note>Cover title.</note>
+  <note>"Originally published in single magazine format as Manifest destiny #19-24"--Title page verso.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Lewis, Meriwether,</namePart>
+      <namePart type="date">1774-1809</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Clark, William,</namePart>
+      <namePart type="date">1770-1838</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="conference">
+      <namePart>Lewis and Clark Expedition (1804-1806)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <classification authority="lcc">PN6728.M35922 D59 2016</classification>
+  <classification authority="ddc" edition="23">741.5973</classification>
+  <identifier type="isbn">9781632158901</identifier>
+  <identifier type="isbn">1632158906</identifier>
+  <identifier type="lccn">2017296967</identifier>
+  <identifier type="oclc">956350022</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">171006</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607082601.7</recordChangeDate>
+    <recordIdentifier>20050482</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hunter, Don,</namePart>
+    <namePart type="date">1937-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Dahinden, Rene&#x301;.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1975</dateIssued>
+    <copyrightDate encoding="marc">1973</copyrightDate>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>New American Library</namePart>
+    </agent>
+    <dateIssued>1975, c1973</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>202 p., [4] leaves of plates : ill. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Don Hunter with Rene&#x301; Dahinden.</note>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+  </subject>
+  <classification authority="lcc">QL89.2.S2 H86 1975</classification>
+  <classification authority="ddc">001.9/44</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>A Signet book</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">75320309</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">750730</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607051952.4</recordChangeDate>
+    <recordIdentifier>1749187</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Stickney, Laura,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <copyrightDate encoding="marc">2024</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Minneapolis, Minnesota :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Kids Core, an imprint of Abdo Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2024]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (32 pages) : illustrations.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Laura Stickney.</note>
+  <note type="bibliography">Includes biographical references and index.</note>
+  <note>Description based on print version record; resource not viewed.</note>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Monsters</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">QL89.2.S2</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Tales from Americana</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Print Version:" displayLabel="Print Version:">
+    <titleInfo>
+      <title>Sasquatch</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Minneapolis, Minnesota : Kids Core, an imprint of Abdo Publishing, [2024]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781098292881</identifier>
+    <identifier type="local">(DLC) 2023939655</identifier>
+  </relatedItem>
+  <identifier type="isbn">9798384910824</identifier>
+  <identifier type="isbn">9781098292881</identifier>
+  <identifier type="isbn" invalid="yes">9781098292881</identifier>
+  <identifier type="lccn">2026663138</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260504</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260508145646.6</recordChangeDate>
+    <recordIdentifier>in00024590196</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hirsch, Andrea Schicke,</namePart>
+    <namePart type="date">1957-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <nameIdentifier>https://id.oclc.org/worldcat/entity/E39PCjrbrdW8qBy7PKVbDPprjd</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Young adult fiction.</genre>
+  <genre authority="Source not specified">Mystery fiction.</genre>
+  <genre authority="fast">Fiction</genre>
+  <genre authority="fast">Young adult works</genre>
+  <genre authority="gsafd">Suspense fiction.</genre>
+  <genre authority="lcgft">Fiction.</genre>
+  <genre authority="rvmgf">Romans.</genre>
+  <genre authority="sears">Young adult fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Spencer Hill Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2015.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>331 pages ; 20 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Following his parents' ugly divorce, Jake Oliver chooses to move with his father to a remote corner of Connecticut. It is bad enough that their new home turns out to be a fenced-in dump in the middle of nowhere, but it seems that the previous owner, his dad's late Uncle Horace, had been the local crackpot ridiculed by the community for his belief that a Bigfoot roamed the vast woodland preserve that lay beyond the property. Not everything about Jake's new life is bad, though. His job at the local market is okay, and it doesn't hurt that his coworker is pretty Nell Davis. But when odd things start to happen, like weird calls in the dead of night, stones thrown by an unseen assailant, and lingering foul odors wafting on the breeze, Jake starts to believe that maybe old Horace wasn't so crazy after all. With Nell's help, Jake is determined to make a name for himself by proving to the world that the mythical Sasquatch is alive and well and living in the woods just on the other side of that fence.</abstract>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">Andrea Schicke Hirsch.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ct</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Sasquatch</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Sasquatch</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="fast">
+    <topic>Sasquatch</topic>
+  </subject>
+  <subject authority="sears">
+    <topic>Sasquatch</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Connecticut</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>Connecticut</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="rvm">
+    <geographic>Connecticut</geographic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="fast">
+    <geographic>Connecticut</geographic>
+  </subject>
+  <subject authority="sears">
+    <geographic>Connecticut</geographic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <identifier type="isbn">9781939392473</identifier>
+  <identifier type="isbn">1939392470</identifier>
+  <identifier type="isbn" invalid="yes">9781939392541</identifier>
+  <identifier type="lccn">2024391073</identifier>
+  <identifier type="oclc">890181128</identifier>
+  <identifier type="stock number">1390401 QBI</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">241009</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607131545.1</recordChangeDate>
+    <recordIdentifier>23888629</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Stickney, Laura,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <copyrightDate encoding="marc">2024</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Minneapolis, Minnesota :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Kids Core, an imprint of Abdo Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2024]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>32 pages : color illustrations ; 26 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Laura Stickney.</note>
+  <note type="bibliography">Includes biographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Monsters</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">QL89.2.S2 S75 2024</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Tales from Americana</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781098292881</identifier>
+  <identifier type="isbn" invalid="yes">9798384910824</identifier>
+  <identifier type="lccn">2023939655</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230531</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607122101.4</recordChangeDate>
+    <recordIdentifier>23155913</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>I know Sasquatch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bradley, Jess,</namePart>
+    <namePart type="date">1980-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <copyrightDate encoding="marc">2015</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">North Mankato, MN :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Picture Window Books, a Capstone imprint,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2015.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : illustrations (chiefly color) ; 24 x 29 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">This book relates an encounter with Bigfoot--a neighbor who, it turns out, is a perfect gentleman, not the monster of imagination.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Jess Bradley (and Sasquatch).</note>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Neighborliness</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Sasquatch</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Neighbors</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.1.B73 Iak 2015</classification>
+  <classification authority="ddc" edition="23">[E]</classification>
+  <identifier type="isbn">9781479564811</identifier>
+  <identifier type="isbn" invalid="yes">9781479584628 (eBook)</identifier>
+  <identifier type="lccn">2015000121</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NJQ/DLC</recordContentSource>
+    <recordCreationDate encoding="marc">150108</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607062827.9</recordChangeDate>
+    <recordIdentifier>18441793</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch II</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Sasquatch 2</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Sasquatch two</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Sasquatch (Musical group),</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Songs.</genre>
+  <genre authority="lcgft">Rock music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2006</dateIssued>
+    <copyrightDate encoding="marc">2006</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Detroit, MI :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Small Stone Records,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2006]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Let it in -- The judge -- Pleasure to burn -- Barrel of a gun -- Seven years to Saturn -- Nikki -- Off the rails -- Glass houses -- Rattlesnake flake -- Catalina -- What have you done.</tableOfContents>
+  <note>Title from container.</note>
+  <note>All songs written by Gibbs, Ferrante, Charles.</note>
+  <note>Lyrics (4 unnumbered pages : illustrations) inserted in container.</note>
+  <note type="performers">Sasquatch (Keith Gibbs, vocals, guitar ; Rick Ferrante, drums ; Clayton Charles, bass).</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <classification authority="lcc">SDD 39129</classification>
+  <identifier type="lccn">2020621849</identifier>
+  <identifier type="issue number">SS-072 Small Stone Records</identifier>
+  <identifier type="upc">709764107221</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">200930</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607103326.2</recordChangeDate>
+    <recordIdentifier>21740463</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Brother sasquatch</title>
+    <subTitle>the sasquatch who joined the priesthood</subTitle>
+    <partNumber>Book one</partNumber>
+    <partName>Brother sasquatch observes nature</partName>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hamilton, Tim.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Small Press Expo Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Comic books, strips, etc.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2011</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Brooklyn, NY] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Tim Hamilton,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>c2011.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : black-and-white illustrations ; 14 x 22 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Tim Hamilton.</note>
+  <note>Title from cover.</note>
+  <classification authority="lcc">Comic Book 10486</classification>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140611</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607061019.5</recordChangeDate>
+    <recordIdentifier>18184033</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch rock</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Lawndale (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Surf music.</genre>
+  <genre authority="lcgft">Alternative rock music.</genre>
+  <genre authority="lcgft">Rock music.</genre>
+  <genre authority="lcgft">Songs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1987</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Lawndale, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>SST</namePart>
+    </agent>
+    <dateIssued>&#x2117;1987</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Sasquatch rock -- Alabama slammer -- March of the melted army men -- Next to the last frontier -- Last train to nowhere -- Tomfoolery -- Take 5 -- Instrumental -- Ambush -- Hot pink bongos.</tableOfContents>
+  <note type="statement of responsibility">Lawndale.</note>
+  <note>Compact disc.</note>
+  <note type="performers">Lawndale (Dave Childs, drums ; Steve Housden, lead and rhythm guitars, bass ; Rick Lawndale, lead and rhythm guitars, bass, bongos ; Jack Skelley, lead and rhythm guitars, bass) ; with additional musicians.</note>
+  <note type="venue">Recorded March 1987, at Radio Tokyo studios, Venice, Calif.</note>
+  <subject authority="fast">
+    <temporal>1981-1990</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>1981-1990</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Surf music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Alternative rock music</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01099204">
+    <topic>Rock music</topic>
+  </subject>
+  <classification authority="lcc">SDD 15821</classification>
+  <identifier type="lccn">92759797</identifier>
+  <identifier type="issue number">SST CD 125 SST</identifier>
+  <identifier type="issue number">125 SST</identifier>
+  <identifier type="oclc">26128655</identifier>
+  <identifier type="upc">018861012520</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">920529</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607223412.8</recordChangeDate>
+    <recordIdentifier>5649711</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Sasquatch file</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Green, John Willison,</namePart>
+    <namePart type="date">1927-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">bcc</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Agassiz, B.C</placeTerm>
+    </place>
+    <agent>
+      <namePart>Cheam Pub.</namePart>
+    </agent>
+    <dateIssued>1973</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>80 p. ill., maps. 27 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by John Green.</note>
+  <note>Caption title.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+  </subject>
+  <classification authority="lcc">QL89.2.S2 G73</classification>
+  <classification authority="ddc">001.9/44</classification>
+  <identifier type="lccn">74180613</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">740923</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607162216.7</recordChangeDate>
+    <recordIdentifier>4102012</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>sasquatch suspect</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Troupe, Thomas Kingsley,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Epelbaum, Mariano,</namePart>
+    <namePart type="date">1975-</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Detective and mystery fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">North Mankato :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Stone Arch Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2024.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Cliff and his fellow Cyber Sleuths investigate a local bigfoot sighting by debunking unreliable evidence being shared online.</abstract>
+  <targetAudience displayLabel="Audience">Ages 8 to 12. Stone Arch Books.</targetAudience>
+  <targetAudience displayLabel="Audience">Grades 4-6. Stone Arch Books.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Thomas Kingsley Troupe, [illustrated by Mariano Epelbaum].</note>
+  <subject authority="lcshac">
+    <topic>Sasquatch</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Internet searching</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Mystery and detective stories</topic>
+  </subject>
+  <classification authority="lcc">PZ7.T7538 Sas 2024</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Cyber sleuths</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Sasquatch suspect</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>North Mankato : Stone Arch Books, 2024</publisher>
+    </originInfo>
+    <identifier type="isbn">9781669075493</identifier>
+    <identifier type="local">(DLC) 2024008051</identifier>
+    <name>
+      <namePart>Troupe, Thomas Kingsley.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781669075226</identifier>
+  <identifier type="isbn">9781669075370</identifier>
+  <identifier type="isbn" invalid="yes">9781669075493</identifier>
+  <identifier type="isbn" invalid="yes">9781669075387</identifier>
+  <identifier type="lccn">2024008050</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240513</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607130114.7</recordChangeDate>
+    <recordIdentifier>23688542</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch standoff</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Atwood, Megan,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Evans, Neil,</namePart>
+    <namePart type="date">1971-</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">North Mankato, Minnesota :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Stone Arch Books, an imprint of Capstone,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2022]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Best friends Paxton and Alice explore the forest one last time before Alice moves away, but they stumble into danger when they discover a Sasquatch's cave.</abstract>
+  <targetAudience displayLabel="Audience">Ages 8-11. Stone Arch Books.</targetAudience>
+  <targetAudience displayLabel="Audience">Grades 4-6. Stone Arch Books.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Megan Atwood ; illustrated by Neil Evans.</note>
+  <subject authority="lcshac">
+    <topic>Sasquatch</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Friendship</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Moving (Households)</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Horror stories</topic>
+  </subject>
+  <classification authority="lcc">PZ7.A8952 Sas 2022</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Michael Dahl presents: Scary stories</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Sasquatch standoff</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>North Mankato, Minnesota : Stone Arch Books, an imprint of Capstone, [2022]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781663911407</identifier>
+    <identifier type="local">(DLC) 2021002629</identifier>
+    <name>
+      <namePart>Atwood, Megan.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781663911438</identifier>
+  <identifier type="isbn" invalid="yes">9781663911407</identifier>
+  <identifier type="lccn">2021002628</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210126</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607104408.5</recordChangeDate>
+    <recordIdentifier>21879655</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Finding Sasquatch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wilberforce, Bert,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Buffalo, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Gareth Stevens Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"It's time to hunt for Sasquatch, otherwise known as Bigfoot! Readers of this exciting book will be armed with maps and folklore to find Bigfoot and its elusive friends. They'll practice map reading skills while learning about geographic locations across the continent of North America as well as myths and legends of Sasquatch. Curricular social studies concepts are presented in a high-interest format and inviting design. Fact boxes, real-life photographs, historical images, and colorful maps support the main content, making this volume an invaluable addition to any social studies collection"-- Provided by publisher.</abstract>
+  <targetAudience displayLabel="Audience">Grades 2-3 Gareth Stevens Publishing</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Bert Wilberforce.</note>
+  <note>Includes index.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">QL89.2.S2</classification>
+  <classification authority="ddc" edition="23/eng/20241202">001.944</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Monster hunters</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Finding Sasquatch</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Buffalo, NY : Gareth Stevens Publishing, 2026</publisher>
+    </originInfo>
+    <identifier type="isbn">9781482472110</identifier>
+    <identifier type="local">(DLC) 2024050146</identifier>
+    <name>
+      <namePart>Wilberforce, Bert.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781482472127</identifier>
+  <identifier type="isbn" invalid="yes">9781482472110</identifier>
+  <identifier type="isbn" invalid="yes">9781482472103</identifier>
+  <identifier type="lccn">2024050147</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">241202</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607131905.9</recordChangeDate>
+    <recordIdentifier>23939388</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch hunt</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Roberts, J. R.,</namePart>
+    <namePart type="date">1951-</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Western stories.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Charter Books</namePart>
+    </agent>
+    <dateIssued>1983</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>182 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">J.R. Roberts.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Adams, Clint</namePart>
+      <namePart type="termsOfAddress">(Fictitious character)</namePart>
+    </name>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">CPB Box no. 2919 vol. 23</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The gunsmith</title>
+      <partNumber>21</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Charter western</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>A Charter book</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0441308929 (pbk.) :</identifier>
+  <identifier type="isbn">9780441308927</identifier>
+  <identifier type="lccn">2009459416</identifier>
+  <identifier type="oclc">27353003</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">SPL</recordContentSource>
+    <recordCreationDate encoding="marc">930201</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607031847.1</recordChangeDate>
+    <recordIdentifier>15794694</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>sasquatch escape</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Selfors, Suzanne.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Santat, Dan,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2013</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown and Company,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">Boston :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown and Company,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2013.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>214 pages : illustrations ; 20 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Spending the summer in his grandfather's rundown town, ten-year-old Ben meets an adventurous local girl and together they learn that the town's veterinarian runs a secret hospital for imaginary creatures.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Suzanne Selfors ; illustrations by Dan Santat.</note>
+  <subject authority="lcshac">
+    <topic>Imaginary creatures</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Veterinarians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.S456922 Sas 2013</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The imaginary veterinary</title>
+      <partNumber>book 1</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780316209342</identifier>
+  <identifier type="lccn">2012032531</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120927</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607051855.6</recordChangeDate>
+    <recordIdentifier>17477880</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>sasquatch suspect</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Troupe, Thomas Kingsley,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Epelbaum, Mariano,</namePart>
+    <namePart type="date">1975-</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Detective and mystery fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">North Mankato :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Stone Arch Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2025]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">Cliff and his fellow Cyber Sleuths investigate a local bigfoot sighting by debunking unreliable evidence being shared online.</abstract>
+  <targetAudience displayLabel="Audience">Ages 8 to 12. Stone Arch Books.</targetAudience>
+  <targetAudience displayLabel="Audience">Grades 4-6. Stone Arch Books.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Thomas Kingsley Troupe, illustrated by Mariano Epelbaum.</note>
+  <note>Description based on print version record and CIP data provided by publisher.</note>
+  <subject authority="lcshac">
+    <topic>Sasquatch</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Internet searching</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Mystery and detective stories</topic>
+  </subject>
+  <classification authority="lcc">PZ7.T7538</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Cyber sleuths</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Sasquatch suspect</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>North Mankato : Stone Arch Books, 2024</publisher>
+    </originInfo>
+    <identifier type="isbn">9781669075226</identifier>
+    <identifier type="local">(DLC) 2024008050</identifier>
+    <name>
+      <namePart>Troupe, Thomas Kingsley.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781669075387</identifier>
+  <identifier type="isbn">9781669075493</identifier>
+  <identifier type="isbn" invalid="yes">9781669075226</identifier>
+  <identifier type="isbn" invalid="yes">9781669075370</identifier>
+  <identifier type="lccn">2024008051</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240513</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607130213.6</recordChangeDate>
+    <recordIdentifier>23701605</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Investigating sasquatch</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Big foot</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Kallio, Jamie,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>AV2 by Weigl,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2019]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>24 pages : illustrations (chiefly color) ; 27 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Giant hairy beasts -- Uncovering sasquatch -- The search continues.</tableOfContents>
+  <targetAudience displayLabel="Interest grade level">Grade 4 to 6.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Jamie Kallio.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">QL89.2.S2 K35 2019</classification>
+  <classification authority="ddc" edition="23">001.944</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>World's Greatest Mysteries</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Investigating sasquatch</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York, NY : AV2 by Weigl, [2019]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781489699893</identifier>
+    <identifier type="local">(DLC) 2018054175</identifier>
+    <name>
+      <namePart>Kallio, Jamie, author.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781489699879</identifier>
+  <identifier type="isbn">9781489699886</identifier>
+  <identifier type="lccn">2018053435</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">181107</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607091821.0</recordChangeDate>
+    <recordIdentifier>20734951</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Fever fantasy</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Sasquatch (Musical group),</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Rock music.</genre>
+  <genre authority="lcgft">Songs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <copyrightDate encoding="marc">2022</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Verdugo City, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Mad Oak Records,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2022]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">It lies beyond the bay -- Lilac -- Witch -- Ivy -- Live snakes -- Voyager -- Part of not knowing - Save the day, ruin the night -- Cyclops.</tableOfContents>
+  <note type="statement of responsibility">Sasquatch.</note>
+  <note>Title from disc label.</note>
+  <note>Lyrics inserted in container.</note>
+  <note type="performers">Sasquatch.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2021-2030</temporal>
+  </subject>
+  <classification authority="lcc">SDD 65994</classification>
+  <identifier type="lccn">2023625156</identifier>
+  <identifier type="issue number">MOR-011 Mad Oak Records</identifier>
+  <identifier type="upc">195079094927</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230516</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607121904.2</recordChangeDate>
+    <recordIdentifier>23131455</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch island</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Darke, J. A.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Evans, Neil,</namePart>
+    <namePart type="date">1971-</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Horror fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <copyrightDate encoding="marc">2019</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">North Mankato, Minnesota :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Stone Arch Books, a Capstone imprint,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2019]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Darius, Alec, Jasmine, and Sammi (the Wilderness Warriors) are on a late season camping trip to Pine Island in Lake Michigan, with Sammi's father, Mr. Horton, as their guide; but soon they find themselves followed by something that seems to be almost human, and their base camp is torn up--then one morning they wake up to find Mr. Horton missing, and suddenly the kids are in a fight for survival.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by J. A. Darke ; illustrated by Neil Evans.</note>
+  <note>Description based on print version record and CIP data provided by publisher.</note>
+  <subject>
+    <geographicCode authority="marcgac">nl-----</geographicCode>
+    <geographicCode authority="marcgac">n-us-mi</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Survival</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Camping</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Horror tales</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Horror stories</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Sasquatch</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Survival</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Camping</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Michigan, Lake</geographic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>Michigan, Lake</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.1.D33</classification>
+  <classification authority="ddc" edition="23">813.6 Fic</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Spine shivers</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Sasquatch island</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>North Mankato, Minnesota : Stone Arch Books, [2018]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781496564320</identifier>
+    <identifier type="local">(DLC)  2018023592</identifier>
+    <name>
+      <namePart>Darke, J. A., author.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781496564368</identifier>
+  <identifier type="isbn" invalid="yes">9781496564320</identifier>
+  <identifier type="isbn" invalid="yes">9781496564344</identifier>
+  <identifier type="lccn">2018025001</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607090223.5</recordChangeDate>
+    <recordIdentifier>20506794</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Investigating sasquatch</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Big foot</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Kallio, Jamie,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>AV2 by Weigl,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2019]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Giant hairy beasts -- Uncovering sasquatch -- The search continues.</tableOfContents>
+  <targetAudience displayLabel="Interest grade level">Grade 4 to 6.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Jamie Kallio.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <note>Description based on print version record and CIP data provided by publisher.</note>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">QL89.2.S2</classification>
+  <classification authority="ddc" edition="23">001.944</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>World's Greatest Mysteries</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Investigating sasquatch</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York, NY : AV2 by Weigl, [2019]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781489699879</identifier>
+    <identifier type="local">(DLC)  2018053435</identifier>
+    <name>
+      <namePart>Kallio, Jamie, author.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781489699893</identifier>
+  <identifier type="isbn">9781489699909</identifier>
+  <identifier type="isbn" invalid="yes">9781489699879 (hardcover : alk. paper)</identifier>
+  <identifier type="lccn">2018054175</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">181113</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607091846.6</recordChangeDate>
+    <recordIdentifier>20740687</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Finding Sasquatch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wilberforce, Bert,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Buffalo, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Gareth Stevens Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"It's time to hunt for Sasquatch, otherwise known as Bigfoot! Readers of this exciting book will be armed with maps and folklore to find Bigfoot and its elusive friends. They'll practice map reading skills while learning about geographic locations across the continent of North America as well as myths and legends of Sasquatch. Curricular social studies concepts are presented in a high-interest format and inviting design. Fact boxes, real-life photographs, historical images, and colorful maps support the main content, making this volume an invaluable addition to any social studies collection"-- Provided by publisher.</abstract>
+  <targetAudience displayLabel="Audience">Grades 2-3 Gareth Stevens Publishing</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Bert Wilberforce.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">QL89.2.S2 W54 2026</classification>
+  <classification authority="ddc" edition="23/eng/20241202">001.944</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Monster hunters</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Finding Sasquatch</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Buffalo, NY : Gareth Stevens Publishing, 2026</publisher>
+    </originInfo>
+    <identifier type="isbn">9781482472127</identifier>
+    <identifier type="local">(DLC) 2024050147</identifier>
+    <name>
+      <namePart>Wilberforce, Bert.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781482472110</identifier>
+  <identifier type="isbn">9781482472103</identifier>
+  <identifier type="isbn" invalid="yes">9781482472127</identifier>
+  <identifier type="lccn">2024050146</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">241202</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607131858.8</recordChangeDate>
+    <recordIdentifier>23937424</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch island</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Darke, J. A.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Evans, Neil,</namePart>
+    <namePart type="date">1971-</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Horror fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <copyrightDate encoding="marc">2019</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">North Mankato, Minnesota :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Stone Arch Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2019]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>116 pages ; 20 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Darius, Alec, Jasmine, and Sammi (the Wilderness Warriors) are on a late season camping trip to Pine Island in Lake Michigan, with Sammi's father, Mr. Horton, as their guide; but soon they find themselves followed by something that seems to be almost human, and their base camp is torn up--then one morning they wake up to find Mr. Horton missing, and suddenly the kids are in a fight for survival.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by J.A. Darke ; text by Brandon Terrell ; illustrated by Neil Evans.</note>
+  <subject>
+    <geographicCode authority="marcgac">nl-----</geographicCode>
+    <geographicCode authority="marcgac">n-us-mi</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Survival</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Camping</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Horror tales</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Horror stories</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Sasquatch</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Survival</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Camping</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Michigan, Lake</geographic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>Michigan, Lake</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.1.D33 Sas 2019</classification>
+  <classification authority="ddc" edition="23">813.6 Fic</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Sasquatch island</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>North Mankato, Minnesota : Stone Arch Books, [2018]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781496564368</identifier>
+    <identifier type="local">(DLC) 2018025001</identifier>
+    <name>
+      <namePart>Darke, J. A., author.</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Spine shivers</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Darke, J. A.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781496564320</identifier>
+  <identifier type="isbn">9781496564344</identifier>
+  <identifier type="lccn">2018023592</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NJQ/DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180521</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607090218.7</recordChangeDate>
+    <recordIdentifier>20505196</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch standoff</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Atwood, Megan,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Evans, Neil,</namePart>
+    <namePart type="date">1971-</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">North Mankato, Minnesota :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Stone Arch Books, an imprint of Capstone,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2022]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">Best friends Paxton and Alice explore the forest one last time before Alice moves away, but they stumble into danger when they discover a Sasquatch's cave.</abstract>
+  <targetAudience displayLabel="Audience">Ages 8-11. Stone Arch Books.</targetAudience>
+  <targetAudience displayLabel="Audience">Grades 4-6. Stone Arch Books.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Megan Atwood ; illustrated by Neil Evans.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject authority="lcshac">
+    <topic>Sasquatch</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Friendship</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Moving (Households)</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Horror stories</topic>
+  </subject>
+  <classification authority="lcc">PZ7.A8952</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Michael Dahl presents: Scary stories</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Sasquatch standoff</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>North Mankato, Minnesota : Stone Arch Books, an imprint of Capstone, [2022]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781663911438</identifier>
+    <identifier type="local">(DLC) 2021002628</identifier>
+    <name>
+      <namePart>Atwood, Megan.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781663911407</identifier>
+  <identifier type="isbn" invalid="yes">9781663911438</identifier>
+  <identifier type="lccn">2021002629</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210126</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607104448.1</recordChangeDate>
+    <recordIdentifier>21888767</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch detective special</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Sasquatch detective</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Detective and mystery comics.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2019</dateIssued>
+    <dateIssued encoding="marc" point="end">2019</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <frequency>Monthly</frequency>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Burbank, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>DC Comics,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2019.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 number : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <note type="date/sequential designation">Began and ceased with 1 (February, 2019).</note>
+  <note>1 (February, 2019); title from indicia.</note>
+  <note>1 (February, 2019).</note>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <classification authority="lcc">Comic Book 20316</classification>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240503</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251204165539.3</recordChangeDate>
+    <recordIdentifier>23673129</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch : enigma antropologico</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cantagalli, Renzo,</namePart>
+    <namePart type="date">1922-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">it</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Milano]</placeTerm>
+    </place>
+    <agent>
+      <namePart>: SugarCo</namePart>
+    </agent>
+    <dateIssued>1975</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">ita</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>204 p., [8] leaves of plates : ill. ; 21 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+  </subject>
+  <classification authority="lcc">QL89.2.S2 C36</classification>
+  <identifier type="lccn">76511485</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">840926</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608001138.8</recordChangeDate>
+    <recordIdentifier>6689687</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Night of the Sasquatch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ashlee, Ted.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">onc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1973</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Toronto</placeTerm>
+    </place>
+    <agent>
+      <namePart>Holt, Rinehart and Winston of Canada</namePart>
+    </agent>
+    <dateIssued>[1973]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vii, 182 p. illus. 21 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">PZ7.A824 Ni3</classification>
+  <identifier type="isbn">0039233162</identifier>
+  <identifier type="isbn">9780039233167</identifier>
+  <identifier type="lccn">72091860</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">730416</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607153424.4</recordChangeDate>
+    <recordIdentifier>3607083</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Maneuvers</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Allston, MA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Mad Oak Records</namePart>
+    </agent>
+    <dateIssued>&#x2117;2017</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Rational woman -- More than you'll ever be -- Destroyer -- Bringing me down -- Just couldn't stand the weather -- Drown all the evidence -- Anyway -- Lude -- Window pain.</tableOfContents>
+  <note type="statement of responsibility">Sasquatch.</note>
+  <note>Compact disc.</note>
+  <note>Lyrics on container insert.</note>
+  <note>Brief record.</note>
+  <note type="performers">Sasquatch (Keith Gibbs, voice, guitar ; Craig Riggs, drums, vocals ; Jason Casanova, bass).</note>
+  <note type="venue">Recorded at Oak Oak Studios, Allston, Ma., Nov. 2016.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <classification authority="lcc">SDD 05340</classification>
+  <identifier type="lccn">2018627134</identifier>
+  <identifier type="issue number">MOR-007 Mad Oak Records</identifier>
+  <identifier type="upc">191061560159</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180908</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607091308.9</recordChangeDate>
+    <recordIdentifier>20663235</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Josh Howard presents Sasquatch</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Sasquatch</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Howard, Josh,</namePart>
+    <namePart type="date">1976-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Resnowski, Jim.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">comic strip</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">txu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2007</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Irving, TX</placeTerm>
+    </place>
+    <agent>
+      <namePart>Viper Comics</namePart>
+    </agent>
+    <dateIssued>c2007</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>254 p. : ill. (chiefly col.) ; 23 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Peeping Kong / by Josh Howard -- Little Bigfoot / by Andy "ND!" Genen -- Memoris of a Bigfoot / by Robin &amp; Lawrence Etherington -- Sasquatch / by Benjamin &amp; Marlena Hall -- Sawmill horror / by David Hartman -- Sasquatch vs. UFOs / by Greg Gatlin -- 'Squatch / story by Christopher H. Wolf ; art by Sean Thornton -- Smallfoot / by Otis Frampton -- Night of the Sasquatch / story and art by Guy LeMay ; letters by Greg Gatlin -- --The Yeti / by Christopher Graybill -- Top of the world / story by Matthew McClean ; art by Josh Boulet ; letters, Greg Gatlin -- The primitive eternal / story by Alex Ness ; art by Paul Harmon ; letters by Greg Gatlin -- Heart Mountain, WY 1942 / by Tom Kurzanski -- Xtreme Bigfoot fighter!! / by Grant Gould -- When a fool loves a woman / by Mario Wytch &amp; Mykal Adyms -- A Yeti tale / concept by Wes Molebash and then stolen and butchered by Pat Bussey -- The sitter / by Courtney Huddleston &amp; Scott Zirkel -- Sasquatch &amp; Timmy / stroy and art by Wes Molebash ; colors and letters by Justin Stewart -- Yeti / by Jason Martin -- Bloody forest of Sasquatch / by Bryan Baugh -- The hunt / by Josh Howard -- MonsterZ / created by Jessie Garza ; written by Jason M. Burns ; art by courtney Huddleston, colors by Nicc Balce ; letters by Wes Dzioba -- Pitch-forked / written by Neil Thompson &amp; William Wilson ; art by Tone Rodriquez ; letters by Wes Dzioba -- An abominable Christmas / story by Jason M. Burns ; art by Frances Liddell ; letters by Greg Gatlin -- Teddy and the Yeti in "Presidents and precedence" / story by Jeff McClelland ; art by Duan Redhead ; letters by Brant W. Fowler -- Yeti another day / story by Nicc Balce &amp; Andrew Gualberto ; art by Nicc Balce -- The good scout / story by P.J. Kryfko ; art by Martin Abel ; letters by Greg Gatlin -- The Sasquad / by Brian Thompson.</tableOfContents>
+  <note type="statement of responsibility">[editors, Josh Howard &amp; Jim Resnowski].</note>
+  <note>"Josh Howard and more than 30 of the hottest indie creators give their take on the big, bad ape man."  Comics about Bigfoot and Yeti.</note>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Yeti</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <classification authority="lcc">PN6726 .J67 2007</classification>
+  <classification authority="ddc" edition="22">741.5/973</classification>
+  <identifier type="isbn">0977788385</identifier>
+  <identifier type="isbn">9780977788385</identifier>
+  <identifier type="lccn">2009277557</identifier>
+  <identifier type="oclc">127262439</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">EEM</recordContentSource>
+    <recordCreationDate encoding="marc">090318</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607030913.8</recordChangeDate>
+    <recordIdentifier>15664832</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>In search of sasquatch</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Sasquatch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Halls, Kelly Milner,</namePart>
+    <namePart type="date">1957-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Houghton Mifflin Books for Children</namePart>
+    </agent>
+    <dateIssued>2011</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>47 p. : ill. (chiefly col.), col. maps ; 24 x 29 ncm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Sasquatch, also known as Bigfoot, is considered a cryptid--a creature of cryptozoology. What is cryptozoology? According to author and cryptozoologist Loren Coleman, it is the study of creatures not formally recognized by traditional science. It is the quest to understand eyewitness observations that simply cannot be proven via ordinary channels. Coined by French-born zoologist Dr. Bernard Heuvelmans in the 1960s, the term "cryptozoology" is based on the Greek word "kryptos," which means "hidden." It's a perfect definition for a sometimes imperfect set of scientific goals. Why imperfect? Because "hidden" animals are hard to find, hard to believe in, and, if you're not the person who had the close encounter, hard to prove. Science depends on evidence--careful and repeated documentation. And not everyone believes a creature like Sasquatch is real. Serious Sasquatch hunters are as skeptical as unbelievers. They are not out to collect great stories. They are out to put together facts. Proof. The difference is, they are willing to keep an open mind. Sasquatch and its cousins around the world have escaped capture so far, but other mysterious animals once considered cryptids (undocumented mystery animals)--such as the giant squid and coelacanth--have eventually been confirmed. So as long as cryptids leave trails of scattered clues, cryptozoologists will keep trying to put the puzzle pieces together, especially when it comes to Sasquatch. In In Search of Sasquatch, author Kelly Milner Halls interviews cryptozoologists, linguistics experts, anthropologists, biologists, and regular people like you and me who have seen, heard, or maybe stumbled across evidence leading them to believe that Sasquatch is real. Native Americans had hundreds of names for this huge, mysterious creature of the night. There is a famous video showing something that experts claim is NOT a man in a costume. And then there's the Navy linguistic expert whose analysis of some noises heard at night will make your head spin. Do you believe in Sasquatch? You just might after reading this book!"--Provided by publisher.</abstract>
+  <tableOfContents type="Contents">What is sasquatach? -- Examining the evidence -- New technologies -- Out in the field -- The end -- or just the beginning?</tableOfContents>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Kelly Milner Halls.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Cryptozoology</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Sasquatch</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Cryptozoology</topic>
+  </subject>
+  <classification authority="lcc">QL89.2.S2 H35 2011</classification>
+  <classification authority="ddc" edition="22">001.944</classification>
+  <classification authority="bisacsh">JNF051170 JNF052030 JNF002000 JNF003320 JNF018040</classification>
+  <identifier type="isbn">9780547257617</identifier>
+  <identifier type="isbn">0547257619</identifier>
+  <identifier type="lccn">2011005785</identifier>
+  <identifier type="oclc">694829995</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">110308</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607042211.9</recordChangeDate>
+    <recordIdentifier>16683545</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch</title>
+    <subTitle>da&#x301;nta = poems</subTitle>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Poems. Selections</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Rosenstock, Gabriel.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ie</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2013</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Dublin, Irleand :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Arlen House,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2013.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">gle</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">gle</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>144 pages ; 22 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Gabriel Rosenstock ; English translations by the author.</note>
+  <note>Limited edition of 200 signed and numbered copies. No. 31.</note>
+  <classification authority="lcc">PR6068.O766 A6 2013</classification>
+  <identifier type="isbn">9781851320646</identifier>
+  <identifier type="isbn">9781851320653</identifier>
+  <identifier type="lccn">2013433993</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">130725</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607054424.2</recordChangeDate>
+    <recordIdentifier>17825339</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Searching for Sasquatch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lachenmeyer, Nathaniel,</namePart>
+    <namePart type="date">1969-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Bradley, Vicki,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">wau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2006</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Seattle, WA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Sasquatch Books</namePart>
+    </agent>
+    <agent>
+      <namePart>Distributed by Publishers Group West</namePart>
+    </agent>
+    <dateIssued>c2006</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill. ; 23 x 29 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Arlo and his father enjoy hiking in the woods looking for Sasquatch, but when he tells his class about it, everyone laughs at him.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Nathaniel Lachenmeyer ; illustrated by Vicki Bradley.</note>
+  <subject authority="lcshac">
+    <topic>Sasquatch</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Fathers and sons</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Schools</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.L1335 Se 2006</classification>
+  <identifier type="isbn">9781570614422</identifier>
+  <identifier type="isbn">1570614423</identifier>
+  <identifier type="lccn">2007020085</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0738/2007020085-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">070601</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607020921.5</recordChangeDate>
+    <recordIdentifier>14873924</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>search for Sasquatch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Krantz, Laura,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Abrams Books for Young Readers,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2022.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Inspired by her popular Wild Thing podcast, journalist Laura Krantz incorporates the scientific method and her journalistic skills to determine if Bigfoot is real. When journalist Laura Krantz discovered that her long-lost cousin, Grover Krantz, a distinguished anthropologist and professor at Washington State University, had devoted much of his career to the search for Bigfoot, she couldn't quite believe it. A natural skeptic and a strong believer in facts, Krantz decided to conduct her own quest for the most famous and elusive mythical creature. The Search for Sasquatch takes readers through the big guy's fun, fascinating, and complex world, posing the question : Could Bigfoot be out there? Exploring the gray area between myth and science, Krantz takes readers on a strange, surreal, and surprising hunt for the fabled Sasquatch-showing us how to challenge our gut assumptions and open our minds to new possibilities, to think critically, and to use the scientific method along the way. The Search for Sasquatch asks readers to evaluate the evidence it presents and make up their own minds, all while considering why Bigfoot might be important-even if we don't find him"-- Provided by publisher.</abstract>
+  <targetAudience displayLabel="Audience">Ages 8 to 12 Abrams Books for Young Readers</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Laura Krantz.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE NONFICTION / Science &amp; Nature / Discoveries</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE NONFICTION / Social Science / General</topic>
+  </subject>
+  <classification authority="lcc">QL89.2.S2</classification>
+  <classification authority="ddc" edition="23/eng/20220310">001.944</classification>
+  <classification authority="bisacsh">JNF051170 JNF052000</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Wild thing</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Search for Sasquatch</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Abrams Books for Young Readers, 2022</publisher>
+    </originInfo>
+    <identifier type="isbn">9781419758188</identifier>
+    <identifier type="local">(DLC) 2022007016</identifier>
+    <name>
+      <namePart>Krantz, Laura.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781647005016</identifier>
+  <identifier type="isbn" invalid="yes">9781419758188</identifier>
+  <identifier type="lccn">2022007017</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220302</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607112747.5</recordChangeDate>
+    <recordIdentifier>22461027</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch. ninja. clown</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bowen, John,</namePart>
+    <namePart type="date">1970-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Winkler, S.J.,</namePart>
+    <namePart type="date">1985-</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Smith, Urania,</namePart>
+    <namePart type="date">1978-</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Otey, Katie,</namePart>
+    <namePart type="date">1976-</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Johnson, Leia M.,</namePart>
+    <namePart type="date">1980-</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">O'Fallon :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Phoenix Media &amp; Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2024.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"The art of the sasquatch is to be unseen. The art of the ninja is to be unheard. The art of the clown is to be...spectacular! When a Sasquatch who craves the limelight, a ninja who wants to go wild, and a clown who's ignored by everyone joins forces to chase their dreams; it's colossal, it's stupendous, it's the greatest failure of all time!"-- Provided by publisher.</abstract>
+  <targetAudience displayLabel="Audience">Ages 4-8 Phoenix Media &amp; Books</targetAudience>
+  <targetAudience displayLabel="Audience">Grades 2-3 Phoenix Media &amp; Books</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">John Bowen, S.J. Winkler, Urania Smith, Katie Otey, Leia M. Johnson.</note>
+  <identifier type="isbn">9781736130339</identifier>
+  <identifier type="isbn">9781736130360</identifier>
+  <identifier type="isbn" invalid="yes">9781736130346</identifier>
+  <identifier type="lccn">2024930458</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240111</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607124714.9</recordChangeDate>
+    <recordIdentifier>23500248</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>search for Sasquatch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Krantz, Laura,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Abrams Books for Young Readers,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2022.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>152 pages : chiefly color illustrations ; 24 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Inspired by her popular Wild Thing podcast, journalist Laura Krantz incorporates the scientific method and her journalistic skills to determine if Bigfoot is real. When journalist Laura Krantz discovered that her long-lost cousin, Grover Krantz, a distinguished anthropologist and professor at Washington State University, had devoted much of his career to the search for Bigfoot, she couldn't quite believe it. A natural skeptic and a strong believer in facts, Krantz decided to conduct her own quest for the most famous and elusive mythical creature. The Search for Sasquatch takes readers through the big guy's fun, fascinating, and complex world, posing the question : Could Bigfoot be out there? Exploring the gray area between myth and science, Krantz takes readers on a strange, surreal, and surprising hunt for the fabled Sasquatch-showing us how to challenge our gut assumptions and open our minds to new possibilities, to think critically, and to use the scientific method along the way. The Search for Sasquatch asks readers to evaluate the evidence it presents and make up their own minds, all while considering why Bigfoot might be important-even if we don't find him"-- Provided by publisher.</abstract>
+  <targetAudience displayLabel="Interest age level">Ages 8 to 12 Abrams Books for Young Readers</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Laura Krantz.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE NONFICTION / Science &amp; Nature / Discoveries</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE NONFICTION / Social Science / General</topic>
+  </subject>
+  <classification authority="lcc">QL89.2.S2 K735 2022</classification>
+  <classification authority="ddc" edition="23/eng/20220310">001.944</classification>
+  <classification authority="bisacsh">JNF051170 JNF052000</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>A wild thing book</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Search for Sasquatch</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Abrams Books for Young Readers, 2022</publisher>
+    </originInfo>
+    <identifier type="isbn">9781647005016</identifier>
+    <identifier type="local">(DLC) 2022007017</identifier>
+    <name>
+      <namePart>Krantz, Laura.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781419758188</identifier>
+  <identifier type="lccn">2022007016</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220302</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607112656.3</recordChangeDate>
+    <recordIdentifier>22450465</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch and Squirrel</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/no99087622">
+    <namePart>Monroe, Chris</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">ill</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no99087622</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/sti" authority="rdacontent">still image</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2016026096">Picture books</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026339">Fiction</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Minneapolis :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Carolrhoda Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2023]</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) color illustrations 29 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustrations</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Color content">color</form>
+  </physicalDescription>
+  <abstract type="Summary">A lonely Sasquatch and a snack-loving squirrel form an unexpected friendship after a series of comedic forest mishaps.</abstract>
+  <targetAudience displayLabel="Audience">Ages 4-8. Carolrhoda Books.</targetAudience>
+  <targetAudience displayLabel="Audience">Grades K-1. Carolrhoda Books.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Chris Monroe.</note>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcshac" xlink:href="http://id.loc.gov/authorities/childrensSubjects/sj2021052074">
+    <topic>Sasquatch</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcshac" xlink:href="http://id.loc.gov/authorities/childrensSubjects/sj2021051155">
+    <topic>Squirrels</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcshac" xlink:href="http://id.loc.gov/authorities/childrensSubjects/sj96005569">
+    <topic>Friendship</topic>
+  </subject>
+  <classification authority="lcc">PZ7.M760 Sas 2023</classification>
+  <classification authority="ddc" edition="23">[E]</classification>
+  <relatedItem type="otherFormat" otherType="Online version" displayLabel="Online version">
+    <titleInfo>
+      <title>Sasquatch and Squirrel</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Minneapolis, MN: Carolrhoda Books, [2023]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781728479217</identifier>
+    <identifier type="local">(DLC)  2022023448</identifier>
+    <name>
+      <namePart>Monroe, Chris</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781728404660</identifier>
+  <identifier type="isbn" invalid="yes">9781728479217</identifier>
+  <identifier type="lccn">2022023447</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220608</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260901133940.9</recordChangeDate>
+    <recordIdentifier source="DLC">22642794</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>book of Sasquatch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Conte, Louis</namePart>
+    <namePart type="termsOfAddress">(Advocate)</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nju</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Manahawkin :</placeTerm>
+    </place>
+    <agent>
+      <namePart>City Bear Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2021]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 231 pages ; 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Sasquatch is seeking revenge in the forest for the murder of his son, until he receives a telepathic message about love and kindness from a non-verbal child with autism.</abstract>
+  <targetAudience displayLabel="Audience">Ages 16-18 City Bear Press</targetAudience>
+  <targetAudience displayLabel="Audience">Grades 10-12 City Bear Press</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Louis Conte.</note>
+  <subject authority="lcshac">
+    <topic>Sasquatch</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Anger</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Love</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Forgiveness</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Autism</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>People with disabilities</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.1.C6473434 Bo 2021</classification>
+  <identifier type="isbn">9781735163123</identifier>
+  <identifier type="isbn">9781735163192</identifier>
+  <identifier type="lccn">2020949136</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">201027</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251120214125.3</recordChangeDate>
+    <recordIdentifier>21774390</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Bigfoot sasquatch evidence</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Krantz, Grover S.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">bcc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1999</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Surrey, B.C</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Blaine, WA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hancock House Publishers</namePart>
+    </agent>
+    <dateIssued>c1999</dateIssued>
+    <edition>2nd ed., rev. and appended.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>348 p. : ill., maps ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Grover S. Krantz.</note>
+  <note>Rev. ed. of: Big foot-prints. c1992.</note>
+  <note type="bibliography">Includes bibliographical references (p. [339]-341) and index.</note>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+  </subject>
+  <classification authority="lcc">QL89.2.S2 K73 1999</classification>
+  <classification authority="ddc" edition="21">001.944</classification>
+  <relatedItem>
+    <titleInfo>
+      <title>Big foot-prints</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Krantz, Grover S.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">0888394470</identifier>
+  <identifier type="isbn">9780888394477</identifier>
+  <identifier type="lccn">99218632</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">990621</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607134231.1</recordChangeDate>
+    <recordIdentifier>244873</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>MacGyver</title>
+    <partName>Sasquatch</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Sasquatch</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="mim">Television.</genre>
+  <genre authority="mim">Series.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States</placeTerm>
+    </place>
+    <agent>
+      <namePart>[ABC-TV]</namePart>
+    </agent>
+    <dateIssued>1987</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>1 videocassette of 1 : sd., col. ; 3/4 in. viewing copy.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[Paramount Pictures Corporation].</note>
+  <note>Copyright: Paramount Pictures Corporation. DCR 1987; PUB 18Oct87; REG 31Mar89; PA408-604.</note>
+  <note>No. 48.</note>
+  <note>Reference source used: COPICS data base.</note>
+  <note type="performers">[Richard Dean Anderson].</note>
+  <note type="acquisition">Received: 4/18/91; viewing copy; copyright deposit--MPA; Copyright Collection.</note>
+  <classification authority="lcc">VBH 1326 (viewing copy)</classification>
+  <identifier type="lccn">91722641</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">910418</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251222143108.5</recordChangeDate>
+    <recordIdentifier>11560589</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch and Squirrel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Monroe, Chris,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Picture books.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Minneapolis, MN :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Carolrhoda Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2023]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">Strawberry the Sasquatch is happy on her own, or so she thinks, until an extremely enthusiastic squirrel named Nutty shows up, and after a series of hilarious mishaps, they find a way to be friends.</abstract>
+  <targetAudience displayLabel="Audience">Ages 4-8. Carolrhoda Books.</targetAudience>
+  <targetAudience displayLabel="Audience">Grades K-1. Carolrhoda Books.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Chris Monroe.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject authority="lcshac">
+    <topic>Sasquatch</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Squirrels</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Friendship</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.M760</classification>
+  <classification authority="ddc" edition="23">[E]</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Sasquatch and Squirrel</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Minneapolis, MN : Carolrhoda Books, [2023]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781728404660</identifier>
+    <identifier type="local">(DLC) 2022023447</identifier>
+    <name>
+      <namePart>Monroe, Chris.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781728479217</identifier>
+  <identifier type="isbn" invalid="yes">9781728404660</identifier>
+  <identifier type="lccn">2022023448</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220608</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607114251.5</recordChangeDate>
+    <recordIdentifier>22643439</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Super Sasquatch showdown</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Harper, Charise Mericle,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Henry Holt and Company,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2015.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>169 pages : illustrations ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"When Morgan and Lewis receive a cryptic letter and a key from Mr. Lee, they get to see more of his life-like costume creations. Robots, aliens, and Sasquatches abound and the big question through it all is--what's real and what's pretending to be real?"- Provided by publisher.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Charise Mericle Harper.</note>
+  <note>"Christy Ottaviano Books."</note>
+  <subject authority="lcshac">
+    <topic>Friendship</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Extraterrestrial beings</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Yeti</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Humorous stories</topic>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>Pacific Northwest</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.H231323 Str 2015</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Sasquatch and aliens</title>
+      <partNumber>book 2</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780805096224</identifier>
+  <identifier type="lccn">2014029988</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140814</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250714133116.4</recordChangeDate>
+    <recordIdentifier>18267991</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>The sasquatch in Brooklyn</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Worby, Jess.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Small Press Expo Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <copyrightDate encoding="marc">2014</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>Color edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Brooklyn, NY] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>self-published,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2014]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form authority="marcsmd">regular print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : color illustrations ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A comic about a reality show crew that ventures to the wildernesses of Brooklyn, NY, hoping to find some leads on an American legend."--author's description.</abstract>
+  <note type="statement of responsibility">Jess Worby.</note>
+  <note>Title from cover.</note>
+  <note>The Sasquatch in Brooklyn was part of Society of Illustrators' Comics &amp; Cartoon Annual.</note>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Reality television programs</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <classification authority="lcc">Comic Book 17085</classification>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190725</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607094408.6</recordChangeDate>
+    <recordIdentifier>21101017</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Year of the Sasquatch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Green, John Willison,</namePart>
+    <namePart type="date">1927-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">bcc</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Agassiz, B.C</placeTerm>
+    </place>
+    <agent>
+      <namePart>Cheam Pub.</namePart>
+    </agent>
+    <dateIssued>1970</dateIssued>
+    <edition>2d ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>80 p. illus., maps, ports. 27 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by John Green.</note>
+  <note>Caption title.</note>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+  </subject>
+  <classification authority="lcc">QL89 .G77 1970</classification>
+  <classification authority="ddc">001.9/4</classification>
+  <identifier type="lccn">72182690</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">721025</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607153434.7</recordChangeDate>
+    <recordIdentifier>3609219</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Serenade of the sasquatch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lundin, Rachael,</namePart>
+    <namePart type="date">1972-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Barnes, Lorena,</namePart>
+    <namePart type="date">1967-</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Broersma, Candice,</namePart>
+    <role>
+      <roleTerm type="text">other</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">inu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Bedford :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ann Wyld Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2024.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Two friends find a journal that takes them on an adventure finding a Bigfoot. The Bigfoot is on a journey to find out about Smallfoots. In the midst of their research, they learn to rely on each other, run into a mysterious man at an abandoned cabin and stumble upon a missing person's cold case. This is the first book in a series entitled The Chorus Chronicles"-- Provided by publisher.</abstract>
+  <targetAudience displayLabel="Audience">Ages 12 Ann Wyld Books</targetAudience>
+  <targetAudience displayLabel="Audience">Grades 7-9 Ann Wyld Books</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Rachael Lundin, Lorena Barnes, Candice Broersma.</note>
+  <identifier type="isbn">9780931990106</identifier>
+  <identifier type="lccn">2024932347</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240208</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607125131.1</recordChangeDate>
+    <recordIdentifier>23556737</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch and the Muckleshoot</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gidwitz, Adam,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Bruchac, Joseph,</namePart>
+    <namePart type="date">1942-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Aly, Hatem,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dutton Children's Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2018]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>176 pages : illustrations ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Elliot and his friend Uchenna join Professor Fauna as they travel to the Pacific Northwest and help keep a sasquatch family safe from a pack of journalists and a logging company"-- Provided by publisher.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Adam Gidwitz &amp; Joseph Bruchac ; illustrated by Hatem Aly ; created by Jesse Casey, Adam Gidwitz, and Chris Lenox Smith.</note>
+  <note>Map on endpapers.</note>
+  <subject authority="lcshac">
+    <topic>Mythical animals</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Wildlife rescue</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Sasquatch</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Muckleshoot Indians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Indians of North America</topic>
+    <geographic>Washington (State)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Friendship</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Legends, Myths, Fables / General</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Social Issues / Friendship</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Historical / General</topic>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>Pacific Northwest</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.G3588 Sas 2018</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <classification authority="bisacsh">JUV022000 JUV039060 JUV016000</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The Unicorn Rescue Society</title>
+      <partNumber>3</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780735231764</identifier>
+  <identifier type="lccn">2018032557</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180803</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250714133051.0</recordChangeDate>
+    <recordIdentifier>20613306</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>On the track of the Sasquatch</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Green, John Willison,</namePart>
+    <namePart type="date">1927-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">bcc</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Agassiz, B.C</placeTerm>
+    </place>
+    <agent>
+      <namePart>Cheam Pub.</namePart>
+    </agent>
+    <dateIssued>1968</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>78 p. illus. 28 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by John Green.</note>
+  <subject authority="lcsh">
+    <topic>Sasquatch</topic>
+  </subject>
+  <classification authority="lcc">QL89 .G76</classification>
+  <classification authority="ddc">001/.94</classification>
+  <identifier type="lccn">70466656</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">700709</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607144806.0</recordChangeDate>
+    <recordIdentifier>3128866</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sasquatch in the paint</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Abdul-Jabbar, Kareem,</namePart>
+    <namePart type="date">1947-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Obstfeld, Raymond,</namePart>
+    <namePart type="date">1952-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2013</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Disney-Hyperion Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2013]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>265 pages ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Eighth-grader Theo Rollins' growth spurt has Coach Mandrake trying to transform him into a basketball star, but training time is hurting the science club's chances of winning the "Aca-lympics," and being accused of stealing could mean Theo is off both teams.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Kareem Abdul-Jabbar and Raymond Obstfeld.</note>
+  <subject authority="lcshac">
+    <topic>Middle schools</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Schools</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Basketball</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Science clubs</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Interpersonal relations</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>African Americans</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Jews</topic>
+    <geographic>United States</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Mystery and detective stories</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Sports &amp; Recreation / Basketball</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Mysteries &amp; Detective Stories</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Social Issues / Friendship</topic>
+  </subject>
+  <classification authority="lcc">PZ7.A1589337 Sas 2013</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <classification authority="bisacsh">JUV032020 JUV028000 JUV039060</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Streetball crew</title>
+      <partNumber>book 1</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781423178705</identifier>
+  <identifier type="lccn">2013007147</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">130313</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607053216.3</recordChangeDate>
+    <recordIdentifier>17657835</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>sasquatch and the lumberjack</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Sheridan, Crix,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">wau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Seattle, WA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little Bigfoot, an imprint of Sasquatch Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2018]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : color illustrations ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Illustrations and sparse text reveal a developing friendship between a sasquatch and a lumberjack, from their first meeting through a year of apple picking, skiing, hiking, and swimming.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Crix Sheridan.</note>
+  <subject authority="lcshac">
+    <topic>Friendship</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Sasquatch</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Loggers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Action &amp; Adventure / General</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Social Issues / Friendship</topic>
+  </subject>
+  <classification authority="lcc">PZ7.1.S5155 Sas 2018</classification>
+  <classification authority="ddc" edition="23">[E]</classification>
+  <classification authority="bisacsh">JUV001000 JUV039060</classification>
+  <identifier type="isbn">9781632171610</identifier>
+  <identifier type="lccn">2017041455</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">171027</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607083010.7</recordChangeDate>
+    <recordIdentifier>20098684</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Sasquatch"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

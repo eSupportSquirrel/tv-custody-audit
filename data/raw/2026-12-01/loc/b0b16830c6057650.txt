@@ -1,0 +1,2143 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>25</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>FBI killer</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Jones, Aphrodite.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Windsor Publishing Corp.</namePart>
+    </agent>
+    <dateIssued>1992</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>304, [1] p. : ill., ports. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Aphrodite Jones.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ky</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Smith, Susan Daniels.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Putnam, Mark Steven.</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">CPB Box no. 1040 vol. 9</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Pinnacle Books</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Pinnacle true crime</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781558176386</identifier>
+  <identifier type="isbn">1558176381</identifier>
+  <identifier type="lccn">2011487740</identifier>
+  <identifier type="oclc">26717191</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">UUP</recordContentSource>
+    <recordCreationDate encoding="marc">110917</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607044239.9</recordChangeDate>
+    <recordIdentifier>16966449</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>true FBI story</title>
+    <subTitle>a public service report</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Church of Scientology of California.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1977</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Los Angeles</placeTerm>
+    </place>
+    <agent>
+      <namePart>Church of Scientology of California</namePart>
+    </agent>
+    <dateIssued>c1977]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>36 p. : ill. ; 28 cm.</extent>
+  </physicalDescription>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Federal Bureau of Investigation.</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">HV8138 .C54 1977</classification>
+  <classification authority="ddc">353.007/4</classification>
+  <identifier type="isbn">0915598183</identifier>
+  <identifier type="isbn">9780915598182</identifier>
+  <identifier type="lccn">78102301</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">780504</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607114500.0</recordChangeDate>
+    <recordIdentifier>2267072</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>FBI heroes</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Zullo, Allan.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2013</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, NY</placeTerm>
+    </place>
+    <agent>
+      <namePart>Scholastic Inc.</namePart>
+    </agent>
+    <dateIssued>c2013</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>179 p ; 19 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Join FBI special agents as they work toegether to solve the world's toughest crimes -- Back cover.</abstract>
+  <tableOfContents type="Contents">The bureau -- The case of the Dallas terrorist -- The cast of baby Yair kidnapping -- The case of the stolen moon rocks -- The case of the Joe Cool murders -- The case of the poisoned sweets -- The case of Jennifer Schuett -- The case of the Friday night bank robber -- The case of the Georgia Jihadists -- The case of the Aragao abductions -- The case of the father-son spy team.</tableOfContents>
+  <note type="statement of responsibility">Alllan Zullo.</note>
+  <subject authority="lcsh">
+    <topic>Criminal investigation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Federal Bureau of Investigation, Washington Field Office Memorial Building (Washington, D.C.)</topic>
+  </subject>
+  <classification authority="lcc">HV8073 .Z86 2013</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Ten true tales (New York, NY)</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780545460408</identifier>
+  <identifier type="isbn">0545460409</identifier>
+  <identifier type="lccn">2012287152</identifier>
+  <identifier type="oclc">865557753</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">CNRCS</recordContentSource>
+    <recordCreationDate encoding="marc">140408</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060457.2</recordChangeDate>
+    <recordIdentifier>18107754</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>last undercover</title>
+    <subTitle>true story : an FBI agent's dangerous dance with evil</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hamer, Bob,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2017026140">Case studies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <copyrightDate encoding="marc">2016</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>2nd revised and unabridged edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">San Diego, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>AE Group,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2016.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xii, 376 pages : illustrations ; 21 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Bob Hamer, veteran undercover FBI agent.</note>
+  <note>"First published by Center Street, a division of Hachette Book Group, USA, Inc., 2008"--TItle page verso.</note>
+  <note>Includes errata slip.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Hamer, Bob.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Federal Bureau of Investigation.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>North American Man/Boy Love Association.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Undercover operations</topic>
+    <geographic>United States</geographic>
+    <genre>Case studies</genre>
+  </subject>
+  <classification authority="lcc">HV8080.U5 H36 2016</classification>
+  <classification authority="ddc" edition="23">364.15/36</classification>
+  <identifier type="isbn">9781683469995</identifier>
+  <identifier type="isbn" invalid="yes">9781683469971 (epub)</identifier>
+  <identifier type="isbn" invalid="yes">9781683469964 (mobi)</identifier>
+  <identifier type="lccn">2016951075</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">160813</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607072219.0</recordChangeDate>
+    <recordIdentifier>19229890</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Lost undercover</title>
+    <subTitle>an FBI agent's true story</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>LaBrecque, Ron.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1987</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dell Pub. Co.</namePart>
+    </agent>
+    <dateIssued>c1987</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>251 p., [4] leaves of plates : ill. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Ron LaBrecque.</note>
+  <note type="bibliography">Bibliography: p. 250-251.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-fl</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Livingston, Patrick Joseph,</namePart>
+      <namePart type="date">1944-</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Federal Bureau of Investigation</namePart>
+    </name>
+    <topic>Officials and employees</topic>
+    <topic>Biography</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sex industry</topic>
+    <geographic>Florida</geographic>
+    <geographic>Miami</geographic>
+    <topic>Case studies</topic>
+  </subject>
+  <classification authority="lcc">HV7911.L58 L32 1987</classification>
+  <classification authority="ddc" edition="19">363.2/092/4 B</classification>
+  <identifier type="isbn">0440169143 (pbk.) :</identifier>
+  <identifier type="isbn">9780440169147</identifier>
+  <identifier type="lccn">87401902</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">870528</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607172919.8</recordChangeDate>
+    <recordIdentifier>4795731</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>True stories from the files of the FBI</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Skousen, W. Cleon (Willard Cleon),</namePart>
+    <namePart type="date">1913-2006</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">utu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>Second edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Salt Lake City, Utah :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Izzard Ink LLC,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2014.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>160 pages : illustartions ; 24 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">W. Cleon Skousen.</note>
+  <note>Minimal Level Cataloging Plus. DLC</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Federal Bureau of Investigation.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Criminals</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">MLCM 2018/42090 (H)</classification>
+  <identifier type="isbn">9781630720803</identifier>
+  <identifier type="isbn">9781630720636</identifier>
+  <identifier type="isbn">9781630720599</identifier>
+  <identifier type="lccn">2014952528</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140925</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607061936.2</recordChangeDate>
+    <recordIdentifier>18316483</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>true story of J. Edgar Hoover and the FBI</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Denenberg, Barry.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1993</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Scholastic Inc.</namePart>
+    </agent>
+    <dateIssued>c1993</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>202 p. : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">A biography of the former chief of the Federal Bureau of Investigation, focusing on the FBI's impact on the major law enforcement issues of the 1920s through the early 1970s.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Barry Denenberg.</note>
+  <note type="bibliography">Includes bibliographical references (p. 187-188) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Hoover, J. Edgar (John Edgar),</namePart>
+      <namePart type="date">1895-1972</namePart>
+    </name>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcshac">
+    <name type="personal">
+      <namePart>Hoover, J. Edgar (John Edgar),</namePart>
+      <namePart type="date">1895-1972</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Federal Bureau of Investigation</namePart>
+    </name>
+    <topic>History</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcshac">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Federal Bureau of Investigation</namePart>
+    </name>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Police</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Police</topic>
+  </subject>
+  <classification authority="lcc">HV8144.F43 D46 1993</classification>
+  <classification authority="ddc" edition="20">353.0074/09</classification>
+  <identifier type="isbn">0590431684 :</identifier>
+  <identifier type="isbn">9780590431682</identifier>
+  <identifier type="lccn">91008021</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">910131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607134604.7</recordChangeDate>
+    <recordIdentifier>2485840</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>FBI undercover</title>
+    <subTitle>the true story of special agent "Mandrake"</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wansley, Larry.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Stowers, Carlton.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1989</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pocket Books</namePart>
+    </agent>
+    <dateIssued>c1989</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>256 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Larry Wansley with Carlton Stowers.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Wansley, Larry.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Federal Bureau of Investigation.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Criminal investigation</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Undercover operations</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">CPB Box no. 1772 vol. 7</classification>
+  <identifier type="isbn">0671659243 (pbk.) :</identifier>
+  <identifier type="isbn">9780671659240</identifier>
+  <identifier type="lccn">2001575132</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DPL</recordContentSource>
+    <recordCreationDate encoding="marc">890921</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606191443.7</recordChangeDate>
+    <recordIdentifier>12605450</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mindhunter</title>
+    <subTitle>inside the FBI's elite serial crime unit</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Mind hunter</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Douglas, John E.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Olshaker, Mark,</namePart>
+    <namePart type="date">1951-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <copyrightDate encoding="marc">1995</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>Pocket Books [mass market] paperback edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pocket Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2017.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xxviii, 420 pages, 8 unnumbered pages of pages : illustraitons ; 17 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"During his twenty-five year career with the Investigative Support Unit, Special Agent John Douglas became a legendary figure in law enforcement, pursuing some of the most notorious and sadistic serial killers of our time: the man who hunted prostitutes for sport in the woods of Alaska, the Atlanta child murderer, and Seattle's Green River killer, the case that nearly cost Douglas his life. As the model for Jack Crawford in The Silence of the Lambs, Douglas has confronted, interviewed, and studied scores of serial killers and assassins, including Charles Manson, Ted Bundy, and Ed Gein, who dressed himself in his victims' peeled skin. Using his uncanny ability to become both predator and prey, Douglas examines each crime scene, reliving both the killer's and the victim's actions in his mind, creating their profiles, describing their habits, and predicting their next moves."--Page [4] of cover.</abstract>
+  <note type="statement of responsibility">John Douglas and Mark Olshaker.</note>
+  <note>"Now a NETFLIX original series"--Cover.</note>
+  <note>"With a new introduction by the authors"--Cover.</note>
+  <note>"Media Tie-in"--From the publisher.</note>
+  <note>Includes index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Douglas, John E.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>FBI Academy.</namePart>
+      <namePart>Behavioral Science Unit</namePart>
+    </name>
+    <topic>Officials and employees</topic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Serial murder investigation</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Serial murderers</topic>
+    <geographic>United States</geographic>
+    <topic>Psychology</topic>
+  </subject>
+  <classification authority="lcc">HV7911.D68 A35 2017</classification>
+  <classification authority="ddc" edition="23">363.25/95232092 B</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>True crime (Pocket Books)</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781501179969</identifier>
+  <identifier type="isbn">1501179969</identifier>
+  <identifier type="isbn" invalid="yes">9780684864471 (ebk)</identifier>
+  <identifier type="lccn">2017301134</identifier>
+  <identifier type="oclc">1007322438</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NYP</recordContentSource>
+    <recordCreationDate encoding="marc">171108</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607083310.8</recordChangeDate>
+    <recordIdentifier>20135740</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>scientist and the spy</title>
+    <subTitle>a true story of China, the FBI, and industrial espionage</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hvistendahl, Mara,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <copyrightDate encoding="marc">2020</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Riverhead Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2020.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>321 pages ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A riveting true story of industrial espionage in which a Chinese-born scientist is convicted of trying to steal U.S. trade secrets, by a finalist for the Pulitzer Prize in nonfiction. In September 2011, sheriff's deputies in Iowa encountered three neatly dressed Asian men at a cornfield that had been leased by Monsanto to grow corn from patented hybrids. What began as a routine inquiry into potential trespassing blossomed into a federal court case that saw one of the men -- Mo Hailong, also known as Robert Mo -- plead guilty to conspiracy to steal trade secrets from U.S. agro-giants DuPont Pioneer and Monsanto on behalf of the China-based DBN Group, one of the country's largest seed companies. The Mo case was part of the U.S. government's efforts to stanch the rising flow of industrial espionage by Chinese companies -- some with the assistance of the Chinese government itself -- on American companies. And it's not an isolated one. Economic espionage costs U.S. companies billions of dollars a year in lost revenue. As former Attorney General Eric Holder once put it, "There are only two categories of companies affected by trade secret theft: Those that know they've been compromised and those that don't know it yet." Using the story of Mo and of others involved in the case, journalist Mara Hvistendahl uncovers the fascinating and disquieting phenomenon of industrial espionage as China marches toward technological domination. In The Scientist and the Spy, she shines light on U.S. efforts to combat theft of proprietary innovation and technology and delves into the efforts to slow the loss of such secrets to other nations. As technology and innovation become more and more valuable, government agencies like the FBI and companies around the world are growing increasingly concerned -- and are increasingly outspoken about -- the threats posed to Western competitiveness. General Keith Alexander, the ex-director of the National Security Agency, has described Chinese industrial espionage and cyber crimes as "the greatest transfer of wealth in history." The Scientist and the Spy explains how the easy movement of experts and ideas affects development and the important role that espionage plays in innovation, both for the spies and the spied-upon. She also asks whether the current U.S. counter-espionage strategy helps or harms the greater public good. The result is a compelling nonfiction thriller that's also a call to arms on how we should rethink the best ways to safeguard intellectual property"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Mara Hvistendahl.</note>
+  <note type="bibliography">Includes bibliographical references (pages 261-305) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+    <geographicCode authority="marcgac">a-cc---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Federal Bureau of Investigation.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Business intelligence</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Confidential business information</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Spies</topic>
+    <geographic>China</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Agricultural industries</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">HV7561 .H85 2020</classification>
+  <classification authority="ddc" edition="23">364.16/8</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>The scientist and the spy</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Riverhead, 2020</publisher>
+      <edition>1st.</edition>
+    </originInfo>
+    <identifier type="isbn">9780735214309</identifier>
+    <identifier type="local">(DLC) 2019037843</identifier>
+    <name>
+      <namePart>Hvistendahl, Mara,</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780735214286</identifier>
+  <identifier type="isbn" invalid="yes">9780735214309</identifier>
+  <identifier type="lccn">2019037842</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">191011</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607095514.5</recordChangeDate>
+    <recordIdentifier>21241117</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>scientist and the spy</title>
+    <subTitle>a true story of China, the FBI, and industrial espionage</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hvistendahl, Mara,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>1st Edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Riverhead,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2020.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A riveting true story of industrial espionage in which a Chinese-born scientist is convicted of trying to steal U.S. trade secrets, by a finalist for the Pulitzer Prize in nonfiction. In September 2011, sheriff's deputies in Iowa encountered three neatly dressed Asian men at a cornfield that had been leased by Monsanto to grow corn from patented hybrids. What began as a routine inquiry into potential trespassing blossomed into a federal court case that saw one of the men -- Mo Hailong, also known as Robert Mo -- plead guilty to conspiracy to steal trade secrets from U.S. agro-giants DuPont Pioneer and Monsanto on behalf of the China-based DBN Group, one of the country's largest seed companies. The Mo case was part of the U.S. government's efforts to stanch the rising flow of industrial espionage by Chinese companies -- some with the assistance of the Chinese government itself -- on American companies. And it's not an isolated one. Economic espionage costs U.S. companies billions of dollars a year in lost revenue. As former Attorney General Eric Holder once put it, "There are only two categories of companies affected by trade secret theft: Those that know they've been compromised and those that don't know it yet." Using the story of Mo and of others involved in the case, journalist Mara Hvistendahl uncovers the fascinating and disquieting phenomenon of industrial espionage as China marches toward technological domination. In The Scientist and the Spy, she shines light on U.S. efforts to combat theft of proprietary innovation and technology and delves into the efforts to slow the loss of such secrets to other nations. As technology and innovation become more and more valuable, government agencies like the FBI and companies around the world are growing increasingly concerned -- and are increasingly outspoken about -- the threats posed to Western competitiveness. General Keith Alexander, the ex-director of the National Security Agency, has described Chinese industrial espionage and cyber crimes as "the greatest transfer of wealth in history." The Scientist and the Spy explains how the easy movement of experts and ideas affects development and the important role that espionage plays in innovation, both for the spies and the spied-upon. She also asks whether the current U.S. counter-espionage strategy helps or harms the greater public good. The result is a compelling nonfiction thriller that's also a call to arms on how we should rethink the best ways to safeguard intellectual property"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Mara Hvistendahl.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+    <geographicCode authority="marcgac">a-cc---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Federal Bureau of Investigation.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Business intelligence</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Confidential business information</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Spies</topic>
+    <geographic>China</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Agricultural industries</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">HV7561</classification>
+  <classification authority="ddc" edition="23">364.16/8</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>The scientist and the spy</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Riverhead, 2020</publisher>
+      <edition>1st Edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9780735214286</identifier>
+    <identifier type="local">(DLC) 2019037842</identifier>
+    <name>
+      <namePart>Hvistendahl, Mara.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780735214309</identifier>
+  <identifier type="isbn" invalid="yes">9780735214286</identifier>
+  <identifier type="lccn">2019037843</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">191011</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607095540.7</recordChangeDate>
+    <recordIdentifier>21246495</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>last undercover</title>
+    <subTitle>the true story of an FBI agent's dangerous dance with evil</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hamer, Bob.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2017026140">Case studies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2008</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Center Street</namePart>
+    </agent>
+    <dateIssued>c2008</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiii, 351 p., [16] p. of plates : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">A walk toward the beast -- Living in the shadow world -- China White -- The welcoming committee -- Globe-hopping smuggler -- A NAMBLA safety lecture -- The courtroom crapshoot -- Meet the predators -- Working the hood -- Patience is a virtue -- Improvise to survive -- A NAMBLA history lesson -- The murder of Jeffrey Curley -- Sexual addiction -- The fix is in -- Keeping my shirt on -- Half full or half empty -- The most bizarre -- Rub-a-dub-dub -- Enough to go on -- NAMBLA pen-pals -- The Miami NAMBLA conference -- Relaxing with predators -- Leaderless, shirtless, clueless -- Criminal admissions -- Just because you're paranoid -- Six pack abs and a key of coke -- Predators out on the town -- Legoland makes it unanimous -- Age of consent : zero -- Trolling for a three-time offender -- Baiting the hook -- Getting the goods -- How much is too much? -- Swarming to the bait -- Greg Nusca, aka David R. Busby -- Diary of a sexual predator -- My life as a ghostwriter -- Losing it? -- Keeping those plates spinning -- Intensive care -- Final preparations -- Predators tell all -- Springing the trap -- After the arrests -- The trial of Sam Lindblad -- The verdict.</tableOfContents>
+  <note type="statement of responsibility">Bob Hamer.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Hamer, Bob.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Federal Bureau of Investigation.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>North American Man/Boy Love Association.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Undercover operations</topic>
+    <geographic>United States</geographic>
+    <genre>Case studies</genre>
+  </subject>
+  <classification authority="lcc">HV8080.U5 H36 2008</classification>
+  <classification authority="ddc" edition="22">364.15/36</classification>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/toc/ecip087/2007050146.html</url>
+  </location>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0827/2007050146-b.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0827/2007050146-d.html</url>
+  </location>
+  <identifier type="isbn">9781599951010</identifier>
+  <identifier type="isbn">1599951010</identifier>
+  <identifier type="lccn">2007050146</identifier>
+  <identifier type="oclc">184906138</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0827/2007050146-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0827/2007050146-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">071210</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607022727.3</recordChangeDate>
+    <recordIdentifier>15107951</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Agent bishop</title>
+    <subTitle>true stories from an FBI Agent moonlighting as a Mormon bishop</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>McPheters, Mike,</namePart>
+    <namePart type="date">1943-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">utu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2009</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Springville, Utah</placeTerm>
+    </place>
+    <agent>
+      <namePart>CFI</namePart>
+    </agent>
+    <dateIssued>c2009</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiv, 273 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Mike McPheters.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>McPheters, Mike,</namePart>
+      <namePart type="date">1943-</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Federal Bureau of Investigation</namePart>
+    </name>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Church of Jesus Christ of Latter-day Saints</namePart>
+    </name>
+    <topic>Bishops</topic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Government investigators</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Latter Day Saints</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">HV7911.M3885 A3 2009</classification>
+  <classification authority="ddc" edition="22">363.25092 B</classification>
+  <identifier type="isbn">9781599553177</identifier>
+  <identifier type="lccn">2009010071</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">UPB/DLC</recordContentSource>
+    <recordCreationDate encoding="marc">090306</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607030810.7</recordChangeDate>
+    <recordIdentifier>15650129</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>G-man and the diamond king</title>
+    <subTitle>a true FBI crime story of the 1930s</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Plunkett, William E.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ohu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Wilmington, Ohio :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Orange Frazer Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2015]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xviii, 153 pages : illustrations, 26 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">William E. Plunkett.</note>
+  <note type="bibliography">Includes bibliographical references (page 152).</note>
+  <subject authority="lcsh">
+    <topic>Gangsters</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Organized crime</topic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Murder</topic>
+    <topic>Investigation</topic>
+  </subject>
+  <classification authority="lcc">HV6437 .P58 2015</classification>
+  <identifier type="isbn">9781939710260</identifier>
+  <identifier type="lccn">2015934235</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">160105</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607070147.2</recordChangeDate>
+    <recordIdentifier>18926146</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Bloodlines</title>
+    <subTitle>the true story of a drug cartel, the FBI, and the battle for a horse-racing dynasty</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Del Bosque, Melissa,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2017026140">Case studies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ecco, an imprint of HarperCollins Publishers,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2017.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>394 pages ; 24 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Melissa del Bosque.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-mx---</geographicCode>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Trevin&#x303;o Morales, Miguel,</namePart>
+      <namePart type="date">1970-</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Zetas (Drug cartel)</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Federal Bureau of Investigation.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Drug traffic</topic>
+    <geographic>Mexico</geographic>
+    <genre>Case studies</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Drug control</topic>
+    <geographic>United States</geographic>
+    <genre>Case studies</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Organized crime</topic>
+    <geographic>Mexico</geographic>
+    <genre>Case studies</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Money laundering</topic>
+    <geographic>United States</geographic>
+    <genre>Case studies</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Horse racing</topic>
+    <geographic>United States</geographic>
+    <genre>Case studies</genre>
+  </subject>
+  <classification authority="lcc">HV5840.M4 D45 2017</classification>
+  <classification authority="ddc" edition="23">364.1/770973</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Bloodlines</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York, NY : HarperCollins, 2017</publisher>
+      <edition>First edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9780062448491</identifier>
+    <identifier type="local">(DLC) 2017031058</identifier>
+    <name>
+      <namePart>Del Bosque, Melissa, author.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780062448484</identifier>
+  <identifier type="lccn">2017014612</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170622</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607080110.0</recordChangeDate>
+    <recordIdentifier>19754329</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Wanted</title>
+    <subTitle>gentleman bank robber : the true story of Leslie Ibsen Rogge, one of the FBI's most elusive criminals</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Gentleman bank robber</title>
+    <subTitle>the true story of Leslie Ibsen Rogge, one of the FBI's most elusive criminals</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Batty, Dane.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Hillsboro, Or</placeTerm>
+    </place>
+    <agent>
+      <namePart>Nish Pub.</namePart>
+    </agent>
+    <dateIssued>c2010</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v, 211 p. : ill. ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"What do you think of when you hear about someone on the FBI's Most Wanted List? Hardened criminals, without morals or any sense of right and wrong, ready to solve a dispute with a gun, right? But what if things weren't that cut and dried? What if the nice guy you hired to hook up your cable was Number Seven on the FBI's list? Les Rogge looks and acts just like your next-door neighbor. Yet in twenty years he robbed more than 30 banks without firing a shot. Caught and put in jail twice, he escaped - and went sailing around the Caribbean with his wife and dog! In Wanted: Gentleman Bank Robber: The True Story of Leslie Ibsen Rogge, One of the FBI's Most Elusive Criminals, Les details his adventures from Alaska to Antigua, the Chesapeake to Cancun. But it all came to a halt when a fourteen-year-old in Guatemala forced him to turn himself in. Few felons have been as forthcoming about their successes, failures, robbery techniques, passion for sailing vessels... and love for his wife." --Publisher's website.</abstract>
+  <note type="statement of responsibility">Dane Batty.</note>
+  <note type="bibliography">Includes bibliographical references (p. 211).</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+    <geographicCode authority="marcgac">n-us-tx</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Rogge, Leslie Ibsen,</namePart>
+      <namePart type="date">1940-</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Criminals</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Brigands and robbers</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Prisoners</topic>
+    <geographic>Texas</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">HV6248.R64 B38 2010</classification>
+  <classification authority="ddc" edition="22">364.15/52/092</classification>
+  <identifier type="isbn">9780615268453</identifier>
+  <identifier type="isbn">0615268455</identifier>
+  <identifier type="lccn">2009936173</identifier>
+  <identifier type="oclc">681412560</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OQX</recordContentSource>
+    <recordCreationDate encoding="marc">090901</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607032533.4</recordChangeDate>
+    <recordIdentifier>15889264</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Wired</title>
+    <subTitle>the shocking true story of political corruption and the FBI informant who risked everything to expose it</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Caranci, Paul F.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">riu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Glocester, RI :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Stillwater River Publications,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2017]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x, 458 pages : illustrations (black and white) ; 23  cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Paul F. Caranci.</note>
+  <classification authority="lcc">MLCM 2022/43008 (H)</classification>
+  <identifier type="isbn">9781946300027</identifier>
+  <identifier type="isbn">1946300020</identifier>
+  <identifier type="lccn">2017931609</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170119</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607073846.4</recordChangeDate>
+    <recordIdentifier>19456979</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>accidental Picasso thief</title>
+    <subTitle>the true story of a reverse heist, outrunning the FBI, and fleeing the Boston mob</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/n2025017362">
+    <namePart>Rummel, Whit,</namePart>
+    <namePart type="date">1947-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2025017362</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Charney, Noah</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2007016926</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Bloomsbury Academic,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"In 1969, a Picasso painting titled Portrait of a Woman and a Musketeer vanished from Logan International Airport's loading dock in Boston and ended up in the home of Merrill "Bill" Rummel, a forklift operator. Unaware of its contents, Rummel took the crate home, discovering that it contained the painting only later. Not appreciating the art, he hid it in his closet. As the FBI began investigating the missing Picasso, Rummel and his fiance&#x301;e panicked. They panicked further when they learned that the Winter Hill Gang, the Boston mob run by Whitey Bulger, had also learned about the Picasso and was on the hunt for it. Could this accidental Picasso thief avoid both the mob and the FBI? What happened next was a sort of reverse heist. Stealing this painting was easy-it was actually an accident. The tricky part was to devise a foolproof plan to return it without getting arrested or killed. Bill's father, Whitcomb Rummel Sr., a respected figure in Waterville, Maine, devised a plan to return the painting anonymously. He instructed his son, Whit Jr. (co-author of this book), to write an untraceable note, which he signed "Robbin' Hood." The Rummels pulled off this reverse heist, successfully returning the painting. But that wasn't the end of the story. Despite its return, the Picasso's whereabouts remained unclear. Decades later, Whit Rummel Jr., now a filmmaker, hired an investigator to trace the painting. It was found that the painting had been part of a 1971 exhibition in Milwaukee and was owned by Sidney and Dorothy Kohl, prominent art collectors. The current status of the painting remains unknown, but it is presumed to be part of the Kohls' private collection. This story was featured in a New York Times article that went viral. But that only skimmed the surface. This book, co-authored by Whit Rummel Jr. and best-selling author and art crime expert Noah Charney, will tell the full story, while also looking at incidents of art theft in the United States, thus putting this particular, quirky crime into context"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">by Whit Rummel with Noah Charney.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ma</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Picasso, Pablo,</namePart>
+      <namePart type="date">1881-1973</namePart>
+      <nameIdentifier>http://id.loc.gov/resources/hubs/766a63bc-987b-6ac0-1ccc-4b8507ca3628</nameIdentifier>
+    </name>
+    <titleInfo>
+      <title>Portrait of a woman and a musketeer</title>
+    </titleInfo>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art thefts</topic>
+    <geographic>Massachusetts</geographic>
+    <geographic>Boston</geographic>
+  </subject>
+  <classification authority="lcc">ND553.P5 A7825 2025</classification>
+  <classification authority="ddc" edition="23/eng/20250625">364.16/287594</classification>
+  <identifier type="isbn">9798765188262</identifier>
+  <identifier type="isbn" invalid="yes">9798765188279</identifier>
+  <identifier type="isbn" invalid="yes">9798765188286</identifier>
+  <identifier type="lccn">2025019167</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250417</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250630034750.5</recordChangeDate>
+    <recordIdentifier>24160031</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>kid who fooled the FBI</title>
+    <subTitle>the true story of my life as a dentist, developer, banker, philanthropist, collector, connoisseur, etc</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Katzen, Cyrus,</namePart>
+    <namePart type="date">1918-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2008</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States</placeTerm>
+    </place>
+    <agent>
+      <namePart>s.n.]</namePart>
+    </agent>
+    <dateIssued>c2008</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>112 p. : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Cyrus Katzen.</note>
+  <note>"At least mostly true."</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Katzen, Cyrus,</namePart>
+      <namePart type="date">1918-</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Dentists</topic>
+    <geographic>Washington (D.C.)</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Businessmen</topic>
+    <geographic>Washington (D.C.)</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">RK43.K38 A3 2008</classification>
+  <identifier type="lccn">2009287019</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">090210</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607030555.4</recordChangeDate>
+    <recordIdentifier>15618839</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Boys of Birmingham</title>
+    <subTitle>true memoirs of the Grey Ghost, the FBI agent whose team caught Dr. Martin Luther King's murderer</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ryan, P. L.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2009</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">S.l</placeTerm>
+    </place>
+    <agent>
+      <namePart>s.n.,]</namePart>
+    </agent>
+    <dateIssued>c2009</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>lxvii, 281 p. : ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"This book spins the story of the FBI career of William Saucier, known as 'the Grey Ghost,' 'the Sauce,' and 'the Bay City Strangler' in his identity as one of the Boys of Birmingham. That's what the northern, Irish Catholic membership of the FBI office in Birmingham, Alabama was called during the 1960s. The book tells how P. L. Ryan, the daughter of Saucier, and her family had to weather the hot climate and bigoted hostilities of the area, including attacks by the Ku Klux Klan. But the Boys managed to 'spook' the Klan back, as the book recalls many humorous stories about how their FBI work managed to disintegrate the local KKK.  FBI Director J. Edgar Hoover had created the Boys of Birmingham based on comments Dr. King made concerning how the FBI had no black agents, and that the southern FBI was 'sympathetic' to racism. Hoover answered King's complaint by sending northern federal agents down into Birmingham whenever they committed a minor infraction. Becoming one of the 'Boys' was actually considered to be a form of punishment, sending an agent down into 'the Pits of Hell.' But all the Boys eventually developed lifelong friendships as the result of this 'punishment,' with their families becoming very close. The Boys also were ordered to investigate Dr. King during his stays in Birmingham, becoming his 'shadows' and being involved in the infamous Hoover tapes of King's 'indiscretions.' New information about these is told in this book for the first time, as also new information is given concerning the assassination investigation. The book tells how Saucier, as the lead field agent in charge of the Birmingham investigation, and the other Boys locate the identity of James Earl Ray, King's killer. And Saucier himself is the agent who discovers a way to directly locate Ray, which swiftly results in his arrest. Thrilling, gripping and hilarious at times, this book covers the exploits of Saucier and his fellow agents, including one man, the Dallas Duplicator, who's heavily involved in President Kennedy's assassination. He may have been the infamous 'blond man' who picked up the fifth bullet in Dealey Plaza, site of the Kennedy murder and source of the gunfire. This agent was the same one who arrested Lee Harvey Oswald, Kennedy's presumed killer, and this book may also bring some new information concerning that investigation to light"--Product description.</abstract>
+  <note type="statement of responsibility">by P.L. Ryan.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-al</geographicCode>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Saucier, William A.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>King, Martin Luther,</namePart>
+      <namePart type="termsOfAddress">Jr.,</namePart>
+      <namePart type="date">1929-1968</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>King, Martin Luther,</namePart>
+      <namePart type="termsOfAddress">Jr.,</namePart>
+      <namePart type="date">1929-1968</namePart>
+    </name>
+    <topic>Assassination</topic>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Federal Bureau of Investigation</namePart>
+    </name>
+    <topic>Officials and employees</topic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Government investigators</topic>
+    <geographic>Alabama</geographic>
+    <geographic>Birmingham</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Murder</topic>
+    <topic>Investigation</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Civil rights movements</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Racism</topic>
+    <geographic>Alabama</geographic>
+    <geographic>Birmingham</geographic>
+  </subject>
+  <classification authority="lcc">HV7911.S33626 R93 2009</classification>
+  <classification authority="ddc" edition="22">363.25092</classification>
+  <identifier type="isbn">9780615289069</identifier>
+  <identifier type="isbn">0615289061</identifier>
+  <identifier type="lccn">2012358253</identifier>
+  <identifier type="oclc">458313329</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">IHI</recordContentSource>
+    <recordCreationDate encoding="marc">120302</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607045825.5</recordChangeDate>
+    <recordIdentifier>17191928</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>My jihad</title>
+    <subTitle>the true story of an American mujahid's amazing journey from Usama Bin Laden's training camps to counterterrorism with the FBI and CIA</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Collins, Aukai.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ctu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2002</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Guilford, Conn</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lyons Press</namePart>
+    </agent>
+    <dateIssued>c2002</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiii, 257 p. : col. ill., maps ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Aukai Collin.</note>
+  <note>Includes index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Collins, Aukai.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Muslim converts from Christianity</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Jihad</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Islamic fundamentalism</topic>
+  </subject>
+  <classification authority="lcc">BP170.5 .C65 2002</classification>
+  <classification authority="ddc" edition="21">297.5/74/092 B</classification>
+  <identifier type="isbn">1585745650</identifier>
+  <identifier type="isbn">9781585745654</identifier>
+  <identifier type="lccn">2002009858</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0612/2002009858-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020625</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606193522.4</recordChangeDate>
+    <recordIdentifier>12831185</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>American Indian mafia</title>
+    <subTitle>an FBI agent's true story about Wounded Knee, Leonard Peltier, and the American Indian Movement (AIM)</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Trimbach, Joseph H.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Trimbach, John M.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cou</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2008</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Denver, Colo</placeTerm>
+    </place>
+    <agent>
+      <namePart>Outskirts Press</namePart>
+    </agent>
+    <dateIssued>c2008</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>ix, 631 p. : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Joseph H. Trimbach and John M. Trimbach ; [foreword by Richard Two Elk].</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-sd</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Peltier, Leonard.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>American Indian Movement</namePart>
+    </name>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Oglala Indians</topic>
+    <topic>Government relations</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Wounded Knee (S.D.)</geographic>
+    <topic>History</topic>
+    <temporal>Indian occupation, 1973</temporal>
+  </subject>
+  <classification authority="lcc">E99.O3 T75 2008</classification>
+  <location>
+    <url displayLabel="Table of contents" usage="primary display">http://catdir.loc.gov/catdir/toc/fy0803/2007937111.html</url>
+  </location>
+  <identifier type="isbn">9781432707781</identifier>
+  <identifier type="isbn">1432707787</identifier>
+  <identifier type="lccn">2007937111</identifier>
+  <identifier type="oclc">192042830</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">070911</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607021940.9</recordChangeDate>
+    <recordIdentifier>15002091</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Women who talk to the dead</title>
+    <subTitle>the true story of 200 forgotten murder victims and the relentless pursuit of justice by an FBI agent and a Detroit police detective</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/no2014135481">
+    <namePart>Schweit, Katherine W.</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2014135481</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Place of publication not identified] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>82 Stories,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2025]</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>215 pages 23 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">A true story of the largest exhumation of murder victims ever undertaken by the FBI, seeking justice for 200 families. In the shadows of Detroit's abandoned buildings and beneath the soil of county cemeteries lay hundreds of murder victims-buried anonymously, their killers uncharged, their families not knowing why they disappeared. For decades, only decaying police files hinted at what happened to these forgotten cold cases murders. Until two women decided to listen to the dead. Women Who Talk to the Dead chronicles the remarkable journey of Detroit Police Detective Shannon Jones and FBI Special Agent Leslie Larsen. Surrounded by skepticism and bureaucratic roadblocks, these women spearhead Operation UNITED-the largest coordinated exhumation of unidentified murder victims in FBI history. Through rain-soaked cemetery digs, crumbling case files, and bone-filled body bags, Jones and Larsen assemble a team led by female forensic anthropologists, scientists, and investigators who methodically unearthed Detroit's painful past. Their primary goal: to identify the nameless dead and bring closure to families who had spent decades wondering what happened to their loved ones. Their ultimate goal: solve 200 murder cases. Katherine Schweit takes readers inside this unprecedented cold case investigation, revealing: The scientific breakthroughs that allow forensic experts to "hear" what bones can tell us decades after death The emotional toll of searching for answers when everyone else has moved on The bitter reality of which murders are solved and which victims society deems disposable How a small team of dedicated women changed a system that has too often allowed killers to escape justice simply because their victims were poor, marginalized, or forgotten Part forensic procedural, part social justice narrative, this book exposes the tragic consequences when the criminal justice system fails those most vulnerable. It also celebrates the resilience and determination of the law enforcement officers who refuse to let these forgotten victims remain nameless. Some of Detroit's dead have finally reclaimed their identities-but hundreds more still whisper from unmarked graves, waiting for someone to listen.</abstract>
+  <tableOfContents type="Contents">The lady vanishes -- Voices below -- Broken but still good -- Motor City's multiple lives -- Digging on the farm -- He was filleted open -- The harbinger -- The pauper dilemma -- A box castle -- The confusing blessing of DNA -- Who am I, where am I, here I am -- What's dead in the forest? -- Listening to bones -- Paper caskets -- Operation UNITED -- Solving cold case homicides is hard -- Finding Anita -- Shredded files and budget cuts -- Another dead baby -- Babies, bodies, and bones -- Grimace and Cheetos -- The last baby -- Joe Dan Smith -- The numbers game -- Anita's story -- The cheese stands alone.</tableOfContents>
+  <note type="statement of responsibility">Katherine Schweit.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject>
+    <geographicCode authority="marcgac">n-us-mi</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Federal Bureau of Investigation</namePart>
+    </name>
+    <topic>Officials and employees</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Murder</topic>
+    <topic>Investigation</topic>
+    <geographic>Michigan</geographic>
+    <geographic>Detroit</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women detectives</topic>
+    <geographic>Michigan</geographic>
+    <geographic>Detroit</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Cold cases (Criminal investigation)</topic>
+    <geographic>Michigan</geographic>
+    <geographic>Detroit</geographic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh90001487">
+    <topic>Forensic sciences</topic>
+  </subject>
+  <classification authority="lcc">HV6534.D6 S38 2025</classification>
+  <classification authority="ddc" edition="23">363.25092</classification>
+  <identifier type="isbn">9781947635791</identifier>
+  <identifier type="lccn">2025905456</identifier>
+  <identifier type="oclc">1524931535</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">IG#</recordContentSource>
+    <recordCreationDate encoding="marc">251124</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260423140039.4</recordChangeDate>
+    <recordIdentifier>24128063</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>McMillion$</title>
+    <subTitle>the absolutely true story of how an unlikely pair of FBI agents brought down the most supersized fraud in fast food history</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>McMillions</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hernandez, James Lee,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Lazarte, Brian,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <nameIdentifier>https://id.oclc.org/worldcat/entity/E39PCjthKrjG8WQjjbtPTWpRYX</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Grand Central,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2024.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xi, 320 pages ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"In this stranger than fiction story of the massive crime network that rigged the McDonald's monopoly game for decades, unlock new, exclusive interviews and stories that couldn't make it into the HBO docuseries, McMillion$. In March of 2001, Federal prosecutor Mark Devereaux cold-called Rob Holm, the head of security for McDonald's Corporation. Without explanation, Devereaux asked that Holm and several other McDonald's senior executives plan a visit to the Jacksonville, Florida, FBI, and tell no one about their intended destination. It wasn't up for discussion. Upon their arrival, Devereaux watched them closely, looking at body language, checking for tells. To him, they were all potential suspects. Once they were seated in an unremarkable conference room, sealed away in the hyper-secure FBI building, Devereaux began to lay out a shocking conspiracy, one that ran deep into McDonald's most beloved promotions: the Monopoly game. This is where they began to discover from 1989 to 2001, almost every high-value prize winner was actually illegitimate. But how could this happen and who all was behind it? A rookie FBI agent and a brilliant undercover operation led them to one man who brilliantly crafted a near-infallible nationwide conspiracy for fraud. Expanded from the wildly popular HBO docuseries with major new interviews, McMillion$ traces this massive crime, the intricate web of lies that bolstered it, and the tireless work of the FBI agents that unraveled it all. It is a story littered with tragedy: families torn apart, betrayals, financial ruin, and one suspicious car crash. Yet, there are bright spots in the hijinks of the FBI agents and their co-conspirators. Ultimately, it is a story of what happens when the American dream goes very wrong."--Publisher.</abstract>
+  <tableOfContents type="Contents">Before we get started -- Introduction -- "McDonald's Monopoly Fraud?" -- You deserve a break today -- Piece by piece -- Operation final answer -- 'Cause you're just lucky' -- A day at the beach -- Meet the colombos -- Gloria Brown: a real nice lady. You'd like her -- Just call me buddy -- The two Jerrys -- Gloria Brown becomes a millionaire -- Lee Cassano and the $100,000 shake -- The church of fuzzy bunny's -- Lee Cassano spills her secret -- A.J. Glomb can't refuse -- The tale of the larcenous heart -- Who wants to be a millionaire -- Cherchez la femme -- Final winner -- Just the fax -- Scenes from before a bust -- Nobody expects the FBI! -- Aftermath -- Knocked off the front page -- A judge, a showdown, and Doug Matthews and the wonderful french fry suit -- Marvin Braun tests the waters and flushes away a million bucks -- Rules -- The ballad of George Chandler -- Go to jail, do not collect $200 -- Speculating on the informant -- Epilogue: the informant is revealed.</tableOfContents>
+  <note type="statement of responsibility">James Lee Hernandez and Brian Lazarte.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Federal Bureau of Investigation.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Federal Bureau of Investigation</namePart>
+    </name>
+    <topic>Officials and employees</topic>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>McDonald's Corporation.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Fraud investigation</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Swindlers and swindling</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Contests</topic>
+    <topic>Corrupt practices</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">HV8079.F7 H47 2024</classification>
+  <identifier type="isbn">9781538720110</identifier>
+  <identifier type="isbn" invalid="yes">9781538720103</identifier>
+  <identifier type="lccn">2024935037</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240320</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607125555.6</recordChangeDate>
+    <recordIdentifier>23614696</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Defiance</title>
+    <subTitle>or how to succeed in business despite being hounded by the FBI, the KGB, the INS, the Department of homeland security, the Department of justice, Interpol and Mafia hit men : a true story</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>How to succeed in business despite being hounded by the FBI, the KGB, the INS, the Department of homeland security, the Department of justice, Interpol and Mafia hit men</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Konanykhin, Alex.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">vau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Vienna, VA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Renaissance Pub.</namePart>
+    </agent>
+    <dateIssued>2006</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>240 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Alex Konanykhin.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-ru---</geographicCode>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Konanykhin, Alex.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Capitalists and financiers</topic>
+    <geographic>Russia (Federation)</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Millionaires</topic>
+    <geographic>Russia (Federation)</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Russians</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">HC340.12 .K653 2006</classification>
+  <identifier type="lccn">2006931507</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">060724</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607013644.8</recordChangeDate>
+    <recordIdentifier>14464424</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="FBI True"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

@@ -1,0 +1,3957 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>455</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>One piece</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>One piece. English</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Oda, Eiichiro&#x304;,</namePart>
+    <namePart type="date">1975-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Caselman, Lance,</namePart>
+    <role>
+      <roleTerm type="text">adapter</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Nakatani, Andy,</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Action and adventure comics.</genre>
+  <genre authority="lcgft">Manga.</genre>
+  <genre authority="fast">Comic books, strips, etc.</genre>
+  <genre authority="fast">Action and adventure comics.</genre>
+  <genre authority="fast">Graphic novels.</genre>
+  <genre authority="fast">Translations.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2009</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>Shonen Jump Manga Omnibus edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">San Francisco, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>VIZ Media,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2009]-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">jpn</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>volumes : chiefly illustrations ; 19 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Join Monkey D. Luffy and his swashbuckling crew in their search for the ultimate treasure, the One Piece.</abstract>
+  <targetAudience displayLabel="Audience">Rated T for Teen ("recommended for ages 13 and up...contains fantasy violence and tobacco usage).</targetAudience>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">story &amp; art by Eiichiro&#x304; Oda ; English adaptation, Lance Caselman [and others] ; translation, Andy Nakatani [and others].</note>
+  <note>Translator and adapter may vary.</note>
+  <note>Originally published: Tokyo, Japan : SHUEISHA, Inc., 1997.</note>
+  <note>In keeping with the original Japanese format, this book reads from back to front and from right to left.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-ja---</geographicCode>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Luffy, Monkey D.</namePart>
+    </name>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>COMICS &amp; GRAPHIC NOVELS / Manga / Fantasy</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>COMICS &amp; GRAPHIC NOVELS / Manga / Media Tie-In</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00869145">
+    <topic>Comic books, strips, etc</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01064776">
+    <topic>Pirates</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01204082">
+    <geographic>Japan</geographic>
+  </subject>
+  <classification authority="lcc">PN6790.J33 O24413 2009</classification>
+  <classification authority="ddc" edition="23">741.5/952</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Shonen Jump graphic novel</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781421536255</identifier>
+  <identifier type="isbn">1421536250</identifier>
+  <identifier type="isbn">9781421536262</identifier>
+  <identifier type="isbn">1421536269</identifier>
+  <identifier type="isbn">9781421536279</identifier>
+  <identifier type="isbn">1421536277</identifier>
+  <identifier type="isbn">9781421536286</identifier>
+  <identifier type="isbn">1421536285</identifier>
+  <identifier type="isbn">9781421554983</identifier>
+  <identifier type="isbn">1421554984</identifier>
+  <identifier type="isbn">9781421554990</identifier>
+  <identifier type="isbn">1421554992</identifier>
+  <identifier type="isbn">9781421555003</identifier>
+  <identifier type="isbn">142155500X</identifier>
+  <identifier type="isbn">9781421555010</identifier>
+  <identifier type="isbn">1421555018</identifier>
+  <identifier type="isbn">9781421555034</identifier>
+  <identifier type="isbn">1421555034</identifier>
+  <identifier type="isbn">9781421555041</identifier>
+  <identifier type="isbn">1421555042</identifier>
+  <identifier type="isbn">9781421555058</identifier>
+  <identifier type="isbn">1421555050</identifier>
+  <identifier type="isbn">9781421577791</identifier>
+  <identifier type="isbn">1421577798</identifier>
+  <identifier type="isbn">9781421577807</identifier>
+  <identifier type="isbn">1421577801</identifier>
+  <identifier type="isbn">9781421580869</identifier>
+  <identifier type="isbn">1421580861</identifier>
+  <identifier type="isbn">9781421583402</identifier>
+  <identifier type="isbn">1421583402</identifier>
+  <identifier type="isbn">9781421583365</identifier>
+  <identifier type="isbn">1421583364</identifier>
+  <identifier type="isbn">9781421583372</identifier>
+  <identifier type="isbn">1421583372</identifier>
+  <identifier type="isbn">9781421583389</identifier>
+  <identifier type="isbn">1421583380</identifier>
+  <identifier type="isbn">9781421583396</identifier>
+  <identifier type="isbn">1421583399</identifier>
+  <identifier type="isbn">9781421591179</identifier>
+  <identifier type="isbn">1421591170</identifier>
+  <identifier type="isbn">9781421591186</identifier>
+  <identifier type="isbn">1421591189</identifier>
+  <identifier type="isbn">9781421591193</identifier>
+  <identifier type="isbn">1421591197</identifier>
+  <identifier type="isbn">9781421591209</identifier>
+  <identifier type="isbn">1421591200</identifier>
+  <identifier type="isbn">9781421596167</identifier>
+  <identifier type="isbn">1421596164</identifier>
+  <identifier type="isbn">9781421596174</identifier>
+  <identifier type="isbn">1421596172</identifier>
+  <identifier type="isbn">9781421596181</identifier>
+  <identifier type="isbn">1421596180</identifier>
+  <identifier type="isbn">9781421596198</identifier>
+  <identifier type="isbn">1421596199</identifier>
+  <identifier type="isbn">9781974705078</identifier>
+  <identifier type="isbn">1974705072</identifier>
+  <identifier type="isbn">9781974705085</identifier>
+  <identifier type="isbn">1974705080</identifier>
+  <identifier type="isbn">9781974709427</identifier>
+  <identifier type="isbn">1974709426</identifier>
+  <identifier type="isbn">9781974721139</identifier>
+  <identifier type="isbn">1974721132</identifier>
+  <identifier type="isbn">9781974724062</identifier>
+  <identifier type="isbn">1974724069</identifier>
+  <identifier type="isbn">9781974741090</identifier>
+  <identifier type="isbn">1974741095</identifier>
+  <identifier type="isbn">9781974749553</identifier>
+  <identifier type="isbn">197474955X</identifier>
+  <identifier type="isbn">9781974755899</identifier>
+  <identifier type="isbn">1974755894</identifier>
+  <identifier type="isbn">9781974763979</identifier>
+  <identifier type="isbn">1974763978</identifier>
+  <identifier type="isbn">9781974765799</identifier>
+  <identifier type="isbn">1974765792</identifier>
+  <identifier type="lccn">2019295241</identifier>
+  <identifier type="oclc">1013674123</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">CHY</recordContentSource>
+    <recordCreationDate encoding="marc">190228</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260911190113.8</recordChangeDate>
+    <recordIdentifier>20870381</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>One piece</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>One piece. English</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>One piece (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Oda, Eiichiro&#x304;,</namePart>
+    <namePart type="date">1975-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Caselman, Lance,</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Nakatani, Andy,</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Fantasy comics.</genre>
+  <genre authority="lcgft">Pirate comics.</genre>
+  <genre authority="lcgft">Manga.</genre>
+  <genre authority="fast">Graphic novels.</genre>
+  <genre authority="fast">Translations.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2003</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>Shonen Jump manga edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">San Francisco, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>VIZ Media,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2003]-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">jpn</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>volumes : chiefly illustrations ; 19 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">When Monkey D. Luffy accidentally gains the power to stretch like rubber at the cost of never being able to swim again, he and his crew of pirate wannabes set off in search of the "One Piece," the greatest treasure in the world.</abstract>
+  <tableOfContents type="Contents">East blue : v. 1. Romance dawn -- v. 2. Buggy the clown -- v. 3. Don't get fooled again -- v. 4. The black cat pirates -- v. 5. For whom the bell tolls -- v. 6 The oath -- v. 7. The crap-geezer -- v. 8. I won't die -- v. 9. Tears -- v. 10. OK, let's stand up! -- v. 11. The meanest man in the east -- Baroque works : v. 12. The legend begins -- v. 13. It's all right! -- v. 14. Instinct -- v. 15. Straight ahead!!! -- v. 16. Carrying on his will -- v. 17. Hiriluk's cherry blossoms -- v. 18. Ace arrives -- v. 19. Rebellion -- v. 20. Showdown at Alubarna -- v. 21. Utopia -- v. 22. Hope!! -- v. 23. Vivi's adventure.</tableOfContents>
+  <tableOfContents type="Contents">Skypiea : v. 24. People's dreams -- v. 25. The 100 million berry man -- v. 26. Adventure on Kami's Island -- v. 27. Overture -- v. 28. Wyper the berserker -- v. 29. Oratorio -- v. 30. Capriccio -- v. 31. We'll be here -- Water Seven : v. 32. Love Song -- v. 33. Davy back fight!! -- v. 34. The city of water, water seven -- v. 35. Captain -- v. 36. The ninth justice -- v. 37. Tom -- v. 38. Rocketman!! -- v. 39. Scramble -- v. 40. Gear -- v. 41. Declaration of war -- v. 42. Pirates vs. CP9 -- v. 43. Legend of a hero -- v. 44. Let's go back -- v. 45. You have my sympathies.</tableOfContents>
+  <tableOfContents type="Contents">Thriller Bark : v. 46. Adventure on Ghost Island -- v. 47. Cloudy, partly bony -- v. 48. Adventures of oars -- v. 49. Nightmare Luffy -- Sabaody : v. 50. Arriving again -- v. 51. The eleven supernovas -- v. 52. Roger and Rayleigh -- v. 53. Natural born king -- Impel down : v. 54. Unstoppable -- v. 55. A ray of hope -- v. 56. Thank you -- Paramount war : v. 57. Paramount war -- v. 58. The name of this era is "Whitebeard" -- v. 59. The death of Portgaz D. Ace -- v. 60. My little brother.</tableOfContents>
+  <tableOfContents type="Contents">New world : v. 61. Romance dawn for the new world -- v. 62. Adventure on Fish-Man Island -- v. 63. Otohime and tiger -- v. 64. 100,000 vs. 10 -- v. 65. To nothing -- v. 66. The road toward the sun -- v. 67. Cool fight -- v. 68. Pirate alliance -- v. 69. S.A.D. -- v. 70. Enter Doflamingo -- v. 71. Coliseum of scoundrels -- v. 72. Dressrosa's forgotten -- v. 73. Operation dressrosa s.o.p -- v. 74. Ever at your side -- v. 75. Repaying the debt -- v. 76. Just keep going -- v. 77. Smile -- v. 78. Champion of evil  -- v. 79. Lucy!! -- v. 80. Opening declaration -- v. 81. Let's go see the cat viper -- v. 82. The world is restless -- v. 83. Emperor of the sea, Charlotte Linlin -- v. 84. Luffy vs. Sanji -- v. 85. Liar -- v. 86. Emperor assassination plan -- v. 87. Bittersweet -- v. 88. Lion -- v. 89. Bad end musical -- v. 90. Sacred marijoa -- v. 91. Adventure in the land of samurai -- v. 92. Introducing Komurasaki the Oiran -- v. 93. The star of Ebisu -- v. 94. A soldier's dream -- v. 95. Oden's adventure -- v. 96. I am Oden, and I was born to boil -- v. 97. My bible -- v. 98. Vassals of glory -- v. 105. Wano part 16</tableOfContents>
+  <targetAudience displayLabel="Audience">Recommended for ages 13 and up.</targetAudience>
+  <note type="statement of responsibility">story and art by Eiichiro&#x304; Oda ; English adaptation, Lance Caselman ; translation, Andy Nakatani [and others].</note>
+  <note>Translator and adaptor may vary.</note>
+  <note>Originally published: Tokyo, Japan : SHUEISHA, Inc., 1997.</note>
+  <note>In keeping with the original Japanese format, this book reads from back to front and from right to left.</note>
+  <note>Description based on Volume 1.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-ja---</geographicCode>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>COMICS &amp; GRAPHIC NOVELS / Manga / Fantasy</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>COMICS &amp; GRAPHIC NOVELS / Manga / Media Tie-In</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00869145">
+    <topic>Comic books, strips, etc</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01064776">
+    <topic>Pirates</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01204082">
+    <geographic>Japan</geographic>
+  </subject>
+  <classification authority="lcc">PN6790.J33 O2413 2003</classification>
+  <classification authority="ddc" edition="23">741.5/952</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Shonen Jump graphic novel</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781569319017</identifier>
+  <identifier type="isbn">1569319014</identifier>
+  <identifier type="isbn">9781591160571</identifier>
+  <identifier type="isbn">159116057X</identifier>
+  <identifier type="isbn">9781591161844</identifier>
+  <identifier type="isbn">1591161843</identifier>
+  <identifier type="isbn">9781591163374</identifier>
+  <identifier type="isbn">1591163374</identifier>
+  <identifier type="isbn">9781591166153</identifier>
+  <identifier type="isbn">1591166152</identifier>
+  <identifier type="isbn">9781591167235</identifier>
+  <identifier type="isbn">159116723X</identifier>
+  <identifier type="isbn">9781591168522</identifier>
+  <identifier type="isbn">159116852X</identifier>
+  <identifier type="isbn">9781421500751</identifier>
+  <identifier type="isbn">1421500752</identifier>
+  <identifier type="isbn">9781421501918</identifier>
+  <identifier type="isbn">1421501910</identifier>
+  <identifier type="isbn">9781421504063</identifier>
+  <identifier type="isbn">1421504065</identifier>
+  <identifier type="isbn">9781421506630</identifier>
+  <identifier type="isbn">1421506637</identifier>
+  <identifier type="isbn">9781421506647</identifier>
+  <identifier type="isbn">1421506645</identifier>
+  <identifier type="isbn">9781421506654</identifier>
+  <identifier type="isbn">1421506653</identifier>
+  <identifier type="isbn">9781421510910</identifier>
+  <identifier type="isbn">142151091X</identifier>
+  <identifier type="isbn">9781421510927</identifier>
+  <identifier type="isbn">1421510928</identifier>
+  <identifier type="isbn">9781421510934</identifier>
+  <identifier type="isbn">1421510936</identifier>
+  <identifier type="isbn">9781421515113</identifier>
+  <identifier type="isbn">1421515113</identifier>
+  <identifier type="isbn">9781421515120</identifier>
+  <identifier type="isbn">1421515121</identifier>
+  <identifier type="isbn">9781421515137</identifier>
+  <identifier type="isbn">142151513X</identifier>
+  <identifier type="isbn">9781421515144</identifier>
+  <identifier type="isbn">1421515148</identifier>
+  <identifier type="isbn">9781421524290</identifier>
+  <identifier type="isbn">1421524295</identifier>
+  <identifier type="isbn">9781421524306</identifier>
+  <identifier type="isbn">1421524309</identifier>
+  <identifier type="isbn">9781421528441</identifier>
+  <identifier type="isbn">1421528444</identifier>
+  <identifier type="isbn">9781421528458</identifier>
+  <identifier type="isbn">1421528452</identifier>
+  <identifier type="isbn">9781421528465</identifier>
+  <identifier type="isbn">1421528460</identifier>
+  <identifier type="isbn">9781421534428</identifier>
+  <identifier type="isbn">1421534428</identifier>
+  <identifier type="isbn">9781421534435</identifier>
+  <identifier type="isbn">1421534436</identifier>
+  <identifier type="isbn">9781421534442</identifier>
+  <identifier type="isbn">1421534444</identifier>
+  <identifier type="isbn">9781421534459</identifier>
+  <identifier type="isbn">1421534452</identifier>
+  <identifier type="isbn">9781421534466</identifier>
+  <identifier type="isbn">1421534460</identifier>
+  <identifier type="isbn">9781421534473</identifier>
+  <identifier type="isbn">1421534479</identifier>
+  <identifier type="isbn">9781421534480</identifier>
+  <identifier type="isbn">1421534487</identifier>
+  <identifier type="isbn">9781421534497</identifier>
+  <identifier type="isbn">1421534495</identifier>
+  <identifier type="isbn">9781421534503</identifier>
+  <identifier type="isbn">1421534509</identifier>
+  <identifier type="isbn">9781421534510</identifier>
+  <identifier type="isbn">1421534517</identifier>
+  <identifier type="isbn">9781421534527</identifier>
+  <identifier type="isbn">1421534525</identifier>
+  <identifier type="isbn">9781421534534</identifier>
+  <identifier type="isbn">1421534533</identifier>
+  <identifier type="isbn">9781421534541</identifier>
+  <identifier type="isbn">1421534541</identifier>
+  <identifier type="isbn">9781421534558</identifier>
+  <identifier type="isbn">142153455X</identifier>
+  <identifier type="isbn">9781421534565</identifier>
+  <identifier type="isbn">1421534568</identifier>
+  <identifier type="isbn">9781421534572</identifier>
+  <identifier type="isbn">1421534576</identifier>
+  <identifier type="isbn">9781421534589</identifier>
+  <identifier type="isbn">1421534584</identifier>
+  <identifier type="isbn">9781421534596</identifier>
+  <identifier type="isbn">1421534592</identifier>
+  <identifier type="isbn">9781421534602</identifier>
+  <identifier type="isbn">1421534606</identifier>
+  <identifier type="isbn">9781421534619</identifier>
+  <identifier type="isbn">1421534614</identifier>
+  <identifier type="isbn">9781421534626</identifier>
+  <identifier type="isbn">1421534622</identifier>
+  <identifier type="isbn">9781421534633</identifier>
+  <identifier type="isbn">1421534630</identifier>
+  <identifier type="isbn">9781421534640</identifier>
+  <identifier type="isbn">1421534649</identifier>
+  <identifier type="isbn">9781421534657</identifier>
+  <identifier type="isbn">1421534657</identifier>
+  <identifier type="isbn">9781421534664</identifier>
+  <identifier type="isbn">1421534665</identifier>
+  <identifier type="isbn">9781421534671</identifier>
+  <identifier type="isbn">1421534673</identifier>
+  <identifier type="isbn">9781421534688</identifier>
+  <identifier type="isbn">1421534681</identifier>
+  <identifier type="isbn">9781421534695</identifier>
+  <identifier type="isbn">142153469X</identifier>
+  <identifier type="isbn">9781421534701</identifier>
+  <identifier type="isbn">1421534703</identifier>
+  <identifier type="isbn">9781421534718</identifier>
+  <identifier type="isbn">1421534711</identifier>
+  <identifier type="isbn">9781421538501</identifier>
+  <identifier type="isbn">1421538504</identifier>
+  <identifier type="isbn">9781421538518</identifier>
+  <identifier type="isbn">1421538512</identifier>
+  <identifier type="isbn">9781421539263</identifier>
+  <identifier type="isbn">1421539268</identifier>
+  <identifier type="isbn">9781421539591</identifier>
+  <identifier type="isbn">1421539594</identifier>
+  <identifier type="isbn">9781421540856</identifier>
+  <identifier type="isbn">1421540851</identifier>
+  <identifier type="isbn">9781421541440</identifier>
+  <identifier type="isbn">1421541440</identifier>
+  <identifier type="isbn">9781421541969</identifier>
+  <identifier type="isbn">1421541963</identifier>
+  <identifier type="isbn">9781421543079</identifier>
+  <identifier type="isbn">1421543079</identifier>
+  <identifier type="isbn">9781421543291</identifier>
+  <identifier type="isbn">142154329X</identifier>
+  <identifier type="isbn">9781421549798</identifier>
+  <identifier type="isbn">1421549794</identifier>
+  <identifier type="isbn">9781421552378</identifier>
+  <identifier type="isbn">142155237X</identifier>
+  <identifier type="isbn">9781421553719</identifier>
+  <identifier type="isbn">1421553716</identifier>
+  <identifier type="isbn">9781421558813</identifier>
+  <identifier type="isbn">1421558815</identifier>
+  <identifier type="isbn">9781421561431</identifier>
+  <identifier type="isbn">1421561433</identifier>
+  <identifier type="isbn">9781421564609</identifier>
+  <identifier type="isbn">1421564602</identifier>
+  <identifier type="isbn">9781421569451</identifier>
+  <identifier type="isbn">1421569450</identifier>
+  <identifier type="isbn">9781421573441</identifier>
+  <identifier type="isbn">142157344X</identifier>
+  <identifier type="isbn">9781421576831</identifier>
+  <identifier type="isbn">142157683X</identifier>
+  <identifier type="isbn">9781421578675</identifier>
+  <identifier type="isbn">1421578670</identifier>
+  <identifier type="isbn">9781421580296</identifier>
+  <identifier type="isbn">1421580292</identifier>
+  <identifier type="isbn">9781421582603</identifier>
+  <identifier type="isbn">1421582600</identifier>
+  <identifier type="isbn">9781421585147</identifier>
+  <identifier type="isbn">1421585146</identifier>
+  <identifier type="isbn">9781421585840</identifier>
+  <identifier type="isbn">1421585847</identifier>
+  <identifier type="isbn">9781421588155</identifier>
+  <identifier type="isbn">1421588153</identifier>
+  <identifier type="isbn">9781421590240</identifier>
+  <identifier type="isbn">1421590247</identifier>
+  <identifier type="isbn">9781421591599</identifier>
+  <identifier type="isbn">1421591596</identifier>
+  <identifier type="isbn">9781421592695</identifier>
+  <identifier type="isbn">142159269X</identifier>
+  <identifier type="isbn">9781421594330</identifier>
+  <identifier type="isbn">1421594331</identifier>
+  <identifier type="isbn">9781421597003</identifier>
+  <identifier type="isbn">1421597004</identifier>
+  <identifier type="isbn">9781421598208</identifier>
+  <identifier type="isbn">1421598205</identifier>
+  <identifier type="isbn">9781974700424</identifier>
+  <identifier type="isbn">1974700429</identifier>
+  <identifier type="isbn">9781974701414</identifier>
+  <identifier type="isbn">1974701417</identifier>
+  <identifier type="isbn">9781974703784</identifier>
+  <identifier type="isbn">1974703789</identifier>
+  <identifier type="isbn">9781974705214</identifier>
+  <identifier type="isbn">1974705218</identifier>
+  <identifier type="isbn">9781974707003</identifier>
+  <identifier type="isbn">1974707008</identifier>
+  <identifier type="isbn">9781974707010</identifier>
+  <identifier type="isbn">1974707016</identifier>
+  <identifier type="isbn">9781974710157</identifier>
+  <identifier type="isbn">1974710157</identifier>
+  <identifier type="isbn">9781974712557</identifier>
+  <identifier type="isbn">1974712559</identifier>
+  <identifier type="isbn">9781974715374</identifier>
+  <identifier type="isbn">197471537X</identifier>
+  <identifier type="isbn">9781974718139</identifier>
+  <identifier type="isbn">1974718131</identifier>
+  <identifier type="isbn">9781974719990</identifier>
+  <identifier type="isbn">1974719995</identifier>
+  <identifier type="isbn">9781974722891</identifier>
+  <identifier type="isbn">1974722899</identifier>
+  <identifier type="isbn">9781974725199</identifier>
+  <identifier type="isbn">1974725197</identifier>
+  <identifier type="isbn">9781974729005</identifier>
+  <identifier type="isbn">1974729001</identifier>
+  <identifier type="isbn">9781974732173</identifier>
+  <identifier type="isbn">1974732177</identifier>
+  <identifier type="isbn">9781974734207</identifier>
+  <identifier type="isbn">197473420X</identifier>
+  <identifier type="isbn">9781974736553</identifier>
+  <identifier type="isbn">1974736555</identifier>
+  <identifier type="isbn">9781974738700</identifier>
+  <identifier type="isbn">1974738701</identifier>
+  <identifier type="isbn">9781974741298</identifier>
+  <identifier type="isbn">197474129X</identifier>
+  <identifier type="isbn">9781974743278</identifier>
+  <identifier type="isbn">1974743276</identifier>
+  <identifier type="isbn">9781974745869</identifier>
+  <identifier type="isbn">1974745864</identifier>
+  <identifier type="isbn">9781974749799</identifier>
+  <identifier type="isbn">1974749797</identifier>
+  <identifier type="isbn">9781974752225</identifier>
+  <identifier type="isbn">1974752224</identifier>
+  <identifier type="isbn">9781974755905</identifier>
+  <identifier type="isbn">1974755908</identifier>
+  <identifier type="isbn">9781974758968</identifier>
+  <identifier type="isbn">1974758966</identifier>
+  <identifier type="isbn">9781974762286</identifier>
+  <identifier type="isbn">1974762289</identifier>
+  <identifier type="isbn">9781421506647</identifier>
+  <identifier type="isbn">9781974766703</identifier>
+  <identifier type="isbn">9781974771592</identifier>
+  <identifier type="isbn">9781974774586</identifier>
+  <identifier type="lccn">2018299520</identifier>
+  <identifier type="oclc">61111401</identifier>
+  <identifier type="stock number">Viz, C/O Simon &amp; Schuster 100 Front st, Riverside, NJ, USA, 08075-7500</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">JIN</recordContentSource>
+    <recordCreationDate encoding="marc">190129</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20261106193647.0</recordChangeDate>
+    <recordIdentifier>20827442</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>One piece--heroines</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Heroines</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>One piece. English</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Esaka, Jun,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Suwa, Sayaka,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Paul, Stephen</namePart>
+    <namePart type="termsOfAddress">(Translator),</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Oda, Eiichiro&#x304;,</namePart>
+    <namePart type="date">1975-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Action and adventure comics.</genre>
+  <genre authority="lcgft">Short stories.</genre>
+  <genre authority="lcgft">Light novels.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2025</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">San Francisco, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Viz Media,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">jpn</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Join Nami, Robin, Vivi and Perona as they each star in exciting adventures of their own. Nami proves that the shoe must fit for the show to go on, Robin decodes a stone tablet to help Koala and the Revolutionary Army, Vivi gets to the bottom of a mysterious love letter setting the kingdom abuzz, and Perona fights Mihawk for the right to turn a barrel of booze into a sweet treat!"-- Provided by publisher.</abstract>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">written by Jun Esaka ; illustrated by Sayaka Suwa ; translted by Stephen Paul.</note>
+  <note>"Based on One Piece by Eiichiro Oda"</note>
+  <subject authority="lcshac">
+    <topic>Pirates</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Adventure and adventurers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Short stories</topic>
+  </subject>
+  <classification authority="lcc">PZ7.1.E816 On 2025</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>One piece novels</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>One piece--heroines</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>San Francisco, CA : Viz Media, 2025-</publisher>
+    </originInfo>
+    <identifier type="isbn">9781974754519</identifier>
+    <identifier type="local">(DLC) 2024038192</identifier>
+  </relatedItem>
+  <identifier type="isbn">9781974752836</identifier>
+  <identifier type="isbn">9781974755417</identifier>
+  <identifier type="isbn" invalid="yes">9781974754519</identifier>
+  <identifier type="isbn" invalid="yes">9781974756230</identifier>
+  <identifier type="lccn">2024038191</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240829</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607131320.6</recordChangeDate>
+    <recordIdentifier>23850254</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>One easy piece</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Merritt, Don,</namePart>
+    <namePart type="date">1945-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1981</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Coward, McCann &amp; Geoghegan</namePart>
+    </agent>
+    <dateIssued>[1981]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>288 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Don Merritt.</note>
+  <classification authority="lcc">PS3563.E74538 O5 1981</classification>
+  <classification authority="ddc" edition="19">813/.54</classification>
+  <identifier type="isbn">0698111125 :</identifier>
+  <identifier type="isbn">9780698111127</identifier>
+  <identifier type="lccn">81005493</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">810422</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607163218.7</recordChangeDate>
+    <recordIdentifier>4205529</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>One-piece dinners</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Chambers, Mary Davoren Molony,</namePart>
+    <namePart type="date">1864-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown, and company</namePart>
+    </agent>
+    <dateIssued>1924</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>188 p. front., plates. 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Mary D. Chambers...illustrated from photographs.</note>
+  <subject authority="lcsh">
+    <topic>Cooking, American</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>One-dish meals</topic>
+  </subject>
+  <classification authority="lcc">TX737 .C4</classification>
+  <identifier type="lccn">24022443</identifier>
+  <identifier type="oclc">573189</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">730307</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608044853.3</recordChangeDate>
+    <recordIdentifier>9667389</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>One piece--heroines</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Heroines</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>One piece. English</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Esaka, Jun,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Suwa, Sayaka,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Paul, Stephen</namePart>
+    <namePart type="termsOfAddress">(Translator),</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Oda, Eiichiro&#x304;,</namePart>
+    <namePart type="date">1975-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Action and adventure comics.</genre>
+  <genre authority="lcgft">Short stories.</genre>
+  <genre authority="lcgft">Light novels.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2025</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">San Francisco, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Viz Media,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">jpn</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Join Nami, Robin, Vivi and Perona as they each star in exciting adventures of their own. Nami proves that the shoe must fit for the show to go on, Robin decodes a stone tablet to help Koala and the Revolutionary Army, Vivi gets to the bottom of a mysterious love letter setting the kingdom abuzz, and Perona fights Mihawk for the right to turn a barrel of booze into a sweet treat!"-- Provided by publisher.</abstract>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">written by Jun Esaka ; illustrated by Sayaka Suwa ; translted by Stephen Paul.</note>
+  <note>"Based on One Piece by Eiichiro Oda"</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject authority="lcshac">
+    <topic>Pirates</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Adventure and adventurers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Short stories</topic>
+  </subject>
+  <classification authority="lcc">PZ7.1.E816</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>One piece novels</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>One piece--heroine</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>San Francisco, CA : Viz Media, 2025-</publisher>
+    </originInfo>
+    <identifier type="isbn">9781974752836</identifier>
+    <identifier type="local">(DLC) 2024038191</identifier>
+    <name>
+      <namePart>Esaka, Jun.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781974754519</identifier>
+  <identifier type="isbn">9781974755417</identifier>
+  <identifier type="isbn" invalid="yes">9781974752836</identifier>
+  <identifier type="isbn" invalid="yes">9781974756230</identifier>
+  <identifier type="lccn">2024038192</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240829</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607131325.1</recordChangeDate>
+    <recordIdentifier>23851509</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>All in one piece</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Tishy, Cecelia,</namePart>
+    <namePart type="date">1942-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcsh">Psychological fiction.</genre>
+  <genre authority="gsafd">Mystery fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Mysterious Press</namePart>
+    </agent>
+    <dateIssued>2006</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>307 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Cecelia Tishy.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ma</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women detectives</topic>
+    <geographic>Massachusetts</geographic>
+    <geographic>Boston</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Psychics</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Boston (Mass.)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3570.I726 A44 2006</classification>
+  <classification authority="ddc" edition="22">813/.54</classification>
+  <identifier type="isbn">0892967978</identifier>
+  <identifier type="isbn">9780892967971</identifier>
+  <identifier type="lccn">2005023638</identifier>
+  <identifier type="oclc">61295884</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">050815</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606221118.6</recordChangeDate>
+    <recordIdentifier>14074640</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>All in one piece</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Murphy, Jill,</namePart>
+    <namePart type="date">1949-2021</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1987</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Putnam,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1987</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[26] pages : chiefly color illustrations ; 20 x 24 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Four young elephants help their parents get ready to go to a dinner dance.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">written and illustrated by Jill Murphy.</note>
+  <subject authority="lcshac">
+    <topic>Family life</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Elephants</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ7.M9534 Al 1987</classification>
+  <classification authority="ddc" edition="19">[E]</classification>
+  <identifier type="isbn">039921433X :</identifier>
+  <identifier type="lccn">87002516</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">870219</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607151105.2</recordChangeDate>
+    <recordIdentifier>3366348</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo altRepGroup="02" script="Latn">
+    <title>One Piece = Wan Pi&#x304;su</title>
+  </titleInfo>
+  <titleInfo altRepGroup="02" script="CJK">
+    <title>One Piece = &#x30EF;&#x30F3;&#x30D2;&#x309A;&#x30FC;&#x30B9;</title>
+  </titleInfo>
+  <titleInfo type="translated" altRepGroup="03" script="Latn">
+    <title>Wan Pi&#x304;su</title>
+  </titleInfo>
+  <titleInfo type="translated" altRepGroup="03" script="CJK">
+    <title>&#x30EF;&#x30F3;&#x30D2;&#x309A;&#x30FC;&#x30B9;</title>
+  </titleInfo>
+  <name type="personal" usage="primary" altRepGroup="01" script="Latn">
+    <namePart>Oda, Eiichiro&#x304;,</namePart>
+    <namePart type="date">1975-</namePart>
+  </name>
+  <name type="personal" usage="primary" altRepGroup="01" script="CJK">
+    <namePart>&#x5C3E;&#x7530;&#x6804;&#x4E00;&#x90CE;,</namePart>
+    <namePart type="date">1975-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">comic strip</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="local">Boys' manga-Heisei 1989-</genre>
+  <originInfo altRepGroup="04" script="Latn">
+    <place>
+      <placeTerm type="code" authority="marccountry">ja</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1997</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">To&#x304;kyo&#x304;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Shu&#x304;eisha</namePart>
+    </agent>
+    <dateIssued>1997-</dateIssued>
+  </originInfo>
+  <originInfo altRepGroup="04" script="CJK">
+    <place>
+      <placeTerm type="code" authority="marccountry">ja</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1997</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">&#x6771;&#x4EAC;</placeTerm>
+    </place>
+    <agent>
+      <namePart>&#x96C6;&#x82F1;&#x793E;</namePart>
+    </agent>
+    <dateIssued>1997-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">jpn</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v. : chiefly ill. ; 18 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Young Monkey D. Luffy searches the oceans with his Straw Hat Pirates for the world's ultimate treasure, known as One Piece, in order to become the next Pirate King.</abstract>
+  <note type="statement of responsibility" altRepGroup="02" script="Latn">Oda Eiichiro&#x304;.</note>
+  <note type="statement of responsibility" altRepGroup="02" script="CJK">&#x5C3E;&#x7530;&#x6804;&#x4E00;&#x90CE;.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-ja---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Pirates</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Treasure troves</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Adventure and adventurers</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <classification authority="lcc">PN6790.J34 O63 1997</classification>
+  <relatedItem type="series">
+    <titleInfo altRepGroup="05" script="Latn">
+      <title>Jump comics = Janpu komikkusu</title>
+    </titleInfo>
+    <titleInfo altRepGroup="05" script="CJK">
+      <title>Jump comics = &#x30B7;&#x3099;&#x30E3;&#x30F3;&#x30D5;&#x309A;&#x30B3;&#x30DF;&#x30C3;&#x30AF;&#x30B9;</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>ONE PIECE</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>To&#x304;kyo&#x304; : Shu&#x304;eisha, 1997</publisher>
+    </originInfo>
+    <identifier type="local">(OCoLC)663729732</identifier>
+    <name>
+      <namePart>Oda, Eiichiro, 1975-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">4088725093</identifier>
+  <identifier type="isbn">9784088725093</identifier>
+  <identifier type="lccn">2013470488</identifier>
+  <identifier type="oclc">62333654</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">EMU</recordContentSource>
+    <recordCreationDate encoding="marc">140122</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607055814.6</recordChangeDate>
+    <recordIdentifier>18015496</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>One bad apple</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>1 bad apple</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hartley, Peter,</namePart>
+    <namePart type="date">1956-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1984</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Macclesfield, Cheshire</placeTerm>
+    </place>
+    <agent>
+      <namePart>New Playwrights' Network</namePart>
+    </agent>
+    <dateIssued>[1984?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>24, 28, 24 p. : ill. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Peter Hartley. A piece of paper / by Edward Salmon. Party piece / by Jessica Fraser.</note>
+  <subject authority="lcsh">
+    <topic>One-act plays, English</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>English drama</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <classification authority="lcc">PR1259.O5 H37 1984</classification>
+  <classification authority="ddc" edition="19">822/.041/08</classification>
+  <relatedItem>
+    <titleInfo>
+      <title>Piece of paper</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Salmon, Edward.</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem>
+    <titleInfo>
+      <title>Party piece</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Fraser, Jessica.</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Triad (Macclesfield, England)</title>
+      <partNumber>47</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0863190359 (pbk.) :</identifier>
+  <identifier type="isbn">9780863190353</identifier>
+  <identifier type="lccn">84170894</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">840607</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607012522.6</recordChangeDate>
+    <recordIdentifier>1432544</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>One piece of card</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Aspden, George.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1973</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>B. T. Batsford</namePart>
+    </agent>
+    <dateIssued>[1973]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>95 p. (chiefly illus. (part col.)) 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Photos. by Derek Abbott.</note>
+  <subject authority="lcsh">
+    <topic>Paper work</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Models and modelmaking</topic>
+  </subject>
+  <classification authority="lcc">TT870 .A82 1973</classification>
+  <classification authority="ddc">736/.98</classification>
+  <identifier type="isbn">0713423129</identifier>
+  <identifier type="isbn">9780713423129</identifier>
+  <identifier type="lccn">73161677</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">730619</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607140358.4</recordChangeDate>
+    <recordIdentifier>2672686</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>sky in one piece</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Podob, Hannah,</namePart>
+    <namePart type="date">1938-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026142">Personal narratives.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2003</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Princeton, NJ]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Xlibris Corporation</namePart>
+    </agent>
+    <dateIssued>c2003</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>138 p. : ill. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Hannah Podob.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-pl---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Podob, Hannah,</namePart>
+      <namePart type="date">1938-</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Jewish children in the Holocaust</topic>
+    <geographic>Poland</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Holocaust, Jewish (1939-1945)</topic>
+    <geographic>Poland</geographic>
+    <genre>Personal narratives</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Poland</geographic>
+    <topic>Ethnic relations</topic>
+  </subject>
+  <classification authority="lcc">DS135.P63 P6337 2003</classification>
+  <identifier type="isbn">1413424775</identifier>
+  <identifier type="isbn">1413424767</identifier>
+  <identifier type="isbn">9781413424775</identifier>
+  <identifier type="isbn">9781413424768</identifier>
+  <identifier type="lccn">2003095545</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">060106</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606223057.8</recordChangeDate>
+    <recordIdentifier>14220771</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>One piece of card</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Aspden, George.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1973</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Taplinger</namePart>
+    </agent>
+    <dateIssued>[1973]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>95 p. illus. 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Instructions for creating sixteen three-dimensional figures form one piece of stiff paper or light cardboard.</abstract>
+  <note type="statement of responsibility">Photos. by Derek Abbott.</note>
+  <subject authority="lcsh">
+    <topic>Paper work</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Models and modelmaking</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Paper work</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Models and model making</topic>
+  </subject>
+  <classification authority="lcc">TT870 .A82 1973b</classification>
+  <classification authority="ddc">736/.98</classification>
+  <identifier type="isbn">0800858212</identifier>
+  <identifier type="isbn">9780800858216</identifier>
+  <identifier type="lccn">72007792</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">730605</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607170542.9</recordChangeDate>
+    <recordIdentifier>4551142</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>One piece</title>
+    <subTitle>Law's story</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Law's story</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>One piece. English</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1" valueURI="http://id.loc.gov/authorities/names/n2025019220">
+    <namePart>Sakagami, Shusei</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2025019220</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Suwa, Sayaka</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2024046001</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Paul, Stephen</namePart>
+    <namePart type="termsOfAddress">(Translator)</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/trl</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2013122367</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Oda, EiichiroI&#x300;&#x201E;,</namePart>
+    <namePart type="date">1975-</namePart>
+    <role>
+      <roleTerm type="text">creator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/cre</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/nb2007009259</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2018026099">Light novels</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">San Francisco, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Viz Media,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">jpn</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">Traces the beginnings of Trafalgar Law and the formation of the Heart Pirates as he says farewell to his savior and mentor Corazon on Swallow Island and begins his life as a buccaneer.</abstract>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">created by Eiichiro Oda ; written by Shusei Sakagami ; illustrations by Sayaka Suwa ; translation, Stephen Paul.</note>
+  <note>"Based on One Piece by Eiichiro Oda"</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject authority="lcshac">
+    <topic>Pirates</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcshac" xlink:href="http://id.loc.gov/authorities/childrensSubjects/sj96004703">
+    <topic>Adventure and adventurers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.1.S245676</classification>
+  <classification authority="ddc" edition="23/eng/20250430">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Shonen jump</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>One piece novels</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>One piece</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>San Francisco, CA : Viz Media, 2025</publisher>
+    </originInfo>
+    <identifier type="isbn">9781974757725</identifier>
+    <identifier type="local">(DLC) 2025003915</identifier>
+    <name>
+      <namePart>Sakagami, Shusei</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781974760145</identifier>
+  <identifier type="isbn" invalid="yes">9781974757725</identifier>
+  <identifier type="lccn">2025003916</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250430</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607133659.8</recordChangeDate>
+    <recordIdentifier>24178035</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>One piece trading cards</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Francis, Jem,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2027</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Edina :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Abdo Zoom, a division of ABDO,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2027.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Jem Francis.</note>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Trading cards</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9798384943921</identifier>
+  <identifier type="isbn" invalid="yes">9798384944485</identifier>
+  <identifier type="isbn" invalid="yes">9798384944768</identifier>
+  <identifier type="lccn">2026952017</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260915</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260915172236.3</recordChangeDate>
+    <recordIdentifier>in00024899382</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>One piece</title>
+    <subTitle>Law's story</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Law's story</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>One piece. English</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1" valueURI="http://id.loc.gov/authorities/names/n2025019220">
+    <namePart>Sakagami, Shusei</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2025019220</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Suwa, Sayaka</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2024046001</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Paul, Stephen</namePart>
+    <namePart type="termsOfAddress">(Translator)</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/trl</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2013122367</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Oda, Eiichiro&#x304;,</namePart>
+    <namePart type="date">1975-</namePart>
+    <role>
+      <roleTerm type="text">creator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/cre</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/nb2007009259</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/sti" authority="rdacontent">still image</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2018026099">Light novels</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">San Francisco, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Viz Media,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">jpn</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Traces the beginnings of Trafalgar Law and the formation of the Heart Pirates as he says farewell to his savior and mentor Corazon on Swallow Island and begins his life as a buccaneer.</abstract>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">created by Eiichiro Oda ; written by Shusei Sakagami ; illustrations by Sayaka Suwa ; translation, Stephen Paul.</note>
+  <note>"Based on One Piece by Eiichiro Oda"</note>
+  <subject authority="lcshac">
+    <topic>Pirates</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcshac" xlink:href="http://id.loc.gov/authorities/childrensSubjects/sj96004703">
+    <topic>Adventure and adventurers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.1.S245676 On 2025</classification>
+  <classification authority="ddc" edition="23/eng/20250430">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Shonen jump</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>One piece novels</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Online version" displayLabel="Online version">
+    <titleInfo>
+      <title>One piece</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>San Francisco, CA : Viz Media, 2025</publisher>
+    </originInfo>
+    <identifier type="isbn">9781974760145</identifier>
+    <identifier type="local">(DLC) 2025003916</identifier>
+    <name>
+      <namePart>Oda, Eiichiro</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781974757725</identifier>
+  <identifier type="isbn" invalid="yes">9781974760145</identifier>
+  <identifier type="lccn">2025003915</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250430</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607133658.1</recordChangeDate>
+    <recordIdentifier>24177483</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>One piece</title>
+    <subTitle>pirate recipes</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Pirate recipes</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Hirosawa, Yukino,</namePart>
+    <role>
+      <roleTerm type="text">contributor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Paul, Stephen,</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="aat">cookbooks.</genre>
+  <genre authority="fast">Cookbooks</genre>
+  <genre authority="lcgft">Cookbooks.</genre>
+  <genre authority="rvmgf">Livres de cuisine.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>Shonen jump edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">San Francisco, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>VIZ Media,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2021]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">jpn</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>95 pages : chiefly illustrations (some color) ; 27 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"You can't become King of the Pirates on an empty stomach! Monkey D. Luffy has defeated dozens of rival pirates, and that kind of success takes a whole lot of energy! Fortunately, the pirate cook Sanji stands by Luffy's side, ready to support his captain with flaming-hot kicks and piping-hot meals! Hearty and filling, Sanji's recipes are just what you need to find the strength to achieve your goals!"--Page 4 of cover</abstract>
+  <tableOfContents type="Contents">Instantly filling meals -- Hearty! Meat recipes -- Seafood dishes, good for beginners -- Healthy vegetable recipes -- Satifying savory meals -- Refreshing desserts -- Sanji's eye.</tableOfContents>
+  <targetAudience authority="marctarget">adult</targetAudience>
+  <note type="statement of responsibility">by Sanji.</note>
+  <note>"Over 40 recipes for life on the high seas!"--Cover</note>
+  <note>"First published in Japan in 2012 by Shueisha Inc., Tokoy"--Title page verso</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Oda, Eiichiro&#x304;,</namePart>
+      <namePart type="date">1975-</namePart>
+    </name>
+    <titleInfo>
+      <title>One piece</title>
+    </titleInfo>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Cooking</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Food in literature</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Aliments dans la litte&#x301;rature</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Food in literature</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Cooking</topic>
+  </subject>
+  <classification authority="lcc">TX714 .S28254 2021</classification>
+  <classification authority="ddc" edition="23">641.5</classification>
+  <relatedItem otherType="Based on (work):">
+    <titleInfo>
+      <title>One piece</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Oda, Eiichiro&#x304;,</namePart>
+      <namePart type="date">1975-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781974724468</identifier>
+  <identifier type="isbn">1974724468</identifier>
+  <identifier type="lccn">2021935444</identifier>
+  <identifier type="oclc">1240414236</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">210316</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607104859.5</recordChangeDate>
+    <recordIdentifier>21945405</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Broken stone (one piece) I</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Blackburn, Robert Hamilton,</namePart>
+    <namePart type="date">1920-2003</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Lithographs-1970-1980.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1971</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : lithograph ; sheet 48 x 33 cm</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">Rights status not evaluated. For general information see "Copyright and Other Restrictions ...,"</accessCondition>
+  <note>Title transcribed from item.</note>
+  <note>Signed lower right. DLC</note>
+  <classification authority="lcc">FP 3 - RBPW, no. 2032</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>The Robert Blackburn Printmaking Workshop Print Collection (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">2010650130</identifier>
+  </relatedItem>
+  <identifier type="lccn">2024637466</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240730</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607131609.5</recordChangeDate>
+    <recordIdentifier>23893563</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Fragment of unfinished chamber piece--One</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Parris, Robert,</namePart>
+    <namePart type="date">1924-1999</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1960</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">1969</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">n. p</placeTerm>
+    </place>
+    <dateIssued>196-?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[1] l. 32 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">ML96 .P36 no. 9 (Case)</classification>
+  <identifier type="lccn">75760407</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821229</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608030526.4</recordChangeDate>
+    <recordIdentifier>8556213</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>How to grow up in one piece</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Smith, Robert Paul.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1963</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Harper &amp; Row</namePart>
+    </agent>
+    <dateIssued>[c1963]</dateIssued>
+    <edition>[1st ed.]</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>40 p. illus. 22 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PS3537.M752 H6</classification>
+  <classification authority="ddc">817.54</classification>
+  <identifier type="lccn">63020298</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">751126</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607141513.7</recordChangeDate>
+    <recordIdentifier>278912</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>One piece at a time</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cash, Johnny.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Tennessee Three.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1976</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Columbia</namePart>
+    </agent>
+    <dateIssued>p1976</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : analog, 33 1/3 rpm, stereo. ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Let there be country -- One piece at a time -- In a young girl's mind -- Mountain lady -- Michigan city howdy do -- Sold out of flagpoles -- Committed to Parkview -- Daughter of a railroad man -- Love has lost again -- Go on blues.</tableOfContents>
+  <note>Songs, principally by J. Cash.</note>
+  <note>Durations on labels.</note>
+  <note>Notes by J. Cash on container.</note>
+  <note type="performers">Johnny Cash with the Tennessee Three.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Country music</topic>
+    <temporal>1971-1980</temporal>
+  </subject>
+  <classification authority="lcc">Columbia KC 34193</classification>
+  <identifier type="lccn">93710220</identifier>
+  <identifier type="issue number">KC 34193 Columbia</identifier>
+  <identifier type="oclc">4645811</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">TxDa</recordContentSource>
+    <recordCreationDate encoding="marc">930430</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607223653.9</recordChangeDate>
+    <recordIdentifier>5677463</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>One piece at a time</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2000</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">S.l</placeTerm>
+    </place>
+    <agent>
+      <namePart>s.n.</namePart>
+    </agent>
+    <dateIssued>2000?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound cassette</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audiocassette</form>
+    <extent>1 sound cassette : analog.</extent>
+  </physicalDescription>
+  <note>Rick Carson.</note>
+  <note>Brief record.</note>
+  <classification authority="lcc">RYJ 1166</classification>
+  <identifier type="lccn">2003570870</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030304</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606200213.9</recordChangeDate>
+    <recordIdentifier>13110423</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mood piece</title>
+    <subTitle>a play in one act</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Richards, Stanley,</namePart>
+    <namePart type="date">1918-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1947</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">San Francisco</placeTerm>
+    </place>
+    <agent>
+      <namePart>Banner Play Bureau</namePart>
+    </agent>
+    <dateIssued>c1947</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>19 p. 20 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PN6120.A5 R487</classification>
+  <classification authority="ddc">812.5</classification>
+  <identifier type="lccn">48017843</identifier>
+  <identifier type="oclc">19977219</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">890707</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608045733.2</recordChangeDate>
+    <recordIdentifier>9758511</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>One piece</title>
+    <subTitle>color walk</subTitle>
+    <partNumber>2</partNumber>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Color walk 2</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Color walk two</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Oda, Eiichiro&#x304;,</namePart>
+    <namePart type="date">1975-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2011</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>Art of Shonen Jump edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">San Francisco, CA. :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Viz Media,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2011]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">jpn</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>107 pages : chiefly illustrations ; 30 cm + poster and postcard</extent>
+  </physicalDescription>
+  <abstract type="Summary">A collection of art from the manga series One Piece, with commentary by Eiichiro Oda.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Eiichiro Oda.</note>
+  <note>"First published in Japan in 2003 by Shueisha Inc., Tokyo"--Colophon.</note>
+  <note>Includes index.</note>
+  <note>Includes a bonus postcard and poster.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-ja---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Oda, Eiichiro&#x304;,</namePart>
+      <namePart type="date">1975-</namePart>
+    </name>
+    <topic>Themes, motives</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Comic books, strips, etc</topic>
+    <geographic>Japan</geographic>
+    <topic>Technique</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Cartooning</topic>
+    <topic>Technique</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Pirates in art</topic>
+  </subject>
+  <classification authority="lcc">NC1764.5.J3 O32 2011</classification>
+  <identifier type="isbn">9781421541136</identifier>
+  <identifier type="lccn">2018297666</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">181226</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607092213.9</recordChangeDate>
+    <recordIdentifier>20790832</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Applying a one piece facing (Motion picture)</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>McGraw-Hill Book Company.</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">n.p.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>McGraw-Hill Book Co.</namePart>
+    </agent>
+    <dateIssued>1970</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">motion picture</form>
+    <form authority="marcsmd">film reel</form>
+    <form type="media" authority="rdamedia">projected</form>
+    <form type="carrier" authority="rdacarrier">film reel</form>
+    <extent>p. cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Facings (Clothing)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Dressmaking</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sewing</topic>
+  </subject>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Sewing techniques series (Motion picture) set</title>
+      <partNumber>3</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">78706546</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850118</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608035142.3</recordChangeDate>
+    <recordIdentifier>9049958</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>One-piece knits that fit</title>
+    <subTitle>how to knit and crochet one-piece garments</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hubert, Margaret.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Van Nostrand Reinhold</namePart>
+    </agent>
+    <dateIssued>1978</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>143 p., [4] leaves of plates : ill. (some col.) ; 28 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Margaret Hubert; photography by Christopher Hubert.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Knitting</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Crocheting</topic>
+  </subject>
+  <classification authority="lcc">TT825 .H8</classification>
+  <classification authority="ddc">746.4/32</classification>
+  <identifier type="isbn">0442235674 :</identifier>
+  <identifier type="isbn">9780442235673</identifier>
+  <identifier type="lccn">78017516</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">780517</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607145555.2</recordChangeDate>
+    <recordIdentifier>3209983</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>lampshade</title>
+    <subTitle>a Guignol piece in one scene</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Milne, William S.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">onc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1936</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Toronto]</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>S. French (Canada) limited</namePart>
+    </agent>
+    <agent>
+      <namePart>S. French, inc.: [etc., etc.]</namePart>
+    </agent>
+    <dateIssued>c1936</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>19 p. 19 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PR6025.I664 L3 1936</classification>
+  <identifier type="lccn">37032210</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821108</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608040938.1</recordChangeDate>
+    <recordIdentifier>9242260</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Coming of mage ashcan mini</title>
+    <subTitle>Puzzle piece one</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Puzzle piece one</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Clopper, Brian.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Clopper, Michelle.</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mdu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2002</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Damascus, MD :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Teeny Behemoth Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>September 2002.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form authority="marcsmd">regular print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>24 pages : black-and-white illustrations ; 11 x 18 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">A short story of a short wizard.</abstract>
+  <note>Title from indicia.</note>
+  <note>Written and illustrated by Brian Clopper. Edited by Michelle Clopper.</note>
+  <classification authority="lcc">Comic Book 14201</classification>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">171130</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607083451.9</recordChangeDate>
+    <recordIdentifier>20158873</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Shonen Jump's One Piece</title>
+    <subTitle>Grand battle : Prima official game guide</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>One Piece</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Off, Greg.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2005</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Roseville, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Prima Games</namePart>
+    </agent>
+    <dateIssued>c2005</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>89 p. : col. ill. ; 28 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Greg Off, Alicia Ashby</note>
+  <note>"Bonus: One Piece manga from Shonen Jump!"--Cover.</note>
+  <subject authority="lcsh">
+    <topic>Nintendo GameCube video games</topic>
+    <genre>Handbooks, manuals, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>PlayStation 2 video games</topic>
+    <genre>Handbooks, manuals, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Adventure games</topic>
+  </subject>
+  <classification authority="lcc">MLCM 2007/41574</classification>
+  <classification authority="ddc" edition="22">793.93</classification>
+  <identifier type="isbn">9780761552383</identifier>
+  <identifier type="isbn">0761552383</identifier>
+  <identifier type="lccn">2005906993</identifier>
+  <identifier type="oclc">76878133</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0713/2005906993-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BKX</recordContentSource>
+    <recordCreationDate encoding="marc">070327</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607020211.3</recordChangeDate>
+    <recordIdentifier>14785596</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>guide for piece-dyeing</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Reisig, F. W.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>J. Wiley &amp; Sons</namePart>
+    </agent>
+    <dateIssued>1889</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii p., 2 l., 2-109 numb. l. 100 patterns on 5 pl. 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">By F.W. Reisig ... Containing one hundred receipts, with samples.</note>
+  <subject authority="lcsh">
+    <topic>Dyes and dyeing</topic>
+  </subject>
+  <classification authority="lcc">TP897 .R37</classification>
+  <identifier type="lccn">08023867</identifier>
+  <identifier type="oclc">8957622</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821115</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608023329.5</recordChangeDate>
+    <recordIdentifier>8216941</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Kronikel one piece</title>
+    <subTitle>ulasan dan catatan</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Kronikel 1 piece</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Subtitle on cover ;">
+    <title>Sejarah di sebalik manga</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Amir Zayyanid,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">my</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>Edisi pertama, cetakan ketiga.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Kuala Lumpur :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Patriots Publication,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2019</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">may</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>263 pages ; 20 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">History, criticism, and background story of pirates in One piece, a popular manga (comic books) written by Oda Eiichiro&#x304;.</abstract>
+  <note type="statement of responsibility">oleh Amir Zayyanid.</note>
+  <note type="bibliography">Includes bibliographical references (pages 240-254) and index.</note>
+  <note type="language">In Malay.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Oda, Eiichiro&#x304;,</namePart>
+      <namePart type="date">1975-</namePart>
+    </name>
+    <titleInfo>
+      <title>One piece</title>
+    </titleInfo>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Pirates in popular culture</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Pirates</topic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Treasure troves</topic>
+    <topic>History</topic>
+  </subject>
+  <classification authority="lcc">PN6790.J34 O6333 2019</classification>
+  <identifier type="isbn">9789671652831</identifier>
+  <identifier type="lccn">2021314527</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210730</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607110455.1</recordChangeDate>
+    <recordIdentifier>22157562</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>invisible girl</title>
+    <subTitle>a comic piece, in one act</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hook, Theodore Edward,</namePart>
+    <namePart type="date">1788-1841</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Davidson</namePart>
+    </agent>
+    <dateIssued>[n.d.]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>22 p. incl. front. 15 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PR1243 .C8 vol. 40</classification>
+  <classification authority="lcc">PR4803.H2</classification>
+  <identifier type="lccn">21018550</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">840604</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608040444.5</recordChangeDate>
+    <recordIdentifier>9191794</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Recital pieces</title>
+    <subTitle>Original pieces for two performers on one piano</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Oesterle, Louis,</namePart>
+    <role>
+      <roleTerm type="text">ed</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1900</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>G. Schirmer</namePart>
+    </agent>
+    <dateIssued>[c1900]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>115 p. 30 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Piano music (4 hands)</topic>
+  </subject>
+  <classification authority="lcc">M201.O4 R4</classification>
+  <identifier type="lccn">mus01000409</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830302</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608010344.8</recordChangeDate>
+    <recordIdentifier>7253651</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">( </nonSort>
+    <title>That place) Down the road a piece ; One love</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>(That place) Down the road a piece</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>One love</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">19uu</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">United States : </placeTerm>
+    </place>
+    <agent>
+      <namePart>Majestic</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc :  analog, 78 rpm, mono. ;  10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">shellac</form>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">78 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">coarse groove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">mono</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">(That place) Down the road a piece /  Don Raye (Ray McKinley and his orchestra; Ray McKinley, vocal)  (Fox Trot) --  One love /  Rose-Robin (Ray McKinley and his orchestra; Teddy Norman, vocal)  (Fox Trot).</tableOfContents>
+  <note>MARC record derived from legacy system without cataloger review.</note>
+  <note type="performers">Ray McKinley and his orchestra; Ray McKinley, vocal ; Ray McKinley and his orchestra; Teddy Norman, vocal</note>
+  <classification authority="lcc">Majestic 7189</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>(That place) Down the road a piece</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>One love</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025640688</identifier>
+  <identifier type="issue number">7189 Majestic</identifier>
+  <identifier type="matrix number">T- 715 Majestic</identifier>
+  <identifier type="matrix number">T- 714 Majestic</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">260520</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260520203750.7</recordChangeDate>
+    <recordIdentifier>in00024656728</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Papercraft projects with one piece of paper</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>One piece of paper</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Grater, Michael,</namePart>
+    <namePart type="date">1923-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Goode, Geoffrey,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dover</namePart>
+    </agent>
+    <dateIssued>1987</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>117 p. : ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Introduces techniques for making animals, faces, and geometric shapes out of paper.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Michael Grater ; line illustrations by the author ; photographs by Geoffrey Goode.</note>
+  <note>Reprint. Originally published: One piece of paper. London : Mills &amp; Boon, 1963.</note>
+  <subject authority="lcsh">
+    <topic>Paper sculpture</topic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Paper sculpture</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Paper work</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Sculpture</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Handicraft</topic>
+  </subject>
+  <classification authority="lcc">TT870 .G688 1987</classification>
+  <classification authority="ddc" edition="19">736/.98</classification>
+  <identifier type="isbn">0486255042 (pbk.) :</identifier>
+  <identifier type="isbn">9780486255040</identifier>
+  <identifier type="lccn">87019938</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/dover032/87019938.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">870701</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607182202.9</recordChangeDate>
+    <recordIdentifier>533221</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>We are one</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Pieces of a Dream (Musical group)</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1982</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Los Angeles, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Elektra/Asylum Records</namePart>
+    </agent>
+    <dateIssued>p1982</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : analog, 33 1/3 rpm, stereo. ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Don't be sad -- Please don't do this to me -- For Ramsey -- You know I want you -- Mt. Airy groove -- We are one -- When you are here with me -- Pop rock -- Yo frat.</tableOfContents>
+  <note type="statement of responsibility">Pieces of a Dream.</note>
+  <note type="performers">Curtis D. Harmon, drums ; James K. Lloyd, Fender Rhodes, Steinway concert grand, Jupiter 8 synthesizer ; Cedric A. Napoleon, bass, vocals ; with guest artists.</note>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>1981-1990</temporal>
+  </subject>
+  <classification authority="lcc">Elektra 9 60142-1</classification>
+  <identifier type="lccn">93724824</identifier>
+  <identifier type="issue number">60142 Elektra</identifier>
+  <identifier type="oclc">8821547</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OUa</recordContentSource>
+    <recordCreationDate encoding="marc">930915</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607223805.8</recordChangeDate>
+    <recordIdentifier>5690215</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>One piece of fabric</title>
+    <subTitle>a parody comic</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rds., Ryan,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Small Press Expo Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[United States] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ryan Rds.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2024]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form authority="marcsmd">regular print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : black-and-white illustrations ; 22 cm</extent>
+  </physicalDescription>
+  <abstract xmlns:xlink="http://www.w3.org/1999/xlink" type="Summary" xlink:href="https://rdstonowhere.shop/products/one-piece-of-fabric-zine">"Captain Un D. Pants sets sail with the Underpants Pirates in search for the treasure of legend...the 'One Piece of Fabric.'  Making a stop at a near by island for supplies turns into a full on pantry raid when they find out it's an Ol' Navy base, and an encounter a with familiar authority figure, the Dog-Dog Devil Fruit Snack user Admiral Dogman might have this stop delayed a bit."--Author's description, author's store, viewed May 20, 2025.</abstract>
+  <note type="statement of responsibility">by Ryan Rds..</note>
+  <note>Cover title.</note>
+  <note>"Based on works by Eiichiro Oda + Dav Pilkey"--Cover.</note>
+  <note>Date of publication inferred from author's Instagram.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Captain Underpants</namePart>
+      <namePart type="termsOfAddress">(Fictitious character)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Oda, Eiichiro&#x304;,</namePart>
+      <namePart type="date">1975-</namePart>
+    </name>
+    <titleInfo>
+      <title>One piece</title>
+    </titleInfo>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Pirates</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <classification authority="lcc">Comic Book 22569</classification>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250520</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607133907.0</recordChangeDate>
+    <recordIdentifier>24211982</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Altar-piece</title>
+    <subTitle>a play in one act</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Le&#x301;vy, Emmanuel.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1933</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Boston, Mass</placeTerm>
+    </place>
+    <agent>
+      <namePart>H.F.W. Deane &amp; sons</namePart>
+    </agent>
+    <agent>
+      <namePart>The Baker international play bureau</namePart>
+    </agent>
+    <dateIssued>[c1933]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>23 p. 19 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Emmanuel Levy.</note>
+  <classification authority="lcc">PR1273.Z9 L54</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The Year book press series of plays</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">tmp92007156</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">051110</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606222423.3</recordChangeDate>
+    <recordIdentifier>14167010</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Dum</title>
+    <subTitle>a vocal theatre piece for one performer</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Marsh, Roger,</namePart>
+    <namePart type="date">1949-</namePart>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1989</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Novello</namePart>
+    </agent>
+    <dateIssued>c1989</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <extent>8 p. of music ; 30 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Roger Marsh.</note>
+  <note>The performer accompanies himself with various percussion-like props.</note>
+  <note>Texts by various authors.</note>
+  <note>Duration: 10:00.</note>
+  <subject authority="lcsh">
+    <topic>Songs with percussion</topic>
+  </subject>
+  <classification authority="lcc">M1624.8 .M</classification>
+  <identifier type="lccn">92767889</identifier>
+  <identifier type="music publisher">17 0324 Novello</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">920821</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607223448.0</recordChangeDate>
+    <recordIdentifier>5656779</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Concert-piece (Concerto in one movement) for pianoforte and orchestra</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Matthay, Tobias Augustus,</namePart>
+    <namePart type="date">1858-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>G. Ricordi &amp; co.</namePart>
+    </agent>
+    <dateIssued>[n.d.]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>p. fol.</extent>
+  </physicalDescription>
+  <classification authority="lcc">M1011 .M45 Op. 23</classification>
+  <identifier type="lccn">unk84115875</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">841120</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608001729.5</recordChangeDate>
+    <recordIdentifier>6754264</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>pretty piece of business</title>
+    <subTitle>a comedietta in one act</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Morton, Thomas,</namePart>
+    <namePart type="date">1764-1838</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1889</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>H. Roorbach</namePart>
+    </agent>
+    <dateIssued>c1889</dateIssued>
+    <edition>New American ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <extent>26 p. 20 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PR5099.M5 P7 1889</classification>
+  <classification authority="lcc">Microfilm 67732 PR</classification>
+  <identifier type="lccn">12036924</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830202</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608002418.4</recordChangeDate>
+    <recordIdentifier>6827455</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>One piece</title>
+    <subTitle>Ace's story</subTitle>
+    <partNumber>2</partNumber>
+    <partName>New World</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>One piece</title>
+    <subTitle>Ace's story</subTitle>
+    <partNumber>Vol. 2</partNumber>
+    <partName>New World</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>New world</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hamazaki, Tatsuya,</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Oda, Eiichiro&#x304;,</namePart>
+    <namePart type="date">1975-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Paul, Stephen</namePart>
+    <namePart type="termsOfAddress">(Translator),</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">San Francisco, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>VIZ Media, LLC,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2020]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">jpn</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>220 pages : illustrations ; 19 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Portgaz D. Ace flees memories of his secret past by leading his Spade Pirates crew to the New World where he sets his sights on one of the strongest fleets in the ocean, the dreaded Whitebeard Pirates.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">created by Eiichiro Oda ; written by Tatsuya Hamazaki ; [translation, Stephen Paul].</note>
+  <note>"First published in Japan in 2018 by SHUEISHA Inc., Tokyo."</note>
+  <subject authority="lcshac">
+    <topic>Pirates</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Fantasy</topic>
+  </subject>
+  <classification authority="lcc">PZ7.H16926 Ne 2020</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>One piece: Ace's story</title>
+      <partNumber>2</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>One piece : Ace's story. 2, New World</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>San Francisco, CA : VIZ Media, LLC, [2020]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781974718535</identifier>
+    <identifier type="local">(DLC) 2020010049</identifier>
+    <name>
+      <namePart>Hamazaki, Tatsuya.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781974713295</identifier>
+  <identifier type="isbn" invalid="yes">9781974718535</identifier>
+  <identifier type="lccn">2020010048</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">200226</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607101132.1</recordChangeDate>
+    <recordIdentifier>21448031</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Thirty-one pieces for pianoforte selected</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Sinding, Christian,</namePart>
+    <namePart type="date">1856-1941</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1904</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>G. Schirmer</namePart>
+    </agent>
+    <dateIssued>c1904</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>2 v. l. cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">M22.S49 O3</classification>
+  <identifier type="lccn">unk84091636</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">841115</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608035537.1</recordChangeDate>
+    <recordIdentifier>9093719</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mrs. Campbell</title>
+    <subTitle>a one-woman performance piece</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Sawyer-Lauc&#x327;anno, Christopher,</namePart>
+    <namePart type="date">1951-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Pruitt-Spence, Imogene,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Orend, Karl,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Drama.</genre>
+  <genre authority="lcgft">One-act plays.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">fr</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Paris :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Alyscamps Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>November first 2022.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : color illustrations ; 21 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Christopher Lauc&#x327;anno-Sawyer ; art by Imogene Pruitt-Spence ; edited by Karl Orend.</note>
+  <note>"Limited edition of thirty numbered copies, for private distribution"--Colophon</note>
+  <classification authority="lcc">PS3619.A987 M77 2022</classification>
+  <identifier type="lccn">2023406571</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230425</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607121443.5</recordChangeDate>
+    <recordIdentifier>23079980</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Cellular manufacturing</title>
+    <subTitle>one-piece flow for workteams</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Productivity Development Team (Productivity Press)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Portland, OR</placeTerm>
+    </place>
+    <agent>
+      <namePart>Productivity Press</namePart>
+    </agent>
+    <dateIssued>1999</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xviii, 69 p. : ill. ; 26 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">created by the Productivity Development Team.</note>
+  <note type="bibliography">Includes bibliographical references (p. 66-68).</note>
+  <subject authority="lcsh">
+    <topic>Assembly-line methods</topic>
+    <topic>Automation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Manufacturing cells</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Production planning</topic>
+  </subject>
+  <classification authority="lcc">TS178.4 .C45 1999</classification>
+  <classification authority="ddc" edition="21">658.5/1</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Shopfloor series</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">156327213X</identifier>
+  <identifier type="lccn">98050439</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0801/98050439-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">981204</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607101136.7</recordChangeDate>
+    <recordIdentifier>2144935</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>One piece: ace's story, vol. 1</title>
+    <subTitle>&lt;br&gt;</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Bates, Megan,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Oda, Eiichiro,</namePart>
+    <role>
+      <roleTerm type="text">other</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Paul, Stephen</namePart>
+    <namePart type="termsOfAddress">(Translator),</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">San Francisco :</placeTerm>
+    </place>
+    <agent>
+      <namePart>VIZ Media, LLC,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2020.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Washed up on the shores of a deserted island at the edge of the East Blue Sea, two men from different backgrounds unite in their shared thirst for adventure. One of them, Portgaz G. Ace, will follow in his infamous father's footsteps as the fearless captain of a pirate crew. The other, Masked Deuce, becomes the reluctant first member of Ace's Spade Pirates. Survival is not enough for these seafaring buccaneers, as together they seek treasure, excitement, and a route to the New World"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Megan Bates, Eiichiro Oda, Stephen Paul.</note>
+  <identifier type="lccn">2020933561</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">200221</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607101106.6</recordChangeDate>
+    <recordIdentifier>21441028</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>101 snappy fashions</title>
+    <subTitle>oodles of one-piece designs for babies</subTitle>
+  </titleInfo>
+  <titleInfo type="translated">
+    <title>One hundred and one snappy fashions</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>One hundred and one onesies</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Filian, Cathie,</namePart>
+    <namePart type="date">1970-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lark Books</namePart>
+    </agent>
+    <dateIssued>2010</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>176 p. : col. ill. ; 26 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Cathie Filian.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Infants' clothing</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Fancy work</topic>
+  </subject>
+  <classification authority="lcc">TT637 .F55 2010</classification>
+  <classification authority="ddc" edition="22">646.4/06</classification>
+  <identifier type="isbn">9781600594946</identifier>
+  <identifier type="isbn">1600594948</identifier>
+  <identifier type="lccn">2009024456</identifier>
+  <identifier type="oclc">402542877</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">090615</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607031720.0</recordChangeDate>
+    <recordIdentifier>15776495</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Falling apart in one piece</title>
+    <subTitle>one optimist's journey through the hell of divorce</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Morrison, Stacy.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon &amp; Schuster</namePart>
+    </agent>
+    <dateIssued>2010</dateIssued>
+    <edition>1st Simon &amp; Schuster hardcover ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>242 p. ; 25 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Stacy Morrison, the editor-in-chief of "Redbook," tells the emotionally charged story of her divorce and the gift of grace it brought her.</abstract>
+  <tableOfContents type="Contents">We begin at the end -- A partnership is not really a partnership -- You don't get to know why, but ask anyway -- You can handle more than you think (but a little denial helps) -- Anger hides everything you need to feel to get past the anger -- You are not alone, and yes, you are totally alone -- Your child knows more about life than you do (think small) -- Grief is not a mountain, it is a river -- When you accept that you can't be safe, you can be safe -- The answer is a riddle -- The end is the beginning.</tableOfContents>
+  <note type="statement of responsibility">Stacy Morrison.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Morrison, Stacy.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Divorced women</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Divorce</topic>
+  </subject>
+  <classification authority="lcc">HQ814 .M64 2010</classification>
+  <classification authority="ddc" edition="22">306.89/092 B</classification>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1102/2009029759-b.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1102/2009029759-d.html</url>
+  </location>
+  <location>
+    <url displayLabel="Sample text" usage="primary display">http://www.loc.gov/catdir/enhancements/fy1102/2009029759-s.html</url>
+  </location>
+  <identifier type="isbn">9781416595564</identifier>
+  <identifier type="isbn">1416595562</identifier>
+  <identifier type="lccn">2009029759</identifier>
+  <identifier type="oclc">419813149</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1102/2009029759-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1102/2009029759-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">090720</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607032054.4</recordChangeDate>
+    <recordIdentifier>15825642</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Egy vagy ti&#x301;z zongoradarab =</title>
+    <subTitle>One or ten piano piece(s)</subTitle>
+  </titleInfo>
+  <titleInfo type="translated">
+    <title>One or ten piano piece(s)</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>1 or 10 piano piece(s)</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hollo&#x301;s, Ma&#x301;te&#x301;,</namePart>
+    <namePart type="date">1954-</namePart>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">hu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Budapest</placeTerm>
+    </place>
+    <agent>
+      <namePart>Akkord Music Publishers</namePart>
+    </agent>
+    <dateIssued>c1998</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <extent>11 p. of music ; 30 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Hollo&#x301;s, Ma&#x301;te&#x301;.</note>
+  <note>Caption title.</note>
+  <note>Imprint label on cover: London : R. Schauer.</note>
+  <subject authority="lcsh">
+    <topic>Piano music</topic>
+  </subject>
+  <classification authority="lcc">M25 .H</classification>
+  <identifier type="lccn">2003450293</identifier>
+  <identifier type="music plate">A-1037 Akkord Music Publishers</identifier>
+  <identifier type="oclc">42460424</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">KOM</recordContentSource>
+    <recordCreationDate encoding="marc">990930</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606201122.5</recordChangeDate>
+    <recordIdentifier>13200614</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Lee Lozano</title>
+    <subTitle>Dropout piece</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lehrer-Graiwer, Sarah,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Afterall Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2014.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>112 pages : illustrations ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Sarah Lehrer-Graiwer.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Lozano, Lee,</namePart>
+      <namePart type="date">1930-1999</namePart>
+    </name>
+    <titleInfo>
+      <title>Dropout piece</title>
+    </titleInfo>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Lozano, Lee,</namePart>
+      <namePart type="date">1930-1999</namePart>
+    </name>
+    <topic>Criticism and interpretation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Conceptual art</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">N6537.L69 A63 2014</classification>
+  <classification authority="ddc" edition="23">759.13</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>One work</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">1846381320</identifier>
+  <identifier type="isbn">9781846381324</identifier>
+  <identifier type="isbn">1846381312</identifier>
+  <identifier type="isbn">9781846381317</identifier>
+  <identifier type="lccn">2013388337</identifier>
+  <identifier type="oclc">861323142</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDXCP</recordContentSource>
+    <recordCreationDate encoding="marc">140523</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060851.0</recordChangeDate>
+    <recordIdentifier>18161652</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="One Piece"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

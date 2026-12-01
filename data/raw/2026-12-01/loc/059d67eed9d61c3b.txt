@@ -1,0 +1,3321 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>143250</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Generation 2 generation</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Generation to generation</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Generation two generation</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">tnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1992</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Nashville, Tenn</placeTerm>
+    </place>
+    <agent>
+      <namePart>Benson</namePart>
+    </agent>
+    <dateIssued>&#x2117;1992</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">From generation 2 generation / Benson artists (4:00) -- A father that I could never outgrow / Larnelle &amp; his children (3:59) -- Who do you love the best? / Matthew Ward &amp; his daughter (3:48) -- A simple song of praise / Glad &amp; the Children of Compassion (4:26) -- Family / Fred Hammon &amp; his mother (5:23) -- Built on amazing grace / 4Him &amp; their fathers (4:45) -- Train up your children / Dallas Holm &amp; his family (3:55) -- Learning to pray / Kelly Nelson Thompson and her husband (3:29) -- Serving Jesus / Billy &amp; Sarah Gaines and their children (4:50) -- Carry on / Dana Key &amp; his father (5:50).</tableOfContents>
+  <note>Compact disc.</note>
+  <note>Executive producer, Vince Wilcox.</note>
+  <note>Lyrics on container insert.</note>
+  <note type="performers">Various artists.</note>
+  <subject authority="lcsh">
+    <topic>Gospel music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Contemporary Christian music</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00876620">
+    <topic>Contemporary Christian music</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00945026">
+    <topic>Gospel music</topic>
+  </subject>
+  <classification authority="lcc">SDC 93286</classification>
+  <classification authority="ddc">781.71</classification>
+  <identifier type="lccn">2018617341</identifier>
+  <identifier type="issue number">84418-2887-2 Benson</identifier>
+  <identifier type="issue number">DIDX 013277 Benson</identifier>
+  <identifier type="oclc">26992240</identifier>
+  <identifier type="upc">084418288724</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">EXR</recordContentSource>
+    <recordCreationDate encoding="marc">180213</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607085147.3</recordChangeDate>
+    <recordIdentifier>20356544</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Generation unto generation</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Sone, Fayth.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">txu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">San Antonio, Tex</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Naylor company</namePart>
+    </agent>
+    <dateIssued>1940</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xii, 258 p. front. 21 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Allen family.</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">PZ3.S6987 Ge</classification>
+  <identifier type="lccn">41002816</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821217</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608032649.8</recordChangeDate>
+    <recordIdentifier>8785563</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Generation generation</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Live sound recordings.</genre>
+  <genre authority="lcgft">Filmed performances.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2011</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Los Alamitos, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Cottonwood Church Music</namePart>
+    </agent>
+    <dateIssued>p2011</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videodisc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in. + 1 videodisc (DVD : sd., col. ; 4 3/4 in.)</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">CD. Rejoice (He has set us free) -- You gave me life -- Good enough -- At your feet -- Be Thou exalted -- Savior, like a shepherd lead us -- O the love -- God is love -- Satisfy -- Scar of my Savior -- Song of worship -- Faith will -- Send Your fire -- All in -- Such a time.</tableOfContents>
+  <tableOfContents type="Contents">DVD. Rejoice (He has set us free) -- You gave me life -- Faith will -- My God is love -- Satisfy -- At Your feet -- Send Your fire -- Message 1 -- Message 2.</tableOfContents>
+  <note type="statement of responsibility">Cottonwood Church.</note>
+  <note>Compact disc accompanied by DVD.</note>
+  <note>Brief record.</note>
+  <note type="performers">Various performers.</note>
+  <note type="venue">Recorded at Cottonwood Church, Los Alamitos, Calif.</note>
+  <subject authority="lcsh">
+    <topic>Contemporary Christian music</topic>
+  </subject>
+  <classification authority="lcc">SDC 18835</classification>
+  <identifier type="lccn">2012624722</identifier>
+  <identifier type="upc">030955099538</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">121015</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607052012.7</recordChangeDate>
+    <recordIdentifier>17494750</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Generation generation</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2011</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Los Alamitos, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Cottonwood Church Music</namePart>
+    </agent>
+    <dateIssued>[2011]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>sound discs : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Rejoice (he has set us free) -- You gave me life -- Good enough -- At your feet -- Be thou exalted -- Savior, like a shepherd lead us -- O the love -- God is love -- Satisfy -- Scar of my Savior -- Song of worship -- Faith will -- Send your fire -- All in -- Such a time.</tableOfContents>
+  <note>Recordable compact discs.</note>
+  <note>Brief record.</note>
+  <note type="performers">Various unidentified performers.</note>
+  <subject authority="lcsh">
+    <topic>Contemporary Christian music</topic>
+  </subject>
+  <classification authority="lcc">ICD 81853</classification>
+  <identifier type="lccn">2017626575</identifier>
+  <identifier type="upc">030955099538</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170630</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607080201.5</recordChangeDate>
+    <recordIdentifier>19765639</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>From generation to generation</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Brown, Calvin S. (Calvin Smith),</namePart>
+    <namePart type="date">1866-1945</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>[Printed by Remington printing co.]</namePart>
+    </agent>
+    <dateIssued>1898</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <extent>15 p. 17 cm.</extent>
+  </physicalDescription>
+  <note type="additional physical form">Also available in digital form.</note>
+  <classification authority="lcc">PS3503.R785 F7 1898</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.gdc/scd0001.0018602333A</url>
+  </location>
+  <identifier type="lccn">30032672</identifier>
+  <identifier type="hdl">hdl:loc.gdc/scd0001.0018602333A</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830107</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606155138.7</recordChangeDate>
+    <recordIdentifier>10153561</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>From generation to generation</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Luce, Mary Helen (Adams),</namePart>
+    <namePart type="termsOfAddress">Mrs.,</namePart>
+    <namePart type="date">1873-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1928</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Cambridge, Mass</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Cosmos press, inc.</namePart>
+    </agent>
+    <dateIssued>[c1928]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>4 p. l., 5-100 p. front. (port.) 18 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Adams family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Adams, Charles Langdon,</namePart>
+      <namePart type="date">1845-1911</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">CS71.A2  1928a</classification>
+  <identifier type="lccn">28011577</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830103</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608023848.1</recordChangeDate>
+    <recordIdentifier>8272585</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>From generation to generation</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Neil, Julia Evans Stone</namePart>
+    <namePart type="date">1843.-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ohu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1915</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Columbus, Ohio</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Champlin press</namePart>
+    </agent>
+    <dateIssued>1915]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>131 p. front., ports. 26 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Neil, Henry M. (Henry Moore),</namePart>
+      <namePart type="date">1832-</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Neale family (Alan Neil, 1765-1806)</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Mallon family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Slayton family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Bargar family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Chapin family.</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">CS71.N345 1915</classification>
+  <identifier type="lccn">16023003</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821229</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608044702.7</recordChangeDate>
+    <recordIdentifier>9647813</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>From generation to generation</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Churchill, Herman,</namePart>
+    <namePart type="date">1869-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">riu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1925</dateIssued>
+    <dateIssued encoding="marc" point="end">1935</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Kingston</placeTerm>
+    </place>
+    <agent>
+      <namePart>R. I.</namePart>
+    </agent>
+    <dateIssued>1925-35</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>2 v. in 1. mounted ports., 2 fold. geneal. tab. 28 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Churchill family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Boyce family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Langston family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Miller family.</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">CS71.C563 1935</classification>
+  <identifier type="lccn">41038318</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821229</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607230542.2</recordChangeDate>
+    <recordIdentifier>5979617</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>From generation to generation</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ballard, Ellis Ames,</namePart>
+    <namePart type="date">1861-1938</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Ballard, Nina Schwefel.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Walker, Mary Augusta,</namePart>
+    <namePart type="date">1834-1918</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Walker, Lucy Ames,</namePart>
+    <namePart type="date">1801-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Ballard, Alice Walker,</namePart>
+    <namePart type="date">1837-1928</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Schwefel, Sella Fowler,</namePart>
+    <namePart type="date">1842-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">meu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Portland, Maine</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Mosher Press</namePart>
+    </agent>
+    <dateIssued>1928</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 99 p., [4] leaves of plates : ports. ; 20 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Aunt Augusta's story -- Grandmother Ballard's story -- Grandmother Ballard's verse -- Grandmother Schwefel's story.</tableOfContents>
+  <note>Edition of 100 copies.</note>
+  <note>Family reminiscences compiled by Ellis Ames Ballard and Nina Schwefel Ballard. "Aunt Augusta's story" is an account of the Ames Family as told by Lucy Walker and recorded by her daughter, Mary Augusta Walker.--Foreword.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Ames family.</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">CS71.A5 1928</classification>
+  <identifier type="lccn">45026012</identifier>
+  <identifier type="oclc">18603669</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">881013</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606155728.2</recordChangeDate>
+    <recordIdentifier>10212542</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Generation to generation</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Lewis Family (Bluegrass musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="marcmuscomp" type="musical composition">bg-gm</genre>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">tnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1986</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Nashville, Tenn</placeTerm>
+    </place>
+    <agent>
+      <namePart>RiverSong</namePart>
+    </agent>
+    <dateIssued>p1986</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : analog, 33 1/3 rpm, stereo. ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Lord, I wanna thank you (2:01) -- Maybe when the sun comes up (3:09) -- When the wagon was new (2:59) -- He'll come walking on the water (2:21) -- The whale swallowed Jonah (3:19) -- I'm gonna praise the Lord (2:29) -- If Jesus is a stranger (2:42) -- Walkin' in God's sunshine (2:36) -- Going to live in green pastures (3:48) -- Ain't gonna let nothin' get me down (2:28).</tableOfContents>
+  <note type="statement of responsibility">the Lewis Family.</note>
+  <subject authority="lcsh">
+    <topic>Bluegrass music</topic>
+    <temporal>1981-1990</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Gospel music</topic>
+  </subject>
+  <classification authority="lcc">RiverSong RO-3966</classification>
+  <identifier type="lccn">95780200</identifier>
+  <identifier type="issue number">RO-3966 RiverSong</identifier>
+  <identifier type="oclc">20030394</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">NR</recordContentSource>
+    <recordCreationDate encoding="marc">890719</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607224427.9</recordChangeDate>
+    <recordIdentifier>5755227</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Generation to generation</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Papel, Stan,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Eugene :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Luminare Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2020.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Stan Papel.</note>
+  <identifier type="isbn">9781643884295</identifier>
+  <identifier type="isbn">9781643884301</identifier>
+  <identifier type="lccn">2020917374</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">200905</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607103111.3</recordChangeDate>
+    <recordIdentifier>21709297</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Generation to generation</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Martz, Sandra.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Coe, Shirley,</namePart>
+    <namePart type="date">1956-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Watsonville, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Papier-Mache Press</namePart>
+    </agent>
+    <dateIssued>c1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>192 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">edited by Sandra Martz and Shirley Coe.</note>
+  <subject authority="lcsh">
+    <topic>Intergenerational relations</topic>
+    <topic>Literary collections</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>American literature</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <classification authority="lcc">PS509.I57 G46 1998</classification>
+  <classification authority="ddc" edition="21">810.8/0355</classification>
+  <identifier type="isbn">1576010724</identifier>
+  <identifier type="isbn">1576010732</identifier>
+  <identifier type="isbn">9781576010723</identifier>
+  <identifier type="isbn">9781576010730</identifier>
+  <identifier type="lccn">98005395</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">980127</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606181641.5</recordChangeDate>
+    <recordIdentifier>1196602</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>De ge&#x301;ne&#x301;ration en ge&#x301;ne&#x301;ration</title>
+    <subTitle>Ge&#x301;nier</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Ge&#x301;nier</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cayer, Roger,</namePart>
+    <namePart type="date">1939-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">onc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2005</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Saint-Albert, Ont</placeTerm>
+    </place>
+    <agent>
+      <namePart>[R. Cayer]</namePart>
+    </agent>
+    <dateIssued>[2005]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>268 p. : chiefly ill. ; 29 cm.</extent>
+  </physicalDescription>
+  <note>"Rassemblement international des Ge&#x301;nier a&#x300; St-Albert, Ontario, du 12 au 14 aou&#x302;t 2005."</note>
+  <note>Written and compiled by Roger Cayer.</note>
+  <note>Errata sheet inserted.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-cn-on</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ge&#x301;nier family</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>St-Albert (Ont.)</geographic>
+    <genre>Genealogy</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Canada</geographic>
+    <genre>Genealogy</genre>
+  </subject>
+  <classification authority="lcc">CS90 .G4216 2005</classification>
+  <classification authority="ddc" edition="22">929/.20971</classification>
+  <identifier type="isbn">0969782225</identifier>
+  <identifier type="isbn">9780969782223</identifier>
+  <identifier type="lccn">2006411712</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">060602</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607013133.6</recordChangeDate>
+    <recordIdentifier>14400928</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>From generation to generation</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Tomasov, Agnes,</namePart>
+    <namePart type="date">1930-</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Azrieli Foundation.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026142">Personal narratives.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">onc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Toronto]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Azrieli Foundation</namePart>
+    </agent>
+    <dateIssued>c2010</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xxxvi, 187 p. : ill., geneal. table, maps ; 23 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Agnes Tomasov's sweeping memoir of life under two totalitarian regimes is an extraordinary tale of courage, love and hope in the face of tragedy.</abstract>
+  <note type="statement of responsibility">Agnes Tomasov.</note>
+  <note>Includes maps on cover linings.</note>
+  <note type="bibliography">Includes bibliographical references (p. xxix) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-xo---</geographicCode>
+    <geographicCode authority="marcgac">n-cn---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Tomasov, Agnes,</namePart>
+      <namePart type="date">1930-</namePart>
+    </name>
+  </subject>
+  <subject authority="rvm">
+    <name type="personal">
+      <namePart>Tomasov, Agnes,</namePart>
+      <namePart type="date">1930-</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Jews</topic>
+    <geographic>Slovakia</geographic>
+    <geographic>Bardejov</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Holocaust, Jewish (1939-1945)</topic>
+    <geographic>Slovakia</geographic>
+    <genre>Personal narratives</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Jewish children in the Holocaust</topic>
+    <geographic>Slovakia</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Holocaust survivors</topic>
+    <geographic>Canada</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Political persecution</topic>
+    <geographic>Czechoslovakia</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Defectors</topic>
+    <geographic>Canada</geographic>
+  </subject>
+  <subject authority="csh">
+    <topic>Slovak Canadians</topic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Holocauste, 1939-1945</topic>
+    <geographic>Slovaquie</geographic>
+    <genre>Re&#x301;cits personnels</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Enfants juifs pendant l'Holocauste</topic>
+    <geographic>Slovaquie</geographic>
+    <genre>Biographies</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Survivants de l'Holocauste</topic>
+    <geographic>Canada</geographic>
+    <genre>Biographies</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Canadiens d'origine slovaque</topic>
+    <genre>Biographies</genre>
+  </subject>
+  <classification authority="lcc">DS135.S553 T66 2010</classification>
+  <classification authority="ddc" edition="22">940.53/18092</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Azrieli series of Holocaust survivor memoirs</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">1897470193</identifier>
+  <identifier type="isbn">9781897470190</identifier>
+  <identifier type="lccn">2010680892</identifier>
+  <identifier type="oclc">648388208</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">CaOTBNC</recordContentSource>
+    <recordCreationDate encoding="marc">110720</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607043556.1</recordChangeDate>
+    <recordIdentifier>16881692</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>From generation to generation</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cohon, Beryl D. (Beryl David),</namePart>
+    <namePart type="date">1898-1976</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1951</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>B. Humphries</namePart>
+    </agent>
+    <dateIssued>[c1951]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>133 p. 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">with a pref. by Samuel S. Cohon.</note>
+  <subject authority="lcsh">
+    <topic>Jewish sermons, American</topic>
+  </subject>
+  <classification authority="lcc">BM740 .C63</classification>
+  <classification authority="ddc">296.42</classification>
+  <identifier type="lccn">52008905</identifier>
+  <identifier type="oclc">6032067</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">800228</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607235408.7</recordChangeDate>
+    <recordIdentifier>6501178</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>From generation to generation--</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Chanin, Harry.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1984</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">San Jose, Calif</placeTerm>
+    </place>
+    <agent>
+      <namePart>Caislan Press</namePart>
+    </agent>
+    <dateIssued>c1984</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>191 p. : ill., ports. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Harry Chanin.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ny</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Chanin, Harry.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Jews</topic>
+    <geographic>New York (State)</geographic>
+    <geographic>New York</geographic>
+    <topic>Biography</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>New York (N.Y.)</geographic>
+    <topic>Biography</topic>
+  </subject>
+  <classification authority="lcc">F128.9.J5 C48 1984</classification>
+  <classification authority="ddc" edition="19">974.7/1004924</classification>
+  <identifier type="isbn">093744409X (pbk.) :</identifier>
+  <identifier type="lccn">83072656</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830815</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607150427.6</recordChangeDate>
+    <recordIdentifier>3298367</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>From generation to generation</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Noel, Augusta,</namePart>
+    <namePart type="termsOfAddress">Lady,</namePart>
+    <namePart type="date">1838-1902</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Gore, John,</namePart>
+    <role>
+      <roleTerm type="text">ed</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1929</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Frederick A. Stokes Co.</namePart>
+    </agent>
+    <dateIssued>[1929]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiii, [l], 15-416 p. geneal. tab. 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Lady Augusta Noel.</note>
+  <note>"Printed in Great Britain."</note>
+  <classification authority="lcc">PZ3.N679 Fr</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Half-title: The rescue series. [vi]</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">30012152</identifier>
+  <identifier type="oclc">4550650</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">790115</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606155129.4</recordChangeDate>
+    <recordIdentifier>10151711</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>From generation to generation</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Irving, Margaret,</namePart>
+    <namePart type="date">1880-</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>YA Pamphlet Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1913</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Bookery Pub. Co.</namePart>
+    </agent>
+    <dateIssued>c1913</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) ; 16 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Margaret Irving.</note>
+  <classification authority="lcc">YA 23821</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The Bookery live-wire series</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">96200905</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960926</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175759.7</recordChangeDate>
+    <recordIdentifier>1174203</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>From generation to generation</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Mainzer, Martin,</namePart>
+    <namePart type="date">1915-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1983</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Winnetka, Ill.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>M. Mainzer</namePart>
+    </agent>
+    <dateIssued>1983-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v. &lt;1   &gt; : ill. ; 22 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Incomplete contents">1. The family of Marx-Cohn, traced from the mid-16th century to the close of the 18th century.</tableOfContents>
+  <note type="statement of responsibility">by Martin Mainzer.</note>
+  <note type="bibliography">Bibliography: v. 1, p. 56-61.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+    <geographicCode authority="marcgac">e-gx---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Marks family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Cohen family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Germany</geographic>
+    <topic>Genealogy</topic>
+  </subject>
+  <classification authority="lcc">CS629 .M347 1983</classification>
+  <classification authority="ddc" edition="19">929/.2/0943</classification>
+  <identifier type="lccn">87116361</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">870226</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607134021.8</recordChangeDate>
+    <recordIdentifier>2426015</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>From generation to generation</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Eisenstadt, S. N. (Shmuel Noah),</namePart>
+    <namePart type="date">1923-2010</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nju</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2003</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New Brunswick, NJ</placeTerm>
+    </place>
+    <agent>
+      <namePart>Transaction</namePart>
+    </agent>
+    <dateIssued>c2003</dateIssued>
+    <edition>3rd ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xviii, 425 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Shmuel N. Eisenstadt.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Age groups</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Youth</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Intergenerational relations</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Conflict of generations</topic>
+  </subject>
+  <classification authority="lcc">HM721 .E57 2003</classification>
+  <classification authority="ddc" edition="21">305.2</classification>
+  <identifier type="isbn">0765809710</identifier>
+  <identifier type="isbn">9780765809711</identifier>
+  <identifier type="lccn">2002075478</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020606</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606193302.5</recordChangeDate>
+    <recordIdentifier>12805377</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Generation</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Porter, Don,</namePart>
+    <namePart type="date">1912-1997</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Cowan, Jerome,</namePart>
+    <namePart type="date">1897-1972</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Hebert, Fred.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Saks, Gene,</namePart>
+    <namePart type="date">1921-2015</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Goodhart, William,</namePart>
+    <namePart type="date">1925-1999</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>National Theatre Corporation (Washington, D.C.)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Richard L. Coe Theater Programs Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rbgenr">Theater programs-Washington (D.C.)</genre>
+  <genre authority="rbgenr">Theater programs-1966.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1966</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (theater program).</extent>
+  </physicalDescription>
+  <abstract type="Summary">National Theatre, Louis A. Lotito, managing director, Frederick Brisson presents Don Porter in a new comedy "Generation," by William Goodhart, also staring Jerome Cowan, with John Luce, Charlotte Glenn, Paul Collins, John Stewart, original New York production directed by Gene Saks, national company staged by Fred Hebert, incidental music by Jerry Bock, lyrics by William Goodhart, scenery and lighting by George Jenkins, costumes by Albert Wolsky, associate producer Victor Samrock.</abstract>
+  <note>National Theatre, 1966.</note>
+  <note>"Playbill. Volume 4. January 1967. Number 1"--p. [3].</note>
+  <note>Title devised by Library staff.</note>
+  <note>Cast: John Luce, Don Porter, Charlotte Glenn, Jerome Cowan, John Stewart, Paul Collins.</note>
+  <note>In: Richard L. Coe Theater Programs Collection (Library of Congress).</note>
+  <subject>
+    <hierarchicalGeographic>
+      <country>United States</country>
+      <state>District of Columbia</state>
+      <city>Washington</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">PN2093 .C64 1995 no. G12</classification>
+  <identifier type="lccn">2009657396</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960712</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607032159.7</recordChangeDate>
+    <recordIdentifier>15839253</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Generation</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Annual</frequency>
+    <place>
+      <placeTerm type="text">Chicago]</placeTerm>
+    </place>
+    <agent>
+      <namePart>[n. d.]</namePart>
+    </agent>
+    <frequency>Unknown</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v. illus., ports. 28 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Business</topic>
+    <genre>Periodicals</genre>
+  </subject>
+  <classification authority="lcc">HF5001 .G36</classification>
+  <identifier type="lccn">71001755</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830103</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608000621.9</recordChangeDate>
+    <recordIdentifier>6633390</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Generation</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Fonda, Henry,</namePart>
+    <namePart type="date">1905-1982</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Saks, Gene,</namePart>
+    <namePart type="date">1921-2015</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Goodhart, William,</namePart>
+    <namePart type="date">1925-1999</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Coe, Richard L. (Richard Livingstone),</namePart>
+    <namePart type="date">1914-1995</namePart>
+    <role>
+      <roleTerm type="text">annotator</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Morosco Theatre (Organization : New York, N.Y.)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Richard L. Coe Theater Programs Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rbgenr">Theater programs-New York (State)-New York.</genre>
+  <genre authority="rbgenr">Theater programs-1965.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1965</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (theater program).</extent>
+  </physicalDescription>
+  <abstract type="Summary">The Morosco Theatre, Frederick Brisson presents Henry Fonda in a new comedy "Generation," by William Goodhart, with Richard Jordan, Holly Turner, Sandy Baron, Don Fellows, and A. Larry Haines, directed by Gene Saks, incidental music by Jerry Bock, lyrics by William Goodhart, scenery and lighting by George Jenkins, costumes by Albert Wolsky, associate producer Victor Samrock, production managaer Fred Hebert.</abstract>
+  <note>The Morosco Theatre, 1965.</note>
+  <note>"Playbill. Volumd 2. October 1965. Number 10"--p. [3].</note>
+  <note>Title devised by Library staff.</note>
+  <note>Cast: Richard Jordan, Henry Fonda, Holly Turner, A. Larry Haines, Don Fellows, Sandy Baron.</note>
+  <note>LC copy has notations by Coe. DLC</note>
+  <note>In: Richard L. Coe Theater Programs Collection (Library of Congress).</note>
+  <subject>
+    <hierarchicalGeographic>
+      <country>United States</country>
+      <state>New York</state>
+      <city>New York</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">PN2093 .C64 1995 no. G11</classification>
+  <identifier type="lccn">2009657395</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960502</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607032159.7</recordChangeDate>
+    <recordIdentifier>15839270</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Generation</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">onc</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1963</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Unknown</frequency>
+    <place>
+      <placeTerm type="text">Windsor, Ontario, Canada</placeTerm>
+    </place>
+    <agent>
+      <namePart>University of Windsor</namePart>
+    </agent>
+    <dateIssued>1963-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+  </physicalDescription>
+  <note type="reproduction">"Creative work by the students of the University of Windsor"</note>
+  <relatedItem type="preceding">
+    <titleInfo>
+      <title>Kaleidoscope</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="issn">0533-7291</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordCreationDate encoding="marc">970528</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175735.9</recordChangeDate>
+    <recordIdentifier>11733410</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Ge&#x301;ne&#x301;ration</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Ge&#x301;ne&#x301;ration (Cotonou, Benin)</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Periodicals.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dm</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">19uu</dateIssued>
+    <dateIssued encoding="marc" point="end">uuuu</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Bimonthly</frequency>
+    <place>
+      <placeTerm type="text">Cotonou, Re&#x301;publque du Be&#x301;nin</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ge&#x301;ne&#x301;ration</namePart>
+    </agent>
+    <frequency>Bimonthly, plus special issues</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v. : ill. (some col.) ; 30 cm.</extent>
+  </physicalDescription>
+  <note>Description based on: No spe&#x301;cial (aou&#x302;t 1996); title from cover.</note>
+  <subject>
+    <geographicCode authority="marcgac">f-dm---</geographicCode>
+  </subject>
+  <subject authority="fast">
+    <temporal>Since 1990</temporal>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01919741">
+    <topic>Politics and government</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Benin</geographic>
+    <topic>Politics and government</topic>
+    <temporal>1990-</temporal>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01206464">
+    <geographic>Benin</geographic>
+  </subject>
+  <classification authority="lcc">JQ3376.A1 G46</classification>
+  <identifier type="lccn">2001202051</identifier>
+  <identifier type="oclc">48363832</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960909</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175837.2</recordChangeDate>
+    <recordIdentifier>11752231</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Generation</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Goodhart, William,</namePart>
+    <namePart type="date">1925-1999</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Garden City, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Doubleday</namePart>
+    </agent>
+    <dateIssued>1966</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>135 p., [6] p. of plates illus. 22 cm.</extent>
+  </physicalDescription>
+  <note>A play.</note>
+  <note>"Book Club edition."- Dust jacket.</note>
+  <classification authority="lcc">PS3557.O58 G4 1966</classification>
+  <classification authority="ddc">812.54</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>[Doubleday theater series]</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">66017069</identifier>
+  <identifier type="oclc">1069205</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">741107</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608012959.9</recordChangeDate>
+    <recordIdentifier>7534009</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Passing family businesses from generation to generation</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Pennsylvania Bar Institute.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1989</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Harrisburg, Pa.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pennsylvania Bar Institute</namePart>
+    </agent>
+    <dateIssued>c1989</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (various pagings) ; 28 cm.</extent>
+  </physicalDescription>
+  <subject>
+    <geographicCode authority="marcgac">n-us-pa</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Estate planning</topic>
+    <geographic>Pennsylvania</geographic>
+  </subject>
+  <classification authority="lcc">KFP140 .P37 1989</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>PBI (Series)</title>
+      <partNumber>no. 1989-535</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">89063645</identifier>
+  <identifier type="oclc">21381787</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">P</recordContentSource>
+    <recordCreationDate encoding="marc">920708</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606161428.8</recordChangeDate>
+    <recordIdentifier>1038805</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Phantom 2040</title>
+    <partNumber>Part one</partNumber>
+    <partName>Generation unto generation</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Generation unto generation</title>
+    <partNumber>Part one</partNumber>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Phantom two thousand forty</title>
+    <partNumber>Part one</partNumber>
+    <partName>Generation unto generation</partName>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="mim">Animation.</genre>
+  <genre authority="mim">Television.</genre>
+  <genre authority="mim">Series.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette of 1 (ca. 30 min.) : sd., col. ; 3/4 in. viewing copy.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Animated series based on the classic comic strip created by Lee Falk.</abstract>
+  <note>Copyright: Hearst Entertainment, Inc., King Features Syndicate, Inc. DCR 1994; PUB 12Sep94; REG 3Oct95; PA777-116.</note>
+  <note>Number 101.</note>
+  <note>Summary taken from Television programming source book, 1996, p. S-482.</note>
+  <note>Sources used: copyright data base; copyright data sheet; Television programming source book, 1996, p. S-482.</note>
+  <note type="acquisition">Received: 4/24/96; viewing copy; copyright deposit--RNR; Copyright Collection.</note>
+  <classification authority="lcc">VBN 2319 (viewing copy)</classification>
+  <identifier type="lccn">96519732</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960924</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175244.5</recordChangeDate>
+    <recordIdentifier>11683399</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Proud moments</title>
+    <subTitle>generation to generation</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rainer, Howard.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Wilsonville, Ore</placeTerm>
+    </place>
+    <agent>
+      <namePart>Beautiful America Pub. Co.</namePart>
+    </agent>
+    <dateIssued>1988</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[140] p. : chiefly col. ill. ; 31 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Howard Rainer.</note>
+  <subject>
+    <geographicCode authority="marcgac">n------</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Indians of North America</topic>
+    <topic>Portraits</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Indians of North America</topic>
+    <topic>Poetry</topic>
+  </subject>
+  <classification authority="lcc">E89 .R3 1988</classification>
+  <classification authority="ddc" edition="20">779/.997000497</classification>
+  <identifier type="isbn">089802496X :</identifier>
+  <identifier type="lccn">88016795</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">880524</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606155637.4</recordChangeDate>
+    <recordIdentifier>1020415</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Generation</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Burrell, Kenny.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Jazz Guitar Band.</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1987</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Hollywood, Calif</placeTerm>
+    </place>
+    <agent>
+      <namePart>Blue Note</namePart>
+    </agent>
+    <dateIssued>p1987</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital, stereo. ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Announcements (K. Burrell) -- Generation (L. Matthews) -- High fly (R. Weston) -- Jumpin' the blues (McShann, Parker, Brown) -- Lover man (Davis, Ramirez, Sherman) -- Medley: Dolphin dance (H. Hancock, Naima  J. Coltrane) ; Star crossed lovers (D. Ellington, B. Strayhorn) ; Just friends (S. Lewis, J. Kleener) -- Mark I -- So little time (K. Burrell) -- Fungii Mama (B. Mitchell).</tableOfContents>
+  <note type="statement of responsibility">Kenny Burrell [&amp; the Jazz Guitar Band].</note>
+  <note>Compact disc.</note>
+  <note type="performers">Kenny Burrell, Rodney Jones, Bobby Broom (guitars) ; Dave Jackson (bass) ; Kenny Washington (drums).</note>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>1981-1990</temporal>
+  </subject>
+  <classification authority="lcc">SDB 50892</classification>
+  <identifier type="lccn">91754584</identifier>
+  <identifier type="issue number">CDP 7 46756 2 Blue Note</identifier>
+  <identifier type="oclc">17201125</identifier>
+  <identifier type="upc">077774675628</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OClCo</recordContentSource>
+    <recordCreationDate encoding="marc">910701</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607223237.1</recordChangeDate>
+    <recordIdentifier>5634009</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>G&#xE9;n&#xE9;ration</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/n2025519732">
+    <namePart>Justus, Marguerite</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2025519732</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">lau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Shreveport :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Les Cahiers du Tintamarre,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>112 pages 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"In her first book of poetry, Marguerite Justus creates a link between her Louisiana French roots and a vision of tomorrow's Francophone Louisiana. Her verse radiates originality, intensity, honesty, and offers a new perspective on the great experiment that French Louisiana represents"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Marguerite Justus.</note>
+  <identifier type="isbn">9798990420397</identifier>
+  <identifier type="lccn">2025946844</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250911</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260108201610.0</recordChangeDate>
+    <recordIdentifier source="DLC">in00024322252</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Ge&#x301;ne&#x301;ration</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hamon, Herve&#x301;.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Rotman, Patrick.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">fr</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1987</dateIssued>
+    <dateIssued encoding="marc" point="end">1988</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Paris</placeTerm>
+    </place>
+    <agent>
+      <namePart>Seuil</namePart>
+    </agent>
+    <dateIssued>c1987-c1988</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>2 v. : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">1. Les anne&#x301;es de re&#x302;ve -- 2. Les anne&#x301;es de poudre.</tableOfContents>
+  <note type="statement of responsibility">Herve&#x301; Hamon, Patrick Rotman.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-fr---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Radicalism</topic>
+    <geographic>France</geographic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Communism</topic>
+    <geographic>France</geographic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Riots</topic>
+    <geographic>France</geographic>
+    <geographic>Paris</geographic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>France</geographic>
+    <topic>Politics and government</topic>
+    <temporal>1958-</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Paris (France)</geographic>
+    <topic>History</topic>
+    <temporal>1944-</temporal>
+  </subject>
+  <classification authority="lcc">DC414 .H36 1987</classification>
+  <classification authority="ddc" edition="19">944.083</classification>
+  <identifier type="isbn">2020095505</identifier>
+  <identifier type="isbn">2020095491 (t. 1) :</identifier>
+  <identifier type="isbn">2020098644 (t. 2) :</identifier>
+  <identifier type="isbn">9782020095501</identifier>
+  <identifier type="isbn">9782020095495</identifier>
+  <identifier type="isbn">9782020098649</identifier>
+  <identifier type="lccn">87149307</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">870617</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607142611.8</recordChangeDate>
+    <recordIdentifier>2901317</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Phantom 2040</title>
+    <partNumber>Part two</partNumber>
+    <partName>Generation unto generation</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Generation unto generation</title>
+    <partNumber>Part two</partNumber>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Phantom two thousand forty</title>
+    <partNumber>Part two</partNumber>
+    <partName>Generation unto generation</partName>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="mim">Animation.</genre>
+  <genre authority="mim">Television.</genre>
+  <genre authority="mim">Series.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette of 1 (ca. 30 min.) : sd., col. ; 3/4 in. viewing copy.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Animated series based on the classic comic strip created by Lee Falk.</abstract>
+  <note>Copyright: Hearst Entertainment, Inc., King Features Syndicate, Inc. DCR 1994; PUB 19Sep94; REG 3Oct95; PA777-114.</note>
+  <note>Number 102.</note>
+  <note>Summary taken from Television programming source book, 1996, p. S-482.</note>
+  <note>Sources used: copyright data base; copyright data sheet; Television programming source book, 1996, p. S-482.</note>
+  <note type="acquisition">Received: 4/24/96; viewing copy; copyright deposit--RNR; Copyright Collection.</note>
+  <classification authority="lcc">VBN 2320 (viewing copy)</classification>
+  <identifier type="lccn">96519737</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960924</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175244.3</recordChangeDate>
+    <recordIdentifier>11683403</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Generation</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lever, Bernice,</namePart>
+    <namePart type="date">1936-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">onc</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Windsor, Ont</placeTerm>
+    </place>
+    <agent>
+      <namePart>Black Moss Press</namePart>
+    </agent>
+    <dateIssued>2009</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>64 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Bernice Lever.</note>
+  <classification authority="lcc">PR9199.3.L465 G46 2009</classification>
+  <classification authority="ddc" edition="22">C811/.54</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>64/10</title>
+      <partNumber>v. 5</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780887534652</identifier>
+  <identifier type="lccn">2009529717</identifier>
+  <identifier type="oclc">321595908</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">NLC</recordContentSource>
+    <recordCreationDate encoding="marc">091125</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607033300.0</recordChangeDate>
+    <recordIdentifier>15996782</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">Une  </nonSort>
+    <title>ge&#x301;ne&#x301;ration</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Besanc&#x327;on, Alain.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">fr</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1987</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Paris</placeTerm>
+    </place>
+    <agent>
+      <namePart>Julliard</namePart>
+    </agent>
+    <dateIssued>c1987</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>332 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Alain Besanc&#x327;on.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-fr---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Besanc&#x327;on, Alain</namePart>
+    </name>
+    <topic>Childhood and youth</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Intellectuals</topic>
+    <geographic>France</geographic>
+    <topic>Biography</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ex-communists</topic>
+    <geographic>France</geographic>
+    <topic>Biography</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sovietologists</topic>
+    <geographic>France</geographic>
+    <topic>Biography</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Paris (France)</geographic>
+    <topic>Social life and customs</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Paris (France)</geographic>
+    <topic>Intellectual life</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <classification authority="lcc">CT3990.B47 A3 1987</classification>
+  <classification authority="ddc" edition="19">944/.360816/0924 B</classification>
+  <identifier type="isbn">2260004962 :</identifier>
+  <identifier type="isbn">9782260004967</identifier>
+  <identifier type="lccn">87137634</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">871117</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607020555.9</recordChangeDate>
+    <recordIdentifier>1483038</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Generation</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Audio Bullys (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2005</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Source</namePart>
+    </agent>
+    <dateIssued>p2005</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Intro -- Shot you down (featuring Nancy Sinatra) -- Keep on moving -- Generation -- I won't let you down -- The world -- Eq-ing -- Made like that (featurijg Roots Manuva &amp; Mr. Fox) -- All sing along -- Get myself on track -- I'm in love -- Take you there -- This road (featuring Suggs) -- Struck by the sound.</tableOfContents>
+  <note type="statement of responsibility">Audio Bullys.</note>
+  <note>"Parental advisory; explicit content"--Container.</note>
+  <note>Compact disc.</note>
+  <note>Brief record.</note>
+  <note type="performers">Audio Bullys: Tom Dinsdale, Simon Franks.</note>
+  <subject authority="lcsh">
+    <topic>Electronic dance music</topic>
+  </subject>
+  <classification authority="lcc">SDB 49160</classification>
+  <identifier type="lccn">2006587708</identifier>
+  <identifier type="issue number">0946 3 33840 6 Source</identifier>
+  <identifier type="upc">094633384026</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">060922</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607014425.5</recordChangeDate>
+    <recordIdentifier>14563552</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Proud moments</title>
+    <subTitle>generation to generation</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rainer, Howard.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1994</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Wilsonville, Or</placeTerm>
+    </place>
+    <agent>
+      <namePart>Beautiful America Pub. Co.</namePart>
+    </agent>
+    <dateIssued>1994]</dateIssued>
+    <edition>[2nd ed.].</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill. ; 31 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Howard Rainer ; [foreword by Frank Waters].</note>
+  <subject>
+    <geographicCode authority="marcgac">n------</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Indians of North America</topic>
+    <topic>Portraits</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Indians of North America</topic>
+    <topic>Poetry</topic>
+  </subject>
+  <classification authority="lcc">E89 .R3 1994</classification>
+  <classification authority="ddc" edition="20">779/.997000497</classification>
+  <identifier type="isbn">0898026482 :</identifier>
+  <identifier type="isbn">9780898026481</identifier>
+  <identifier type="lccn">94205199</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">940906</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607092244.9</recordChangeDate>
+    <recordIdentifier>2079933</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Computational text generation</title>
+    <subTitle>generation from data or linguistic structure, text planning, sentence generation, explanation generation : bibliography</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Generation from data or linguistic structure, text planning, sentence generation, explanation generation</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Sabourin, Conrad.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026048">Bibliographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">quc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1994</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Montre&#x301;al</placeTerm>
+    </place>
+    <agent>
+      <namePart>Infolingua</namePart>
+    </agent>
+    <dateIssued>c1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vii, 648 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Conrad F. Sabourin.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Discourse analysis</topic>
+    <topic>Data processing</topic>
+    <genre>Bibliography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Computational linguistics</topic>
+    <genre>Bibliography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Natural language generation (Computer science)</topic>
+    <genre>Bibliography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Applied linguistics</topic>
+    <genre>Bibliography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Expert systems (Computer science)</topic>
+    <genre>Bibliography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Systemic grammar</topic>
+    <genre>Bibliography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Written communication</topic>
+    <topic>Data processing</topic>
+    <genre>Bibliography</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Traitement automatique des langues naturelles</topic>
+    <topic>Bibliographie</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Linguistique</topic>
+    <topic>Informatique</topic>
+    <topic>Bibliographie</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Linguistique applique&#x301;e</topic>
+    <topic>Bibliographie</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Syste&#x300;mes experts (Informatique)</topic>
+    <topic>Bibliographie</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Grammaire syste&#x301;mique</topic>
+    <topic>Bibliographie</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Communication e&#x301;crite</topic>
+    <topic>Informatique</topic>
+    <topic>Bibliographie</topic>
+  </subject>
+  <classification authority="lcc">Z7004.D57 S34 1994</classification>
+  <classification authority="lcc">P302.25</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Infolingua</title>
+      <partNumber>5</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">2921173077 :</identifier>
+  <identifier type="isbn">9782921173070</identifier>
+  <identifier type="lccn">99193439</identifier>
+  <identifier type="oclc">30813171</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">NLC</recordContentSource>
+    <recordCreationDate encoding="marc">990406</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607102243.7</recordChangeDate>
+    <recordIdentifier>2160172</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">L' </nonSort>
+    <title>dor vador</title>
+    <subTitle>generation to generation</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Generation to generation</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Haas, Jeff,</namePart>
+    <role>
+      <roleTerm type="text">instrumentalist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Hall, Chuck</namePart>
+    <namePart type="termsOfAddress">(Double bassist),</namePart>
+    <role>
+      <roleTerm type="text">instrumentalist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Hall, Keith (Keith Alan),</namePart>
+    <role>
+      <roleTerm type="text">instrumentalist</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Jeff Haas Trio,</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Jazz.</genre>
+  <genre authority="lcgft">Synagogue music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1995</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Traverse City, Michigan :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Manitou,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1995?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">zxx</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc (50 min.) : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Generation to generation (6:36) -- Children's dance (6:12) -- May the words (7:20) -- Addicted to an idea (4:07) -- Sabbath song (4:12) -- On and off (3:47) -- Faith / Lonnie's lament (16:47).</tableOfContents>
+  <note type="statement of responsibility">Jeff Haas Trio with Marvin Kahn.</note>
+  <note>Title from disc label; statement of responsibility from container.</note>
+  <note>Program notes on insert.</note>
+  <note type="creation/production credits">Engineered by Mike Curths and John Knight.</note>
+  <note type="performers">Jeff Haas Trio (Jeff Haas, piano ; Chuck Hall, acoustic bass ; Keith Hall, drums, percussion) ; with special guest, Marvin Kahn, alto clarinet.</note>
+  <note type="venue">Principally recorded 1994 November-1995 March Full Circle Recording Studio, Traverse City, MI.</note>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Synagogue music</topic>
+  </subject>
+  <classification authority="lcc">SDD 59629</classification>
+  <identifier type="lccn">2022624776</identifier>
+  <identifier type="issue number">MCD-0153 Manitou</identifier>
+  <identifier type="oclc">839305196</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">BGU</recordContentSource>
+    <recordCreationDate encoding="marc">221031</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607115752.7</recordChangeDate>
+    <recordIdentifier>22847138</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Milnes</title>
+    <subTitle>from generation to generation</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kapas, Margery A. (Margery Ann),</namePart>
+    <namePart type="date">1930-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">bcc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1984</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Surrey, B.C., Canada</placeTerm>
+    </place>
+    <agent>
+      <namePart>M.A. Kapas</namePart>
+    </agent>
+    <dateIssued>c1984</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>571 p. : ill. ; 28 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Margery A. Kapas.</note>
+  <note>"March 1984."</note>
+  <note type="bibliography">Bibliography: p. 1.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-cn---</geographicCode>
+    <geographicCode authority="marcgac">e-uk-st</geographicCode>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Milne family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Mills family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Canada</geographic>
+    <topic>Genealogy</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Scotland</geographic>
+    <topic>Genealogy</topic>
+  </subject>
+  <classification authority="lcc">CS90 .M52 1984</classification>
+  <classification authority="ddc" edition="19">929/.2/0971</classification>
+  <identifier type="isbn">096917540X</identifier>
+  <identifier type="lccn">85114414</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850205</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607013623.4</recordChangeDate>
+    <recordIdentifier>1446156</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>From Generation to Generation: Milton Rogovin Photographs</title>
+  </titleInfo>
+  <typeOfResource collection="yes">still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <issuance>monographic</issuance>
+    <dateIssued>[between 2001 and 2002]</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print (poster) : offset.</extent>
+  </physicalDescription>
+  <accessCondition type="restriction on access">Served by appointment (Unprocessed), To make a request, see "Access to Unprocessed Materials,"</accessCondition>
+  <accessCondition type="use and reproduction">Publication may be restricted. For general information see Copyright and Other Restrictions...,</accessCondition>
+  <note>Collection stored on site. Containers include: 1 MCD size container (partial).</note>
+  <note>Creators include: Milwaukee Art Museum; Milton Rogovin.</note>
+  <note>Poster of photographs of the same people over time. Edges are a bit bent.</note>
+  <note>This catalog record contains preliminary data.</note>
+  <note type="acquisition">Gift; Milton Rogovin; (PR 13 CN 2003:013)</note>
+  <classification authority="lcc">Unprocessed in PR 13 CN 2003:013</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <identifier type="lccn">2010634993</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">100312</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607035335.8</recordChangeDate>
+    <recordIdentifier>16286859</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Transmettre, de ge&#x301;ne&#x301;ration en ge&#x301;ne&#x301;ration</title>
+    <subTitle>essai</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Chalier, Catherine.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">fr</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2008</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Paris</placeTerm>
+    </place>
+    <agent>
+      <namePart>Buchet-Chastel</namePart>
+    </agent>
+    <dateIssued>c2008</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>272 p. ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Catherine Chalier.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <topic>Tradition (Judaism)</topic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Transmission of texts</topic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Transmission of texts</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <subject>
+    <topic>History of Transmission</topic>
+    <topic>Philosophy and Religion</topic>
+    <topic>Essay</topic>
+  </subject>
+  <classification authority="lcc">BM529 .C47 2008</classification>
+  <identifier type="isbn">9782283022825</identifier>
+  <identifier type="isbn">2283022827</identifier>
+  <identifier type="lccn">2008437609</identifier>
+  <identifier type="oclc">228608071</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">TZT</recordContentSource>
+    <recordCreationDate encoding="marc">080520</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607024400.6</recordChangeDate>
+    <recordIdentifier>15329641</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Trip generation</title>
+    <subTitle>trip generation rates, plots, and equations</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Institute of Transportation Engineers.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1997</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Washington, DC</placeTerm>
+    </place>
+    <agent>
+      <namePart>Institute of Transportation Engineers</namePart>
+    </agent>
+    <dateIssued>c1997</dateIssued>
+    <edition>6th ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 v. : ill. ; 29 cm.</extent>
+  </physicalDescription>
+  <note type="bibliography">Includes bibliographical references (v. 3, p. 29-39) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Trip generation</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Traffic surveys</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Transportation</topic>
+    <topic>Planning</topic>
+    <topic>Statistical methods</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Traffic estimation</topic>
+    <geographic>United States</geographic>
+    <topic>Mathimatical models</topic>
+  </subject>
+  <classification authority="lcc">HE371.A3 T76 1997</classification>
+  <classification authority="ddc" edition="21">388.4/1314</classification>
+  <identifier type="isbn">0935403094</identifier>
+  <identifier type="isbn">9780935403091</identifier>
+  <identifier type="lccn">97047441</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">971202</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607135701.2</recordChangeDate>
+    <recordIdentifier>2600338</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Girls' Generation</title>
+    <subTitle>Japan 1st album</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Japan 1st album</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Girls' Generation (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ja</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2011</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Japan]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Nayutawave Records</namePart>
+    </agent>
+    <dateIssued>&#x2117;2011</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">jpn</languageTerm>
+  </language>
+  <language objectPart="sung or spoken text">
+    <languageTerm authority="iso639-2b" type="code">kor</languageTerm>
+  </language>
+  <language objectPart="sung or spoken text">
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital, stereo ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Mr. Taxi -- Genie -- you-aholic -- Run devil run -- Bad girl -- Beautiful stranger -- I'm in love with the hero -- Let it rain -- Gee -- The great escape -- Hut (hoot) -- Born to be a lady.</tableOfContents>
+  <note type="statement of responsibility">Girls' Generation.</note>
+  <note>Compact disc.</note>
+  <note>Lyrics in Korean, Japanese and English inserted in container.</note>
+  <note type="performers">Girls' Generation; with instrumental acc.</note>
+  <note type="language">Sung chiefly in Japanese with occasional Korean and English lyrics.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-ja---</geographicCode>
+    <geographicCode authority="marcgac">a-ko---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>Japan</geographic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>Korea (South)</geographic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Songs, Japanese</topic>
+    <geographic>Japan</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Songs, Korean</topic>
+    <geographic>Japan</geographic>
+  </subject>
+  <classification authority="lcc">SDC 81574</classification>
+  <identifier type="lccn">2017617477</identifier>
+  <identifier type="issue number">SMKJT0102 Nayutawave Records</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170407</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607074813.7</recordChangeDate>
+    <recordIdentifier>19588826</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>De ge&#x301;ne&#x301;ration en ge&#x301;ne&#x301;ration--</title>
+    <subTitle>e&#x302;tre juif</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ouaknin, Jacques.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">fr</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2001</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Marseille</placeTerm>
+    </place>
+    <agent>
+      <namePart>Arche du livre</namePart>
+    </agent>
+    <dateIssued>c2001</dateIssued>
+    <edition>[Ed. rev. et corr.]</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>514 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Jacques Ouaknin.</note>
+  <note>Originally published: 1997.</note>
+  <note type="bibliography">Includes bibliographical references (p. 491-495).</note>
+  <subject authority="lcsh">
+    <topic>Judaism</topic>
+    <topic>Customs and practices</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Fasts and feasts</topic>
+    <topic>Judaism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Jewish way of life</topic>
+  </subject>
+  <classification authority="lcc">BM700 .O927 2001</classification>
+  <classification authority="ddc" edition="21">289.9/2</classification>
+  <classification authority="ddc" edition="21">296</classification>
+  <identifier type="isbn">2911613058</identifier>
+  <identifier type="isbn">9782911613050</identifier>
+  <identifier type="lccn">2002423556</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">980320</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606193107.3</recordChangeDate>
+    <recordIdentifier>12782740</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>L'Dor Vador/From Generation to Generation</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wisniewski, Rachel,</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource collection="yes">still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Photojournalism.</genre>
+  <genre authority="lctgm">Photographs-2020-2030.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2021</dateIssued>
+    <dateIssued encoding="marc" point="end">2022</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[between 2021 and 2022]</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">photoprint</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>10 photographs : color inkjet prints ; sheet 16 x 20 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">1. Eli Gross (above) French braids Nili Suissa's hair after shower hour at Camp Nah-Jee-Wah in Milford, Pennsylvania on July 10, 2021; -- 2. (From left) Nili Suissa, Eliza Goodman, Morgan Bloomfield, Amelia Goldin, Jocelyn Freed, and Daniella Goldberg put their arms around each other during Saturday morning Shabbat services at Camp Nah-Jee-Wah in Milford, Pennsylvania on July 10, 2021; -- 3. (From left) Hannah Pedinoff, Sari Lampert, Julie Rapoport, Carly Kreisler, Josie Levin and Nili Suissa raise challah above their heads as they are prompted to do so by a song during Friday night Shabbat dinner at Camp Nah-Jee-Wah in Milford, Pennsylvania on July 16, 2021; -- 4. Eliza Goodman (right) does a handstand while Morgan Bloomfield shakes out her towel during night swim at Camp Nah-Jee-Wah in Milford, Pennsylvania on July 15, 2021; -- 5. (From left) Sadie Shvetz, Amelia Goldin, Morgan Bloomfield, and Sari Lampert swim in the pool at Camp Nah-Jee-Wah in Milford, Pennsylvania on July 27, 2021; -- 6. Josie Levin (right) performs a shadow puppet show for Carly Kreisler before bed at Camp Nah-Jee-Wah in Milford, Pennsylvania on July 24, 2022; -- 7. Amelia Goldin writes a letter to her parents from Camp Nah-Jee-Wah in Milford, Pennsylvania on July 18, 2022; -- 8. Carly Kreisler walks to dress rehearsal for the camp theater production, High School Musical, at Camp Nah-Jee-Wah in Milford, Pennsylvania on July 21, 2022; -- 9. Luana "Lulu" Tobal (center), a counselor from Argentina, takes a moment of pause while helping the campers to pack their bags at Camp Nah-Jee-Wah in Milford, Pennsylvania on July 22, 2022; -- 10. Morgan Bloomfield waits for her parents to pick her up on the last day of camp at Camp Nah-Jee-Wah in Milford, Pennsylvania on July 25, 2022.</tableOfContents>
+  <accessCondition type="restriction on access">Served by appointment (Unprocessed). To make a request, see "Access to Unprocessed Materials,"</accessCondition>
+  <accessCondition type="use and reproduction">Rights status of individual images not evaluated. For general information see: "Copyright and Other Restrictions...,"</accessCondition>
+  <note>This catalog record contains preliminary data.</note>
+  <note>Title transcribed from item.</note>
+  <note>In L'Dor Vador/From Generation to Generation, photojournalist Rachel Wisniewski deftly explores the theme of youth on the cusp of impending adulthood while expertly framing her images through the lens of contemporary Judaism, a religion and culture faced with increasingly hostility. Young girls link arms, practice handstands, and braid each other's hair. These images evoke the wonder, the fun, and the friendships made at summer camp. The campers also write home about learning traditional Israeli cooking and wear white to honor Shabbat during Friday evening meals.</note>
+  <note type="acquisition">Purchase; Rachel Wisniewski; 2023; (DLC/PP-2023:084).</note>
+  <subject authority="lctgm">
+    <topic>Judaism</topic>
+    <temporal>2020-2030</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Youth</topic>
+    <temporal>2020-2030</temporal>
+  </subject>
+  <classification authority="lcc">Unprocessed in PR 13 CN 2023:084</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <identifier type="lccn">2023631547</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230512</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260715012425.0</recordChangeDate>
+    <recordIdentifier>23126493</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Star trek</title>
+    <partName>The next generation. The last generation</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Next generation</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Last generation</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Next generation last generation</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Star trek</title>
+    <partName>Next generation. Last generation</partName>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Harris, Andrew Steven,</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Roddenberry, Gene.</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Science fiction comics.</genre>
+  <genre authority="fast">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Science fiction comics.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2008</dateIssued>
+    <dateIssued encoding="marc" point="end">2009</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <frequency>Monthly</frequency>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">San Diego, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>IDW Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2008-2009.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>5 numbers : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustration</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Color content">polychrome</form>
+  </physicalDescription>
+  <note type="date/sequential designation">Began with #1 (November 2008); ceased with #5 (March 2009).</note>
+  <note>"1 [of 5]"--Cover.</note>
+  <note>"Star trek created by Gene Roddenberry"--Page 2 of cover.</note>
+  <note>#1 (November 2008); title from indicia.</note>
+  <note>#5 (March 2009).</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Picard, Jean-Luc</namePart>
+      <namePart type="termsOfAddress">(Fictitious character),</namePart>
+      <namePart type="date">2305-2399</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Picard, Jean-Luc</namePart>
+      <namePart type="termsOfAddress">(Fictitious character),</namePart>
+      <namePart type="date">2305-2399</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Star trek (Television program)</title>
+    </titleInfo>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01356215">
+    <titleInfo>
+      <title>Star trek (Television program)</title>
+    </titleInfo>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Interplanetary voyages</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Star Trek fiction</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Extraterrestrial beings</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Science fiction comic books, strips, etc</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Comic books, strips, etc</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Graphic novels</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01742248">
+    <topic>Extraterrestrial beings</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00869145">
+    <topic>Comic books, strips, etc</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00946656">
+    <topic>Graphic novels</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00977455">
+    <topic>Interplanetary voyages</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01108613">
+    <topic>Science fiction comic books, strips, etc</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01131555">
+    <topic>Star Trek fiction</topic>
+  </subject>
+  <classification authority="lcc">Comic Book 11145</classification>
+  <identifier type="lccn">2020271918</identifier>
+  <identifier type="oclc">1105293676</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">UWO</recordContentSource>
+    <recordCreationDate encoding="marc">111101</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260829104822.9</recordChangeDate>
+    <recordIdentifier>17177819</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>30. generation</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Tredivte generation</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gu&#xF0;mundur Kamban,</namePart>
+    <namePart type="date">1888-1945</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">K&#xF8;benhavn]</placeTerm>
+    </place>
+    <agent>
+      <namePart>S. Hasselbalch</namePart>
+    </agent>
+    <dateIssued>1933</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">dan</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>287 p. 21 cm.</extent>
+  </physicalDescription>
+  <note>A novel.</note>
+  <classification authority="lcc">PT8175.K3 T7 1933</classification>
+  <classification authority="ddc">839.8136</classification>
+  <identifier type="lccn">34022363</identifier>
+  <identifier type="oclc">4379438</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">781116</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608045155.5</recordChangeDate>
+    <recordIdentifier>9698530</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Steam generation</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Williams, John Norman</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1946</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Evans Bros.</namePart>
+    </agent>
+    <dateIssued>[1946]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>372 p. illus., diagrs. 22 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Steam engineering</topic>
+  </subject>
+  <classification authority="lcc">TJ275 .W75</classification>
+  <classification authority="ddc">621.1</classification>
+  <identifier type="lccn">48012936</identifier>
+  <identifier type="oclc">5896978</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">800121</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608033015.4</recordChangeDate>
+    <recordIdentifier>8821046</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Now generation</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Youth Organization for the Promotion of the Tolbert Administration</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Completely irregular</frequency>
+    <place>
+      <placeTerm type="text">Monrovia</placeTerm>
+    </place>
+    <frequency>Unknown</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+  </physicalDescription>
+  <identifier type="lccn">sv 97013260</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">970414</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606165614.7</recordChangeDate>
+    <recordIdentifier>11108376</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Generation"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

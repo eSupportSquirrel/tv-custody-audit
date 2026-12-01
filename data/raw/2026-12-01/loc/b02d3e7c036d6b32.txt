@@ -1,0 +1,3742 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>730</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mrs. Brown in America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>[Rose, George],</namePart>
+    <namePart type="date">1817-1882</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>"Fun" office</namePart>
+    </agent>
+    <dateIssued>1868</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <extent>viii, [9]-134 p. 17 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PR5236.R75 M72</classification>
+  <classification authority="lcc">Microfilm 85/9693 (PR)</classification>
+  <identifier type="lccn">28008882</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830210</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606155050.0</recordChangeDate>
+    <recordIdentifier>10145521</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mrs. Trollope and America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Parent, Monique</namePart>
+    <namePart type="termsOfAddress">(Literary scholar)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">fr</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Caen</placeTerm>
+    </place>
+    <agent>
+      <namePart>Faculte&#x301; des lettres et sciences humaines de l'Universite&#x301; de Caen</namePart>
+    </agent>
+    <dateIssued>1969</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>232 p. 25 cm.</extent>
+  </physicalDescription>
+  <note type="bibliography">Bibliography: p. [201]-225.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Trollope, Frances Milton,</namePart>
+      <namePart type="date">1780-1863</namePart>
+    </name>
+    <titleInfo>
+      <title>Domestic manners of the Americans</title>
+    </titleInfo>
+  </subject>
+  <classification authority="lcc">E165.T86 F7</classification>
+  <classification authority="ddc">917.3/03/550924</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Publications</title>
+    </titleInfo>
+    <name type="corporate">
+      <namePart>Caen, France.</namePart>
+      <namePart>Universite&#x301;.</namePart>
+      <namePart>Faculte&#x301; des lettres et sciences humaines.</namePart>
+      <namePart/>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">71481895</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">700916</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608014433.3</recordChangeDate>
+    <recordIdentifier>769247</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Sims, Edwin A.,</namePart>
+    <namePart type="termsOfAddress">Mrs.,</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource manuscript="yes">notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateCreated encoding="marc">1919</dateCreated>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 score (1 unnumbered leaf) ; 34 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[music by] Mrs. Edwin A. Sims.</note>
+  <note>For mixed voices (SATB).</note>
+  <note>Title from caption.</note>
+  <note>Manuscript in ink.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <note type="language">Additional lyrics typed as text.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Choruses, Secular (Mixed voices, 4 parts), Unaccompanied</topic>
+  </subject>
+  <classification authority="lcc">M1646 .S</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2009440315</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Performing Arts Encyclopedia</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2009440315</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060400.1</recordChangeDate>
+    <recordIdentifier>18094950</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>America, America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Friedman, Leo,</namePart>
+    <namePart type="date">1869-1927</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Sturdivant, Joe,</namePart>
+    <namePart type="termsOfAddress">Mrs.,</namePart>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1918</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Chicago :</placeTerm>
+    </place>
+    <agent>
+      <namePart>North American Music Company,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1918]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (3 pages) ; 35 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Words by Mrs. Joe Sturdivant ; music by Leo Friedman.</note>
+  <note>For voice and piano.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <classification authority="lcc">M1646 .F</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2013563304</url>
+  </location>
+  <relatedItem type="host">
+    <name>
+      <namePart>Performing Arts Encyclopedia</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2013563304</identifier>
+  <identifier type="music plate">F902 North American Music Company</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">130618</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607054124.1</recordChangeDate>
+    <recordIdentifier>17782606</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>America's glory</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>White, Barbara,</namePart>
+    <namePart type="date">active 1919</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1919</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Philadelphia, Pa. :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Patriotic Music Co.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1919]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (3 pages) ; 35 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">words and music by Mrs. Barbara White.</note>
+  <note>For voice and piano.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <classification authority="lcc">M1646 .W</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2014564758</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Performing Arts Encyclopedia</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2014564758</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060409.3</recordChangeDate>
+    <recordIdentifier>18096715</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Here comes America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Blanchard, E. P. (Edward Payton)</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Blanchard, E. P. (Edward Payton),</namePart>
+    <namePart type="termsOfAddress">Mrs.</namePart>
+  </name>
+  <typeOfResource manuscript="yes">notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateCreated encoding="marc">1917</dateCreated>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (2 pages) ; 35 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Mr. &amp; Mrs. E. P. Blanchard.</note>
+  <note>Blueline negative of manuscript.</note>
+  <note>For voice and piano.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>History, military</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <classification authority="lcc">M1646 .B</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2013567018</url>
+  </location>
+  <relatedItem type="host">
+    <name>
+      <namePart>Performing Arts Encyclopedia</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2013567018</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">130712</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607054320.7</recordChangeDate>
+    <recordIdentifier>17810301</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>America's pride</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Muehling, Carl,</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Dixon, Martha,</namePart>
+    <namePart type="date">active 1917</namePart>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource manuscript="yes">notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateCreated encoding="marc">1917</dateCreated>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 score (1 page) ; 28 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[words by] Mrs. Martha Dixon ; [music by] Carl Muehling.</note>
+  <note>For voice.</note>
+  <note>Manuscript in ink with typescript lyrics.</note>
+  <note>Carbon copy.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <classification authority="lcc">M1646 .M</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2013567962</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Performing Arts Encyclopedia</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2013567962</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060350.4</recordChangeDate>
+    <recordIdentifier>18092731</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Brave sons of America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Royalty, Geo. W.,</namePart>
+    <namePart type="termsOfAddress">Mrs.,</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1918</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Chicago :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Delmar Music Co.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1918]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (2 unnumbered pages) ; 35 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Mrs. Geo. W. Royalty.</note>
+  <note>For voice and piano.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Soldiers</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <classification authority="lcc">M1646 .R</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2007499368</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Performing Arts Encyclopedia</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2007499368</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060400.7</recordChangeDate>
+    <recordIdentifier>18095003</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loyalty to America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Goldacker, Sadie.</namePart>
+  </name>
+  <typeOfResource manuscript="yes">notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateCreated encoding="marc">1917</dateCreated>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (3 pages) ; 35 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Words and music by Mrs. Sadie Goldacker.</note>
+  <note>For voice and piano.</note>
+  <note>Manuscript in ink.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <classification authority="lcc">M1646 .G</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2013566514</url>
+  </location>
+  <relatedItem type="host">
+    <name>
+      <namePart>Performing Arts Encyclopedia</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2013566514</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">130722</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607054412.7</recordChangeDate>
+    <recordIdentifier>17821974</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>America--through English eyes</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rita,</namePart>
+    <namePart type="date">1860-1938</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1910</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>S. Paul &amp; Co.</namePart>
+    </agent>
+    <dateIssued>[1910]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>246, [1] p. : front. (port) ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by "Rita" (Mrs. Desmond Humphreys)</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+    <geographicCode authority="marcgac">n-us-ma</geographicCode>
+    <geographicCode authority="marcgac">n-us-ny</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Civilization</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>New York (N.Y.)</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Washington (D.C.)</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Boston (Mass.)</geographic>
+  </subject>
+  <classification authority="lcc">E168 .H927</classification>
+  <identifier type="lccn">11024691</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">810220</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608015048.4</recordChangeDate>
+    <recordIdentifier>7759452</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>America, we love you!</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lendemann, D.,</namePart>
+    <namePart type="termsOfAddress">Mrs.,</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource manuscript="yes">notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateCreated encoding="marc">1917</dateCreated>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text"/>
+    </place>
+    <dateIssued>&#xA9;1917.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (3 pages) ; 35 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[music by] Mrs. D. Lendemann.</note>
+  <note>Manuscript in ink.</note>
+  <note>For voice and piano.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>America</geographic>
+    <genre>Songs and music</genre>
+  </subject>
+  <classification authority="lcc">M1646 .L</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2014562409</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Performing Arts Encyclopedia</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2014562409</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060343.6</recordChangeDate>
+    <recordIdentifier>18091292</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>America awake</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Johnson, Geo. E.,</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Davis, Lila Jennings,</namePart>
+    <namePart type="termsOfAddress">Mrs.,</namePart>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1918</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Washington, D.C. :</placeTerm>
+    </place>
+    <agent>
+      <namePart>George Edgar Johnson,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1918]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (3 pages) ; 34 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">words by Mrs. Lila Jennings Davis ; music by Geo. E. Johnson.</note>
+  <note>For voice and piano.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <classification authority="lcc">M1646 .J</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2013569842</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Performing Arts Encyclopedia</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2013569842</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060340.4</recordChangeDate>
+    <recordIdentifier>18090699</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Women of America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Smith, Allen E.,</namePart>
+    <namePart type="termsOfAddress">Mrs.,</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource manuscript="yes">notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft">Songs.</genre>
+  <genre authority="lcgft">Scores.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateCreated encoding="marc">1916</dateCreated>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="production">
+    <place>
+      <placeTerm type="text">Ridgefield Park, New Jersey :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Mrs. Allen E. Smith,</namePart>
+    </agent>
+    <dateOther type="production">[1916]</dateOther>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (1 unnumbered page) ; 34 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">words and music by Mrs. Allen E. Smith.</note>
+  <note>For voice and piano.</note>
+  <note>Holograph, in ink.</note>
+  <note>Title from caption.</note>
+  <note type="language">English words; also written as text.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women</topic>
+    <topic>Suffrage</topic>
+    <geographic>United States</geographic>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Feminist music</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <classification authority="lcc">M1665.W8 S</classification>
+  <location>
+    <url displayLabel="View online content for this title." usage="primary display">https://hdl.loc.gov/loc.music/mussuffrage.mussuffrage-100157</url>
+  </location>
+  <identifier type="lccn">2017562269</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">171103</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260511165141.6</recordChangeDate>
+    <recordIdentifier>20122157</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Circling South America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Anderson, Isabel,</namePart>
+    <namePart type="date">1876-1948</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Marshall Jones company</namePart>
+    </agent>
+    <dateIssued>1929</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xvii, [1], 214 p. front., illus. (map) plates. 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Isabel Anderson, LITT.D. (Mrs. Larz Anderson)</note>
+  <note>"Second printing, December, 1928."</note>
+  <subject authority="lcsh">
+    <geographic>South America</geographic>
+    <topic>Description and travel</topic>
+  </subject>
+  <classification authority="lcc">F2223 .A542</classification>
+  <identifier type="lccn">29003432</identifier>
+  <identifier type="oclc">1709839</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">751016</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606155102.8</recordChangeDate>
+    <recordIdentifier>10147950</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Safeguard America!</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Robinson, Corinne Roosevelt,</namePart>
+    <namePart type="date">1861-1933</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">spk</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Nation's Forum Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>sound recording-nonmusical</typeOfResource>
+  <genre authority="marcgt">speech</genre>
+  <genre authority="rdacontent">spoken word</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ctu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1920</dateIssued>
+    <issuance>monographic</issuance>
+    <dateCaptured>19200718</dateCaptured>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Bridgeport, Conn. :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Made by the Columbia Graphophone Manufacturing Company,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1920].</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc (4 min., 25 sec.) : analog, 78 rpm, mono. ; 12 in.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Speech by Mrs. Corinne Roosevelt Robinson, sister of President Theodore Roosevelt, supporting the Republican ticket of "Senator Harding and Governor Coolidge" as "100% American, true patriotism, who have not failed to show marked efficiency and ability in public office."</abstract>
+  <accessCondition type="use and reproduction">Digital version reproduced by the Library of Congress through the generosity of the family of Guy Golterman and with the cooperation of CBS-Sony Records and the Recording Industry Association of America.</accessCondition>
+  <note type="statement of responsibility">by Mrs. Corinne Roosevelt Robinson (sister of late President Roosevelt).</note>
+  <note>Nation's Forum: 49864 (matrix).</note>
+  <note>Take 1.</note>
+  <note>Sound quality: very good.</note>
+  <note>Reverse side of disc is music selection: March Lorraine, by Louis Ganne; performed by Prince's Band (Nation's Forum matrix 36404).</note>
+  <note>Production level cataloging.</note>
+  <note type="performers">Corinne Roosevelt Robinson, speaker.</note>
+  <note type="venue">Recorded in July 18, 1920, New York, N.Y.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note>Source used: M/B/RS Recorded Sound Section Subjects files; discographical sources.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Robinson, Corinne Roosevelt,</namePart>
+      <namePart type="date">1861-1933</namePart>
+    </name>
+    <topic>Political and social views</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Speeches, addresses, etc., American</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Political oratory</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Internationalism</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Campaign literature, 1920</topic>
+    <topic>Republican</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Live sound recordings</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Politics and government</topic>
+    <temporal>1913-1921</temporal>
+  </subject>
+  <classification authority="lcc">Nation's Forum N.F. 18</classification>
+  <location>
+    <url displayLabel="digital audio" usage="primary display">http://hdl.loc.gov/loc.mbrsrs/nforum.9000019</url>
+  </location>
+  <relatedItem type="isReferencedBy">
+    <titleInfo>
+      <title>Rigler and Deutsch index,</title>
+    </titleInfo>
+    <part>
+      <detail type="part">
+        <number>DLC 182/1264</number>
+      </detail>
+    </part>
+  </relatedItem>
+  <relatedItem type="isReferencedBy">
+    <titleInfo>
+      <title>Goldenberg, D. "Nation's Forum : a history and discography," The Discographer,</title>
+    </titleInfo>
+    <part>
+      <detail type="part">
+        <number>v. 2, n. 4</number>
+      </detail>
+    </part>
+  </relatedItem>
+  <identifier type="lccn">2016655160</identifier>
+  <identifier type="issue number">N.F. 18 Nation's Forum</identifier>
+  <identifier type="matrix number">49864 Nation's Forum</identifier>
+  <identifier type="hdl">hdl:loc.mbrsrs/nforum.9000019</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">160922</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607072609.7</recordChangeDate>
+    <recordIdentifier>19285268</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>America first</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Browne, Raymond A.,</namePart>
+    <namePart type="date">1871-1922</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Powell, Maggie,</namePart>
+    <namePart type="termsOfAddress">Mrs.,</namePart>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource manuscript="yes">notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateCreated encoding="marc">1917</dateCreated>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (3 unnumbered pages) ; 32 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">music by Raymond A. Browne ; poem and copyright by Mrs. Maggie Powell.</note>
+  <note>Melody only.</note>
+  <note>Manuscript in ink; lyric sheet pasted in.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <classification authority="lcc">M1646 .B</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2014562118</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Performing Arts Encyclopedia</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2014562118</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140306</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060115.7</recordChangeDate>
+    <recordIdentifier>18058232</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Good evening Mr. &amp; Mrs. America</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Good evening Mr. and Mrs. America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Freeman, Stan.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>UCLA Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">194u</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[194-]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound cassette</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="marcsmd">sound-tape reel</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc (1 min., 47 sec.) : analog, 78 rpm, mono. ; 10 in.</extent>
+  </physicalDescription>
+  <note>Preservation master recorded from instantaneous disc.</note>
+  <note>Production level cataloging.</note>
+  <note type="performers">Stan Freeman, vocals, piano.</note>
+  <note type="reproduction">Playback copy. Washington, D.C. : Library of Congress Magnetic Recording Laboratory, 2001. 1 sound cassette : digital ; 2 1/2 x 3 in.</note>
+  <note type="reproduction">Preservation master. Washington, D.C. : Library of Congress Magnetic Recording Laboratory, 2001. 1 sound tape reel : analog, 7 1/2 ips, 2 track, mono. ; 10 in.</note>
+  <subject authority="lcsh">
+    <topic>Humorous songs</topic>
+  </subject>
+  <classification authority="lcc">RGA 8772 PNO 19 (playback copy)</classification>
+  <classification authority="lcc">IDB 02440 (original acetate)</classification>
+  <classification authority="lcc">RWE 5232 B15 (preservation master)</classification>
+  <identifier type="lccn">2001655189</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">010517</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606185534.3</recordChangeDate>
+    <recordIdentifier>12412169</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">El  </nonSort>
+    <title>mundo de Mrs. Dibble. Cro&#x301;nicas de Ame&#x301;rica</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rodri&#x301;guez, Cirilo.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">sp</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1967</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Segovia</placeTerm>
+    </place>
+    <agent>
+      <namePart>Impr. Ceyde</namePart>
+    </agent>
+    <dateIssued>1967]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">spa</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>217 p. illus. 22 cm.</extent>
+  </physicalDescription>
+  <subject>
+    <geographicCode authority="marcgac">n------</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>America</geographic>
+    <topic>Social conditions</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>America</geographic>
+    <topic>Description and travel</topic>
+  </subject>
+  <classification authority="lcc">E40 .R63</classification>
+  <relatedItem>
+    <titleInfo>
+      <title>Cro&#x301;nicas de Ame&#x301;rica</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Rodri&#x301;guez, Cirilo.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">78249501</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">860227</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608022348.1</recordChangeDate>
+    <recordIdentifier>8109900</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mrs. Butler's appeal to the women of America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Butler, Josephine Elizabeth Grey,</namePart>
+    <namePart type="date">1828-1906</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>YA Pamphlet Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1888</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Philanthropist</namePart>
+    </agent>
+    <dateIssued>[1888?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <extent>20 p. ; 15 cm.</extent>
+  </physicalDescription>
+  <note>"Letter of Mrs. Josephine E. Butler to the International Council of Women at Washington [D.C.]"--Caption t.p.</note>
+  <note type="additional physical form">A digital reproduction held by Indiana University is available from its Victorian Women Writers Project.</note>
+  <subject authority="lcsh">
+    <topic>Prostitution</topic>
+    <geographic>Great Britain</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women</topic>
+    <topic>Social conditions</topic>
+  </subject>
+  <classification authority="lcc">YA 20992</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://purl.oclc.org/NET/oluc/19961004/1</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The Philanthropist series</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">96198419</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960921</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607095048.9</recordChangeDate>
+    <recordIdentifier>2118179</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Bibb family of America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Stewart, Frank Ross,</namePart>
+    <namePart type="termsOfAddress">Mrs.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">alu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1979</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Centre, Ala</placeTerm>
+    </place>
+    <agent>
+      <namePart>Stewart University Press of the Stewart University System</namePart>
+    </agent>
+    <dateIssued>1979-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v. : ill. ; 29 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Mrs. Frank Ross Stewart, Sr.</note>
+  <note>Includes index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Bibb family.</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">CS71.B5787  1979</classification>
+  <classification authority="ddc">929/.2/0973</classification>
+  <identifier type="lccn">79067124</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">791114</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606203309.6</recordChangeDate>
+    <recordIdentifier>1338771</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Japanese lady in America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ichikawa, Haruko,</namePart>
+    <namePart type="date">1896-1943</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ja</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1939</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Tokyo</placeTerm>
+    </place>
+    <agent>
+      <namePart>Kenkyusha Co.</namePart>
+    </agent>
+    <dateIssued>[1939]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">jpn</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>2 p. l., 7-347 p., 1 l. 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Haruko Ichikawa (Mrs. Sanki Ichikawa)</note>
+  <note>"First published, Dec. 1938; reprinted ... April 1939."</note>
+  <note>Author's name and imprint in Japanese on leaf at end.</note>
+  <note>"The translation is the work of divers hands--Mr. Susumu Nomiachi, Mr. Masaru Fujimoto, Mr. Shigeo Inouye, and Mr. Haxon Ishii."--p. 10.</note>
+  <note>"In the Balkans and Egypt": p. [265]-347.</note>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Description and travel</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Middle East</geographic>
+    <topic>Description and travel</topic>
+  </subject>
+  <classification authority="lcc">E169 .I217</classification>
+  <classification authority="ddc">917.3</classification>
+  <identifier type="lccn">39033253</identifier>
+  <identifier type="oclc">1651657</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">750924</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608045349.0</recordChangeDate>
+    <recordIdentifier>9718524</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Hinchman family in America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hinchman, Mary.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">kyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1995</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Allen, KY (P.O. Box 493, Allen 41601)</placeTerm>
+    </place>
+    <agent>
+      <namePart>M. Hinchman</namePart>
+    </agent>
+    <dateIssued>c1995</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vi p., 220 leaves : ill., 1 map ; 29 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Mrs. L.J. (Mary) Hinchman.</note>
+  <note type="bibliography">Includes bibliographical references and indexes.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Hinchman family.</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">CS71.H6578  1995</classification>
+  <classification authority="ddc" edition="20">929/.2/0973</classification>
+  <identifier type="lccn">95215336</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">951017</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607152545.9</recordChangeDate>
+    <recordIdentifier>3518312</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>America the golden</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Friedman, Leo,</namePart>
+    <namePart type="date">1869-1927</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Wright, Rosa,</namePart>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1919</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Chicago :</placeTerm>
+    </place>
+    <agent>
+      <namePart>North American Music Company,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1919]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (3 pages) ; 35 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Words by Mrs. Rosa Wright ; music by Leo Friedman.</note>
+  <note>For voice and piano.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <classification authority="lcc">M1646 .F</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2013563323</url>
+  </location>
+  <relatedItem type="host">
+    <name>
+      <namePart>Performing Arts Encyclopedia</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2013563323</identifier>
+  <identifier type="music plate">B 156 North American Music Company.</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">130618</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607054124.7</recordChangeDate>
+    <recordIdentifier>17782741</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>America for thee</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Friedman, Leo,</namePart>
+    <namePart type="date">1869-1927</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Elgutter, A.,</namePart>
+    <namePart type="termsOfAddress">Mrs.,</namePart>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1918</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Chicago :</placeTerm>
+    </place>
+    <agent>
+      <namePart>North American Music Company,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1918]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (3 pages) ; 35 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Words by Mrs. A. Elgutter ; music by Leo Friedman.</note>
+  <note>For voice and piano.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <classification authority="lcc">M1646 .F</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2013563312</url>
+  </location>
+  <relatedItem type="host">
+    <name>
+      <namePart>Performing Arts Encyclopedia</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2013563312</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">130618</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607054124.2</recordChangeDate>
+    <recordIdentifier>17782653</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mr. Dooley's America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ellis, Elmer,</namePart>
+    <namePart type="date">1901-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>A. A. Knopf</namePart>
+    </agent>
+    <dateIssued>1941</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x p., 3 l., [3]-310, vii p., 1 l. front., plates, ports. 22 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Dunne, Finley Peter,</namePart>
+      <namePart type="date">1867-1936</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">PS3507.U6755 Z6</classification>
+  <identifier type="lccn">41021089</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821209</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608011559.7</recordChangeDate>
+    <recordIdentifier>7382806</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>refugee in America</title>
+    <subTitle>a novel</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Trollope, Frances Milton,</namePart>
+    <namePart type="date">1780-1863</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Whittaker, Treacher, and Co.</namePart>
+    </agent>
+    <dateIssued>1832</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 v. 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">By Mrs. Trollope.</note>
+  <classification authority="lcc">PZ3.T752 R</classification>
+  <classification authority="lcc">PR5699.T3</classification>
+  <identifier type="lccn">03012421</identifier>
+  <identifier type="oclc">3436521</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">771121</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608014749.6</recordChangeDate>
+    <recordIdentifier>7728773</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>refugee in America</title>
+    <subTitle>a novel</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Trollope, Frances Milton,</namePart>
+    <namePart type="date">1780-1863</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Whittaker, Treacher, and Co.</namePart>
+    </agent>
+    <agent>
+      <namePart>Reprinted for the Booksellers</namePart>
+    </agent>
+    <dateIssued>1833</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>2 v. 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">By Mrs. Trollope ...</note>
+  <classification authority="lcc">PZ3.T752 R2</classification>
+  <classification authority="lcc">PR5699.T3</classification>
+  <identifier type="lccn">08028504</identifier>
+  <identifier type="oclc">3636433</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">780214</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608002249.3</recordChangeDate>
+    <recordIdentifier>6812257</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>new America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Browne, Raymond A.,</namePart>
+    <namePart type="date">1871-1922</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>King, Mrs Laura,</namePart>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource manuscript="yes">notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateCreated encoding="marc">1919</dateCreated>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (2 unnumbered pages) ; 32 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">music by R. A. Browne ; poem and copyright by Mrs Laura King.</note>
+  <note>For voice and piano.</note>
+  <note>Manuscript in ink, with typescript lyrics.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <classification authority="lcc">M1646 .B</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2014561069</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Performing Arts Encyclopedia</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2014561069</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060330.0</recordChangeDate>
+    <recordIdentifier>18088491</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Wolfensberger in America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Francis, Frances C. B.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Washington</placeTerm>
+    </place>
+    <dateIssued>1967</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>28 l. 30 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Compiled by Frances C. B. Francis (Mrs. Samuel K. Francis)</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Wolfensberger family.</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">CS71.W857  1967</classification>
+  <classification authority="ddc">929.2</classification>
+  <identifier type="lccn">70004175</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">700217</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608013951.2</recordChangeDate>
+    <recordIdentifier>763822</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Hail to America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hartzell, Roy,</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Bockhorst, Frank Te,</namePart>
+    <namePart type="termsOfAddress">Mrs.,</namePart>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1918</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Fairchild Music Company,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1918]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (3 pages) ; 34 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">lyric by Mrs. Frank Te Bockhorst ; music by Roy Hartzell.</note>
+  <note>For voice and piano.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <classification authority="lcc">M1646 .H</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2014561544</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Performing Arts Encyclopedia</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2014561544</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060337.1</recordChangeDate>
+    <recordIdentifier>18089998</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>America! America!</title>
+    <subTitle>a war song</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Poole, Anna W.,</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Wells, Rollin J. (Rollin John),</namePart>
+    <namePart type="date">1848-</namePart>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1917</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Buffalo, N.Y. :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Denton Cottier and Daniels,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1917]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (5 pages) ; 35 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">music by Anna Ware Poole (Mrs. Joseph T. Cook) ; words by Rollin J. Wells.</note>
+  <note>For voice and piano.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Patriotic music</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">M1646 .P</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2014562645</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Performing Arts Encyclopedia</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2014562645</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060354.2</recordChangeDate>
+    <recordIdentifier>18093660</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>New America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Asturias, J.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Ducharme, Nelson,</namePart>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Bettencourt, F. B.,</namePart>
+    <namePart type="termsOfAddress">Mrs.,</namePart>
+    <role>
+      <roleTerm type="text">arranger of music</roleTerm>
+    </role>
+  </name>
+  <typeOfResource manuscript="yes">notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateCreated encoding="marc">1919</dateCreated>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (1 page) ; 35 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">melody by J. Asturias ; words by Nelson Ducharme ; music arranged by Mrs. F. B. Bettencourt.</note>
+  <note>Manuscript in ink.</note>
+  <note>For unaccompanied voice.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Patriotic music</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <classification authority="lcc">M1646 .A</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2013567242</url>
+  </location>
+  <relatedItem type="host">
+    <name>
+      <namePart>Performing Arts Encyclopedia</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2013567242</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">130723</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607054414.9</recordChangeDate>
+    <recordIdentifier>17822629</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>America I love thee</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rex, L. B.,</namePart>
+    <namePart type="termsOfAddress">Mrs.,</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1919</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Chicago, Ill. :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Legters Music Co.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1919]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (2 pages) ; 35 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">words and music by Mrs. L.B. Rex.</note>
+  <note>For voice and piano.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <classification authority="lcc">M1646 .R</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2014561677</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Performing Arts Encyclopedia</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2014561677</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060355.4</recordChangeDate>
+    <recordIdentifier>18093923</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mr. and Mrs. America ; In a moment of weakness</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Mr. and Mrs. America</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>In a moment of weakness</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">19uu</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">United States : </placeTerm>
+    </place>
+    <agent>
+      <namePart>Decca</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc :  analog, 78 rpm, mono. ;  10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">shellac</form>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">78 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">coarse groove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">mono</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Mr. and Mrs. America /  Ray Henderson-Paul Webster (Dick Powell; Harry Sosnik and his orchestra) --  In a moment of weakness /  H. Warren-Johnny Mercer (Dick Powell; Harry Sosnik and his orchestra).</tableOfContents>
+  <note>MARC record derived from legacy system without cataloger review.</note>
+  <note type="performers">Dick Powell; Harry Sosnik and his orchestra</note>
+  <classification authority="lcc">Decca 2387</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Mr. and Mrs. America</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>In a moment of weakness</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025638193</identifier>
+  <identifier type="issue number">2387 Decca</identifier>
+  <identifier type="matrix number">DLA 1736 Decca</identifier>
+  <identifier type="matrix number">DLA DLA 1737 Decca</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">260520</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260520203823.9</recordChangeDate>
+    <recordIdentifier>in00024661934</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>America at war</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Browne, Raymond A.,</namePart>
+    <namePart type="date">1871-1922</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Furness, Ralph,</namePart>
+    <namePart type="termsOfAddress">Mrs.,</namePart>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource manuscript="yes">notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateCreated encoding="marc">1918</dateCreated>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (3 unnumbered pages) ; 32 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">music by R.A. Browne ; poem and copyright by Mrs. Ralph Furness.</note>
+  <note>Melody only.</note>
+  <note>Manuscript in ink; lyric sheet pasted in.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <classification authority="lcc">M1646 .B</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2014562115</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Performing Arts Encyclopedia</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2014562115</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140306</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060114.8</recordChangeDate>
+    <recordIdentifier>18058069</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>America's winning the day</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Friedman, Leo,</namePart>
+    <namePart type="date">1869-1927</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Norton, Margaret,</namePart>
+    <namePart type="date">active 1918-1919</namePart>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1919</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Chicago :</placeTerm>
+    </place>
+    <agent>
+      <namePart>North American Music Company,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1919]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (3 pages) ; 35 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Words by Mrs. Margaret Norton ; music by Leo Friedman.</note>
+  <note>For voice and piano.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <classification authority="lcc">M1646 .F</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2013563345</url>
+  </location>
+  <relatedItem type="host">
+    <name>
+      <namePart>Performing Arts Encyclopedia</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2013563345</identifier>
+  <identifier type="music plate">H33 North American Music Company.</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">130619</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607054126.3</recordChangeDate>
+    <recordIdentifier>17783203</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Women of America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Browne, Raymond A.,</namePart>
+    <namePart type="date">1871-1922</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Sherman, V. M.,</namePart>
+    <namePart type="termsOfAddress">Mrs.,</namePart>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource manuscript="yes">notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateCreated encoding="marc">1918</dateCreated>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (2 pages) ; 31 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">music by R.A. Browne ; poem and copyright by Mrs V.M. Sherman.</note>
+  <note>For voice and piano.</note>
+  <note>Manuscript in ink, with typescript lyrics.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <classification authority="lcc">M1646 .B</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2014561271</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Performing Arts Encyclopedia</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2014561271</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060332.2</recordChangeDate>
+    <recordIdentifier>18088959</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>homes of America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lamb, Martha J. (Martha Joanna),</namePart>
+    <namePart type="date">1829-1893</namePart>
+    <role>
+      <roleTerm type="text">ed</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1879</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>D. Appleton and company</namePart>
+    </agent>
+    <dateIssued>[c1879]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>256 p. illus. 27 x 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">With one hundred and three illustrations.   Ed. by Mrs. Martha J. Lamb.</note>
+  <subject authority="lcsh">
+    <topic>Historic buildings</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">NA7205 .L2</classification>
+  <identifier type="lccn">12001522</identifier>
+  <identifier type="oclc">528330</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">730104</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606154630.6</recordChangeDate>
+    <recordIdentifier>10102718</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>"Yes, Mr. and Mrs. America -- this is your life"</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Block, Herbert,</namePart>
+    <namePart type="date">1909-2001</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Drawings-American.</genre>
+  <genre authority="gmgpc">Editorial cartoons-American.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1975</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>3/28/1975</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">drawing</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 drawing.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">Publication may be restricted. For information see "Herbert Block ("Herblock") Rights and Restrictions,"</accessCondition>
+  <note>Forms part of: Herbert L. Block (Herblock) collection (Library of Congress).</note>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Central Intelligence Agency.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Federal Bureau of Investigation.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Secret Service.</namePart>
+    </name>
+  </subject>
+  <subject>
+    <topic>Private tax returns</topic>
+    <topic>Mail monitoring</topic>
+    <topic>Dossiers</topic>
+    <topic>Army surveillance</topic>
+    <topic>Police</topic>
+  </subject>
+  <classification authority="lcc">BLOCK, no. 8668</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Herbert L. Block (Herblock) collection (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC)  2009632507</identifier>
+    <name>
+      <namePart>Block, Herbert, 1909-2001.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">2012639283</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">121119</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260508175023.3</recordChangeDate>
+    <recordIdentifier>18002245</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>America first!</title>
+    <subTitle>patriotic song</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Sillaway, Dorr W.,</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Wona,</namePart>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">wiu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1917</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Milwaukee :</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Sillaway Publishing Co.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1917]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (2 pages) ; 36 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">lyrics by Mrs. Charles Wilson ; music by Dorr W. Sillaway.</note>
+  <note>For voice and piano.</note>
+  <note>"Dedicated to President Woodrow Wilson."</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <classification authority="lcc">M1646 .S</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2009440345</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Performing Arts Encyclopedia</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2009440345</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060400.2</recordChangeDate>
+    <recordIdentifier>18094889</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>(America Junior) Mrs. Murray seeks aid from John Clark</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Glass negatives.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1919</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>18 November 1919 [date received]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">photonegative</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 negative : glass ; 5 x 7 in.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication. For information, see "American National Red Cross photograph collection,"</accessCondition>
+  <note>Title, date and notes from Red Cross caption card.</note>
+  <note>Photographer name or source of original from caption card or negative sleeve: ARC, from a Jr. R.C. motion picture.</note>
+  <note>Group title: Junior Red Cross, U.S.</note>
+  <note type="acquisition">Gift; American National Red Cross 1944 and 1952.</note>
+  <note xmlns:xlink="http://www.w3.org/1999/xlink" type="biographical/historical" xlink:href="http://hdl.loc.gov/loc.pnp/pp.anrc">General information about the American National Red Cross photograph collection is available at http://hdl.loc.gov/loc.pnp/pp.anrc</note>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>American Red Cross.</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">LC-A6195- 7723</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original" usage="primary display">http://hdl.loc.gov/loc.pnp/anrc.04745</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>American National Red Cross photograph collection (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 2009632518</identifier>
+  </relatedItem>
+  <identifier type="lccn">2017670631</identifier>
+  <identifier type="stock number">LC-DIG-anrc-04745 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/anrc.04745</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">161207</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607074151.9</recordChangeDate>
+    <recordIdentifier>19503053</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Nubian history</title>
+    <subTitle>America and Great Britain</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Reinhardt, Robert M.,</namePart>
+    <namePart type="termsOfAddress">Mrs.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Hall, Alice.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1978</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">San Bernardino, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hall Press</namePart>
+    </agent>
+    <dateIssued>c1978</dateIssued>
+    <edition>1st ed., 1947 /</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiv, 119, [5] p. : ill. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Mrs. Robert M. Reinhardt.</note>
+  <note type="bibliography">Bibliography: p. [124]</note>
+  <subject>
+    <geographicCode authority="marcgac">e-uk---</geographicCode>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Nubian goat</topic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Goats</topic>
+    <geographic>United States</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Goats</topic>
+    <geographic>Great Britain</geographic>
+    <topic>History</topic>
+  </subject>
+  <classification authority="lcc">SF386.N83 R44 1978</classification>
+  <classification authority="ddc">636.3/92</classification>
+  <identifier type="isbn">0932218075 :</identifier>
+  <identifier type="isbn">9780932218070</identifier>
+  <identifier type="lccn">77089029</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">790524</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607054107.3</recordChangeDate>
+    <recordIdentifier>1778013</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Major Perkins, with Mrs. Gibson, newspaper correspondent from America</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Glass negatives.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1918</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">photonegative</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 negative : glass ; 5 x 7 in.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication. For information, see "American National Red Cross photograph collection,"</accessCondition>
+  <note>Cliche envoye le 29 Juin 18/ au Secretaire General.</note>
+  <note>Title, date and notes from Red Cross caption card.</note>
+  <note>Photographer name or source of original from caption card or negative sleeve: Ryan, 5/18, Mr. Pearce, 15 Juin 18.</note>
+  <note>Group title: Red Cross Personnel.</note>
+  <note>On caption card: Print in album.</note>
+  <note type="acquisition">Gift; American National Red Cross 1944 and 1952.</note>
+  <note xmlns:xlink="http://www.w3.org/1999/xlink" type="biographical/historical" xlink:href="http://hdl.loc.gov/loc.pnp/pp.anrc">General information about the American National Red Cross photograph collection is available at http://hdl.loc.gov/loc.pnp/pp.anrc</note>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>American Red Cross.</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">LC-A6199- 337</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original" usage="primary display">http://hdl.loc.gov/loc.pnp/anrc.15560</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>American National Red Cross photograph collection (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 2009632518</identifier>
+  </relatedItem>
+  <identifier type="lccn">2017680565</identifier>
+  <identifier type="stock number">LC-DIG-anrc-15560 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/anrc.15560</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">161207</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607074324.6</recordChangeDate>
+    <recordIdentifier>19520396</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>They have to thank America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Frazer, Allan Howard,</namePart>
+    <namePart type="termsOfAddress">Mrs.,</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1917</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Detroit, Michigan :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Frazer Publishing Company,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1917]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (5 pages) ; 35 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">words and music by Mrs. Allan Howard Frazer.</note>
+  <note>For voice and piano.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <classification authority="lcc">M1646 .F</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2009371326</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Performing Arts Encyclopedia</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2009371326</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060335.7</recordChangeDate>
+    <recordIdentifier>18089754</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>few early families in America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Johnson, Grace Barrow,</namePart>
+    <namePart type="termsOfAddress">Mrs.,</namePart>
+    <namePart type="date">1888-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">inu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1941</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Greenfield, Ind</placeTerm>
+    </place>
+    <agent>
+      <namePart>Wm. Mitchell printing co.</namePart>
+    </agent>
+    <dateIssued>[c1941]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>262 p. fronts., plates, ports., fold., map, coats of arms. 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Mrs. Albert S. Johnson (Grace Barrow)</note>
+  <note>Includes the Barrow, Hooke, Ball, Custer, Rader, Bass, Gray, Peterson, and Lee families.</note>
+  <note type="bibliography">Bibliography: p. 21.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Barrow family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Hook family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Ball family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Custer family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Rader family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Bass family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Gray family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Peterson family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Lee family.</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">CS71.B3038 1941</classification>
+  <identifier type="lccn">41013408</identifier>
+  <identifier type="oclc">3491988</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">771214</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607230532.3</recordChangeDate>
+    <recordIdentifier>5977541</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Shipman family in America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Carl, Rita Shipman,</namePart>
+    <namePart type="date">1915-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1962</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">n. p</placeTerm>
+    </place>
+    <dateIssued>1962]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>688 p. illus. 29 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Compiled by Mrs. Wayne A. Carl (Rita Shipman) [and others.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Shipman family.</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">CS71.S55675  1962</classification>
+  <identifier type="lccn">62020150</identifier>
+  <identifier type="oclc">1086665</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">741125</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608042159.1</recordChangeDate>
+    <recordIdentifier>9375937</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>America is calling</title>
+    <subTitle>patriotic song</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ingraham, Geo. Hall,</namePart>
+    <namePart type="termsOfAddress">Mrs.,</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1917</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Place of publication not identified] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>[publisher not identified],</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1917]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (2 unnumbered pages) ; 36 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">words and music by Mrs. Geo. Hall Ingraham.</note>
+  <note>For voice and piano.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Flags</topic>
+    <geographic>United States</geographic>
+    <genre>Songs and music</genre>
+  </subject>
+  <classification authority="lcc">M1646 .I</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2009371441</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Performing Arts Encyclopedia</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2009371441</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060338.5</recordChangeDate>
+    <recordIdentifier>18090278</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>All hail to thee, America</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title:">
+    <title>There is a land beyond the stars</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Shanks, J. P.,</namePart>
+    <namePart type="termsOfAddress">Mrs.,</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ohu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1918</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Cincinnati :</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Willis Music Company,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1918]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (3 unnumbered pages) ; 27 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">words and music by Mrs. J.P. Shanks.</note>
+  <note>For voice and piano.</note>
+  <note type="additional physical form">Also available in digital form on the Library of Congress Web site.</note>
+  <note type="language">Staff notation.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>1911-1920</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <genre>Songs and music</genre>
+  </subject>
+  <classification authority="lcc">M1646 .S</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/2009371477</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Performing Arts Encyclopedia</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>WWI sheet music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2009371477</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060359.1</recordChangeDate>
+    <recordIdentifier>18094667</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mr. Kennedy's America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Newman, Bernard,</namePart>
+    <namePart type="date">1897-1968</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>H. Jenkins</namePart>
+    </agent>
+    <dateIssued>1962</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>224 p. : ill. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Bernard Newman.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Description and travel</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Civilization</topic>
+    <temporal>1945-</temporal>
+  </subject>
+  <classification authority="lcc">E169.1 .N557</classification>
+  <identifier type="lccn">63037717</identifier>
+  <identifier type="oclc">3726749</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">780317</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608025511.9</recordChangeDate>
+    <recordIdentifier>8447713</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Lunsford family of England and America</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lunsford, Ralph W.,</namePart>
+    <namePart type="termsOfAddress">Mrs.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">kyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Utica, KY</placeTerm>
+    </place>
+    <agent>
+      <namePart>McDowell Publications</namePart>
+    </agent>
+    <dateIssued>1982</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>60 p. : ill. ; 28 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Mrs. Ralph W. Lunsford.</note>
+  <note>Includes index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Lunsford family.</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">CS71.L9638  1982</classification>
+  <classification authority="ddc" edition="19">929/.2/0973</classification>
+  <identifier type="lccn">87150574</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">870622</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607020641.5</recordChangeDate>
+    <recordIdentifier>1483859</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Mrs. America"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

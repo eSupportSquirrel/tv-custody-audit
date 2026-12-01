@@ -1,0 +1,3973 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>74</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paradise City</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Channon, Henry,</namePart>
+    <namePart type="termsOfAddress">Sir,</namePart>
+    <namePart type="date">1898-1958</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1930</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Methuen &amp; co. ltd.</namePart>
+    </agent>
+    <dateIssued>[1930]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>4 p.l., 246 p., 1 l. 20 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.C3647 Par</classification>
+  <identifier type="lccn">30033133</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830331</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608045031.5</recordChangeDate>
+    <recordIdentifier>9685358</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paradise City</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Channon, Henry,</namePart>
+    <namePart type="termsOfAddress">Sir,</namePart>
+    <namePart type="date">1898-1958</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1931</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>E. P. Dutton &amp; co., inc.</namePart>
+    </agent>
+    <dateIssued>[c1931]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>5 p.l., 246 p. 20 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.C3647 Par2</classification>
+  <identifier type="lccn">31001518</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830331</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607230153.7</recordChangeDate>
+    <recordIdentifier>5939650</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paradise City</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Stephens, J. B.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2004</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Razorbill</namePart>
+    </agent>
+    <dateIssued>c2004</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>268 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Having survived the Strain 7 virus that killed much of the human race, six teenagers settle in Novo Mundum, a hidden city where people are reviving science and the arts, and search for a traitor who threatens to betray their community.</abstract>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">by J.B. Stephens.</note>
+  <subject authority="lcshac">
+    <topic>Utopias</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Community life</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Survival</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Science fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ7.S83214 Par 2004</classification>
+  <classification authority="ddc" edition="22">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Big Empty</title>
+      <partNumber>2</partNumber>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Stephens, J. B.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">1595140077</identifier>
+  <identifier type="isbn">9781595140074</identifier>
+  <identifier type="lccn">2004018447</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0721/2004018447-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">040812</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606211618.6</recordChangeDate>
+    <recordIdentifier>13685515</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paradise city</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Carcaterra, Lorenzo.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Mystery fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ballantine Books</namePart>
+    </agent>
+    <dateIssued>2004</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>335 p. ; 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Lorenzo Carcaterra.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ny</geographicCode>
+    <geographicCode authority="marcgac">e-it---</geographicCode>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Italians</topic>
+    <geographic>United States</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Police</topic>
+    <geographic>Italy</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Missing persons</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>New York (N.Y.)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3553.A653 P37 2004</classification>
+  <classification authority="ddc" edition="22">813/.54</classification>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/random051/2004054455.html</url>
+  </location>
+  <location>
+    <url displayLabel="Sample text" usage="primary display">http://www.loc.gov/catdir/samples/random051/2004054455.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/random051/2004054455.html</url>
+  </location>
+  <identifier type="isbn">0345410971</identifier>
+  <identifier type="isbn">9780345410979</identifier>
+  <identifier type="lccn">2004054455</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/random051/2004054455.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/random051/2004054455.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">040622</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606210856.4</recordChangeDate>
+    <recordIdentifier>13632384</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paradise city</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Thomas, Joe</namePart>
+    <namePart type="termsOfAddress">(Novelist),</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">novel</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Detective and mystery stories.</genre>
+  <genre authority="fast">Detective and mystery fiction</genre>
+  <genre authority="fast">Fiction</genre>
+  <genre authority="lcgft">Detective and mystery fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Arcadia Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2022.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>275 pages ; 20 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Joe Thomas.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Leme, Mario</namePart>
+      <namePart type="termsOfAddress">(Fictitious character)</namePart>
+    </name>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Sa&#x303;o Paulo (Brazil)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="fast">
+    <geographic>Brazil</geographic>
+    <geographic>Sa&#x303;o Paulo</geographic>
+  </subject>
+  <classification authority="lcc">PR6120.H648</classification>
+  <classification authority="ddc" edition="23">823.92</classification>
+  <identifier type="isbn">9781529426618</identifier>
+  <identifier type="isbn" invalid="yes">9781911350026</identifier>
+  <identifier type="lccn">2025398047</identifier>
+  <identifier type="oclc">1328022543</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UKMGB</recordContentSource>
+    <recordCreationDate encoding="marc">250225</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607132628.6</recordChangeDate>
+    <recordIdentifier>24042384</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paradise City</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Thomas, Joe</namePart>
+    <namePart type="termsOfAddress">(Novelist)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Detective and mystery stories.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Arcadia Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2017.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>275 pages ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Mario Leme is a low-ranking detective in the Sao Paolo civil police. Every day on the way to work he sets off early and drives through the favela known as Paraisopolis - Paradise City. It's a pilgrimage: his wife Renata was gunned down at an intersection here a year ago, the victim of a stray bullet in a conflict between drug dealers. One morning, parked near the place where Renata died, he sees an SUV careen out of control and flip over. The driver Leo is killed, but before his body is removed, Leme is sure he sees bullet wounds.Leo's death wasn't an accident, he was murdered. Soon, his girlfriend turns up dead too. And if they were killed deliberately, perhaps Renata was too ...Leme finds himself immersed further and further in the dark underbelly of Brazilian society, as corruption seeps from the highest to the lowest echelons, and the devastating truth about Renata begins to emerge -- Source other than Library of Congress.</abstract>
+  <note type="statement of responsibility">Joe Thomas.</note>
+  <subject authority="lcsh">
+    <topic>Detective and mystery stories</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Wives</topic>
+    <topic>Death</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Murder</topic>
+    <topic>Investigation</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Sa&#x303;o Paulo (Brazil)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PR6120.H648 P37 2017</classification>
+  <identifier type="isbn">9781911350125</identifier>
+  <identifier type="isbn">9781910050972</identifier>
+  <identifier type="lccn">2017430510</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170810</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607081110.7</recordChangeDate>
+    <recordIdentifier>19877721</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paradise city</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Day, Elizabeth,</namePart>
+    <namePart type="date">1978-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Bloomsbury Circus,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Bloomsbury Circus,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2015.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>354 pages ; 23 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Elizabeth Day.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-uk-en</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>London (England)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PR6104.A888 P37 2015</classification>
+  <classification authority="ddc" edition="23">823/.92</classification>
+  <identifier type="isbn">9781408854990</identifier>
+  <identifier type="isbn">1408854996</identifier>
+  <identifier type="isbn">9781408855003</identifier>
+  <identifier type="isbn">1408855003</identifier>
+  <identifier type="isbn" invalid="yes">9781408855010 (ePub)</identifier>
+  <identifier type="lccn">2014481415</identifier>
+  <identifier type="oclc">913785897</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">CDX</recordContentSource>
+    <recordCreationDate encoding="marc">150119</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607064337.6</recordChangeDate>
+    <recordIdentifier>18656887</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paradise City</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kenyon, Sherrilyn,</namePart>
+    <namePart type="date">1965-</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Love stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1994</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York City</placeTerm>
+    </place>
+    <agent>
+      <namePart>Love Spell</namePart>
+    </agent>
+    <dateIssued>c1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>390 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Sherrilyn Kenyon.</note>
+  <classification authority="lcc">CPB Box no. 210 vol. 11</classification>
+  <identifier type="isbn">0505519690 (pbk.) :</identifier>
+  <identifier type="isbn">9780505519696</identifier>
+  <identifier type="lccn">97808485</identifier>
+  <identifier type="oclc">31028028</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OCO</recordContentSource>
+    <recordCreationDate encoding="marc">940830</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040145.1</recordChangeDate>
+    <recordIdentifier>16396008</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>City of paradise</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>2001</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <note>Copyright registration information: Booker T. Cooper.</note>
+  <note>Compact disc.</note>
+  <note>Brief record.</note>
+  <classification authority="lcc">ICD 16864</classification>
+  <identifier type="lccn">2003566937</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030416</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606200728.1</recordChangeDate>
+    <recordIdentifier>13164107</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paradise</title>
+    <subTitle>the city and throne</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Scott, Elwood.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">inu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Marion, Ind</placeTerm>
+    </place>
+    <agent>
+      <namePart>Teachers journal printing company]</namePart>
+    </agent>
+    <dateIssued>1909</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">microfilm</form>
+    <form type="media" authority="rdamedia">microform</form>
+    <form type="carrier" authority="rdacarrier">microfilm reel</form>
+    <extent>149, [1] p. 19 cm.</extent>
+  </physicalDescription>
+  <note type="action">Replace; LC copy replaced by preservation microfilm DLC</note>
+  <classification authority="lcc">BV4515 .S35</classification>
+  <classification authority="lcc">Microfilm 35290 BV</classification>
+  <identifier type="lccn">09020775</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821206</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607233935.3</recordChangeDate>
+    <recordIdentifier>6347261</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Colorado City</title>
+    <subTitle>fisherman's paradise, historical center</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Colorado City Chamber of Commerce,</namePart>
+    <role>
+      <roleTerm type="text">cartographer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">issuing body</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <genre authority="lcgft">Maps.</genre>
+  <genre authority="lcgft">Tourist maps.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">txu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1968</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Colorado City :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Colorado City Chamber of Commerce,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1968?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 map : color ; 26 x 26 cm, folded to 22 x 10 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[courtesy of City National Bank] ; Colorado City Chamber of Commerce.</note>
+  <note>Oriented with north toward the upper right.</note>
+  <note>Indexed.</note>
+  <note>Text, color maps of Lake Colorado City and Lake Champion, and location map on verso.</note>
+  <subject>
+    <cartographics>
+      <scale>Scale not given.</scale>
+    </cartographics>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Colorado City (Tex.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <classification authority="lcc">G4034.C6 1968 .C6</classification>
+  <identifier type="lccn">gm 69000939</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">690522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607182748.5</recordChangeDate>
+    <recordIdentifier>5391472</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>City street map, Chico, Paradise, Oroville</title>
+    <subTitle>Butte County, Biggs, Cohasset ... Sterling City &amp; adjoining communities</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Chico, Paradise, Oroville</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Alternate panel title:">
+    <title>Oroville, Chico, Paradise, Butte County</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>G.M. Johnson &amp; Associates Ltd.</namePart>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2011026387">Maps.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">bcc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2004</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Burnaby, B.C</placeTerm>
+    </place>
+    <agent>
+      <namePart>G.M. Johnson and Associates Ltd.</namePart>
+    </agent>
+    <dateIssued>c2004</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">map</form>
+    <form authority="marcsmd">map</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>3 maps on 1 sheet : both sides, col. ; 67 x 99 cm. or smaller, sheet 69 x 100 cm., folded to 23 x 11 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Chico, Paradise -- Oroville -- Butte County.</tableOfContents>
+  <note>Title from panel.</note>
+  <note>Includes indexes and 13 local area maps.</note>
+  <subject>
+    <cartographics>
+      <scale>Scale [ca. 1:32,500].</scale>
+    </cartographics>
+  </subject>
+  <subject>
+    <cartographics>
+      <scale>Scale [ca. 1:170,000].</scale>
+    </cartographics>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Chico (Calif.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Paradise (Calif.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Oroville (Calif.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Butte County (Calif.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <classification authority="lcc">G4364.C4 2004 .G2</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>GM Johnson city map series</title>
+    </titleInfo>
+    <name type="corporate">
+      <namePart>G.M. Johnson &amp; Associates Ltd.</namePart>
+      <namePart/>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">1894570715</identifier>
+  <identifier type="isbn">9781894570718</identifier>
+  <identifier type="lccn">2005625627</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">050118</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606213917.4</recordChangeDate>
+    <recordIdentifier>13844115</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paradise city</title>
+    <subTitle>a Joe Gunther novel</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Mayor, Archer.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Mystery fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Minotaur Books</namePart>
+    </agent>
+    <dateIssued>2012</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 306 p. ; 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Archer Mayor.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-usn--</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Gunther, Joe (Fictitious character)</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Murder</topic>
+    <topic>Investigation</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>New England</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3563.A965 P37 2012</classification>
+  <classification authority="ddc" edition="23">813/.54</classification>
+  <identifier type="isbn">9780312681951</identifier>
+  <identifier type="isbn">9781250015877</identifier>
+  <identifier type="lccn">2012035860</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120919</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607051808.4</recordChangeDate>
+    <recordIdentifier>17468326</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paradise City</title>
+    <subTitle>healing cities with music</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Goossens, Mario,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Van Mileghem, Karel,</namePart>
+    <namePart type="date">1985-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Debatty, Fabrice,</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Portraits.</genre>
+  <genre authority="lcgft">Pictorial works.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026111">Illustrated works.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">be</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <copyrightDate encoding="marc">2019</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Tielt, Belgium :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lannoo,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2019]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>188 pages : color illustrations, portraits ; 28 cm</extent>
+  </physicalDescription>
+  <abstract>This book explores the healing power of music in relation to some of the world's most devastating conflicts and disasters, showing how music inspires people to rebuild, and restores hope. The authors profile Hiroshima (1945: the atom bomb), Belfast (1969-1998: The Troubles), Detroit (2013: racism and bankruptcy of the city), New Orleans (2005: Hurricane Katrina), Port-au-Prince (2010: earthquake), and Kigali (1994: Rwandan genocide).</abstract>
+  <note type="statement of responsibility">Mario Goossens &amp; Karel Van Mileghem ; photography: Fabrice Debatty.</note>
+  <note>Based on the documentary television series Paradise City.</note>
+  <subject authority="lcsh">
+    <topic>Music</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sociology, Urban</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Disaster relief</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Musicians</topic>
+    <genre>Portraits</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Cities and towns</topic>
+    <genre>Pictorial works</genre>
+  </subject>
+  <classification authority="lcc">ML3916 .G66 2019</classification>
+  <classification authority="ddc" edition="23">306.4/842</classification>
+  <identifier type="isbn">9401464960</identifier>
+  <identifier type="isbn">9789401464963</identifier>
+  <identifier type="lccn">2019466128</identifier>
+  <identifier type="oclc">1112131251</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">191031</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607100943.7</recordChangeDate>
+    <recordIdentifier>21423633</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paradise Valley Sanitarium and Hospital. National City, California</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Postcards-1900-1930.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1908</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">1928</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[between 1908 and 1928]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : photomechanical print ; sheet 9 x 14 cm (postcard format)</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title from item.</note>
+  <note>Associated names: Curt Teich.</note>
+  <note>Numbers printed on card: 9A747.</note>
+  <note type="acquisition">Source not identified.</note>
+  <subject authority="lctgm">
+    <topic>Hospitals</topic>
+    <temporal>1900-1930</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Sanitoriums</topic>
+    <temporal>1900-1930</temporal>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>California</state>
+      <city>National City</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">PCRD 1 - California - National City, no. 1</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, front" usage="primary display">https://hdl.loc.gov/loc.pnp/pcrd.1a00759</url>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, back">https://hdl.loc.gov/loc.pnp/pcrd.2a00759</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Postcard filing series (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 2023630087</identifier>
+  </relatedItem>
+  <identifier type="lccn">2025662383</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-1a00759 DLC</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-2a00759 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607133757.0</recordChangeDate>
+    <recordIdentifier>24191618</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Ruskin on Venice</title>
+    <subTitle>the paradise of cities</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hewison, Robert,</namePart>
+    <namePart type="date">1943-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ctu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New Haven</placeTerm>
+    </place>
+    <agent>
+      <namePart>Yale University Press</namePart>
+    </agent>
+    <dateIssued>2010</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xv, 460 p. : ill. (some col.), maps, portraits, photographs  ; 27 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Robert Hewison.</note>
+  <note type="bibliography">Includes bibliographical references (p. 429-443) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-it---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Ruskin, John,</namePart>
+      <namePart type="date">1819-1900</namePart>
+    </name>
+    <topic>Knowledge</topic>
+    <topic>Venice (Italy)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <geographic>Italy</geographic>
+    <geographic>Venice</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Authors, English</topic>
+    <temporal>19th century</temporal>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art critics</topic>
+    <geographic>Great Britain</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Venice (Italy)</geographic>
+    <topic>Description and travel</topic>
+  </subject>
+  <classification authority="lcc">PR5263 .H495 2010</classification>
+  <classification authority="ddc" edition="22">828/.809 B</classification>
+  <identifier type="isbn">9780300121780</identifier>
+  <identifier type="lccn">2009026519</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">090625</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607031836.3</recordChangeDate>
+    <recordIdentifier>15791849</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>American paradise?</title>
+    <subTitle>Frederiksted, St. Croix, Freedom City</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kesler, Ben.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">vi</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1981</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">St. Croix, U.S. Virgin Islands</placeTerm>
+    </place>
+    <agent>
+      <namePart>B. Kesler</namePart>
+    </agent>
+    <dateIssued>c1981</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>103 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Ben Kesler.</note>
+  <note>Cover title.</note>
+  <subject>
+    <geographicCode authority="marcgac">nwvi---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Kesler, Ben.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Retirement</topic>
+    <geographic>United States Virgin Islands</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Crime</topic>
+    <geographic>United States Virgin Islands</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Frederiksted (United States Virgin Islands)</geographic>
+    <topic>Social life and customs</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Frederiksted (United States Virgin Islands)</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">F2136.9.F74 K47 1981</classification>
+  <classification authority="ddc" edition="19">972.97/22</classification>
+  <identifier type="lccn">82220545</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821015</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608041306.1</recordChangeDate>
+    <recordIdentifier>927891</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Kansas City Kitty ; My kinda love (One way to paradise)</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Kansas City Kitty</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>My kinda love (One way to paradise)</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">19uu</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">United States : </placeTerm>
+    </place>
+    <agent>
+      <namePart>Brunswick</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc :  analog, 78 rpm, mono. ;  10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">shellac</form>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">78 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">coarse groove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">mono</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Kansas City Kitty /  Leslie-Donaldson (Edith Evans; Ray Mayer at the piano)  (Comedian with orchestra) --  My kinda love (One way to paradise) /  Trent-Alter (Edith Evans; Ray Mayer at the piano)  (Comedian with orchestra).</tableOfContents>
+  <note>MARC record derived from legacy system without cataloger review.</note>
+  <note type="performers">Edith Evans; Ray Mayer at the piano</note>
+  <classification authority="lcc">Brunswick 4291</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Kansas City Kitty</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>My kinda love (One way to paradise)</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025660020</identifier>
+  <identifier type="issue number">4291 Brunswick</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">260520</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260520204104.5</recordChangeDate>
+    <recordIdentifier>in00024681409</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>City street map, Chico, Paradise, Oroville</title>
+    <subTitle>Butte County, Briggs ... Sterling City &amp; adjoining communities</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Chico, Paradise, Oroville</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Alternate panel title:">
+    <title>City street map, Oroville, Chico, Paradise, Butte County</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>G.M. Johnson &amp; Associates Ltd.</namePart>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2011026387">Maps.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">bcc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2006</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Burnaby, B.C</placeTerm>
+    </place>
+    <agent>
+      <namePart>G.M. Johnson and Associates Ltd.</namePart>
+    </agent>
+    <dateIssued>c2006</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">map</form>
+    <form authority="marcsmd">map</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>3 maps on 1 sheet : both sides, col. ; 67 x 98 cm. or smaller, sheet 69 x 100 cm., folded to 23 x 11 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Chico, Paradise -- Oroville -- Butte County.</tableOfContents>
+  <note type="statement of responsibility">G.M. Johnson and Associates Ltd.</note>
+  <note>Title from panel.</note>
+  <note>Includes indexes, abbreviations, and 13 insets.</note>
+  <subject>
+    <cartographics>
+      <scale>Scale [ca. 1:32,500].</scale>
+    </cartographics>
+  </subject>
+  <subject>
+    <cartographics>
+      <scale>Scale [ca. 1:160,000].</scale>
+    </cartographics>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Chico (Calif.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Chico Metropolitan Area (Calif.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Paradise (Calif.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Oroville (Calif.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Butte County (Calif.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <classification authority="lcc">G4364.C4 2006 .G2</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>GM Johnson city map series</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">1897152744</identifier>
+  <identifier type="isbn">9781897152744</identifier>
+  <identifier type="lccn">2006636382</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">061201</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607015127.9</recordChangeDate>
+    <recordIdentifier>14652973</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>City confidential</title>
+    <subTitle>missing in paradise</subTitle>
+    <partName>Hermosa Beach</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Hermosa Beach</title>
+    <subTitle>missing in paradise</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Winfield, Paul,</namePart>
+    <role>
+      <roleTerm type="text">narration</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Documentary television programs.</genre>
+  <genre authority="lcgft">Nonfiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States</placeTerm>
+    </place>
+    <agent>
+      <namePart>A&amp;E Television Network</namePart>
+    </agent>
+    <dateIssued>1999</dateIssued>
+    <dateCaptured>1999----</dateCaptured>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videodisc</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videodisc</form>
+    <extent>1 videodisc of 1 (DVD) (ca. 50 min.) : sd., col. ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <abstract type="Summary">In 1995, Charles Rathburn, a freelance photographer, invited Linda Sobek, an aspiring model, on a photo shoot. Sobek never returned and the camera was turned on Rathburn after it was discovered that he was the one who killed her.</abstract>
+  <note type="statement of responsibility">produced by A&amp;E Television Networks.</note>
+  <note>Sources used: copyright description; A&amp;E WWW site, viewed Apr. 22, 2010; Internet movie database WWW site, viewed Apr. 30, 2010.</note>
+  <note type="performers">Narrator: Paul Winfield.</note>
+  <subject authority="lcsh">
+    <topic>Murder</topic>
+    <geographic>California</geographic>
+    <geographic>Hermosa Beach</geographic>
+    <topic>Case studies</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Hermosa Beach (Calif.)</geographic>
+    <topic>History</topic>
+  </subject>
+  <classification authority="lcc">DVA 5088 (viewing copy)</classification>
+  <identifier type="lccn">2010607848</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">100430</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607034814.0</recordChangeDate>
+    <recordIdentifier>16211469</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>paradise in the city</title>
+    <subTitle>Cleveland Botanical Garden</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Tittle, Diana,</namePart>
+    <namePart type="date">1950-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Adams, Ian,</namePart>
+    <namePart type="date">1946-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Jones, Jennie.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026111">Illustrated works.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ohu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Wilmington, OH</placeTerm>
+    </place>
+    <agent>
+      <namePart>Orange Frazer Press</namePart>
+    </agent>
+    <dateIssued>2005</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>157 p. : col. ill. ; 24 x 31 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">photographs by Ian Adams and Jennie Jones ; foreword by Brian E. Holley ; text by Diana Tittle.</note>
+  <note>Includes index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-oh</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Cleveland Botanical Garden.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Cleveland Botanical Garden</namePart>
+    </name>
+    <genre>Pictorial works</genre>
+  </subject>
+  <classification authority="lcc">QK73.U62 C585 2005</classification>
+  <classification authority="ddc" edition="22">580.73771/32</classification>
+  <identifier type="isbn">1882203461</identifier>
+  <identifier type="isbn">9781882203468</identifier>
+  <identifier type="lccn">2005040482</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">050111</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606213852.2</recordChangeDate>
+    <recordIdentifier>13839270</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Blowin' the blues away</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Paradise City Jazz Band,</namePart>
+    <role>
+      <roleTerm type="text">instrumentalist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Jazz.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">lau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1993</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New Orleans, La. :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Jazzology Records,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1993]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">zxx</languageTerm>
+  </language>
+  <language objectPart="accompanying material">
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">'Til we blow the blues away -- Echoes of Harlem -- The Charleston is the best dance after all -- New Orleans shuffle -- Jumpin' punkins -- Rhythm kings -- Seattle -- The mooch -- My Monday date -- Blues in thirds -- Jubilee stomp -- George's joys -- Sweet &amp; pungent -- The chant -- Riverside blues -- Sunset stomp.</tableOfContents>
+  <note type="statement of responsibility">[performed by] The Paradise City Jazz Band.</note>
+  <note>Title from disc label.</note>
+  <note type="performers">Paradise City Jazz Band (Richard Downs, tuba, bass ; Jim Fryer, trombone ; Dave Huxtable, banjo, guitar ; Phil Ori, drums ; Dave Pinardi, cornet, trumpet).</note>
+  <note type="venue">Recorded Wendell Recording Studio, Wendell, Massachusetts.</note>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <classification authority="lcc">SDD 41118</classification>
+  <identifier type="lccn">2021617526</identifier>
+  <identifier type="issue number">JCD-229 Jazzology Records</identifier>
+  <identifier type="oclc">85804617</identifier>
+  <identifier type="upc">762247622925</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UPM</recordContentSource>
+    <recordCreationDate encoding="marc">210127</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607104414.2</recordChangeDate>
+    <recordIdentifier>21881578</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Regaining paradise</title>
+    <subTitle>Englishness and the early garden city movement</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Meacham, Standish.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ctu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1999</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New Haven</placeTerm>
+    </place>
+    <agent>
+      <namePart>Yale University Press</namePart>
+    </agent>
+    <dateIssued>c1999</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 210 p. : ill. ; 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Standish Meacham.</note>
+  <note type="bibliography">Includes bibliographical references (p. 185-203) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-uk-en</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Garden cities</topic>
+    <geographic>England</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Planned communities</topic>
+    <geographic>England</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>National characteristics, English</topic>
+  </subject>
+  <classification authority="lcc">HT164.G7 M43 1999</classification>
+  <classification authority="ddc" edition="21">307.76/8</classification>
+  <identifier type="isbn">0300075723</identifier>
+  <identifier type="isbn">9780300075724</identifier>
+  <identifier type="lccn">98044370</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">980904</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607161554.4</recordChangeDate>
+    <recordIdentifier>4035666</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>emperor's private paradise</title>
+    <subTitle>treasures from the Forbidden City</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Berliner, Nancy Zeng,</namePart>
+    <namePart type="date">1958-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Elliott, Mark C.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Peabody Essex Museum.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>World Monuments Fund (New York, N.Y.)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Metropolitan Museum of Art (New York, N.Y.)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Gu gong bo wu yuan (China)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Milwaukee Art Museum.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Salem, Mass</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New Haven [Conn.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Peabody Essex Museum</namePart>
+    </agent>
+    <agent>
+      <namePart>In association with Yale University Press</namePart>
+    </agent>
+    <dateIssued>c2010</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>255 p. : ill. (chiefly col.) ; 32 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Nancy Berliner ; with Marc C. Eliott ... [et al.].</note>
+  <note>"[A]ccompanies the exhibition of the same name organized by the Peabody Essex Museum in Salem, Massachusetts, in partnership with the Palace Museum and in cooperation with the World Monuments Fund, on view from September 14, 2010 through January 9, 2011; and traveling to the Metropolitan Museum of Art, New York, from February 3, 2011 through May 1, 2011; and the Milwaukee Art Museum, from June 11, 2011 through September 12, 2011"--T.p. verso.</note>
+  <note type="bibliography">Includes bibliographical references (p. [241]-247) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-cc---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Qianlong,</namePart>
+      <namePart type="termsOfAddress">Emperor of China,</namePart>
+      <namePart type="date">1711-1799</namePart>
+    </name>
+    <topic>Art collections</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Forbidden City (Beijing, China)</namePart>
+    </name>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Gardens, Chinese</topic>
+    <geographic>China</geographic>
+    <geographic>Beijing</geographic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Palaces</topic>
+    <geographic>China</geographic>
+    <geographic>Beijing</geographic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Decoration and ornament, Architectural</topic>
+    <geographic>China</geographic>
+    <geographic>Beijing</geographic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Beijing (China)</geographic>
+    <topic>Buildings, structures, etc</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <classification authority="lcc">NA1547.B45 B49 2010</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Emperor's private paradise</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Salem, Mass. : Peabody Essex Museum ; New Haven [Conn.] : In association with Yale University Press, c2010</publisher>
+    </originInfo>
+    <identifier type="local">(OCoLC)733978599</identifier>
+    <name>
+      <namePart>Berliner, Nancy Zeng, 1958-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780300163896</identifier>
+  <identifier type="isbn">0300163894</identifier>
+  <identifier type="isbn" invalid="yes">9780875772218 (Peabody Essex Museum : pbk)</identifier>
+  <identifier type="lccn">2010925513</identifier>
+  <identifier type="oclc">601346900</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">STF</recordContentSource>
+    <recordCreationDate encoding="marc">100325</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607034418.5</recordChangeDate>
+    <recordIdentifier>16153853</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paradise of cities</title>
+    <subTitle>Venice in the 19th century</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Norwich, John Julius,</namePart>
+    <namePart type="date">1929-2018</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2003</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Doubleday</namePart>
+    </agent>
+    <dateIssued>c2003</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xxiv, 336 p. : col. ill. 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">John Julius Norwich.</note>
+  <note type="bibliography">Includes bibliographical references (p. 319-323) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-it---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Intellectuals</topic>
+    <geographic>Italy</geographic>
+    <geographic>Venice</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Venice (Italy)</geographic>
+    <topic>Civilization</topic>
+    <temporal>19th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Venice (Italy)</geographic>
+    <topic>Intellectual life</topic>
+    <temporal>19th century</temporal>
+  </subject>
+  <classification authority="lcc">DG675.6 .N67 2003</classification>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/random054/2002031154.html</url>
+  </location>
+  <location>
+    <url displayLabel="Sample text" usage="primary display">http://www.loc.gov/catdir/samples/random045/2002031154.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/random0414/2002031154.html</url>
+  </location>
+  <identifier type="isbn">0385509049</identifier>
+  <identifier type="isbn">9780385509046</identifier>
+  <identifier type="lccn">2002031154</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/random054/2002031154.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/random0414/2002031154.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020729</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606193902.2</recordChangeDate>
+    <recordIdentifier>12873775</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Chico-Paradise</title>
+    <subTitle>including Chico, Paradise</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Alternate panel title:">
+    <title>Chico-Paradise : cities and communities included, Chico, Magalia, Nimshew, Paradise, Paradise Pines</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>California State Automobile Association.</namePart>
+    <namePart>Cartographic Department.</namePart>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2011026387">Maps.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2002</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">San Francisco, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>California State Automobile Association</namePart>
+    </agent>
+    <dateIssued>c2002</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">map</form>
+    <form authority="marcsmd">map</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>2 maps on 1 sheet : both sides ; 50 x 52 cm. and 59 x 30 cm., sheet 53 x 72 cm., folded to 24 x 11 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Chico and vicinity -- Paradise and vicinity.</tableOfContents>
+  <note type="statement of responsibility">Cartographic Department.</note>
+  <note>"11-02."</note>
+  <note>Title from panel.</note>
+  <note>"AAA city series."</note>
+  <note>Includes indexes and ill.</note>
+  <note>"M2044."</note>
+  <subject>
+    <cartographics>
+      <scale>Scale [1:28,800]. 1 in. = 2,400 ft.</scale>
+    </cartographics>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Chico (Calif.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Paradise (Calif.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <classification authority="lcc">G4364.C4 2002 .C3</classification>
+  <identifier type="isbn">1578350069</identifier>
+  <identifier type="isbn">9781578350063</identifier>
+  <identifier type="lccn">2004631375</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">040712</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606211203.6</recordChangeDate>
+    <recordIdentifier>13652059</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>daughter's wish</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Paradise Lane</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1" valueURI="http://id.loc.gov/authorities/names/n2001041618">
+    <namePart>Gill, Elizabeth,</namePart>
+    <namePart type="date">1950-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2001041618</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026339">Fiction</genre>
+  <genre authority="fast" valueURI="http://id.worldcat.org/fast/1726589">Domestic fiction</genre>
+  <genre authority="fast" valueURI="http://id.worldcat.org/fast/1423787">Fiction</genre>
+  <genre authority="fast" valueURI="http://id.worldcat.org/fast/1726640">Historical fiction</genre>
+  <genre authority="fast" valueURI="http://id.worldcat.org/fast/1921732">Romance fiction</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026370">Historical fiction</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026295">Domestic fiction</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026516">Romance fiction</genre>
+  <genre authority="Library of Congress Subject Headings">Historical fiction</genre>
+  <genre authority="eflch">Historical</genre>
+  <genre authority="thema">Historical fiction</genre>
+  <genre authority="thema">Generational sagas</genre>
+  <genre authority="thema">Historical romance</genre>
+  <genre authority="thema">Family life fiction</genre>
+  <genre authority="ukslc">Historical</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <copyrightDate encoding="marc">2009</copyrightDate>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Quercus,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>291 pages 20 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">When Thomas Grant - one of the most eligible young men in London - proposes to Annabel Seaton, she can't say she's surprised, but she is delighted. He's been her best friend since she was a child, and she can't imagine life without him. What shocks her, however, is the reaction of her mother and father. Annabel knows that her parents disapprove of her forthright opinions, but their displeasure is both unexpected and unaccountable. As they permit the engagement, however, she decides to put it out of her mind. But before she can be married, tragedy strikes, and only then does Annabel learn of the shocking secret that her parents have kept from her. Determined to learn more, she travels to Durham on a personal search that will change everything.</abstract>
+  <targetAudience authority="marctarget">adult</targetAudience>
+  <note type="statement of responsibility">Elizabeth Gill.</note>
+  <note>"Can she overcome the secreta of her father's past?"--Front cover.</note>
+  <note>First published in Great Britain in 2009 as "Paradise Lane" by Severn House Publishers. First published in eBook as "A Daughter's Wis"h by Quercus in 2016.</note>
+  <subject authority="fast">
+    <temporal>1900-1999</temporal>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85081511">
+    <topic>Marriage proposals</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh92001504">
+    <topic>Man-woman relationships</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85047009">
+    <topic>Families</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Family secrets</topic>
+    <geographic>England</geographic>
+    <geographic>Durham</geographic>
+  </subject>
+  <subject authority="fast">
+    <topic>Families</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Family secrets</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Man-woman relationships</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Marriage proposals</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Social conditions</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Durham (England)</geographic>
+    <topic>Social conditions</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01205926">
+    <geographic>England</geographic>
+    <geographic>Durham</geographic>
+  </subject>
+  <classification authority="lcc">PR6107.I4 D3 2023</classification>
+  <classification authority="lcc">PR6057.I543</classification>
+  <classification authority="ddc" edition="23">823.92</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Durham City</title>
+      <partNumber>2</partNumber>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Gill, Elizabeth</namePart>
+      <namePart type="date">1950-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781529428025</identifier>
+  <identifier type="lccn">2026311683</identifier>
+  <identifier type="oclc">1441777675</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NZMAP</recordContentSource>
+    <recordCreationDate encoding="marc">260831</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260901155350.6</recordChangeDate>
+    <recordIdentifier>in01260005808</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paradise planned</title>
+    <subTitle>the garden suburb and the modern city</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Stern, Robert A. M.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Fishman, David.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Tilove, Jacob.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2013</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Monacelli Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2013]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1072 pages : color illustrations ; 32 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"From the same team that produced the monumental five-volume architectural history of New York comes the definitive work on the development of the garden suburb, a phenomenon that first emerged in England in the 1830s and still dominates residential architecture today"-- Provided by publisher.</abstract>
+  <tableOfContents type="Contents">Origins -- The Garden Suburb in America 1850/1940 -- The Garden City in Europe and America 1869/1940 -- The Resort Garden Suburb in America 1866/1930 -- The Garden Suburb in England, Wales, Scotland, and Ireland 1900/1940 -- The Garden Suburb in Europe -- The Globalization of the Garden Suburb -- Industrialization in Europe and America -- The Fall and Rise of the Garden Suburb.</tableOfContents>
+  <note type="statement of responsibility">Robert A.M. Stern, David Fishman, and Jacob Tilove.</note>
+  <note type="bibliography">Includes bibliographical references (pages 962-1047) and index.</note>
+  <subject authority="lcsh">
+    <topic>Garden suburbs</topic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>ARCHITECTURE / Urban &amp; Land Use Planning</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>ARCHITECTURE / History / General</topic>
+  </subject>
+  <classification authority="lcc">HT161 .S74 2013</classification>
+  <classification authority="ddc" edition="23">307.7409</classification>
+  <classification authority="bisacsh">ARC010000 ARC005000</classification>
+  <identifier type="isbn">9781580933261</identifier>
+  <identifier type="lccn">2013020286</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">130618</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607054120.8</recordChangeDate>
+    <recordIdentifier>17781823</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Purgatory &amp; paradise: sassy '70s suburbia &amp; the City</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Purgatory and paradise: sassy '70s suburbia and the City</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Meisler, Meryl,</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Kirkpatrick, Catherine.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Pictorial works.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026111">Illustrated works.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Brooklyn, New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Bizarre Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2015.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>256 pages ; 22 x 29 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Purgatory &amp; Paradise: SASSY '70s Suburbia &amp; The City is a photographic memoir of a uniquely American story, sweet and sassy with a pinch of mystery. It juxtaposes intimate images of home life on Long Island alongside NYC street and night life - the likes of which have never been seen. Quirky, nostalgic and a bit naughty, it's a genuine cultural capsule of a decade that captivates today's generation. The photos and stories illustrate Meryl's coming of age: The South Bronx, suburbia, The Mystery Club, dance lessons, Girl Scouts, the Rockettes, the circus, school, mitzvahs, proms, weddings, gay Fire Island, the Hamptons, feminists, happy hookers, CBGB, Punks, Disco, After Hours and Go-Go Bars, Jewish and LGBT Pride, street life, home theatrics, holidays, friendship, family and love."--Amazon.</abstract>
+  <note type="statement of responsibility">Meryl Meisler, introduction, Catherine Kirkpatrick.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ny</geographicCode>
+  </subject>
+  <subject authority="fast">
+    <temporal>1970-1979</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Nightlife</topic>
+    <geographic>New York (State)</geographic>
+    <geographic>New York</geographic>
+    <genre>Pictorial works</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Portrait photography</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01745100">
+    <topic>Nightlife</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01072259">
+    <topic>Portrait photography</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Long Island (N.Y.)</geographic>
+    <temporal>1970-1979</temporal>
+    <genre>Pictorial works</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>New York (N.Y.)</geographic>
+    <temporal>1970-1979</temporal>
+    <genre>Pictorial works</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01241714">
+    <geographic>New York (State)</geographic>
+    <geographic>Long Island</geographic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01204333">
+    <geographic>New York (State)</geographic>
+    <geographic>New York</geographic>
+  </subject>
+  <classification authority="lcc">TR140.M4543 P87 2015</classification>
+  <identifier type="isbn">9780991014132</identifier>
+  <identifier type="lccn">2017446122</identifier>
+  <identifier type="oclc">946886198</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YBM</recordContentSource>
+    <recordCreationDate encoding="marc">170916</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607082155.8</recordChangeDate>
+    <recordIdentifier>19999404</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>City street map, Chico, Paradise, Oroville</title>
+    <subTitle>Butte County, Biggs, Cohasset ... Sterling City &amp; adjoining communities</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Alternate panel title :">
+    <title>City street map, Oroville, Chico, Paradise, Butte County</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>G.M. Johnson &amp; Associates Ltd.</namePart>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <genre authority="lcgft">Maps.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">bcc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <copyrightDate encoding="marc">2010</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Burnaby, BC :</placeTerm>
+    </place>
+    <agent>
+      <namePart>GM Johnson &amp; Associates Ltd.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2010]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">map</form>
+    <form authority="marcsmd">map</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>3 maps on 1 sheet  : both sides, color ; on sheet 69 x 100 cm, folded to 23 x 11 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Chico, Paradise -- Oroville -- Butte County.</tableOfContents>
+  <note type="statement of responsibility">GM Johnson &amp; Associates Ltd.</note>
+  <note>Title from panel.</note>
+  <note>Includes indexes and 12 insets.</note>
+  <subject>
+    <cartographics>
+      <scale>Scales differ.</scale>
+    </cartographics>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Cities and towns</topic>
+    <geographic>California</geographic>
+    <geographic>Butte County</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Chico (Calif.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Paradise (Calif.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Oroville (Calif.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <classification authority="lcc">G4364.C4 2010 .G2</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>GM Johnson city map series</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781926532967</identifier>
+  <identifier type="lccn">2013585169</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">130212</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607052954.2</recordChangeDate>
+    <recordIdentifier>17623633</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>"Live" at the Paradise Restaurant, New York City 1938/39</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Glenn Miller Orchestra.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Miller, Glenn,</namePart>
+    <namePart type="date">1904-1944</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">cnd</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Live sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Enfield, Middlesex, England</placeTerm>
+    </place>
+    <agent>
+      <namePart>Magic</namePart>
+    </agent>
+    <dateIssued>1990</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital, mono ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Moonlight serenade (theme) and introduction -- Oh! ma-ma-marie -- Lovelight in the starlight -- How'dja like to love me? -- Why'd ya make me fall in love? -- You leave me breathless -- How can you forget? -- Dipper mouth blues -- I fall in love with you every day -- King Porter stomp -- Please come out of your dreams -- My reverie -- Blue skies -- What have you got that gets me? -- A room with a view -- Wait until my heart finds out -- Simple and sweet -- By the waters of Minnetonka -- Moonlight serenade (faded closing theme).</tableOfContents>
+  <note type="statement of responsibility">Glenn Miller and his orchestra.</note>
+  <note>Compact disc.</note>
+  <note type="performers">Glenn Miller and his Orchestra ; with assisting musicians.</note>
+  <note type="venue">Recorded live June and Dec. 1938 and Jan. 1939, at the Paradise Restaurant, New York, N.Y.</note>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>1931-1940</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Big band music</topic>
+  </subject>
+  <classification authority="lcc">SDD 52505</classification>
+  <identifier type="lccn">2022619137</identifier>
+  <identifier type="issue number">DAWE42 Magic</identifier>
+  <identifier type="oclc">47889552</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">S#L</recordContentSource>
+    <recordCreationDate encoding="marc">220315</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607112803.9</recordChangeDate>
+    <recordIdentifier>22466223</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Henderson, Boulder City, Nevada local street detail</title>
+    <subTitle>including Anthem, Enterprise, Lake Las Vegas, Paradise, Whitney</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Rand McNally Henderson, Boulder City, Nevada local street detail</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Title within map border:">
+    <title>Henderson</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Rand McNally and Company.</namePart>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2011026387">Maps.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2005</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Skokie, IL</placeTerm>
+    </place>
+    <agent>
+      <namePart>Rand McNally</namePart>
+    </agent>
+    <dateIssued>c2005</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">map</form>
+    <form authority="marcsmd">map</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 map : both sides, col. ; on sheet 72 x 102 cm., folded to 23 x 11 cm.</extent>
+  </physicalDescription>
+  <note>Title from panel.</note>
+  <note>At head of panel title: Rand McNally.</note>
+  <note>On panel: L local.</note>
+  <note>Includes indexes, indexed map of "Las Vegas Strip," location map, maps of "Henderson &amp; vicinity" showing coverage, and distance map.</note>
+  <subject>
+    <cartographics>
+      <scale>Scale [ca. 1:32,314]. 1 in. = approx. 0.51 mile.</scale>
+    </cartographics>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Henderson (Nev.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Boulder City (Nev.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Las Vegas (Nev.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <classification authority="lcc">G4354.H4 2005 .R3</classification>
+  <identifier type="isbn">0528996037</identifier>
+  <identifier type="isbn">9780528996030</identifier>
+  <identifier type="lccn">2005633208</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">050309</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606214546.5</recordChangeDate>
+    <recordIdentifier>13893931</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paradise lost</title>
+    <subTitle>Smyrna, 1922 : the destruction of a Christian city in the Islamic world</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Smyrna, 1922</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Milton, Giles.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026142">Personal narratives.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Basic Books</namePart>
+    </agent>
+    <dateIssued>2008</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>426 p. : ill., maps ; 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Giles Milton.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-gr---</geographicCode>
+    <geographicCode authority="marcgac">a-tu---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Atatu&#x308;rk, Kemal,</namePart>
+      <namePart type="date">1881-1938</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Greco-Turkish War, 1921-1922</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Greco-Turkish War, 1921-1922</topic>
+    <genre>Personal narratives</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Greeks</topic>
+    <geographic>Turkey</geographic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Islam</topic>
+    <topic>Relations</topic>
+    <topic>Christianity</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Massacres</topic>
+    <geographic>Turkey</geographic>
+    <geographic>I&#x307;zmir</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1914-1918</topic>
+    <topic>Peace</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>I&#x307;zmir (Turkey)</geographic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Turkey</geographic>
+    <topic>History</topic>
+    <temporal>1918-1960</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Turkey</geographic>
+    <topic>Civilization</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <classification authority="lcc">DF845.53.I94 M55 2008</classification>
+  <classification authority="ddc" edition="22">949.507/2</classification>
+  <identifier type="isbn">9780465011193</identifier>
+  <identifier type="isbn">0465011195</identifier>
+  <identifier type="lccn">2008921306</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">080118</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607023024.5</recordChangeDate>
+    <recordIdentifier>15147564</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>city comes out</title>
+    <subTitle>how celebrities made Palm Springs a gay and lesbian paradise</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wallace, David</namePart>
+    <namePart type="termsOfAddress">(Journalist)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nju</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2008</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Fort Lee, N.J</placeTerm>
+    </place>
+    <agent>
+      <namePart>Barricade Books</namePart>
+    </agent>
+    <dateIssued>c2008</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>192 p., [8] p. of plates : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">David Wallace.</note>
+  <note type="bibliography">Includes bibliographical references (p. 181-184) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ca</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Gay men</topic>
+    <geographic>California</geographic>
+    <geographic>Palm Springs</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Lesbians</topic>
+    <geographic>California</geographic>
+    <geographic>Palm Springs</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Gay men</topic>
+    <geographic>California</geographic>
+    <geographic>Palm Springs</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Lesbians</topic>
+    <geographic>California</geographic>
+    <geographic>Palm Springs</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Gay community</topic>
+    <geographic>California</geographic>
+    <geographic>Palm Springs</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Palm Springs (Calif.)</geographic>
+    <topic>History</topic>
+  </subject>
+  <classification authority="lcc">HQ75.7 .W38 2008</classification>
+  <classification authority="ddc" edition="22">306.76/6092279497 B</classification>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/toc/ecip0818/2008022210.html</url>
+  </location>
+  <identifier type="isbn">9781569803493</identifier>
+  <identifier type="isbn">1569803498</identifier>
+  <identifier type="lccn">2008022210</identifier>
+  <identifier type="oclc">209646547</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">080522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607024155.6</recordChangeDate>
+    <recordIdentifier>15302737</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Henderson, Boulder City/Laughlin, Nevada local street detail</title>
+    <subTitle>including Anthem, Enterprise, Lake Las Vegas, Paradise, Whitney</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Rand McNally Henderson, Boulder City/Laughlin, Nevada local street detail</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Title within map border:">
+    <title>Henderson</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Rand McNally and Company.</namePart>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2011026387">Maps.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2004</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Skokie, IL</placeTerm>
+    </place>
+    <agent>
+      <namePart>Rand McNally</namePart>
+    </agent>
+    <dateIssued>c2004</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">map</form>
+    <form authority="marcsmd">map</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 map : col. ; on sheet 68 x 99 cm., folded to 23 x 11 cm.</extent>
+  </physicalDescription>
+  <note>Title from panel.</note>
+  <note>At head of panel title: Rand McNally.</note>
+  <note>On panel: L local.</note>
+  <note>Includes indexes and inset.</note>
+  <note>Indexes, indexed maps of "Boulder City," "Laughlin," and "Las Vegas Strip," location map, maps of "Henderson &amp; vicinity" showing coverage, and distance map on verso.</note>
+  <subject>
+    <cartographics>
+      <scale>Scale [ca. 1:32,314]. 1 in. = approx. 0.51 mile.</scale>
+    </cartographics>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Henderson (Nev.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Boulder City (Nev.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Las Vegas (Nev.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Laughlin (Nev.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <classification authority="lcc">G4354.H4 2004 .R3</classification>
+  <identifier type="isbn">0528996037</identifier>
+  <identifier type="isbn">9780528996030</identifier>
+  <identifier type="lccn">2005625686</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">050208</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606214202.6</recordChangeDate>
+    <recordIdentifier>13864793</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Bridge to City Island adventure, Harrisburg, Pennsylvania</title>
+    <subTitle>City Island thrills for all tastes and ages</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Title in upper margin:">
+    <title>Discover an island paradise filled with family fun, games, and relaxation</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Harrisburg (Pa.)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Harrisburg (Pa.).</namePart>
+    <namePart>Mayor.</namePart>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <genre authority="lcgft">Tourist maps.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1996</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Harrisburg</placeTerm>
+    </place>
+    <agent>
+      <namePart>Office of the Mayor</namePart>
+    </agent>
+    <dateIssued>[1996?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">map</form>
+    <form authority="marcsmd">map</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 map : col. ; 10 x 23 cm., on sheet 56 x 44 cm., folded to 23 x 11 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Stephen R. Reed, Mayor.</note>
+  <note>Panel title.</note>
+  <note>Oriented with north toward the upper right.</note>
+  <note>Includes text, index to points of interest, calendar of events, and indexed col. ill.</note>
+  <note>Text, location map, and indexed col. ill. on verso.</note>
+  <subject>
+    <cartographics>
+      <scale>Scale not given.</scale>
+    </cartographics>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>City Island (Harrisburg, Pa.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <classification authority="lcc">G3824.H3:2C5E635 1996 .H3</classification>
+  <identifier type="lccn">98680300</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">980223</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607184442.1</recordChangeDate>
+    <recordIdentifier>5566033</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Contemporary desert photography</title>
+    <subTitle>the other side of paradise</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cooper, Marilyn,</namePart>
+    <namePart type="date">1947-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Hough, Katherine Plake.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Palm Springs Art Museum.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Indian Wells (Riverside County, Calif.)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">catalog</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026111">Illustrated works.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2005</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Palm Springs, Calif</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Seattle, Wash</placeTerm>
+    </place>
+    <agent>
+      <namePart>Palm Springs Art Museum</namePart>
+    </agent>
+    <agent>
+      <namePart>Distributed by the University of Washington Press</namePart>
+    </agent>
+    <dateIssued>c2005</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>59 p. : ill. (some col.) ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Marilyn Cooper, Katherine Plake Hough ; [sponsored by] Palm Springs Art Museum in collaboration with the City of Indian Wells.</note>
+  <note>This catalog is published on the occasion of the exhibition, Contemporary desert photography : the other side of paradise, organized by Marilyn Cooper and Katherine Plake Hough at the Palm Springs Art Museum, December 17, 2005-March 12, 2006.</note>
+  <subject authority="lcsh">
+    <topic>Landscape photography</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Deserts</topic>
+    <genre>Pictorial works</genre>
+    <genre>Exhibitions</genre>
+  </subject>
+  <classification authority="lcc">TR660.5 .C65 2005</classification>
+  <classification authority="ddc" edition="22">779/.36154</classification>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/toc/ecip062/2005030570.html</url>
+  </location>
+  <identifier type="isbn">0295985860</identifier>
+  <identifier type="isbn">9780295985862</identifier>
+  <identifier type="lccn">2005030570</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">051018</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606222117.2</recordChangeDate>
+    <recordIdentifier>14145399</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Streets of Henderson &amp; Boulder City</title>
+    <subTitle>communities included Anthem, Enterprise, Lake Las Vegas, Paradise, Whitney</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Thomas guide, streets of Henderson and Boulder City</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Henderson &amp; Boulder City</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Rand McNally and Company.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Thomas Bros. Maps.</namePart>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2011026387">Maps.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2008</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Chicago, Ill</placeTerm>
+    </place>
+    <agent>
+      <namePart>Rand McNally</namePart>
+    </agent>
+    <dateIssued>c2008</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">map</form>
+    <form authority="marcsmd">map</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>2 maps on 1 sheet : both sides, col. ; on sheet 72 x 102 cm., folded to 23 x 11 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Henderson -- Boulder City.</tableOfContents>
+  <note type="statement of responsibility">Rand McNally.</note>
+  <note>Title from panel.</note>
+  <note>At head of panel title: The Thomas guide.</note>
+  <note>"[Copyright] ... Rand McNally."</note>
+  <note>Henderson map printed in 2 segments.</note>
+  <note>Includes indexes, ancillary map of "Henderson &amp; vicinity" showing coverage, specimen map, and distance map.</note>
+  <subject>
+    <cartographics>
+      <scale>Scale [ca. 1:32,314]. 1 in. = approx. 0.51 mile.</scale>
+    </cartographics>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Henderson (Nev.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Henderson Metropolitan Area (Nev.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Boulder City (Nev.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <classification authority="lcc">G4354.H4 2008 .R3</classification>
+  <identifier type="isbn">9780528996030</identifier>
+  <identifier type="isbn">0528996037</identifier>
+  <identifier type="lccn">2009575337</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">090423</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607031227.4</recordChangeDate>
+    <recordIdentifier>15709456</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Streets of Henderson, Boulder City</title>
+    <subTitle>communities included Anthem, Enterprise, Lake Las Vegas, Paradise, Whitney</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Thomas guide, streets of Henderson, Boulder City</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Henderson, Boulder City</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Title within map border:">
+    <title>Henderson</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Rand McNally and Company.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Thomas Bros. Maps.</namePart>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2011026387">Maps.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2007</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Chicago, IL</placeTerm>
+    </place>
+    <agent>
+      <namePart>Rand McNally</namePart>
+    </agent>
+    <dateIssued>c2007</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">map</form>
+    <form authority="marcsmd">map</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 map : both sides, col. ; on sheet 72 x 102 cm., folded to 23 x 11 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Rand McNally.</note>
+  <note>Title from panel.</note>
+  <note>At head of panel title: The Thomas guide.</note>
+  <note>"[Copyright] ... Rand McNally &amp; Company."</note>
+  <note>Printed in 4 segments.</note>
+  <note>Includes indexes, ancillary maps of "Boulder City" and  "Henderson &amp; vicinity" showing coverage, specimen map, and distance map.</note>
+  <subject>
+    <cartographics>
+      <scale>Scale [ca. 1:32,314]. 1 in. = approx. 0.51 mile.</scale>
+    </cartographics>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Henderson (Nev.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Henderson Metropolitan Area (Nev.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Boulder City (Nev.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <classification authority="lcc">G4354.H4 2007 .R3</classification>
+  <identifier type="isbn">9780528996030</identifier>
+  <identifier type="isbn">0528996037</identifier>
+  <identifier type="lccn">2007631280</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">070710</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607021311.4</recordChangeDate>
+    <recordIdentifier>14921976</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>SCOTTSDALE, ARIZ. DIRECTORIES.  Mullin-Kille Scottsdale and Paradise Valley, Arizona conSurvey city directory.  Chillicothe, Ohio.  1956-</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Completely irregular</frequency>
+    <frequency>Annual</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+  </physicalDescription>
+  <identifier type="lccn">sv 89027128</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">890316</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606163929.1</recordChangeDate>
+    <recordIdentifier>10778898</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paradise built</title>
+    <subTitle>shaping Northampton's townscape, 1654-2004 : the city's peculiar plan, preservation landmarks &amp; the life and work of the city's quintessential Victorian architect</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Northampton (Mass.).</namePart>
+    <namePart>350th Anniversary Committee.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026111">Illustrated works.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2004</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Northampton, MA</placeTerm>
+    </place>
+    <agent>
+      <namePart>350th Anniversary Committee, City of Northampton, Massachusetts</namePart>
+    </agent>
+    <dateIssued>c2004</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>ix, 108 p. : ill., maps, plans ; 25 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">On the ground: the origins of Northampton's peculiar plan / by Patricia Wright -- Preserving paradise: fifteen recent projects / photographed by Stan Sherer, introduction by Richard C. Garvey, historic photographs and captions assembled by Northampton Historical Commission  -- Plying the plane and pencil: three essays on architect William Fenno Pratt / by Faye S. Wolfe -- Toward an inventory of the works of William Fenno Pratt / assembled and with introduction and photographs by Steve Strimer.</tableOfContents>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ma</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Pratt, William Fenno,</namePart>
+      <namePart type="date">1814-1900</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Historic preservation</topic>
+    <geographic>Massachusetts</geographic>
+    <geographic>Northampton</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Historic buildings</topic>
+    <topic>Conservation and restoration</topic>
+    <geographic>Massachusetts</geographic>
+    <geographic>Northampton</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Architecture</topic>
+    <topic>Conservation and restoration</topic>
+    <geographic>Massachusetts</geographic>
+    <geographic>Northampton</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>City planning</topic>
+    <geographic>Massachusetts</geographic>
+    <geographic>Northampton</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Architects</topic>
+    <geographic>Massachusetts</geographic>
+    <geographic>Northampton</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Historic buildings</topic>
+    <geographic>Massachusetts</geographic>
+    <geographic>Northampton</geographic>
+    <genre>Pictorial works</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Architecture</topic>
+    <geographic>Massachusetts</geographic>
+    <geographic>Northampton</geographic>
+    <genre>Pictorial works</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Northampton (Mass.)</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Northampton (Mass.)</geographic>
+    <topic>Buildings, structures, etc</topic>
+  </subject>
+  <classification authority="lcc">F74.N86 P36 2004</classification>
+  <classification authority="ddc" edition="22">974.4/23</classification>
+  <identifier type="isbn">0960082808</identifier>
+  <identifier type="isbn">9780960082803</identifier>
+  <identifier type="lccn">2005270643</identifier>
+  <identifier type="oclc">55794147</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">CWJ</recordContentSource>
+    <recordCreationDate encoding="marc">050104</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606213725.3</recordChangeDate>
+    <recordIdentifier>13830181</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Strateny&#x301; raj</title>
+    <subTitle>Barok &amp; su&#x301;c&#x30C;asnost&#x30C; : sprievodna&#x301; vy&#x301;stava v ra&#x301;mci cyklu Dejiny slovenske&#x301;ho vy&#x301;tvarne&#x301;ho umenie, Barok : Slovenska&#x301; na&#x301;rodna&#x301; gale&#x301;ria, Esterha&#x301;zyho pala&#x301;c, Na&#x301;mestie L&#x315;. S&#x30C;tu&#x301;ra 4, Bratislava, Gale&#x301;ria mesta Bratislavy, Mirbachov pala&#x301;c, Frantis&#x30C;ka&#x301;nske na&#x301;mestie 11, Bratislava : 16. december 1998-14. marec 1999</subTitle>
+  </titleInfo>
+  <titleInfo type="translated">
+    <title>Paradise lost</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Kucharova&#x301;, Irena.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Rusinova&#x301;, Zora.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Slovenska&#x301; na&#x301;rodna&#x301; gale&#x301;ria.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Gale&#x301;ria mesta Bratislavy.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">catalog</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xo</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1999</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Bratislava]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Slovenska&#x301; na&#x301;rodna&#x301; gale&#x301;ria</namePart>
+    </agent>
+    <dateIssued>c1999</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">slo</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : ill. (some col.) ; 21 x 30 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[zodpovedna&#x301; redaktorka, Irena Kucharova&#x301;] = Paradise lost : Baroque &amp; the present : accompanying exhibition within the cycle of the History of Slovak Visual Art, Baroque : Slovak National Gallery, Esterha&#x301;zy Palace, Na&#x301;mestie L&#x313;. S&#x30C;tu&#x301;ra 4, Bratislava, City Gallery of Bratislava, Mirbach Palace, Frantis&#x30C;ka&#x301;nske na&#x301;mestie 11, Bratislava : 16 December 1998-14 March 1999 / [text edited by Irena Kucharova&#x301;].</note>
+  <note>Catalog written by Zora Rusinova&#x301;.</note>
+  <note type="language">Slovak and English.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-xo---</geographicCode>
+    <geographicCode authority="marcgac">ec-----</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Slovak</topic>
+    <temporal>20th century</temporal>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Slovak</topic>
+    <topic>Baroque influences</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Central European</topic>
+    <temporal>20th century</temporal>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Central European</topic>
+    <topic>Baroque influences</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <classification authority="lcc">N7255.S54 S768 1999</classification>
+  <identifier type="isbn">808059029X</identifier>
+  <identifier type="lccn">00344162</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">000809</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606183124.8</recordChangeDate>
+    <recordIdentifier>12135926</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Metropolitan paradise</title>
+    <subTitle>the struggle for nature in the city : Philadelphia's Wissahickon Valley, 1620-2020</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Contosta, David R.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Franklin, Carol,</namePart>
+    <namePart type="date">1941-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Philadelphia</placeTerm>
+    </place>
+    <agent>
+      <namePart>Saint Joseph's University Press</namePart>
+    </agent>
+    <dateIssued>c2010</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>4 v. (xxii, 902 p.) : ill. (some col.), maps (chiefly col.) ; 25 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">V. 1. Wilderness. -- v. 2. Park. -- v. 3. Valley. -- v. 4. Corridor.</tableOfContents>
+  <note type="statement of responsibility">David Contosta, Carol Franklin.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-pa</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Environmentalism</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Philadelphia Region</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Environmental policy</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Philadelphia Region</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Nature</topic>
+    <topic>Effect of human beings on</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Philadelphia Region</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Urban parks</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Philadelphia</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Wissahickon Creek Valley (Pa.)</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Wissahickon Creek Valley (Pa.)</geographic>
+    <topic>Historical geography</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Wissahickon Valley Park (Philadelphia, Pa.)</geographic>
+    <topic>History</topic>
+  </subject>
+  <classification authority="lcc">F157.W62 C66 2010</classification>
+  <classification authority="ddc" edition="22">974.8/11</classification>
+  <identifier type="isbn">9780916101664</identifier>
+  <identifier type="lccn">2010024792</identifier>
+  <identifier type="oclc">645789730</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">100621</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607035411.5</recordChangeDate>
+    <recordIdentifier>16294727</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Official map of Paradise vicinity</title>
+    <subTitle>including maps of, northeastern Butte County, Butte Meadows, Concow, Jarbo Gap, Lovelock, Stirling City</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Compass Maps (Firm)</namePart>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1990</dateIssued>
+    <copyrightDate encoding="marc">1978</copyrightDate>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Paradise, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Paradise Board of Realtors</namePart>
+    </agent>
+    <dateIssued>[1990], c1978</dateIssued>
+    <edition>Ed. of 1990.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">map</form>
+    <form authority="marcsmd">map</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 map ; 61 x 45 cm., folded to 23 x 9 cm.</extent>
+  </physicalDescription>
+  <note>Panel title.</note>
+  <note>Indexed.</note>
+  <note>On verso: Map of northern Butte County and its communities -- [Paradise-Pentz area] -- [Toadtown-Lovelock] -- [Butte Meadows] -- [Jarbo Gap area] -- [Stirling City].</note>
+  <subject>
+    <cartographics>
+      <scale>Scale [ca. 1:32,000].</scale>
+    </cartographics>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Cities and towns</topic>
+    <geographic>California</geographic>
+    <geographic>Butte County</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Paradise (Calif.)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Butte County (Calif.)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <classification authority="lcc">G4364.P28 1990  .C6 MLC</classification>
+  <identifier type="lccn">94680063</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">940215</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607184154.4</recordChangeDate>
+    <recordIdentifier>5537420</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Champion map of Phoenix, Arizona and vicinity</title>
+    <subTitle>including Avondale, Chandler, Glendale, Mesa, Paradise Valley, Scottsdale, Sun City, and Tempe</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Champion Map Corporation.</namePart>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ncu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1970</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Charlotte, N.C</placeTerm>
+    </place>
+    <dateIssued>[c1970]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <extent>col. map 102 x 149 cm.</extent>
+  </physicalDescription>
+  <note>Shows radial distance from Phoenix and points of interest.</note>
+  <note>"Order number GJ-01-A."</note>
+  <note>Includes 4 insets.</note>
+  <note>Index on verso.</note>
+  <note>Scale ca. 1:36,000.</note>
+  <subject authority="lcsh">
+    <geographic>Phoenix (Ariz.)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Phoenix Metropolitan Area (Ariz.)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <classification authority="lcc">G4334.P5 1970  .C5</classification>
+  <identifier type="lccn">gm 71005746</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">720224</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607182911.0</recordChangeDate>
+    <recordIdentifier>5404270</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Nerd girl rocks paradise city</title>
+    <subTitle>a true story of faking it in hair metal L.A</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Soffee, Anne Thomas.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2005</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Chicago, Ill</placeTerm>
+    </place>
+    <agent>
+      <namePart>Chicago Review Press</namePart>
+    </agent>
+    <dateIssued>c2005</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x, 242 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Anne Thomas Soffee.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-va</geographicCode>
+    <geographicCode authority="marcgac">n-us-ca</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Soffee, Anne Thomas.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Groupies</topic>
+    <geographic>California</geographic>
+    <geographic>Los Angeles</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Drug addicts</geographic>
+    <geographic>California</geographic>
+    <geographic>Los Angeles</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Los Angeles (Calif.)</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Richmond (Va.)</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">CT275.S5888 A3 2005</classification>
+  <classification authority="ddc" edition="22">979.4/94053/092 B</classification>
+  <location>
+    <url displayLabel="Table of contents" usage="primary display">http://www.loc.gov/catdir/toc/ecip0510/2005008628.html</url>
+  </location>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0704/2005008628-b.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0704/2005008628-d.html</url>
+  </location>
+  <identifier type="isbn">1556525869</identifier>
+  <identifier type="isbn">9781556525865</identifier>
+  <identifier type="lccn">2005008628</identifier>
+  <identifier type="oclc">58830005</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0704/2005008628-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0704/2005008628-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">050331</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606214851.0</recordChangeDate>
+    <recordIdentifier>13917379</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paradise of the damned</title>
+    <subTitle>the true story of an obsessive quest for El Dorado, the legendary city of gold</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>True story of an obsessive quest for El Dorado, the legendary city of gold</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Thomson, Keith,</namePart>
+    <namePart type="date">1965-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Ward, Jeffrey L.,</namePart>
+    <role>
+      <roleTerm type="text">cartographer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <genre authority="Library of Congress Subject Headings">Biography.</genre>
+  <genre authority="lcgft">Biographies.</genre>
+  <genre authority="rvmgf">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <copyrightDate encoding="marc">2024</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown and Company,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2024.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xi, 381 pages : illustrations, maps ; 25 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Color content">monochrome</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustration</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">map</form>
+  </physicalDescription>
+  <abstract type="Summary">"As early as 1530, reports of El Dorado, a city of gold in the South American interior, beckoned to European explorers. Whether there was any truth to the stories remained to be seen, but the allure of unimaginable riches was enough to ensnare dozens of would-be heroes and glory hounds in the desperate hunt. Among them was Sir Walter Raleigh: ambitious courtier, confidant to Queen Elizabeth, and, before long, El Dorado fanatic. Entering the Elizabethan court as an upstart from a family whose days of nobility were far behind them, Raleigh used his military acumen, good looks, and sheer audacity to scramble into the limelight. Yet that same swagger proved to be his undoing, as his secret marriage to a lady-in-waiting enraged Queen Elizabeth and landed him in the Tower of London. Between his ensuing grim prospects at court and his underlying lust for adventure, the legend of El Dorado became an unwavering siren song that hypnotized Raleigh. On securing his release, he journeyed across an ocean to find the fabled city, gambling his painstakingly acquired wealth, hard-won domestic bliss, and his very life. What awaited him in the so-called New World were endless miles of hot, dense jungle packed with deadly flora and fauna, warring Spanish conquistadors and Indigenous civilizations, and other unforeseen dangers. Meanwhile, back at home, his multitude of rivals plotted his demise. Paradise of the Damned, like Keith Thomson's critically acclaimed Born to Be Hanged, brings this story to life in lush and captivating detail. The book charts Raleigh's obsessive search for El Dorado--as well as the many doomed expeditions that preceded and accompanied his--providing not only an invaluable history but also a gripping narrative of traveling to the ends of the earth only to realize, too late, that what lies at home is the greatest treasure of all"-- Provided by publisher.</abstract>
+  <tableOfContents type="Contents">The golden man -- Those dainty hands which conquered my desire -- England or India or elsewhere -- The unlucky bastard -- All that glisters -- A canoeful of gold -- Oyster trees -- If the snows of the Andes turned to gold -- The El Doradans -- He who doesn't die will go crazy -- Upon the hard boards -- Patience conquers pain -- True remedies of poisoned arrows -- Called for by death -- Very fine -- Stones the color of gold -- To offend and enfeeble the King of Spain -- Kings of figs and oranges -- Headless men -- How can we fire on our brothers? -- Ralegh hath made me love him -- The carving of the Queene's meate -- They did not deign to take off their hats -- The greatest Lucifer that hath lived in our age -- The horriblest traitor that ever lived -- Disposed of at the King's pleasure -- To die for the King and not by the King -- Better to have been hanged -- Yet shall you find their ashes -- "Victory! Victory!" -- Great sands and rocks -- Sir Judas -- The power of the tongue -- To die in the light -- He was a mortal.</tableOfContents>
+  <note type="statement of responsibility">Keith Thomson.</note>
+  <note type="bibliography">Includes bibliographical references (pages 315-320) and index.</note>
+  <note type="bibliography">Includes bibliographical references (pages 315-368) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">s-gy---</geographicCode>
+    <geographicCode authority="marcgac">e-uk---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Raleigh, Walter,</namePart>
+      <namePart type="termsOfAddress">Sir,</namePart>
+      <namePart type="date">1552?-1618</namePart>
+    </name>
+    <topic>Travel</topic>
+    <geographic>Guyana</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>El Dorado</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Explorers</topic>
+    <geographic>Great Britain</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Eldorado</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>HISTORY / United States / General</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Great Britain</geographic>
+    <topic>History</topic>
+    <temporal>Elizabeth, 1558-1603</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Guyana</geographic>
+    <topic>Discovery and exploration</topic>
+  </subject>
+  <subject authority="rvm">
+    <geographic>Grande-Bretagne</geographic>
+    <topic>Histoire</topic>
+    <temporal>1558-1603 (E&#x301;lisabeth Ire)</temporal>
+  </subject>
+  <subject authority="rvm">
+    <geographic>Guyana</geographic>
+    <topic>De&#x301;couverte et exploration</topic>
+  </subject>
+  <subject authority="sears">
+    <geographic>Great Britain</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="sears">
+    <geographic>Explorers</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="sears">
+    <geographic>El Dorado</geographic>
+  </subject>
+  <subject authority="sears">
+    <geographic>South America</geographic>
+  </subject>
+  <subject authority="sears">
+    <geographic>Great Britain</geographic>
+    <topic>Colonies</topic>
+  </subject>
+  <classification authority="lcc">E129.R2 T46 2024</classification>
+  <classification authority="ddc" edition="23/eng/20240517">918.804</classification>
+  <classification authority="ddc" edition="23">988.01</classification>
+  <identifier type="isbn">9780316497008</identifier>
+  <identifier type="lccn">2024933209</identifier>
+  <identifier type="oclc">1434099999</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NjBwBT</recordContentSource>
+    <recordCreationDate encoding="marc">240221</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607125308.0</recordChangeDate>
+    <recordIdentifier>23575914</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Los Angeles</title>
+    <subTitle>the metropolis of the Southwest; the tourist' winter and summer resort; the homeseekers' paradise; the exposition and convention city of the coast; the progressive city of the twentieth century</subTitle>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1910</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Los Angeles</placeTerm>
+    </place>
+    <dateIssued>1910]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <extent>[4] p. 16 x 9 cm.</extent>
+  </physicalDescription>
+  <note type="additional physical form">Also available in digital form.</note>
+  <classification authority="lcc">F869.L8 L85</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.gdc/scd0001.00171694450</url>
+  </location>
+  <identifier type="lccn">unk82059938</identifier>
+  <identifier type="hdl">hdl:loc.gdc/scd0001.00171694450</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830210</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607233220.5</recordChangeDate>
+    <recordIdentifier>6267045</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Finding Paradise Island</title>
+    <subTitle>my life in San Francisco and how it became the queerest city in the world</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hall, Justin,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2027</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Abrams ComicArts - Surely,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2027.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"San Francisco is home to one of the largest LGBTQIA+ communities in the world-a hotbed of queer culture over a century in the making, and the poster city for the fight for gay rights in America. But how do you build a queer city? This Justin Hall project illustrates six events in San Francisco's history beginning in 1955, including the founding of the Daughters of Bilitis, Jose&#x301; Sarria's groundbreaking political campaign, the opening of the Tool Box Bar, the 1965 raid of the New Year's party of the Council on Religion and the Homosexual, the Compton's Cafeteria riots, all leading up to the city's first Pride march in 1970. Each historical chapter is illustrated by a different cartoonist, including Dave Davenport, Allegra Figeroid, Diego Go&#x301;mez, John Macy, and Rani Som. Along the way, Justin Hall weaves in memoir chapters about his experience with San Francisco-the good, the bad, and how moving to the city from the East Coast let him explore his identity as a gay man and find community in the city's leather scene"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Justin Hall.</note>
+  <identifier type="isbn">9781419766466</identifier>
+  <identifier type="isbn">9781419766473</identifier>
+  <identifier type="isbn" invalid="yes">9781647009281</identifier>
+  <identifier type="lccn">2026949113</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260810</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260810222452.3</recordChangeDate>
+    <recordIdentifier>in00024827304</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Champion map of Phoenix, Arizona</title>
+    <subTitle>including Avondale, Chandler, Glendale, Mesa, Paradise Valley, Scottsdale, Sun City, and Tempe</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Champion Map Corporation.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Brown, Kenneth G.</namePart>
+    <namePart type="termsOfAddress">(Cartographer)</namePart>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ncu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1972</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Charlotte, N.C</placeTerm>
+    </place>
+    <dateIssued>[c1972]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">map</form>
+    <form authority="marcsmd">map</form>
+    <extent>col. map 101 x 145 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Ken Brown, chief cartographer.</note>
+  <note>"Map no. GA 012 71."</note>
+  <note>Shows radial distances.</note>
+  <note>Includes 5 insets.</note>
+  <note>Scale ca. 1:36,000.</note>
+  <subject authority="lcsh">
+    <geographic>Phoenix (Ariz.)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Phoenix Metropolitan Area (Ariz.)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <classification authority="lcc">G4334.P5 1972 .C4</classification>
+  <identifier type="lccn">gm 72001165</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">720821</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607182914.5</recordChangeDate>
+    <recordIdentifier>5405885</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Paradise City"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

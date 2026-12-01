@@ -1,0 +1,89 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>1</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Train track to infinity on the eastern Colorado plains</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Highsmith, Carol M.,</namePart>
+    <namePart type="date">1946-</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Transparencies-Color-1980-2010.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1980</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">2006</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[between 1980 and 2006]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">projected graphic</form>
+    <form authority="marcsmd">transparency</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 transparency : color ; 4 x 5 in. or smaller.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Digital image produced by Carol M. Highsmith to represent her original film transparency; some details may differ between the film and the digital images.</note>
+  <note>Title, date, and keywords provided by the photographer.</note>
+  <note type="preferred citation">Credit line: Photographs in the Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division.</note>
+  <note type="acquisition">Gift and purchase; Carol M. Highsmith; 2011; (DLC/PP-2011:124).</note>
+  <note>Forms part of the Selects Series in the Carol M. Highsmith Archive.</note>
+  <subject>
+    <topic>America.</topic>
+    <topic>Train tracks.</topic>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>Colorado</state>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">LC-HS503- 5725</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original" usage="primary display">http://hdl.loc.gov/loc.pnp/highsm.16132</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Carol M. Highsmith Archive</title>
+    </titleInfo>
+    <identifier type="local">(DLC)   00650024</identifier>
+    <name>
+      <namePart>Highsmith, Carol M., 1946-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">2011634325</identifier>
+  <identifier type="stock number">LC-DIG-highsm-16132 DLC</identifier>
+  <identifier type="stock number">LC-HS503-5725 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/highsm.16132</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120123</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607045621.6</recordChangeDate>
+    <recordIdentifier>17163802</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Infinity Train"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

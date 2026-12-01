@@ -1,0 +1,3566 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>23902</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>On pointe</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nju</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2005</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Hightstown, NJ</placeTerm>
+    </place>
+    <agent>
+      <namePart>Princeton Book Co., Publishers</namePart>
+    </agent>
+    <dateIssued>c2005</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x, 132 p. : ill. ; 18 x 23 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Basic pointe work : beginner-low intermediate / Thalia Mara -- A look at the USA International Ballet Competition / Janice Barringer.</tableOfContents>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="conference">
+      <namePart>USA International Ballet Competition</namePart>
+    </name>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ballet dancing</topic>
+  </subject>
+  <classification authority="lcc">GV1788 .O5 2005</classification>
+  <classification authority="ddc" edition="22">792.8</classification>
+  <relatedItem>
+    <titleInfo>
+      <title>Fourth steps in ballet</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Mara, Thalia.</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Basic pointe work</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Mara, Thalia.</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Look at the USA International Ballet Competiton</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Barringer, Janice.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">0871272679</identifier>
+  <identifier type="isbn">9780871272676</identifier>
+  <identifier type="lccn">2005048659</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0625/2005048659-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0625/2005048659-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">050421</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606215141.9</recordChangeDate>
+    <recordIdentifier>13937674</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>On pointe</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Berk, Sheryl.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Bloomsbury,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2014.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>132 pages ; 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Anya, Liberty, and Scarlett all think they'll be a shoe-in for the lead role of Clara in Dances Minnelli's annual production of the Nutcracker, but Gracie gets the part--and the pressure--while the others must be content with supporting roles.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Sheryl Berk.</note>
+  <subject authority="lcshac">
+    <titleInfo>
+      <title>Nutcracker (Choreographic work)</title>
+    </titleInfo>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Ballet dancing</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Dance</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Interpersonal relations</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Dance teams</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Performing Arts / Dance</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Social Issues / Friendship</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Girls &amp; Women</topic>
+  </subject>
+  <classification authority="lcc">PZ7.B45236 On 2014</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <classification authority="bisacsh">JUV031020 JUV039060 JUV014000</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Dance Divas</title>
+      <partNumber>5</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781619635852</identifier>
+  <identifier type="isbn">9781619635869</identifier>
+  <identifier type="isbn" invalid="yes">9781619635876 (ebook)</identifier>
+  <identifier type="lccn">2014022842</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140703</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607061217.8</recordChangeDate>
+    <recordIdentifier>18211814</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>On pointe</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Grover, Lorie Ann.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2004</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Margaret K. McElderry Books</namePart>
+    </agent>
+    <dateIssued>c2004</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>315 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">In this novel written in free verse, Clare and her grandfather must deal with changes in their lives when Clare's summer growth spurt threatens to end her dream of becoming a ballet dancer and her grandfather suffers a stroke.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Lorie Ann Grover.</note>
+  <subject authority="lcshac">
+    <topic>Ballet dancing</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Grandfathers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Change</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Self-perception</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Novels in verse</topic>
+  </subject>
+  <classification authority="lcc">PZ7.G9305 On 2004</classification>
+  <classification authority="ddc" edition="21">[Fic]</classification>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0630/2003009963-d.html</url>
+  </location>
+  <location>
+    <url displayLabel="Sample text" usage="primary display">http://www.loc.gov/catdir/enhancements/fy0640/2003009963-s.html</url>
+  </location>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1001/2003009963-b.html</url>
+  </location>
+  <identifier type="isbn">0689865252</identifier>
+  <identifier type="isbn">9780689865251</identifier>
+  <identifier type="lccn">2003009963</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0630/2003009963-d.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1001/2003009963-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030507</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606201016.8</recordChangeDate>
+    <recordIdentifier>13189617</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Pointe Coupee' Parish</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Title appears on item as:">
+    <title>Welcome to Pointe Coupee' Parish</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Mosher-Adams Inc.</namePart>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2011026387">Maps.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oku</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1997</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Oklahoma City, Okla.]</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New Roads, LA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Mosher-Adams Inc</namePart>
+    </agent>
+    <agent>
+      <namePart>The Pointe Coupee Chamber of Commerce &amp; Office of Tourism [distributor]</namePart>
+    </agent>
+    <dateIssued>c1997</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">map</form>
+    <form authority="marcsmd">map</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 map : col. ; 31 x 26 cm., on sheet 43 x 56 cm., folded to 22 x 10 cm.</extent>
+  </physicalDescription>
+  <note>Includes indexes, area map, location map, and advertisements.</note>
+  <note>Text, index, and advertisements on verso.</note>
+  <note>Indexed maps on verso: Fordoche -- Livonia -- Morganza -- New Roads.</note>
+  <subject>
+    <cartographics>
+      <scale>Scale [ca. 1:220,000].</scale>
+    </cartographics>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Pointe Coupee Parish (La.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Fordoche (La.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Livonia (La.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Morganza (La.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>New Roads (La.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <classification authority="lcc">G4013.P6 1997 .M6</classification>
+  <identifier type="lccn">2005627326</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">050628</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606220348.4</recordChangeDate>
+    <recordIdentifier>14018690</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>1968 map of Grosse Pointe &amp; Harper Woods, located in the extreme northeastern corner of Wayne County, Michigan on beautiful Lake St. Clair</title>
+    <subTitle>comprising five municipalities, Grosse Pointe City, Grosse Pointe Park, Grosse Pointe Farms, Grosse Pointe Shores, Grosse Pointe Woods, and Harper Woods</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>St. Clair Map Company.</namePart>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Grosse Pointe Park, Mich</placeTerm>
+    </place>
+    <agent>
+      <namePart>St. Clair Map Co.</namePart>
+    </agent>
+    <dateIssued>1968</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">map</form>
+    <form authority="marcsmd">map</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 map : col. ; 70 x 41 cm.</extent>
+  </physicalDescription>
+  <note>Includes indexes and text.</note>
+  <subject>
+    <cartographics>
+      <scale>Scale [ca. 1:23,500].</scale>
+    </cartographics>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe (Mich.)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe Farms (Mich.)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe Park (Mich.)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe Shores (Mich.)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe Woods (Mich.)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Harper Woods (Mich.)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <classification authority="lcc">G4114.G7 1968  .S8</classification>
+  <identifier type="lccn">99441184</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">990615</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607184533.4</recordChangeDate>
+    <recordIdentifier>5574766</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>On pointe!</title>
+    <subTitle>The story of dancing and dancers on toe</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Terry, Walter.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1962</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dodd, Mead</namePart>
+    </agent>
+    <dateIssued>[1962.]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>115 p. illus. 22 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Ballet dancing</topic>
+  </subject>
+  <classification authority="lcc">GV1788 .T4</classification>
+  <classification authority="ddc">792.82</classification>
+  <identifier type="lccn">62014229</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">781018</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607044130.4</recordChangeDate>
+    <recordIdentifier>1694910</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Forever on pointe</title>
+    <subTitle>a true story</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gabor, Agota,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Monee :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Glissade Productions,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2022</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>232 pages ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Agota Gabor.</note>
+  <identifier type="isbn">9781777904012</identifier>
+  <identifier type="lccn">2025404302</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250512</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607133836.0</recordChangeDate>
+    <recordIdentifier>24200789</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Grosse Pointe</title>
+    <partName>Boys on the side</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Boys on the side</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Television soap operas.</genre>
+  <genre authority="lcgft">Television comedies.</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>2000</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>master. 1 videocassette of 1 (Betacam SP) (ca. 30 min.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <abstract type="Summary">It is behind the scenes where the real drama takes place as actors' egos and insecurities rule the day.</abstract>
+  <note type="statement of responsibility">directed by Allison Anders.</note>
+  <note>Copyright: Artists Television Group, LLC. DCR 2000; PUB 19Nov00; REG 10Jul01; PA1-047-679.</note>
+  <note>Number 1008.</note>
+  <note>Summary taken from Programming Source Book, 2002, p. S-468.</note>
+  <note>Sources used: copyright data base; Television Programming Source Book, 2002, p. S-468.</note>
+  <note type="performers">Lindsay Sloane, Al Santos, Bonnie Somerville, Kohl Sudduth, Irene Molloy, William Ragsdale, Kyle Howard.</note>
+  <note type="acquisition">master; Received: 10/9/2001; copyright deposit--RNR; Copyright Collection.</note>
+  <classification authority="lcc">VXC 0642 (master)</classification>
+  <identifier type="lccn">2002642218</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">021025</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251230144602.0</recordChangeDate>
+    <recordIdentifier>12980455</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Grosse Pointe on Lake Sainte Claire [Mich.]</title>
+    <subTitle>Historical and descriptive</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hall, Theodore Parsons,</namePart>
+    <namePart type="date">1835-1909</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Farmer, Silas,</namePart>
+    <namePart type="date">1839-1902</namePart>
+    <role>
+      <roleTerm type="text">joint author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1886</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Detroit, Mich</placeTerm>
+    </place>
+    <agent>
+      <namePart>S. Farmer &amp; co.</namePart>
+    </agent>
+    <dateIssued>[1886]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>103 pp. incl. front., illus. map. 22 cm.</extent>
+  </physicalDescription>
+  <note>Cover-title: Souvenir of the Pointe.</note>
+  <note>By T. P. Hall and Silas Farmer.</note>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe (Mich.)</geographic>
+  </subject>
+  <classification authority="lcc">F574.G8 H1</classification>
+  <identifier type="lccn">01007079</identifier>
+  <identifier type="oclc">5015117</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">790530</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608010351.6</recordChangeDate>
+    <recordIdentifier>7255020</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>On Pointe: Composing for Dance at the Library of Congress</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Library of Congress.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Library of Congress.</namePart>
+    <namePart>Music Division,</namePart>
+    <role>
+      <roleTerm type="text">sponsoring body</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Washington, D.C. :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Library of Congress,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2016-04-02.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">Conductor Aaron Sherber of the Martha Graham Dance Company and Library staff discuss the art of composing for dance, as reflected in Library of Congress dance commissions and collections. Part of the Martha Graham at the Library festival, which featured performances of works by Martha Graham and Pontus Lidberg.</abstract>
+  <targetAudience displayLabel="Audience">Librarians, Archivists.</targetAudience>
+  <targetAudience displayLabel="Audience">Researchers.</targetAudience>
+  <targetAudience displayLabel="Audience">Teachers.</targetAudience>
+  <note>Classification: Music and Books on Music.</note>
+  <note type="performers">Aaron Sherber, David H. Plylar, Libby Smigel.</note>
+  <note type="venue">Recorded on 2016-04-02.</note>
+  <subject>
+    <topic>Culture, Performing Arts.</topic>
+  </subject>
+  <subject>
+    <topic>music, dance, Martha Graham, choreography, composition.</topic>
+  </subject>
+  <location>
+    <url displayLabel="Event video" usage="primary display">https://hdl.loc.gov/loc.gdc/gdcwebcasts.160402mus1700</url>
+  </location>
+  <identifier type="lccn">2021690086</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220930</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607115901.2</recordChangeDate>
+    <recordIdentifier>22860586</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>La Pointe</title>
+    <subTitle>village outpost on Madeline Island</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ross, Hamilton Nelson,</namePart>
+    <namePart type="date">1889-1957</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>State Historical Society of Wisconsin.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">wiu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Madison</placeTerm>
+    </place>
+    <agent>
+      <namePart>State Historical Society of Wisconsin</namePart>
+    </agent>
+    <dateIssued>2000</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xxi, 200 p. : ill., maps ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Hamilton Nelson Ross ; foreword by Thomas Vennum, Jr.</note>
+  <note>Originally published: St. Paul : North Central Pub., 1960. With new introd.</note>
+  <note type="bibliography">Includes bibliographical references (p. 185-189) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-wi</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>La Pointe (Wis.)</geographic>
+    <topic>History</topic>
+  </subject>
+  <classification authority="lcc">F589.L13 R6 2000</classification>
+  <classification authority="ddc" edition="21">977.5/21</classification>
+  <identifier type="isbn">0870203207</identifier>
+  <identifier type="isbn">0870203215</identifier>
+  <identifier type="isbn">9780870203206</identifier>
+  <identifier type="isbn">9780870203213</identifier>
+  <identifier type="lccn">00038799</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">000404</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606181632.9</recordChangeDate>
+    <recordIdentifier>11964023</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Basse Pointe, on the northeastern base of Mont Pele&#x301;e, Martinique</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Stereographs-1900-1910.</genre>
+  <genre authority="gmgpc">Photographic prints-1900-1910.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1902</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">1902</placeTerm>
+    </place>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">photoprint</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 photograph : print ; mount 9 x 18 cm (stereograph format)</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title transcribed from item.</note>
+  <classification authority="lcc">LOT 2776 no. [item]</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original" usage="primary display">https://hdl.loc.gov/loc.pnp/stereo.1s41547</url>
+  </location>
+  <identifier type="lccn">2022648118</identifier>
+  <identifier type="stock number">LC-DIG-stereo-1s41547 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220727</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607114913.5</recordChangeDate>
+    <recordIdentifier>22724199</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Quebec and Lake Saint-John Railway: Innu (Montagnais) Indians at Pointe-Bleue on Lake Saint-John</title>
+  </titleInfo>
+  <titleInfo type="translated">
+    <title>Montagnais Indians (at Pointe Bleue)</title>
+  </titleInfo>
+  <name>
+    <namePart>Livernois Photography Studio</namePart>
+    <role>
+      <roleTerm type="text">Photographer</roleTerm>
+    </role>
+  </name>
+  <name>
+    <namePart>Livernois, Jules-Ernest, 1851-1933</namePart>
+    <role>
+      <roleTerm type="text">Contributor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">picture</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1887</dateIssued>
+    <dateIssued encoding="marc" point="end">1890</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">place of publication not identified]</placeTerm>
+    </place>
+    <agent>
+      <namePart>[publisher not identified]</namePart>
+    </agent>
+    <dateIssued>[1887 to 1890]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">zxx</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource.</extent>
+  </physicalDescription>
+  <abstract type="Summary">This image is part of a collection of 91 photographs taken between 1887 and 1890 by the Livernois Photography Studio of Quebec City. The photographs depict the development and economic expansion of the Saguenay Fjord and Lake Saint-John region of the province of Quebec at the end of the 19th century. Much of this growth was associated with the building of the new railroad system. The photographs show railroad construction, fishing, tourism activities, as well as various locations in Saguenay-Lac-Saint-Jean, including the village of Roberval. Saguenay-Lac-Saint-Jean is a vast area to the north of Quebec City that between 1652 and 1842 was set aside for the fur trade. During this period, only commercial traders and missionaries were allowed to enter the region. In 1842 Saguenay was officially opened to lumbering and agriculture. Roberval was founded in 1855 and became the Lake Saint-John terminal for the Quebec-Lake Saint-John Railway Company. The village underwent rapid growth in the final decades of the century, as can be seen from the hotels, mills, and scenes relating to tourism depicted in the photographs. The Livernois firm was founded in 1854 by Jules-Isai&#x308;e Benoi&#x302;t Livernois (1830-65). The business operated for 120 years--until 1974--under members of four generations of the Livernois family. The National Library and Archives of Quebec holds a collection of more than 300,000 photographs produced by the firm, most of which were taken by Jules-Ernest Livernois (1851-1933), the son of Jules-Isai&#x308;e, and Jules Livernois (1877-1952), son of Jules-Ernest.</abstract>
+  <note>Title devised, in English, by Library staff.</note>
+  <note>Original resource extent: 1 photograph : black and white.</note>
+  <note type="original location">Original resource at: National Library and Archives of Quebec.</note>
+  <note>Description based on data extracted from World Digital Library, which may be extracted from partner institutions.</note>
+  <subject>
+    <topic>1887 to 1890</topic>
+  </subject>
+  <subject>
+    <topic>Bow and arrow</topic>
+    <topic>Children</topic>
+    <topic>Families</topic>
+    <topic>Group portraits</topic>
+    <topic>Indigenous peoples</topic>
+    <topic>Innu Indians</topic>
+    <topic>Montagnais Indians</topic>
+    <topic>Portrait photographs</topic>
+    <topic>Quebec and Lake Saint-John Railway (Canada)</topic>
+    <topic>Saguenay-Lac-Saint-Jean (Que&#x301;bec)</topic>
+    <topic>Tents</topic>
+  </subject>
+  <subject>
+    <hierarchicalGeographic>
+      <country>Canada</country>
+      <state>Quebec</state>
+      <city>Mashteuiatsh</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="udc">917</classification>
+  <classification authority="udc">971</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.wdl/wdl.16875</url>
+  </location>
+  <relatedItem type="isReferencedBy">
+    <titleInfo>
+      <title>Reference extracted from World Digital Library: Marie Laplante Mccomber, "Saguenay-Lac-Saint-Jean, Que," The Canadian Encyclopedia (Edmonton: Historica Canada, 1985- ), article published September 25, 2009.|Marie Laplante Mccomber, "Saguenay-Lac-Saint-Jean, Que," The Canadian Encyclopedia, Historica Canada, 1985 (published February 8, 2006).</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Quebec and Lake Saint-John Railway, Canada</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2021670832</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210708</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607110335.4</recordChangeDate>
+    <recordIdentifier>22138109</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rebel on pointe</title>
+    <subTitle>a memoir of ballet and Broadway</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wilson, Lee,</namePart>
+    <namePart type="date">1948-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">flu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Gainesville :</placeTerm>
+    </place>
+    <agent>
+      <namePart>University Press of Florida,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2014]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>215 pages : illustrations, 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"In this uplifting memoir, Lee Wilson describes how she grand jete&#x301;d from the stifling suburbia of the 1950s, a world of rigid gender roles, to the only domain where women and men were equally paid and equally respected--in grand, historic dance theaters and under the bright lights of the Broadway stage"-- Book jacket.</abstract>
+  <note type="statement of responsibility">Lee Wilson.</note>
+  <note>"Original copyright 2010 as, Fleeing the fifties in pink satin toe shoes" -- Title page verso.</note>
+  <note type="bibliography">Includes bibliographical references (page 203) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Wilson, Lee,</namePart>
+      <namePart type="date">1948-</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ballerinas</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women dancers</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">GV1785.W55 A3 2014</classification>
+  <classification authority="ddc" edition="23">792.802/8092 B</classification>
+  <identifier type="isbn">9780813060088</identifier>
+  <identifier type="lccn">2014937649</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140405</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060445.8</recordChangeDate>
+    <recordIdentifier>18104790</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Pointe technique II</title>
+    <subTitle>ballet music for class</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Pointe technique 2</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Title on spine of jewel case:">
+    <title>Ballet music for class</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Kellogg, Whit,</namePart>
+    <role>
+      <roleTerm type="text">instrumentalist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Modelski, Peff,</namePart>
+    <role>
+      <roleTerm type="text">director</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Howard, David,</namePart>
+    <namePart type="date">1937-2013</namePart>
+    <role>
+      <roleTerm type="text">director</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026097">Excerpts.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1999</dateIssued>
+    <copyrightDate encoding="marc">1999</copyrightDate>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Rober Records</namePart>
+    </agent>
+    <dateIssued>&#x2117;1999</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">zxx</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">1.4 m/s</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Barre technique -- Center floor technique -- Jumping on pointe -- Manege -- Sleeping Beauty [excerpts] -- The nutcracker [excerpt] -- Flower festival at Genzano -- Grande pas classique.</tableOfContents>
+  <note>Title from disc label.</note>
+  <note type="creation/production credits">Supervised by Peff Modelski &amp; David Howard.</note>
+  <note type="performers">Whit Kellogg, pianist.</note>
+  <subject authority="lcsh">
+    <topic>Ballet</topic>
+    <topic>Study and teaching</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ballets</topic>
+    <genre>Excerpts</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Ballet (Danse)</topic>
+    <topic>E&#x301;tude et enseignement</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Ballets</topic>
+    <genre>Extraits</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00826032">
+    <topic>Ballet</topic>
+    <topic>Study and teaching</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00826069">
+    <topic>Ballets</topic>
+    <topic>Excerpts</topic>
+  </subject>
+  <classification authority="lcc">SDD 83881</classification>
+  <identifier type="lccn">2024790333</identifier>
+  <identifier type="issue number">RRCD 6053 Roper Records</identifier>
+  <identifier type="oclc">318812050</identifier>
+  <identifier type="upc">824709605324</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">MKN</recordContentSource>
+    <recordCreationDate encoding="marc">241219</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607132021.5</recordChangeDate>
+    <recordIdentifier>23958447</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Girl on pointe</title>
+    <subTitle>Chloe's guide to taking on the world</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lukasiak, Chloe,</namePart>
+    <namePart type="date">2001-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Ohlin, Nancy,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Bloomsbury,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2018.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (208 pages) : illustrations.</extent>
+  </physicalDescription>
+  <targetAudience displayLabel="Interest age level">Age 12+</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Chloe Lukasiak with Nancy Ohlin.</note>
+  <note>Description based on print version record; resource not viewed.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Lukasiak, Chloe,</namePart>
+      <namePart type="date">2001-</namePart>
+    </name>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Child dancers</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Dancers</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">GV1785.L84</classification>
+  <classification authority="ddc" edition="23">792.8092 B</classification>
+  <relatedItem type="otherFormat" otherType="Print Version:" displayLabel="Print Version:">
+    <titleInfo>
+      <title>Girl on pointe</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Bloomsbury, 2018</publisher>
+    </originInfo>
+    <identifier type="isbn">9781681197371</identifier>
+    <identifier type="local">(DLC) 2017024434</identifier>
+  </relatedItem>
+  <identifier type="isbn">9781526600660</identifier>
+  <identifier type="isbn" invalid="yes">9781681197371</identifier>
+  <identifier type="lccn">2024731701</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240826</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607132230.6</recordChangeDate>
+    <recordIdentifier>23983105</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Girl on pointe</title>
+    <subTitle>Chloe's guide to taking on the world</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lukasiak, Chloe,</namePart>
+    <namePart type="date">2001-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Ohlin, Nancy,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Bloomsbury,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2018.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>208 pages : illustrations (chiefly color) ; 24 cm</extent>
+  </physicalDescription>
+  <targetAudience displayLabel="Interest age level">Age 12+</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Chloe Lukasiak with Nancy Ohlin.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Lukasiak, Chloe,</namePart>
+      <namePart type="date">2001-</namePart>
+    </name>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Child dancers</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Dancers</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">GV1785.L84 A3 2018</classification>
+  <classification authority="ddc" edition="23">792.8092 B</classification>
+  <identifier type="isbn">9781681197371</identifier>
+  <identifier type="lccn">2017024434</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">171017</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607082741.0</recordChangeDate>
+    <recordIdentifier>20069578</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Grosse Pointe on Lake Sainte Claire</title>
+    <subTitle>Historical and descriptive</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hall, Theodore Parsons,</namePart>
+    <namePart type="date">1835-1909</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Farmer, Silas,</namePart>
+    <namePart type="date">1839-1902</namePart>
+    <role>
+      <roleTerm type="text">joint author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Detroit</placeTerm>
+    </place>
+    <agent>
+      <namePart>Gale Research Co.</namePart>
+    </agent>
+    <dateIssued>1974</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>103 p. illus. 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Detroit, S. Farmer.</note>
+  <note>Reprint of the 1886 ed.</note>
+  <note>By T. P. Hall and S. Farmer.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-mi</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe (Mich.)</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe (Mich.)</geographic>
+    <topic>Descriptive and travel</topic>
+  </subject>
+  <classification authority="lcc">F574.G8 H34 1974</classification>
+  <classification authority="ddc">917.74/33</classification>
+  <identifier type="lccn">73017472</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">731010</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607170635.8</recordChangeDate>
+    <recordIdentifier>4560346</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>pointe book</title>
+    <subTitle>shoes, training &amp; technique</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Subtitle on cover:">
+    <title>Shoes, training, technique</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Barringer, Janice.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Schlesinger, Sarah,</namePart>
+    <namePart type="date">1947-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nju</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>Third edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Hightstown, NJ :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Princeton Book Company, publishers,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2012.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xviii, 350 pages ; 25 cm</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Janice Barringer, Sarah Schlesinger.</note>
+  <note type="bibliography">Includes bibliographical references (pages 340-344) and index.</note>
+  <subject authority="lcsh">
+    <topic>Ballet dancing</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ballet slippers</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">GV1788 .B37 2012</classification>
+  <classification authority="ddc" edition="23">792.8</classification>
+  <identifier type="isbn">9780871273574</identifier>
+  <identifier type="isbn">9780871273550</identifier>
+  <identifier type="lccn">2013431620</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">130722</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607054411.1</recordChangeDate>
+    <recordIdentifier>17821526</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Voices</title>
+    <subTitle>collected essays on language, laughter. and life</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Journal of medical speech-language pathology</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>LaPointe, Leonard L.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2009</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Clifton Park, NY</placeTerm>
+    </place>
+    <agent>
+      <namePart>Delmar, Cengage Learning</namePart>
+    </agent>
+    <dateIssued>c2009</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xii, 247 p. : ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Leonard L. LaPointe (editor in chief)</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Communication and culture</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Communication</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Language and languages</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Communicative disorders</topic>
+  </subject>
+  <classification authority="lcc">P94.6 .J68 2009</classification>
+  <classification authority="ddc" edition="23">302.2</classification>
+  <identifier type="isbn">9781435497696</identifier>
+  <identifier type="isbn">1435497694</identifier>
+  <identifier type="lccn">2009931316</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">090624</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607031823.7</recordChangeDate>
+    <recordIdentifier>15788807</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Proceedings of the Canada-China Meeting on Theoretical Physics</title>
+  </titleInfo>
+  <name type="conference">
+    <namePart>Canada-China Meeting on Theoretical Physics (1996 : Tianjin, China)</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Lapointe, Luc,</namePart>
+    <namePart type="date">1970-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">conference publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026068">Conference papers and proceedings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">quc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2003</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Montre&#x301;al, Que</placeTerm>
+    </place>
+    <agent>
+      <namePart>Publications CRM</namePart>
+    </agent>
+    <dateIssued>c2003</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vi, 264 p. : ill. ; 26 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Luc LaPointe ... [et al.], editors.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <topic>Mathematical physics</topic>
+    <genre>Congresses</genre>
+  </subject>
+  <classification authority="lcc">QC19.2 .C36 2003</classification>
+  <classification authority="ddc" edition="22">530.15</classification>
+  <identifier type="isbn">2921120372</identifier>
+  <identifier type="isbn">9782921120371</identifier>
+  <identifier type="lccn">2004353460</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">031126</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606203742.9</recordChangeDate>
+    <recordIdentifier>13418733</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>[Koebel Kelly Noland House, Grosse Pointe Farms, Michigan</title>
+    <partName>Half rolled carpet on a floor]</partName>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Balthazar Korab Studios, Ltd.,</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Saarinen, Eero,</namePart>
+    <namePart type="date">1910-1961</namePart>
+    <role>
+      <roleTerm type="text">architect</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Saarinen, Eliel,</namePart>
+    <namePart type="date">1873-1950</namePart>
+    <role>
+      <roleTerm type="text">architect</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Architectural photographs-1950-2000.</genre>
+  <genre authority="gmgpc">Digital photographs-Color-1950-2000.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1955</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">2000</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[between 1955 and 2000]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">picture</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 photograph : digital, tiff file, color.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication. For information see: "Balthazar Korab collection,"</accessCondition>
+  <note>Title devised by Library staff.</note>
+  <note>Digital file from optical disc titled "Saarinen Kelly Res. FPO Couelage Review &#xA9; Korab Ltd." originally in KORAB F3495.</note>
+  <note>Materials originally from binder, "Koebell Kelly-Noland House Restoration."</note>
+  <note type="acquisition">Purchase; Balthazar Korab Ltd; 2011; (DLC/PP-2011:125).</note>
+  <note xmlns:xlink="http://www.w3.org/1999/xlink" type="biographical/historical" xlink:href="https://hdl.loc.gov/loc.pnp/pp.krb">General information about the Korab collection is available at: https://hdl.loc.gov/loc.pnp/pp.krb</note>
+  <note>Forms part of: Balthazar Korab collection.</note>
+  <subject authority="lctgm">
+    <topic>Floor coverings</topic>
+    <geographic>Michigan</geographic>
+    <geographic>Grosse Pointe Farms</geographic>
+    <temporal>1950-2000</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Floors</topic>
+    <geographic>Michigan</geographic>
+    <geographic>Grosse Pointe Farms</geographic>
+    <temporal>1950-2000</temporal>
+  </subject>
+  <classification authority="lcc">LC-DIG-ppem- 01001</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original" usage="primary display">https://hdl.loc.gov/loc.pnp/ppem.01001</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Balthazar Korab collection</title>
+    </titleInfo>
+    <identifier type="local">(DLC)  2011645089</identifier>
+  </relatedItem>
+  <identifier type="lccn">2020714836</identifier>
+  <identifier type="stock number">LC-DIG-ppem-01001 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">200828</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607103128.1</recordChangeDate>
+    <recordIdentifier>21714332</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>From Porche to Labatut</title>
+    <subTitle>two centuries on the Pointe Coupee coast</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Costello, Brian J.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">lau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2002</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Baton Rouge, La</placeTerm>
+    </place>
+    <agent>
+      <namePart>Franklin Press</namePart>
+    </agent>
+    <dateIssued>c2002</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xi, 91 p. : ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Brian J. Costello.</note>
+  <note type="bibliography">Includes bibliographical references (p. 87-90).</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-la</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Pointe Coupee Parish (La.)</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Pointe Coupee Parish (La.)</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Pointe Coupee Parish (La.)</geographic>
+    <genre>Genealogy</genre>
+  </subject>
+  <classification authority="lcc">F377.P55 C6658 2002</classification>
+  <classification authority="ddc" edition="22">976.3/454</classification>
+  <identifier type="lccn">2003271651</identifier>
+  <identifier type="oclc">50624054</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">LSL</recordContentSource>
+    <recordCreationDate encoding="marc">030626</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606201658.8</recordChangeDate>
+    <recordIdentifier>13254108</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mont Pele&#x301;e from N. E. near Clere Estate, on road to Basse Pointe, Martinique</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Stereographs-1900-1910.</genre>
+  <genre authority="gmgpc">Photographic prints-1900-1910.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1902</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">1902</placeTerm>
+    </place>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">photoprint</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 photograph : print ; mount 9 x 18 cm (stereograph format)</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title transcribed from item.</note>
+  <classification authority="lcc">LOT 2776 no. [item]</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original" usage="primary display">https://hdl.loc.gov/loc.pnp/stereo.1s41536</url>
+  </location>
+  <identifier type="lccn">2022648109</identifier>
+  <identifier type="stock number">LC-DIG-stereo-1s41536 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220727</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607114913.5</recordChangeDate>
+    <recordIdentifier>22724153</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Movement disorders in neurologic disease</title>
+    <subTitle>effects on communication and swallowing</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>LaPointe, Leonard L.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Murdoch, B. E.,</namePart>
+    <namePart type="date">1950-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">San Diego, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Plural Publishing</namePart>
+    </agent>
+    <dateIssued>[2014]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vii, 257 pages : illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Leonard L. LaPointe, Bruce E. Murdoch, authors.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="mesh">
+    <topic>Movement Disorders</topic>
+    <topic>complications</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Communication Disorders</topic>
+    <topic>etiology</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Deglutition Disorders</topic>
+    <topic>etiology</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Speech Disorders</topic>
+    <topic>etiology</topic>
+  </subject>
+  <classification authority="lcc">RC376.5 .L276 2014</classification>
+  <classification authority="nlm">WL 390</classification>
+  <classification authority="ddc" edition="23">616.8/3</classification>
+  <identifier type="isbn">9781597561525</identifier>
+  <identifier type="isbn">1597561525</identifier>
+  <identifier type="lccn">2013015065</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DNLM/DLC</recordContentSource>
+    <recordCreationDate encoding="marc">130412</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607053521.5</recordChangeDate>
+    <recordIdentifier>17699054</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Preliminary survey of the remains of the Chippewa settlements on La Pointe island, Wisconsin</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Means, Philip Ainsworth,</namePart>
+    <namePart type="date">1892-1944</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Washington</placeTerm>
+    </place>
+    <agent>
+      <namePart>Smithsonian Institution</namePart>
+    </agent>
+    <agent>
+      <namePart>Lord Baltimore Press)</namePart>
+    </agent>
+    <role>
+      <roleTerm>manufacturer</roleTerm>
+    </role>
+    <dateIssued>1917</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>15 p. : ill. (maps) ; 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Philip Ainsworth Means.</note>
+  <note>"Publication 2433."</note>
+  <note type="bibliography">Bibliography: p. 14-15.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-wi</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ojibwa Indians</topic>
+    <topic>Antiquities</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Indians of North America</topic>
+    <geographic>Wisconsin</geographic>
+    <topic>Antiquities</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Madeline Island (Wis.)</geographic>
+    <topic>Antiquities</topic>
+  </subject>
+  <classification authority="lcc">Q11 .S7 vol. 66, no. 14</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Smithsonian miscellaneous collections</title>
+      <partNumber>v. 66, no. 14</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">17026145</identifier>
+  <identifier type="oclc">3021517</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">770607</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607234201.6</recordChangeDate>
+    <recordIdentifier>6372741</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>collection of occasional papers on the environment</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gaskin, Molly R.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Shephard, Karlyn.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Pointe-a-Pierre Wildfowl Trust.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">tr</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1992</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Trinidad</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pointe-a-Pierre Wildfowl Trust</namePart>
+    </agent>
+    <dateIssued>c1992 (1993 printing)</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>157 p. : ill. ; 28 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Pointe-a-Pierre Wildfowl Trust ; by Molly R. Gaskin ; edited by Karlyn Shephard.</note>
+  <note type="bibliography">Includes bibliographical references (p. 156-157).</note>
+  <subject>
+    <geographicCode authority="marcgac">nwtr---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Waterfowl</topic>
+    <geographic>Trinidad and Tobago</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ecology</topic>
+    <geographic>Trinidad and Tobago</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Wetlands</topic>
+    <geographic>Trinidad and Tobago</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Environmental education</topic>
+    <geographic>Trinidad and Tobago</geographic>
+  </subject>
+  <classification authority="lcc">QL696.A52 G395 1993</classification>
+  <classification authority="ddc" edition="20">598.4/1/0972983</classification>
+  <identifier type="lccn">95151176</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">950509</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607152521.2</recordChangeDate>
+    <recordIdentifier>3513344</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Point-to-point</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Smith, Vian.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>S. Paul</namePart>
+    </agent>
+    <dateIssued>1968</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>168 p. 12 plates, illus. 22 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Steeplechasing</topic>
+  </subject>
+  <classification authority="lcc">SF359 .S6</classification>
+  <classification authority="ddc">798/.45</classification>
+  <identifier type="isbn">0090892305</identifier>
+  <identifier type="isbn">9780090892303</identifier>
+  <identifier type="lccn">73351255</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">700316</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608020010.1</recordChangeDate>
+    <recordIdentifier>785765</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Point-to-point</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Keane, Molly,</namePart>
+    <namePart type="date">1904-1996</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1933</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Farrar &amp; Rinehart, incorporated</namePart>
+    </agent>
+    <dateIssued>[c1933]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>4 p.l., 3-289 p. 20 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.K2143 Po</classification>
+  <classification authority="lcc">PR6021.E33</classification>
+  <identifier type="lccn">33008542</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830421</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606155228.6</recordChangeDate>
+    <recordIdentifier>10161589</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>play-sized tugboat on the small beach at Wilkeson Pointe park along Buffalo, New York's, Outer Harbor</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Highsmith, Carol M.,</namePart>
+    <namePart type="date">1946-</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Digital photographs-Color-2010-2020.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>2018-08-03</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">picture</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 photograph : digital, tiff file, color.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title, date and keywords based on information provided by the photographer.</note>
+  <note type="preferred citation">Credit line: Photographs in the Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division.</note>
+  <note type="acquisition">Purchase; Carol M. Highsmith Photography, Inc.; 2018; (DLC/PP-2018:052-2)</note>
+  <note>Forms part of Carol M. Highsmith's America Project in the Carol M. Highsmith Archive.</note>
+  <subject>
+    <topic>America</topic>
+    <topic>Wilkeson Pointe</topic>
+    <topic>Miniature tugboats</topic>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>New York (State)</state>
+      <city>Buffalo</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">LC-DIG-highsm- 52685</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="original digital file" usage="primary display">https://hdl.loc.gov/loc.pnp/highsm.52685</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Carol M. Highsmith Archive</title>
+    </titleInfo>
+    <identifier type="local">(DLC)   00650024</identifier>
+    <name>
+      <namePart>Highsmith, Carol M., 1946-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">2018700761</identifier>
+  <identifier type="stock number">LC-DIG-highsm-52685 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607093859.9</recordChangeDate>
+    <recordIdentifier>21038376</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Point No Point</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Walker, Richard,</namePart>
+    <namePart type="termsOfAddress">(Mariner),</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026111">Illustrated works.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">scu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Charleston, South Carolina :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Arcadia Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2019]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>127 pages : illustrations, maps ; 24 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"The US Lighthouse Board established Point No Point Light Station in 1879 to aid ships navigating to and from Puget Sound and the emerging port cities of Seattle and Tacoma. But the point was long an important place: a landmark for Coast Salish peoples traveling by water to fishing sites and for trade; a thriving community led by Suquamish leader; the site of the 1855 treaty signing that made a large swath of western Washington available for nonnative settlement; and an important foraging ground for fish, migratory birds, and sea mammals. Today, Point No Point is part of the larger community of Hansville on Washington's Kitsap Peninsula. Coast Salish peoples still fish here, and Point No Point Lighthouse remains an important aid to navigation. Fish, migratory birds, and sea mammals still regularly feed here on nutrients brought in from the ocean by powerful tidal currents. And residents and visitors alike are drawn to the point's beaches and breathtaking views"--Amazon.com.</abstract>
+  <note type="statement of responsibility">Richard Walker.</note>
+  <note type="bibliography">Includes bibliographical references (page 127).</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-wa</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Salish Indians</topic>
+    <topic>History</topic>
+    <genre>Pictorial works</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Hansville (Wash.)</geographic>
+    <topic>History</topic>
+    <genre>Pictorial works</genre>
+  </subject>
+  <classification authority="lcc">F899.H37 W35 2019</classification>
+  <classification authority="ddc" edition="23">979.7/76</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Images of America</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781467103053</identifier>
+  <identifier type="isbn">1467103055</identifier>
+  <identifier type="lccn">2018965510</identifier>
+  <identifier type="oclc">1079846082</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">181127</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607091949.6</recordChangeDate>
+    <recordIdentifier>20757145</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Point no point</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Logue, Mary.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Mystery fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">wiu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2008</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Madison, Wis</placeTerm>
+    </place>
+    <agent>
+      <namePart>Bleak House Books</namePart>
+    </agent>
+    <dateIssued>c2008</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>226 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Deputy Sheriff Claire Watkins is faced with a difficult case when a friend of the family is suspected of killing his wife. Her investigation puts a great stress on her relationship with her husband. Things are further strained when the suspect attempts suicide, solidifying his guilt in Claire's mind. But what if she's wrong?</abstract>
+  <note type="statement of responsibility">by Mary Logue.</note>
+  <subject authority="lcsh">
+    <topic>Watkins, Claire (Fictitious character)</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Policewomen</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Murder</topic>
+    <topic>Investigation</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3562.O456 P647 2008</classification>
+  <classification authority="ddc" edition="22">813/.54</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Point no point</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Madison, Wis. : Bleak House Books, c2008</publisher>
+    </originInfo>
+    <identifier type="local">(OCoLC)649139771</identifier>
+    <name>
+      <namePart>Logue, Mary.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781606480083</identifier>
+  <identifier type="isbn">9781606480069</identifier>
+  <identifier type="isbn">9781606480076</identifier>
+  <identifier type="lccn">2010284417</identifier>
+  <identifier type="oclc">233543496</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">101221</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607041523.4</recordChangeDate>
+    <recordIdentifier>16586758</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Point counter point</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Huxley, Aldous,</namePart>
+    <namePart type="date">1894-1963</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcsh">Satire.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1965</dateIssued>
+    <copyrightDate encoding="marc">1956</copyrightDate>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Harper &amp; Row</namePart>
+    </agent>
+    <dateIssued>[1965, c1956]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>441 p. 19 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Intellectuals</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Novelists</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>England</geographic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ3.H981 Po15</classification>
+  <classification authority="lcc">PR6015.U9</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>A Harper perennial classic</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">66000318</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">751120</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607141638.4</recordChangeDate>
+    <recordIdentifier>280311</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Point counter point</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Huxley, Aldous,</namePart>
+    <namePart type="date">1894-1963</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Garden City, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Doubleday, Doran &amp; company, inc.</namePart>
+    </agent>
+    <dateIssued>1929</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 p.l., 432 p. 20 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.H981 Po3</classification>
+  <classification authority="lcc">PR6015.U9</classification>
+  <identifier type="lccn">29005233</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830421</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608045009.1</recordChangeDate>
+    <recordIdentifier>9679809</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Point no point</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Poems. Selections</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Bennett, Molly Mattfield,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">kyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Lexington, Kentucky :</placeTerm>
+    </place>
+    <agent>
+      <namePart>FutureCycle Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2016.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>80 pages ; 23 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Molly Mattfield Bennett.</note>
+  <classification authority="lcc">PS3602.E46925 A6 2016</classification>
+  <identifier type="isbn">9781942371076</identifier>
+  <identifier type="lccn">2016943285</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">160531</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607071419.2</recordChangeDate>
+    <recordIdentifier>19114273</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Point counter point</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Huxley, Aldous,</namePart>
+    <namePart type="date">1894-1963</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Literary guild of America</namePart>
+    </agent>
+    <dateIssued>1923</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>p. cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.H981 Po2</classification>
+  <classification authority="lcc">PR6015.U9</classification>
+  <identifier type="lccn">unk82084997</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830203</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608031023.3</recordChangeDate>
+    <recordIdentifier>8610158</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Point to point telecommunications</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Marconi's Wireless Telegraph Company, ltd.</namePart>
+    <namePart>Communications Division.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Annual</frequency>
+    <place>
+      <placeTerm type="text">Chelmsford, Eng</placeTerm>
+    </place>
+    <agent>
+      <namePart>Communications Division, Marconi's Wireless Telegraph Co.]</namePart>
+    </agent>
+    <dateIssued>[n.d.]</dateIssued>
+    <frequency>Unknown</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v. in illus., diagrs. 24 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Telecommunication</topic>
+    <genre>Periodicals</genre>
+  </subject>
+  <classification authority="lcc">TK5101.A1 P6</classification>
+  <identifier type="lccn">60036211</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830126</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608020939.4</recordChangeDate>
+    <recordIdentifier>7959871</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Point-to-point communication</title>
+  </titleInfo>
+  <titleInfo type="abbreviated">
+    <title>Point-point commun</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Marconi Communication Systems Limited.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Marconi's Wireless Telegraph Company.</namePart>
+    <namePart>Communications Division.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Periodicals.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1970</dateIssued>
+    <dateIssued encoding="marc" point="end">1974</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Three times a year</frequency>
+    <place>
+      <placeTerm type="text">Chelmsford, Eng</placeTerm>
+    </place>
+    <agent>
+      <namePart>Marconi Communication Systems Ltd.</namePart>
+    </agent>
+    <frequency>3 no. a year, 1971-</frequency>
+    <frequency>Four no. a year, 1970</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="summary">
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <language objectPart="summary">
+    <languageTerm authority="iso639-2b" type="code">ger</languageTerm>
+  </language>
+  <language objectPart="summary">
+    <languageTerm authority="iso639-2b" type="code">spa</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>4 volumes illustrations 25 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustration</form>
+  </physicalDescription>
+  <note type="date/sequential designation">v. 14-18, no. 11; Jan. 1970-Jan. 1974.</note>
+  <note type="language">English, with summaries in English, French, German, and Spanish.</note>
+  <note>Merged with: Sound and vision broadcasting, and: Communication systems, to form: Communication &amp; broadcasting.</note>
+  <subject authority="lcsh">
+    <topic>Telecommunication</topic>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Telecommunication</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Telecommunications</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Te&#x301;le&#x301;communications</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Te&#x301;le&#x301;communications</topic>
+    <genre>Pe&#x301;riodiques</genre>
+  </subject>
+  <subject authority="aat">
+    <topic>telecommunications</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01145830">
+    <topic>Telecommunication</topic>
+  </subject>
+  <classification authority="lcc">TK5101.A1 P612</classification>
+  <classification authority="ddc">621.38/05</classification>
+  <relatedItem type="preceding">
+    <titleInfo>
+      <title>Point-to-point telecommunications</title>
+    </titleInfo>
+    <identifier type="local">(OCoLC)6350831</identifier>
+  </relatedItem>
+  <relatedItem type="succeeding">
+    <titleInfo>
+      <title>Sound and vision broadcasting</title>
+    </titleInfo>
+    <identifier type="local">(OCoLC)6513672</identifier>
+  </relatedItem>
+  <relatedItem type="succeeding">
+    <titleInfo>
+      <title>Communication systems</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="succeeding">
+    <titleInfo>
+      <title>Communication &amp; broadcasting</title>
+    </titleInfo>
+    <identifier type="issn">0305-3601</identifier>
+    <identifier type="local">(DLC)   75641098</identifier>
+    <identifier type="local">(OCoLC)2240471</identifier>
+  </relatedItem>
+  <identifier type="issn">0032-2334</identifier>
+  <identifier type="lccn">72620498</identifier>
+  <identifier type="oclc">6352675</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">800523</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260730105059.4</recordChangeDate>
+    <recordIdentifier>11164558</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>First settlers of Pointe Coupee</title>
+    <subTitle>a study based on early Louisiana church records, 1737-1750</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>De Ville, Winston.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">lau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New Orleans</placeTerm>
+    </place>
+    <agent>
+      <namePart>Polyanthos</namePart>
+    </agent>
+    <dateIssued>1974</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>60 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">edited by Winston De Ville.</note>
+  <note>Includes index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-la</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Registers of births, etc</topic>
+    <geographic>Louisiana</geographic>
+    <geographic>Pointe Coupee Parish</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Frontier and pioneer life</topic>
+    <geographic>Louisiana</geographic>
+    <geographic>Pointe Coupee Parish</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Pointe Coupee Parish (La.)</geographic>
+    <topic>Genealogy</topic>
+  </subject>
+  <classification authority="lcc">F377.P55 D4</classification>
+  <classification authority="ddc" edition="19">929/.3763454</classification>
+  <identifier type="lccn">74080775</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">811215</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608020452.6</recordChangeDate>
+    <recordIdentifier>790738</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>On the banks of Plaquemine Brule&#x301;e</title>
+    <subTitle>une histoire de La Pointe de l'Eglise : Church Point, Louisiana</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Thibodeaux, Gene,</namePart>
+    <namePart type="date">1958-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">lau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1999</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Church Point, La. (528 N. Moss St., Church Point 70525-2126)</placeTerm>
+    </place>
+    <agent>
+      <namePart>G. Thibodeaux</namePart>
+    </agent>
+    <dateIssued>c1999</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v, 228 p. : ill., ports. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Gene Thibodeaux.</note>
+  <note>Includes index.</note>
+  <note type="bibliography">Bibliography: p. 223-226.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-la</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Church Point (La.)</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Church Point (La.)</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">F379.C53 T48 1999</classification>
+  <classification authority="ddc" edition="21">976.3/56</classification>
+  <location>
+    <url displayLabel="Table of contents" usage="primary display">http://www.loc.gov/catdir/toc/fy0803/99093724.html</url>
+  </location>
+  <identifier type="lccn">99093724</identifier>
+  <identifier type="oclc">43113211</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">LFY</recordContentSource>
+    <recordCreationDate encoding="marc">000120</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606181037.2</recordChangeDate>
+    <recordIdentifier>11894393</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>New roads and Pointe Coupee Parish, La. Oct.-Nov. 1938. Houses for Negro workers on a sugar cane plantation</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lee, Russell,</namePart>
+    <namePart type="date">1903-1986</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Farm Security Administration.</namePart>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Photographic prints-1930-1940.</genre>
+  <originInfo>
+    <dateIssued encoding="marc" point="start">1938</dateIssued>
+    <dateIssued encoding="marc" point="end">1938</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>1938 Oct.-Nov</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">photoprint</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>20 photographic prints.</extent>
+  </physicalDescription>
+  <abstract type="Subject">Photographs show houses for Negro workers on a sugar cane plantation. Interior and exterior views of the general store, at Jarreau. Negro woman trading sack of pecans for groceries. Home of Negro worker at Mix. Wife of small sugar cane farmer making mattress of moss. Rolls of barbed wire.</abstract>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Photographed by Russell Lee for the U.S. Farm Security Administration.</note>
+  <note>This record contains unverified, old data from shelflist card.</note>
+  <note>Negative nos. 31747-31796, 11771-M - 11893-M.</note>
+  <note type="acquisition">Transfer; United States. Office of War Information. Overseas Picture Division. Washington Division; 1944.</note>
+  <note>Forms part of the Farm Security Administration - Office of War Information photograph collection (Library of Congress).</note>
+  <classification authority="lcc">LOT 1686</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display" note="Search for images in Prints &amp; Photographs Online Catalog">http://lcweb2.loc.gov/pp/fsaquery.html</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Farm Security Administration - Office of War Information photograph collection (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC)  2002708960</identifier>
+  </relatedItem>
+  <identifier type="lccn">2004680617</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">041220</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606213609.0</recordChangeDate>
+    <recordIdentifier>13821221</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Point by point: meat cuts and point values</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Office of Price Administration.</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">filmstrip</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1940</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">1949</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">n.p.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Office of Price Administration with the cooperation of the National Association of Retail Meat Dealers and the Retail Meat Dealers Association of Chicago</namePart>
+    </agent>
+    <dateIssued>[194-]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">projected graphic</form>
+    <form authority="marcsmd">other filmstrip type</form>
+    <form authority="gmd">Filmstrip</form>
+    <form type="media" authority="rdamedia">projected</form>
+    <form type="carrier" authority="rdacarrier">filmstrip</form>
+    <extent>151 fr. b&amp;w. 35 mm.</extent>
+  </physicalDescription>
+  <note>SUMMARY: Demonstrates a method of cutting beef in compliance with the OPA Standard Beef Chart, which assures the meat retailer that he will receive the full return of ration points for every wholesale cut he purchases.</note>
+  <subject authority="lcsh">
+    <topic>Meat cutting</topic>
+  </subject>
+  <identifier type="lccn">fi 67001511</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">861009</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608021424.3</recordChangeDate>
+    <recordIdentifier>8009926</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Grosse Pointe, Michigan</title>
+    <subTitle>Grosse Pointe City, Grosse Pointe Park, Grosse Pointe Farms, Grosse Pointe Shores, Grosse Pointe Woods</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>St. Clair Map Company.</namePart>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1986</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">St. Clair Shores, Mich.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>St. Clair Map Co.</namePart>
+    </agent>
+    <dateIssued>c1986</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">map</form>
+    <form authority="marcsmd">map</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 map ; 55 x 21 cm.</extent>
+  </physicalDescription>
+  <note>Includes location map.</note>
+  <note>Indexes on verso.</note>
+  <subject>
+    <cartographics>
+      <scale>Scale [ca. 1:23,000].</scale>
+    </cartographics>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe (Mich.)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe Park (Mich.)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe Farms (Mich.)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe Shores (Mich.)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe Woods (Mich.)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <classification authority="lcc">G4114.G7 1986  .S3</classification>
+  <identifier type="lccn">86695002</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">870120</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607183728.8</recordChangeDate>
+    <recordIdentifier>5492131</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Grosse Pointe, Michigan</title>
+    <subTitle>Grosse Pointe City, Grosse Pointe Park, Grosse Pointe Farms, Grosse Pointe Shores, Grosse Pointe Woods</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>St. Clair Map Company.</namePart>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1991</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">St. Clair Shores, Mich.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>St. Clair Map Co.</namePart>
+    </agent>
+    <dateIssued>c1991</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">map</form>
+    <form authority="marcsmd">map</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 map ; 54 x 21 cm.</extent>
+  </physicalDescription>
+  <note>Includes location map.</note>
+  <note>Indexes on verso.</note>
+  <subject>
+    <cartographics>
+      <scale>Scale [ca. 1:23,000].</scale>
+    </cartographics>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe (Mich.)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe Park (Mich.)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe Farms (Mich.)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe Shores (Mich.)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe Woods (Mich.)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <classification authority="lcc">G4114.G7 1991  .S3</classification>
+  <identifier type="lccn">93681627</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">930225</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607184130.0</recordChangeDate>
+    <recordIdentifier>5532426</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Grosse Pointe, Michigan</title>
+    <subTitle>Grosse Pointe City, Grosse Pointe Park, Grosse Pointe Farms, Grosse Pointe Shores, Grosse Pointe Woods</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>St. Clair Map Company.</namePart>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2011026387">Maps.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2002</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">St. Clair Shores, Mich.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>St. Clair Map Co.</namePart>
+    </agent>
+    <dateIssued>c2002</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">map</form>
+    <form authority="marcsmd">map</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 map ; 54 x 21 cm.</extent>
+  </physicalDescription>
+  <note>Includes location map.</note>
+  <note>Indexes on verso.</note>
+  <subject>
+    <cartographics>
+      <scale>Scale [ca. 1:23,000].</scale>
+    </cartographics>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe (Mich.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe Park (Mich.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe Farms (Mich.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe Shores (Mich.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Grosse Pointe Woods (Mich.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <classification authority="lcc">G4114.G7 2002 .S7</classification>
+  <identifier type="lccn">2003624019</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030321</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606200411.7</recordChangeDate>
+    <recordIdentifier>13131932</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Clovis point, Clovis point</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Denver Public Schools.</namePart>
+    <namePart>Career Education Center.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cou</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1977</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Denver</placeTerm>
+    </place>
+    <agent>
+      <namePart>Career Education of the Denver Public Schools</namePart>
+    </agent>
+    <dateIssued>1977?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>33 p. : ill. ; 28 cm.</extent>
+  </physicalDescription>
+  <note>Cover title.</note>
+  <classification authority="lcc">AC5 .C63</classification>
+  <classification authority="ddc" edition="19">081</classification>
+  <identifier type="lccn">78109176</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">810409</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607145618.8</recordChangeDate>
+    <recordIdentifier>3213285</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Burmah-Shell point to point</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Point to point</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Burmah-Shell Oil Storage and Distributing Company of India, ltd.</namePart>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">atlas</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1970</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Delhi</placeTerm>
+    </place>
+    <dateIssued>1970?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">map</form>
+    <form authority="marcsmd">atlas</form>
+    <extent>24 p. of col. maps. 25 x 26 cm.</extent>
+  </physicalDescription>
+  <note>Cover title.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-ii---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Delhi (India)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Delhi Suburban Area (India)</geographic>
+    <topic>Maps</topic>
+  </subject>
+  <classification authority="lcc">G2284.D5 B8 1970</classification>
+  <classification authority="ddc">912/.54/56</classification>
+  <identifier type="lccn">72185752</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">720815</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607135452.1</recordChangeDate>
+    <recordIdentifier>257694</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>point in point-rationing</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Block, Herbert,</namePart>
+    <namePart type="date">1909-2001</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Drawings-American.</genre>
+  <genre authority="gmgpc">Editorial cartoons-American.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1943</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[1943 Feb.]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">drawing</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 drawing.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">Publication may be restricted. For information see "Herbert Block ("Herblock") Rights and Restrictions,"</accessCondition>
+  <note>Date on tear sheet: February 8, 1943.</note>
+  <note>NEA Service.</note>
+  <note>Forms part of: Herbert L. Block (Herblock) collection (Library of Congress).</note>
+  <subject>
+    <topic>World War, 1939-1945</topic>
+    <topic>Economic &amp; industrial aspects</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Canned foods</topic>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Consumer rationing</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">BLOCK, no. 760</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original drawing" usage="primary display">http://hdl.loc.gov/loc.pnp/hlb.00760</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Herbert L. Block (Herblock) collection (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC)  2009632507</identifier>
+    <name>
+      <namePart>Block, Herbert, 1909-2001.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">2010636248</identifier>
+  <identifier type="stock number">LC-DIG-hlb-00760 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/hlb.00760</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">091202</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260508133126.8</recordChangeDate>
+    <recordIdentifier>16267917</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paris. Panorama sur la Seine, la Cite, Notre-Dame et la Pointe du Vert-Galant. Panorama on the Seine River</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Postcards-1910-1940.</genre>
+  <genre authority="gmgpc">Bird's-eye views-1910-1940.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1910</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">1940</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[between 1910 and 1940]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : photomechanical ; sheet 9 x 14 cm (postcard format)</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title from item.</note>
+  <note>Associated name(s): Phototypie l'Abeille. </note>
+  <note>Number printed on card: 175.</note>
+  <note>Place of publication: Paris, [France]</note>
+  <subject authority="lctgm">
+    <topic>Rivers</topic>
+    <temporal>1910-1940</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Cityscapes</topic>
+    <temporal>1910-1940</temporal>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>France</country>
+      <city>Paris</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">PCRD 2 - France - Paris - Views, no. 90</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, front" usage="primary display">https://hdl.loc.gov/loc.pnp/pcrd.1b05801</url>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, back">https://hdl.loc.gov/loc.pnp/pcrd.2b05801</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Postcard filing series (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC)2023630087</identifier>
+  </relatedItem>
+  <identifier type="lccn">2025708734</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-1b05801 DLC</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-2b05801 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250925</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251230193345.1</recordChangeDate>
+    <recordIdentifier>in00024380404</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Point to point navigation</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Vidal, Gore,</namePart>
+    <namePart type="date">1925-2012</namePart>
+  </name>
+  <typeOfResource>sound recording-nonmusical</typeOfResource>
+  <genre authority="marcgt">memoir</genre>
+  <genre authority="rdacontent">spoken word</genre>
+  <genre authority="lcgft">Audiobooks.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mdu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2006</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Prince Frederick, MD</placeTerm>
+    </place>
+    <agent>
+      <namePart>Recorded Books</namePart>
+    </agent>
+    <dateIssued>p2006</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>7 sound discs (9 hr.) : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <abstract type="Summary">In Point to Point Navigation, novelist, essayist, critic, and controversialist Gore Vidal ranges freely over his remarkable life with the signature wit and literary elegance that is uniquely his. The title refers to a form of navigation he resorted to as a first mate in the navy during World War II. He says, "As I was writing this account of my life and times since Palimpsest, I felt as if I were again dealing with those capes and rocks in the Bering Sea that we had to navigate so often with a compass made inoperable by weather." It is a beautifully apt analogy for the hazards eluded (mostly) during his eventful life, and for the way this memoir proceeds-- far from linear, but always on course.</abstract>
+  <note type="statement of responsibility">by Gore Vidal.</note>
+  <note>Unabridged.</note>
+  <note>In container (17 cm.).</note>
+  <note type="performers">Narrated by the author.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Vidal, Gore,</namePart>
+      <namePart type="date">1925-2012</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Authors, American</topic>
+    <temporal>20th century</temporal>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">RZC 0310</classification>
+  <identifier type="isbn">1428115153</identifier>
+  <identifier type="isbn">9781428115156</identifier>
+  <identifier type="lccn">2007656694</identifier>
+  <identifier type="issue number">C3866 Recorded Books</identifier>
+  <identifier type="oclc">76693276</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">SMDRL</recordContentSource>
+    <recordCreationDate encoding="marc">070809</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607021613.8</recordChangeDate>
+    <recordIdentifier>14959289</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="On Pointe"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

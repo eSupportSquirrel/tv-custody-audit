@@ -1,0 +1,501 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>3</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>WandaVision</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Wanda Vision</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Marvel Studios WandaVision</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title:">
+    <title>The official Marvel Studios collector special</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>WandaVision (Television program</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Titan Magazines (Firm),</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Disney Publishing Worldwide,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="aat">illustrated books.</genre>
+  <genre authority="aat">interviews.</genre>
+  <genre authority="fast">Adaptations.</genre>
+  <genre authority="fast">Criticism, interpretation, etc.</genre>
+  <genre authority="fast">Illustrated works.</genre>
+  <genre authority="fast">Interviews.</genre>
+  <genre authority="fast">Trivia and miscellanea.</genre>
+  <genre authority="lcgft">Illustrated works.</genre>
+  <genre authority="lcgft">Interviews.</genre>
+  <genre authority="rvmgf">Ouvrages illustre&#x301;s.</genre>
+  <genre authority="rvmgf">Interviews.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026201">Trivia and miscellanea.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Titan Magazine, a division of Titan Publishing Group Limited,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2021]</dateIssued>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Glendale, California?] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Disney Publishing Worldwide,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2021]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>129 pages : illustrations (some color) ; 29 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Featuring the backstories of the beloved super-powered couple, Wanda and Vision, this deluxe hardcover edition takes readers behind the scenes, with profiles of all the new characters (and returning favorites), an essential episode guide detailing all the magical twists and turns, plus bonus interviews with Elizabeth Olsen (Wanda Maximoff), Paul Bettany (Vision), Kathryn Hahn (Agatha Harkness), Randall Park (Jimmy Woo), Teyonah Parris (Monica Rambeau), Kat Dennings (Darcy Lewis), and the head writer of the series, Jac Schaeffer."--Amazon.com</abstract>
+  <tableOfContents type="Contents">Meet the happy couple! -- Who's who -- Unrolling the series -- It was Agatha all along! -- And now a word from our sponsors ... -- Cast interviews -- Interview with head writer Jac Schaeffer.</tableOfContents>
+  <note type="statement of responsibility">Marvel Studios.</note>
+  <note type="language">In English.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Scarlet Witch</namePart>
+      <namePart type="termsOfAddress">(Fictitious character)</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Vision</namePart>
+      <namePart type="termsOfAddress">(Fictitious character)</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Marvel Studios</namePart>
+    </name>
+    <topic>Characters</topic>
+  </subject>
+  <subject authority="fast">
+    <name type="corporate">
+      <namePart>Marvel Studios.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>WandaVision (Television program)</title>
+    </titleInfo>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Avengers (Fictitious characters)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Superheroes</topic>
+    <genre>Miscellanea</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Superhero television programs</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Science fiction television programs</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Television comedies</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Television programs</topic>
+    <geographic>United States</geographic>
+    <topic>History and criticism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Science fiction comic books, strips, etc</topic>
+    <genre>Adaptations</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Avengers (Personnages fictifs)</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Superhe&#x301;ros</topic>
+    <genre>Miscellane&#x301;es</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>E&#x301;missions de superhe&#x301;ros te&#x301;le&#x301;vise&#x301;es</topic>
+    <geographic>E&#x301;tats-Unis</geographic>
+  </subject>
+  <subject authority="rvm">
+    <topic>E&#x301;missions de science-fiction te&#x301;le&#x301;vise&#x301;es</topic>
+    <geographic>E&#x301;tats-Unis</geographic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Come&#x301;dies te&#x301;le&#x301;vise&#x301;es</topic>
+    <geographic>E&#x301;tats-Unis</geographic>
+  </subject>
+  <subject authority="rvm">
+    <topic>E&#x301;missions te&#x301;le&#x301;vise&#x301;es</topic>
+    <geographic>E&#x301;tats-Unis</geographic>
+    <topic>Histoire et critique</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00824318">
+    <topic>Avengers (Fictitious characters)</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00852293">
+    <topic>Characters and characteristics</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01108613">
+    <topic>Science fiction comic books, strips, etc</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01108632">
+    <topic>Science fiction television programs</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01138888">
+    <topic>Superhero television programs</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01765254">
+    <topic>Superheroes</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01146832">
+    <topic>Television comedies</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01147026">
+    <topic>Television programs</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01204155">
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">PN1992.77.W26 W36 2021</classification>
+  <classification authority="ddc" edition="23/eng/20240123">791.45/72</classification>
+  <identifier type="isbn">9781787735897</identifier>
+  <identifier type="isbn">1787735893</identifier>
+  <identifier type="lccn">2022285447</identifier>
+  <identifier type="oclc">1275440845</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">CCP</recordContentSource>
+    <recordCreationDate encoding="marc">230209</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260929202700.3</recordChangeDate>
+    <recordIdentifier>22966286</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Music from WandaVision</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Music from Marvel Studios WandaVision</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>WandaVision (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Beck, Christophe,</namePart>
+    <namePart type="date">1972-</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">audio producer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Lopez, Robert,</namePart>
+    <namePart type="date">1975-</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Anderson-Lopez, Kristen,</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Vogel, Johannes,</namePart>
+    <namePart type="date">1967-</namePart>
+    <role>
+      <roleTerm type="text">conductor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Television music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <copyrightDate encoding="marc">2022</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[California?] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hollywood Records ;</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <agent>
+      <namePart>Marvel Studios,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2022]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc ; 12 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">vinyl</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">33 1/3 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">microgroove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Newlywed couple -- Wanda's theme (end credits from Wandavision) -- Wandavision! -- We got something cooking -- The players -- Making it up as we go along -- Hexpansion -- W-V 2000 -- Agatha all along -- Sokovia -- The mind stone -- Genesis -- What am I -- Ascendant -- Reborn -- Wanda and vision (love theme from Wandavision).</tableOfContents>
+  <note type="statement of responsibility">original songs by Kristen Anderson-Lopez and Robert Lopez ; music composed by Christophe Beck.</note>
+  <note>Title from disc label.</note>
+  <note>Pressed on red vinyl.</note>
+  <note type="creation/production credits">Score produced by Christophe Beck ; Kevin Feige, Matt Shakman, Dave Jordan, album producers.</note>
+  <note type="performers">Johannes Vogel, orchestra conductor ; Kristen Anderson-Lopez, Robert Lopez and featured artists.</note>
+  <note type="venue">Recorded Synchron Stage, Vienna, Austria.</note>
+  <subject authority="lcsh">
+    <topic>Television music</topic>
+  </subject>
+  <classification authority="lcc">1LP 00273</classification>
+  <identifier type="lccn">2024616134</identifier>
+  <identifier type="issue number">D004041301 Hollywood Records/Marvel Studios</identifier>
+  <identifier type="upc">050087508784</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240418</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607125811.0</recordChangeDate>
+    <recordIdentifier>23647452</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>ax</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Couperet (Motion picture</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Costa-Gavras,</namePart>
+    <namePart type="date">1933-</namePart>
+    <role>
+      <roleTerm type="text">direction</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">writing</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Ray-Gavras, Miche&#x300;le,</namePart>
+    <role>
+      <roleTerm type="text">production</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Grumberg, Jean-Claude,</namePart>
+    <namePart type="date">1939-</namePart>
+    <role>
+      <roleTerm type="text">writing</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Garcia, Jose&#x301;,</namePart>
+    <namePart type="date">1966-</namePart>
+    <role>
+      <roleTerm type="text">cast</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Viard, Karin,</namePart>
+    <role>
+      <roleTerm type="text">cast</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Gourmet, Olivier,</namePart>
+    <role>
+      <roleTerm type="text">cast</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>K.G. Productions (Firm)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Studio Canal.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>France 2 cine&#x301;ma (Firm)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Films du fleuve (Firm)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Radio-Te&#x301;le&#x301;vision belge de la communaute&#x301; culturelle franc&#x327;aise.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Scope Pictures (Firm)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Mars distribution (Firm)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Dark comedy films.</genre>
+  <genre authority="lcgft">Feature films.</genre>
+  <genre authority="lcgft">Fiction films.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">fr</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States</placeTerm>
+    </place>
+    <agent>
+      <namePart>Mars Distribution</namePart>
+    </agent>
+    <dateIssued>2005</dateIssued>
+    <edition>[English language subtitled version].</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">optical disc</form>
+    <form authority="marccategory">motion picture</form>
+    <form authority="marcsmd">film reel</form>
+    <form type="media" authority="rdamedia">projected</form>
+    <form type="carrier" authority="rdacarrier">film reel</form>
+    <extent>viewing print 14 film reels of 14 on 7 (122 min., 10,980 ft.) : nonanamorphic wide-screen, sd. (opt, Dolby SR, digital, Dolby SR-D, SDDS, DTS), col. ; 35 mm.</extent>
+    <extent>track 2 CD-ROMs (122 min.) : sd. (digital, DTS) ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Bruno Davert, a chemist working for a paper company, is fired. After three years he's still unemployed, too much competition for the few job position he could fit in his sector. He sent tons of resumes, he attended many qualifying courses, he tried everything but there is nothing to do: no job for him in the industry. The only healthy company in the sector is "Arcadia", but joining it is just an impossible dream. At this point Bruno is desperate. What he could do: to kill all the competitors? Could he?"</abstract>
+  <note type="statement of responsibility">a Michele Ray-Gavras presentation of a KG Prods., StudioCanal, France 2 Cinema, Les Films du Fleuve, RTBF, Scope Invest/Wanda Vision co-production with participation of Canal Plus and support from Eurimages and Wallimage ; directed by Costa-Gavras ; produced by Miche&#x300;le Ray-Gavras ; screenplay by Costa-Gavras and Jean-Claude Grumberg.</note>
+  <note>Based on the novel by Donald E. Westlake.</note>
+  <note>Originally released under title Le couperet in France in 2005.</note>
+  <note>CD-ROMs may contain additional tracks for short films, trailers, and other promotional content.</note>
+  <note>Aspect ratio is 1.85:1.</note>
+  <note>Not viewed.</note>
+  <note>Sources used: Internet movie database, November 8, 2017; Variety, February 21-27, 2005; Copyright catalog online.</note>
+  <note type="creation/production credits">Executive producer, Olivier Bronckart ; camera, Patrick Blossier ; editor, Yannick Kergoat ; music, Armand Amar ; production designer, Laurent Deroo ; costume designer, Laurence Marechal ; sound, Nicolas Naegelen, Nicolas Moreau, Thomas Gauder.</note>
+  <note type="performers">Jose&#x301; Garcia, Karin Viard, Olivier Gourmet.</note>
+  <note type="system details">System requirements for CD-ROMs: DTS digital playback system.</note>
+  <note type="language">In French with English subtitles.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-be---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Job hunting</topic>
+    <geographic>Belgium</geographic>
+    <genre>Humor</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Unemployed</topic>
+    <topic>Crimes against</topic>
+    <geographic>Belgium</geographic>
+    <genre>Humor</genre>
+  </subject>
+  <classification authority="lcc">CGE 5121-5127 (viewing print)</classification>
+  <classification authority="lcc">DVB 9009 (track)</classification>
+  <relatedItem>
+    <titleInfo>
+      <title>Ax</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Westlake, Donald E.</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="original">
+    <titleInfo>
+      <title>Ax</title>
+    </titleInfo>
+    <note>AVCMS</note>
+    <identifier type="local">(DLC) 1831232</identifier>
+  </relatedItem>
+  <identifier type="lccn">2017603548</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">171108</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607083313.5</recordChangeDate>
+    <recordIdentifier>20133746</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="WandaVision"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

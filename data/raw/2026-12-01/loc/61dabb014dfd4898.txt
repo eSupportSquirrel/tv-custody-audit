@@ -1,0 +1,3041 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>622</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo, halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Vya&#x304;sa, Gopa&#x304;laprasa&#x304;da,</namePart>
+    <namePart type="date">1916-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1969</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[1969]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">hin</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>103 p. illus. 22 cm.</extent>
+  </physicalDescription>
+  <note>In Hindi.</note>
+  <classification authority="lcc">PK2098.V863 H3</classification>
+  <identifier type="lccn">78901341</identifier>
+  <identifier type="oclc">20404819</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">890927</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608022433.8</recordChangeDate>
+    <recordIdentifier>8117757</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo&#x304;-- Halo&#x304;--</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Suvarna&#x304;kannan, Ra&#x304;vinu&#x304;tala.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Vijayava&#x304;d&#x323;a</placeTerm>
+    </place>
+    <agent>
+      <namePart>Madhupriya Pablike&#x304;s&#x323;ans</namePart>
+    </agent>
+    <dateIssued>1992</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">tel</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>312 p. ; 19 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Ra&#x304;vinu&#x304;tala Suvarna&#x304;kannan.</note>
+  <note>Novel.</note>
+  <note>In Telugu.</note>
+  <classification authority="lcc">PL4780.9.S8466 H35 1992</classification>
+  <identifier type="lccn">92912134</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">930226</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607031604.2</recordChangeDate>
+    <recordIdentifier>1575794</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Hello, Halo-Halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Curato, Mike,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Curato, Mike,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2027</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Godwin Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2027.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Mike Curato, Mike Curato.</note>
+  <identifier type="isbn">9781250432285</identifier>
+  <identifier type="lccn">2026938599</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260331</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260609171420.8</recordChangeDate>
+    <recordIdentifier>in00024521960</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Homicide and halo-halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Manansala, Mia P.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Mystery fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Berkley Prime Crime,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2022.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Death at a beauty pageant turns Tita Rosie's Kitchen upside down in the latest entry of this witty and humorous cozy mystery series by Mia P. Manansala, author of Arsenic and Adobo. Things are heating up for Lila Macapagal. Not in her love life, which she insists on keeping nonexistent despite the attention of two very eligible bachelors. Or her professional life, since she can't bring herself to open her new cafe&#x301; after the unpleasantness that occurred a few months ago at her aunt's Filipino restaurant, Tita Rosie's Kitchen. No, things are heating up quite literally, since summer, her least favorite season, has just started. To add to her feelings of sticky unease, Lila's little town of Shady Palms has resurrected the Miss Teen Shady Palms Beauty Pageant, which she won many years ago-a fact that serves as a wedge between Lila and her cousin slash rival, Bernadette. But when the head judge of the pageant is murdered and Bernadette becomes the main suspect, the two must put aside their differences and solve the case-because it looks like one of them might be next"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Mia P. Manansala.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <classification authority="lcc">PS3613.A5268</classification>
+  <classification authority="ddc" edition="23">813/.6</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Tita Rosie's Kitchen mysteries</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Homicide and halo-halo</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Berkley Prime Crime, 2022</publisher>
+      <edition>First Edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9780593201695</identifier>
+    <identifier type="local">(DLC) 2021038454</identifier>
+    <name>
+      <namePart>Manansala, Mia P.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780593201701</identifier>
+  <identifier type="isbn" invalid="yes">9780593201695</identifier>
+  <identifier type="lccn">2021038455</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210806</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607110541.5</recordChangeDate>
+    <recordIdentifier>22167981</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Homicide and halo-halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Manansala, Mia P.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Mystery fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Berkley Prime Crime,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2022.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xv, 279 pages ; 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Death at a beauty pageant turns Tita Rosie's Kitchen upside down in the latest entry of this witty and humorous cozy mystery series by Mia P. Manansala, author of Arsenic and Adobo. Things are heating up for Lila Macapagal. Not in her love life, which she insists on keeping nonexistent despite the attention of two very eligible bachelors. Or her professional life, since she can't bring herself to open her new cafe&#x301; after the unpleasantness that occurred a few months ago at her aunt's Filipino restaurant, Tita Rosie's Kitchen. No, things are heating up quite literally, since summer, her least favorite season, has just started. To add to her feelings of sticky unease, Lila's little town of Shady Palms has resurrected the Miss Teen Shady Palms Beauty Pageant, which she won many years ago-a fact that serves as a wedge between Lila and her cousin slash rival, Bernadette. But when the head judge of the pageant is murdered and Bernadette becomes the main suspect, the two must put aside their differences and solve the case-because it looks like one of them might be next"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Mia P. Manansala.</note>
+  <classification authority="lcc">PS3613.A5268 H66 2022</classification>
+  <classification authority="ddc" edition="23">813/.6</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>A Tita Rosie's Kitchen mystery</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Homicide and halo-halo</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Berkley Prime Crime, 2022</publisher>
+    </originInfo>
+    <identifier type="isbn">9780593201701</identifier>
+    <identifier type="local">(DLC) 2021038455</identifier>
+    <name>
+      <namePart>Manansala, Mia P.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780593201695</identifier>
+  <identifier type="isbn" invalid="yes">9780593201701</identifier>
+  <identifier type="lccn">2021038454</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210806</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607110539.6</recordChangeDate>
+    <recordIdentifier>22167418</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo's corona, Platos halo</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>2000</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Glenn Kachulis and Marija Kachulis, authors.</note>
+  <note>Copyright registration information: (c) Glenn and Marija Kachulis; music: Glenn A. Kachulis, 1953-; music, lyrics: Marija Kachulis, 1956-.</note>
+  <note>Compact disc.</note>
+  <note>Brief record.</note>
+  <classification authority="lcc">ICD 02058</classification>
+  <identifier type="lccn">2003569026</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030319</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606200401.3</recordChangeDate>
+    <recordIdentifier>13129557</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Tarot</title>
+    <subTitle>the Halo method</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>HaloEyes.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">inu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2002</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Bloomington</placeTerm>
+    </place>
+    <agent>
+      <namePart>1stBooks Library</namePart>
+    </agent>
+    <dateIssued>c2002</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xii, 154 p. : ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by HaloEyes.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Tarot</topic>
+  </subject>
+  <classification authority="lcc">BF1879.T2 H3355 2002</classification>
+  <classification authority="ddc" edition="22">133..3/2424</classification>
+  <identifier type="isbn">1403320845</identifier>
+  <identifier type="isbn">1403320853</identifier>
+  <identifier type="isbn">1403320837</identifier>
+  <identifier type="isbn">9781403320841</identifier>
+  <identifier type="isbn">9781403320858</identifier>
+  <identifier type="isbn">9781403320834</identifier>
+  <identifier type="lccn">2002091300</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030820</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606202346.6</recordChangeDate>
+    <recordIdentifier>13318510</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>2000</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Halo -- Never there -- Proceless nobody -- Black heart -- Higher than high -- Take it in -- Stain on me -- Islander.</tableOfContents>
+  <note type="statement of responsibility">Prior life.</note>
+  <note>Copyright registration information: Sean Patrick Snowden, 1985-.</note>
+  <note>Compact disc.</note>
+  <note>Brief record.</note>
+  <classification authority="lcc">ICD 05553</classification>
+  <identifier type="lccn">2002582847</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020509</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606192958.9</recordChangeDate>
+    <recordIdentifier>12769331</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Rinko Kawauchi</title>
+    <subTitle>halo</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kawauchi, Rinko,</namePart>
+    <namePart type="date">1972-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Aperture Foundation,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2017.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : color illustrations ; 32 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Rinko Kawauchi.</note>
+  <note>Minimal Level Cataloging Plus. DLC</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Kawauchi, Rinko,</namePart>
+      <namePart type="date">1972-</namePart>
+    </name>
+    <genre>Exhibitions</genre>
+  </subject>
+  <classification authority="lcc">MLCL 2022/40177 (N)</classification>
+  <identifier type="isbn">9781597114110</identifier>
+  <identifier type="lccn">2016917146</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">161013</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607073016.1</recordChangeDate>
+    <recordIdentifier>19336375</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1991</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>1 videocassette of 1 : sd., col. ; 1/2 in. viewing copy.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[Mute Film].</note>
+  <note>Copyright: PUB 8Apr91; PA524-533.</note>
+  <note>A music video.</note>
+  <note>Reference source used: copyright data sheet.</note>
+  <note type="performers">Performer: Depeche Mode.</note>
+  <note type="acquisition">Received: ca. 9/91; viewing copy; copyright deposit--no agreement; Copyright Collection.</note>
+  <classification authority="lcc">VAB 5108 (viewing copy)</classification>
+  <identifier type="lccn">92501771</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">920124</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606174412.8</recordChangeDate>
+    <recordIdentifier>11593512</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2007</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Los Angeles, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>RJN Music!</namePart>
+    </agent>
+    <dateIssued>[2007]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Fields of mercy -- Breathe -- Draw me close medley -- God of wonders -- Here I am to worship -- Giving my all -- Jesus I love you -- When your spirit gets too weak -- You are my hiding place medley -- Echoes of Eden -- I could sing of your love forever -- You are good.</tableOfContents>
+  <note type="statement of responsibility">Jason &amp; deMarco.</note>
+  <note>Compact disc.</note>
+  <note>Brief record.</note>
+  <note type="performers">Jason Warner and deMarco DeCiccio.</note>
+  <subject authority="lcsh">
+    <topic>Contemporary Christian music</topic>
+  </subject>
+  <classification authority="lcc">SDB 66997</classification>
+  <identifier type="lccn">2007658884</identifier>
+  <identifier type="issue number">IR 37125 RJN Music!</identifier>
+  <identifier type="upc">643157371250</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">071106</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607022451.6</recordChangeDate>
+    <recordIdentifier>15072257</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Loveday, John.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Historical fiction.</genre>
+  <genre authority="gsafd">Western stories.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">San Diego</placeTerm>
+    </place>
+    <agent>
+      <namePart>Harcourt Brace</namePart>
+    </agent>
+    <dateIssued>1994</dateIssued>
+    <edition>1st U.S. ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>292 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">John Loveday.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-usp--</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women pioneers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mothers and daughters</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Overland journeys to the Pacific</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Photographers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PR6062.O79 H34 1994</classification>
+  <classification authority="ddc" edition="20">823/.914</classification>
+  <identifier type="isbn" invalid="yes">0151001136 :</identifier>
+  <identifier type="lccn">93035930</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">930922</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607160701.3</recordChangeDate>
+    <recordIdentifier>3943500</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Maddox, Tom.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Science fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>TOR</namePart>
+    </agent>
+    <dateIssued>1991</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 216 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Tom Maddox.</note>
+  <note>"A Tom Doherty Associates book."</note>
+  <classification authority="lcc">PS3563.A33946 H3 1991</classification>
+  <classification authority="ddc" edition="20">813/.54</classification>
+  <identifier type="isbn">0312852495 :</identifier>
+  <identifier type="isbn">9780312852498</identifier>
+  <identifier type="lccn">91021050</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">910521</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607160321.4</recordChangeDate>
+    <recordIdentifier>3905683</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Beyonce&#x301;,</namePart>
+    <namePart type="date">1981-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Tedder, Ryan.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Bogart, Evan.</namePart>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2008</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States]</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Milwaukee, WI</placeTerm>
+    </place>
+    <agent>
+      <namePart>EMI Music Publishing</namePart>
+    </agent>
+    <agent>
+      <namePart>Kobalt</namePart>
+    </agent>
+    <agent>
+      <namePart>Exclusively distributed by Hal Leonard</namePart>
+    </agent>
+    <dateIssued>c2008</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (7 p.) ; 31 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">words and music by Beyonce&#x301; Knowles, Ryan Tedder, and Evan Bogart.</note>
+  <note>Recorded by Beyonce&#x301;.</note>
+  <note>For piano, voice, and guitar.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <classification authority="lcc">M1630.2 .B</classification>
+  <identifier type="lccn">2010456332</identifier>
+  <identifier type="music publisher">HL00353934 Hal Leonard.</identifier>
+  <identifier type="upc">884088404741</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">100712</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607035625.5</recordChangeDate>
+    <recordIdentifier>16327426</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Loveday, John.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Historical fiction.</genre>
+  <genre authority="gsafd">Western stories.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Fourth Estate</namePart>
+    </agent>
+    <dateIssued>1992</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>277 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">John Loveday.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-usp--</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mothers and daughters</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Overland journeys to the Pacific</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Photographers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women pioneers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PR6062.O79 H34 1992</classification>
+  <classification authority="ddc" edition="20">823/.914</classification>
+  <identifier type="isbn">1857020227 :</identifier>
+  <identifier type="isbn">9781857020229</identifier>
+  <identifier type="lccn">93143533</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">930421</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607165313.3</recordChangeDate>
+    <recordIdentifier>4421468</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>MacDonald, Josh,</namePart>
+    <namePart type="date">1971-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026297">Drama.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">bcc</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Vancouver, B.C</placeTerm>
+    </place>
+    <agent>
+      <namePart>Talonbooks</namePart>
+    </agent>
+    <dateIssued>2002</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>127 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Josh MacDonald.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-cn-ns</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Nova Scotia</geographic>
+    <genre>Drama</genre>
+  </subject>
+  <classification authority="lcc">PR9199.4.M323 H35 2002</classification>
+  <classification authority="ddc" edition="22">812/.6</classification>
+  <identifier type="isbn">0889224692</identifier>
+  <identifier type="isbn">9780889224698</identifier>
+  <identifier type="lccn">2002489686</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">021108</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606195117.5</recordChangeDate>
+    <recordIdentifier>12997238</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Day, Chet.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Horror fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1987</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pocket Books</namePart>
+    </agent>
+    <dateIssued>c1987</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>344 p. ; 17 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Chet Day.</note>
+  <classification authority="lcc">CPB Box no. 887 vol. 11</classification>
+  <identifier type="isbn">0671643339 (pbk.) :</identifier>
+  <identifier type="isbn">9780671643331</identifier>
+  <identifier type="lccn">98808244</identifier>
+  <identifier type="oclc">16992737</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OCO</recordContentSource>
+    <recordCreationDate encoding="marc">871117</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040218.5</recordChangeDate>
+    <recordIdentifier>16402378</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Prayer Tower (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1993</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Third Mind Records</namePart>
+    </agent>
+    <dateIssued>c1993</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in. + 1 leaflet.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Euphoria (3:59) -- Brainchild (5:21) -- Electric state (5:23) -- Crash out (4:39) -- Sugar the pill (3:49) -- Temptation (7:23) -- Deliverance (4:38) -- Strange suicide (4:07) -- Deception (4:49) -- Hate like this (6:27) -- Electric state (DSK mix) (5:33) -- Temptation (original mix) (4:30) -- Deception (Like this) (5:47) -- Sugar the pill (instrumental) (6:37).</tableOfContents>
+  <note type="statement of responsibility">Prayer Tower.</note>
+  <note>Compact disc.</note>
+  <note>Produced by Greg Reely.</note>
+  <note type="performers">Rock music performed by Prayer Tower.</note>
+  <note type="venue">Recorded by Reaction Studios, Toronto.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <classification authority="lcc">SDA 38243</classification>
+  <identifier type="lccn">2001571684</identifier>
+  <identifier type="issue number">TM 9107 2 Third Mind Records</identifier>
+  <identifier type="oclc">28454410</identifier>
+  <identifier type="upc">1686191072</identifier>
+  <identifier type="upc">016861910723</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">CNB</recordContentSource>
+    <recordCreationDate encoding="marc">011002</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606190930.4</recordChangeDate>
+    <recordIdentifier>12553931</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>halo</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Poems. Selections</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Young, C. Dale,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Tribeca :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Four Way Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2016.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>63 pages ; 23 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">C. Dale Young.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <classification authority="lcc">PS3625.O96 A6 2016</classification>
+  <classification authority="ddc" edition="23">811/.6</classification>
+  <identifier type="isbn">9781935536680</identifier>
+  <identifier type="lccn">2015028570</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">150724</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607064723.9</recordChangeDate>
+    <recordIdentifier>18714568</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bha&#x304;ya&#x304;n&#x323;i&#x304;, Utpala.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Mumbai&#x304;</placeTerm>
+    </place>
+    <agent>
+      <namePart>A&#x304;ra. A&#x304;ra. S&#x301;et&#x323;h</namePart>
+    </agent>
+    <dateIssued>1983</dateIssued>
+    <edition>1. a&#x304;vt&#x325;ti.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">guj</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>115 p. ; 19 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Utpala Bha&#x304;ya&#x304;n&#x323;i&#x304;.</note>
+  <classification authority="lcc">MLCSA 91/00469 (P)</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Sam&#x323;ska&#x304;ra grantha&#x304;vali</title>
+      <partNumber>pustaka 370</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">83907529</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">910212</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607070301.1</recordChangeDate>
+    <recordIdentifier>1894367</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Mis&#x301;ra, Ra&#x304;jakr&#x325;shn&#x323;a,</namePart>
+    <namePart type="date">1940-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Dilli&#x304;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Sa&#x304;hitya Sahaka&#x304;ra</namePart>
+    </agent>
+    <dateIssued>1986</dateIssued>
+    <edition>1. sam&#x323;skaran&#x323;a.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">hin</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>146 p. ; 19 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Ra&#x304;jakr&#x325;shn&#x323;a Mis&#x301;ra.</note>
+  <note>Novel.</note>
+  <note>In Hindi.</note>
+  <classification authority="lcc">MLCSA 86/273 (P)</classification>
+  <identifier type="lccn">86901871</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">860905</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607133803.5</recordChangeDate>
+    <recordIdentifier>2419352</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo altRepGroup="03" script="Latn">
+    <title>Hal&#x14D;...!</title>
+  </titleInfo>
+  <titleInfo altRepGroup="03">
+    <title>&#xCB9;&#xCB2;&#xCCB;...!</title>
+  </titleInfo>
+  <titleInfo type="translated">
+    <title>Hello</title>
+    <subTitle>collection of articles</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary" altRepGroup="01" script="Latn" valueURI="http://id.loc.gov/authorities/names/n89234684">
+    <namePart>Be&#x1E37;agere, Ravi</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n89234684</nameIdentifier>
+  </name>
+  <name type="personal" usage="primary" altRepGroup="01" valueURI="http://id.loc.gov/authorities/names/n89234684">
+    <namePart>&#xCAC;&#xCC6;&#xCB3;&#xC97;&#xCC6;&#xCB0;&#xCC6;, &#xCB0;&#xCB5;&#xCBF;</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n89234684</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication" altRepGroup="22" script="Latn">
+    <place>
+      <placeTerm type="text">Be&#x1E45;ga&#x1E37;&#x16B;ru :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Bh&#x101;vana Prak&#x101;&#x15B;ana,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023, Sep&#x1E6D;embar.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication" altRepGroup="22">
+    <place>
+      <placeTerm type="text">&#xCAC;&#xCC6;&#xC82;&#xC97;&#xCB3;&#xCC2;&#xCB0;&#xCC1; :</placeTerm>
+    </place>
+    <agent>
+      <namePart>&#xCAD;&#xCBE;&#xCB5;&#xCA8; &#xCAA;&#xCCD;&#xCB0;&#xC95;&#xCBE;&#xCB6;&#xCA8;,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>&#xCE8;&#xCE6;&#xCE8;&#xCE9;, &#xCB8;&#xCC6;&#xCAA;&#xCCD;&#xC9F;&#xCC6;&#xC82;&#xCAC;&#xCB0;&#xCCD;.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">kan</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vi, 175 pages 22 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility" altRepGroup="03" script="Latn">Ravi Be&#x1E37;agere = Hello : collection of articles / written by Ravi Belagere.</note>
+  <note type="statement of responsibility" altRepGroup="03">&#xCB0;&#xCB5;&#xCBF; &#xCAC;&#xCC6;&#xCB3;&#xC97;&#xCC6;&#xCB0;&#xCC6;.</note>
+  <note>Articles.</note>
+  <note type="language">In Kannada.</note>
+  <classification authority="lcc">MLCSA 2026/03784 (P)</classification>
+  <identifier type="lccn">2024369404</identifier>
+  <identifier type="stock number">Library of Congress -- New Delhi Overseas Office</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250123</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260728050329.4</recordChangeDate>
+    <recordIdentifier source="DLC">24001443</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hutten zum Stolzenberg, Betsey Riddle,</namePart>
+    <namePart type="termsOfAddress">Freifrau von,</namePart>
+    <namePart type="date">1874-1957</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dodd, Mead and company</namePart>
+    </agent>
+    <dateIssued>1907</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 p. l., 340 p. col. front. 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Bettina von Hutten ... with frontispiece by B. Martin Justice.</note>
+  <classification authority="lcc">PZ3.H977 H</classification>
+  <classification authority="lcc">PS3515.U92</classification>
+  <identifier type="lccn">07036982</identifier>
+  <identifier type="oclc">2951254</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">770510</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606154503.6</recordChangeDate>
+    <recordIdentifier>10087316</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Halo (Musical group : 1980-1993)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">txu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1990</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Irving, TX</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pakaderm</namePart>
+    </agent>
+    <agent>
+      <namePart>Word</namePart>
+    </agent>
+    <dateIssued>p1990</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Jesus music (4:20) -- Lord of all (4:39) -- Good feeling (4:13) -- Soul searcher (3:49) -- Skyrocket (3:45) -- Lose to live (4:33) -- Sing (of His glory) (4:21) -- Language barrier (5:09) -- Time to run (4:01) -- Timeless (1:07).</tableOfContents>
+  <note>Compact disc (AAD).</note>
+  <note>Lyrics on container insert.</note>
+  <note type="performers">Halo (Scott Springer, vocals, bass guitar ; Keith Mims, guitar, vocals ; Mike Graham, drums, keyboards, vocals) ; with acc.</note>
+  <note type="venue">Recorded at Pakaderm Studios, Los Alamitos, Calif.</note>
+  <subject authority="lcsh">
+    <topic>Contemporary Christian music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>1981-1990</temporal>
+  </subject>
+  <classification authority="lcc">SDC 45457</classification>
+  <identifier type="lccn">2014627256</identifier>
+  <identifier type="issue number">701250126X Pakaderm</identifier>
+  <identifier type="oclc">49703560</identifier>
+  <identifier type="upc">080688075521</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">JQW</recordContentSource>
+    <recordCreationDate encoding="marc">141124</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607062412.2</recordChangeDate>
+    <recordIdentifier>18385016</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Adornetto, Alexandra.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Feiwel and Friends</namePart>
+    </agent>
+    <dateIssued>2010</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>484 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">When three angels are sent from heaven to protect the town of Venus Cove against the gathering forces of darkness, their mission is threatened as the youngest angel, Bethany, enrolls in high school and falls in love with another student.</abstract>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">Alexandra Adornetto.</note>
+  <note>Sequel: Hades.</note>
+  <subject authority="lcshac">
+    <topic>Angels</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Interpersonal relations</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>High schools</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Schools</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Good and evil</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.A26182 Hal 2010</classification>
+  <classification authority="ddc" edition="22">[Fic]</classification>
+  <identifier type="isbn">9780312656263</identifier>
+  <identifier type="lccn">2010015464</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">100524</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607035056.1</recordChangeDate>
+    <recordIdentifier>16250065</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Azonic</namePart>
+    <namePart type="termsOfAddress">(Musician),</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Katz, Gabe,</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Laswell, Bill.</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Industrial music.</genre>
+  <genre authority="lcgft">Noise rock (Music)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1994</dateIssued>
+    <copyrightDate encoding="marc">1994</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, N.Y. :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Strata,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1994]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">zxx</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">1.4 m/s</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Beyond the pale -- Shore -- Headwaters -- Raze.</tableOfContents>
+  <note type="statement of responsibility">Azonic.</note>
+  <note>Drone and experimental music.</note>
+  <note>Title from disc label.</note>
+  <note>All music by Andy Hawkins.</note>
+  <note type="creation/production credits">"Designed and arranged" by Bill Laswell.</note>
+  <note type="performers">Andy Hawkins (Azonic), guitars ; with additional drones by Gabe Katz.</note>
+  <subject authority="lcsh">
+    <topic>Electronic and guitar music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Industrial music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Noise rock (Music)</topic>
+  </subject>
+  <classification authority="lcc">SDD 56504</classification>
+  <identifier type="lccn">2022616447</identifier>
+  <identifier type="issue number">0002-2 Strata</identifier>
+  <identifier type="oclc">1269016276</identifier>
+  <identifier type="upc">026617000226</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">BGU</recordContentSource>
+    <recordCreationDate encoding="marc">220728</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607114916.2</recordChangeDate>
+    <recordIdentifier>22724887</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cook, Paul H.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Science fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">onc</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Toronto</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Bantam Books</namePart>
+    </agent>
+    <dateIssued>1986</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>291 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Paul Cook.</note>
+  <note>"A Bantam Spectra book."</note>
+  <subject authority="lcsh">
+    <topic>Human-alien encounters</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">CPB Box no. 678 vol. 17</classification>
+  <identifier type="isbn">0553261711 :</identifier>
+  <identifier type="isbn">9780553261714</identifier>
+  <identifier type="lccn">97817853</identifier>
+  <identifier type="oclc">14338500</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">IOS</recordContentSource>
+    <recordCreationDate encoding="marc">861003</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040209.5</recordChangeDate>
+    <recordIdentifier>16399996</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Berg, Stephen,</namePart>
+    <namePart type="date">1934-2014</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2000</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Riverdale-On-Hudson, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Sheep Meadow Press</namePart>
+    </agent>
+    <dateIssued>c2000</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vii, 45 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Stephen Berg.</note>
+  <subject authority="lcsh">
+    <topic>Religious poetry, American</topic>
+  </subject>
+  <classification authority="lcc">PS3552.E7 H35 2000</classification>
+  <classification authority="ddc" edition="21">811/.54</classification>
+  <identifier type="isbn">1878818791</identifier>
+  <identifier type="isbn">9781878818799</identifier>
+  <identifier type="lccn">00056331</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">000620</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606182519.8</recordChangeDate>
+    <recordIdentifier>12064489</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Ha&#x301;lo&#x301;</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Nemes, Gyo&#x308;rgy,</namePart>
+    <namePart type="date">1910-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">novel</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">hu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1967</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Budapest] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Sze&#x301;pirodalmi Ko&#x308;nyvkiado&#x301;,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1967.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">hun</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>188 pages ; 19 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Nemes Gyo&#x308;rgy.</note>
+  <classification authority="lcc">PH3291.N375 H35 1967</classification>
+  <identifier type="lccn">2024423860</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250129</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607132426.9</recordChangeDate>
+    <recordIdentifier>24010285</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Deep Blue Something (Musical group)</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1996</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Los Angeles, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Interscope Records</namePart>
+    </agent>
+    <dateIssued>p1996</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Halo -- Halo (remix) -- Dear Prudence.</tableOfContents>
+  <note>Compact disc.</note>
+  <classification authority="lcc">SDA 91810</classification>
+  <identifier type="lccn">2004578824</identifier>
+  <identifier type="issue number">INTDS-97000 Interscope Records</identifier>
+  <identifier type="upc">606949700027</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">040315</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606205316.4</recordChangeDate>
+    <recordIdentifier>13523307</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo&#x304;</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="English language title on container:">
+    <title>Hallo</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Mekka&#x304;rt&#x323;t&#x323;in, R&#x332;a&#x304;phi,</namePart>
+    <role>
+      <roleTerm type="text">direction</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">writing</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Saina Video Vision (Firm)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Jithin Arts (Firm)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Moser Baer India (Firm)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New Delhi</placeTerm>
+    </place>
+    <agent>
+      <namePart>Moser Baer India</namePart>
+    </agent>
+    <dateIssued>2009</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">mal</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videodisc</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videodisc</form>
+    <extent>1 videodisc of 1 (DVD) (ca. 140 min.) : sd., col. ; 4 3/4 in. viewing copy.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Mohanlal is Shivaraman, a once-brilliant advocate who now seems to be in a self-destructive mode. All the time he is portrayed in a highly intoxicated state. His clients had abandoned him a long time ago. But he has a very devout follower in Chandy, played by Jagathi Sreekumar. Whenever Shivaraman gets into one of his drunken brawls, it is Chandy who rescues him.</abstract>
+  <note type="statement of responsibility">Jitin A&#x304;rt&#x323;s avatarippikkunnu ; katha, tirakatha, sam&#x323;vidha&#x304;nam&#x323;, R&#x332;a&#x304;phi Mekka&#x304;rt&#x323;t&#x323;in.</note>
+  <note>Copyright notice on disc: Saina Video Vision.</note>
+  <note>Originally released theatrically in 2007.</note>
+  <note>Summary taken from Wikipedia website.</note>
+  <note type="creation/production credits">San&#x307;gi&#x304;tam&#x323;, Alaks Po&#x304;l&#x323;; ga&#x304;nan&#x307;n&#x307;al&#x323;, Vayala&#x304;r S&#x301;aratcandra Varmma.</note>
+  <note type="performers">Mohanlal, Parvathi Menon, Jagathy Sreekumar, Ganesh Kumar.</note>
+  <note type="acquisition">Purchase; 2011-07-11.</note>
+  <note type="language">In Malayalam with English subtitles.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-ii---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Lawyers</topic>
+    <geographic>India</geographic>
+    <geographic>Kerala</geographic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Alcoholics</topic>
+    <geographic>India</geographic>
+    <geographic>Kerala</geographic>
+    <genre>Drama</genre>
+  </subject>
+  <classification authority="lcc">OvOp Box 15 00181045905</classification>
+  <identifier type="lccn">2010345314</identifier>
+  <identifier type="stock number">Library of Congress -- New Delhi Overseas Office</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">100226</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607034101.4</recordChangeDate>
+    <recordIdentifier>16108460</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo 2</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Halo two</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2004</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Roseville, Calif.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Prima Games</namePart>
+    </agent>
+    <dateIssued>c2004</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>226 p. : col. ill. ; 28 cm.</extent>
+  </physicalDescription>
+  <note>Cover title.</note>
+  <note>"Based on the game rated be the ESRB: M, Mature 17+"--Back cover.</note>
+  <classification authority="lcc">MLCM 2010/41164 (G)</classification>
+  <identifier type="isbn">9780761544739</identifier>
+  <identifier type="isbn">0761544739</identifier>
+  <identifier type="lccn">2003116130</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0615/2003116130-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">031205</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606203852.8</recordChangeDate>
+    <recordIdentifier>13424421</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Lopsided halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Barrett, William M.,</namePart>
+    <namePart type="date">1900-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1960</dateIssued>
+    <issuance>monographic</issuance>
+    <agent>
+      <namePart>Poets of America Pub. Co.</namePart>
+    </agent>
+    <dateIssued>[1960]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>59 p.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PS3503.A62875 L6</classification>
+  <identifier type="lccn">60041582</identifier>
+  <identifier type="oclc">280035</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">720410</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606160607.8</recordChangeDate>
+    <recordIdentifier>10301893</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo evolutions</title>
+    <subTitle>essential tales of the Halo universe</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Evolutions</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Halo (Video game</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>Gallery Books trade paperback edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Gallery Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2019.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 546 pages : illustation ; 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">The thrilling short story collection featuring Jeff VanderMeer, Karen Traviss, and Eric Nylundpart of the expanded universe based on the New York Times bestselling video game series Halo!When humanity expanded beyond the safety of Earth to new stars and horizons, it never dreamed what dangers would be encounter there. When the theocratic alien juggernaut known as the Covenant declared war upon the fragile human empire, millions of lives were lostbut millions of heroes also rose to the challenge. In such a far-reaching conflict, not many tales of the brave have a chance to become legend. This collection of eleven stories dives into the depths of the vast Halo universe, not only from the perspective of those who fought and died to save humanity, but also from those who vowed to wipe it out of existence.</abstract>
+  <tableOfContents type="Contents">Beyond / words by Jonathan Goff -- Pariah / B.K. Evenson -- Stomping on the heels of a fuss / Eric Raab -- Midnight in the heart of Midlothian / Frank O'Connor -- Dirt / Tobias S. Buckell -- Acheron-VII / words by Jonathan Goff -- Headhunters / Jonathan Goff -- Blunt instruments / Fred Van Lente -- The Mona Lisa / Jeff VanderMeer -- Icon / words by Jonathahn Goff.</tableOfContents>
+  <note>"Based on the bestselling video game for Xbox."</note>
+  <subject authority="lcsh">
+    <topic>Halo (Game)</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Human-alien encounters</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Space warfare</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Science fiction, American</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Short stories, American</topic>
+  </subject>
+  <classification authority="lcc">PS648.S3 H35 2019</classification>
+  <classification authority="ddc" edition="23">813/.0876208</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Halo</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781982111731</identifier>
+  <identifier type="isbn">1982111739</identifier>
+  <identifier type="isbn" invalid="yes">9781982111748</identifier>
+  <identifier type="lccn">2019299506</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190710</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607094114.9</recordChangeDate>
+    <recordIdentifier>21065761</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Skyscraping</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Halo (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Stone, Michael,</namePart>
+    <namePart type="date">1970-</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">cmp</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1996</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Bait Can Bait Jar Productions</namePart>
+    </agent>
+    <dateIssued>[1996]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in. + 1 booklet</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Someone I know -- Heal -- Looking for you -- Anything -- A good clean break -- Butter -- Love comes out of nowhere -- Closing time -- Slowly going sane -- Still got the rain.</tableOfContents>
+  <note type="statement of responsibility">Halo.</note>
+  <note>Music by Halo ; lyrics by Michael Stone ; "Slowly going sane" music by Boyd LeFan and Halo.</note>
+  <note>Lyrics inserted in container.</note>
+  <note type="creation/production credits">Produced by Boyd LeFan and Halo.</note>
+  <note type="performers">Halo: Michael Stone, guitar, vocals ; Joe Fausett, drums ; Clifford Dawes, bass.</note>
+  <note type="venue">Recorded Dec. 1995 King Sound &amp; Pictures, Los Angeles, CA [and] Jan.-Feb. 1996 Bait Can Studios, Brentwood, CA.</note>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+  </subject>
+  <classification authority="lcc">SDD 17996</classification>
+  <identifier type="lccn">2019619289</identifier>
+  <identifier type="oclc">688638707</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">MWD</recordContentSource>
+    <recordCreationDate encoding="marc">190416</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607093140.0</recordChangeDate>
+    <recordIdentifier>20934430</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo omnibus</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Halo (Video game</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Reed, Brian,</namePart>
+    <namePart type="date">1973-</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Schlerf, Chris,</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Boudreau, Duffy,</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Castiello, Marco,</namePart>
+    <role>
+      <roleTerm type="text">penciller</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">inker</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Arin&#x303;o, Sergio,</namePart>
+    <role>
+      <roleTerm type="text">penciller</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Sa&#x301;nchez, Ricardo,</namePart>
+    <role>
+      <roleTerm type="text">penciller</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Franchin, Douglas,</namePart>
+    <role>
+      <roleTerm type="text">penciller</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Castro, Juan</namePart>
+    <namePart type="termsOfAddress">(Comic book artist),</namePart>
+    <role>
+      <roleTerm type="text">inker</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Lean, Rob,</namePart>
+    <role>
+      <roleTerm type="text">inker</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Freitas, Denis,</namePart>
+    <role>
+      <roleTerm type="text">inker</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Atiyeh, Michael,</namePart>
+    <role>
+      <roleTerm type="text">colorist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Heisler, Michael,</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Rossbach, Jean-Se&#x301;bastien,</namePart>
+    <role>
+      <roleTerm type="text">cover artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Sparth,</namePart>
+    <role>
+      <roleTerm type="text">cover artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Science fiction comics.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2018</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Milwaukie, OR :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dark Horse Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2018-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>volumes : chiefly color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Witness the electrifying exploits of the UNSC Spartans--including the origin of Sarah Palmer, the Master Chief back in action immediately following the events of Halo 4, and more--as they defend humanity across the galaxy! "-- Provided by publisher.</abstract>
+  <note>Title from cover</note>
+  <note>v. 1: scripts, Brian Reed, Chris Schlerf, Duffy Boudreau ; pencils, Marco Castiello, Sergio Arin&#x303;o, Ricardo Sa&#x301;nchez, Douglas Franchin ; inks, Marco Castiello, Juan Castro, Rob Lean, Denis Freitas [and others] ; colors, Michael Atiyeh ; lettering, Michael Heisler ; front cover art, Jean-Se&#x301;bastien Rossbach ; back cover art, Sparth.</note>
+  <note>v. 1: "This volume collects the Dark Horse comic-book series Halo: Initiation #1-#3 and Halo: Escalation #1-#12."--Title page verso.</note>
+  <classification authority="lcc">PN6728.H344 H36 2018</classification>
+  <classification authority="ddc" edition="23">741.5/973</classification>
+  <identifier type="isbn">9781506710822</identifier>
+  <identifier type="isbn">9781506710839</identifier>
+  <identifier type="lccn">2018027146</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180611</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607090433.2</recordChangeDate>
+    <recordIdentifier>20537043</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo evolutions</title>
+    <subTitle>essential tales of the Halo universe</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Evolutions</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Short stories.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Tor</namePart>
+    </agent>
+    <dateIssued>2009</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>526 p. : ill. ; 21 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Beyond / art by Sparth ; words by Jonathan Goff -- Pariah / B.K. Evanson -- Stomping on the heels of a fuss / Eric Raab -- Midnight in the heart of Midlothian / Frank O'Connor -- Dirt / Tobias S. Buckell -- Acheron-VII / art by Sparth ; words by Jonathan Goff -- Headhunters / Jonathan Goff -- Blunt instruments / Fred Van Lente -- The Mona Lisa / Jeff Vandermeer and Tessa Kum -- Icon / art by Robogabo ; words by Jonathan Goff -- Palace Hotel / Robt McLees -- Human weakness / Karen Traviss -- Connectivity / art by Robogabo ; words by Jonathan Goff -- The impossible life and the possible death of Preston J. Cole / Eric Nylund -- The return / Kevin Grace.</tableOfContents>
+  <note>"A Tom Doherty Associates book."</note>
+  <subject authority="lcsh">
+    <topic>Halo (Game)</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Human-alien encounters</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Space warfare</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Science fiction, American</topic>
+  </subject>
+  <classification authority="lcc">PS648.S3 H35 2009</classification>
+  <classification authority="ddc" edition="22">[Fic]</classification>
+  <identifier type="isbn">9780765323996</identifier>
+  <identifier type="isbn">0765323990</identifier>
+  <identifier type="isbn">9780765315731</identifier>
+  <identifier type="isbn">0765315734</identifier>
+  <identifier type="lccn">2010280432</identifier>
+  <identifier type="oclc">436027595</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1012/2010280432-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1012/2010280432-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">100624</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607035436.6</recordChangeDate>
+    <recordIdentifier>16300892</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Gilded halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hamilton, Cosmo,</namePart>
+    <namePart type="date">1872?-1942</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>R. Long &amp; R. R. Smith, inc.</namePart>
+    </agent>
+    <dateIssued>1932</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 p. l., 275 p. 21 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.H1826 Gi</classification>
+  <classification authority="lcc">PR6015.A46</classification>
+  <identifier type="lccn">32022558</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821229</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607230219.6</recordChangeDate>
+    <recordIdentifier>5944944</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo T&#x323;ali</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Katz, Shemuel,</namePart>
+    <namePart type="date">1926-2010</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>T&#x323;ali.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1974</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">heb</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[64] p. : ill. ; 17 cm.</extent>
+  </physicalDescription>
+  <note>Romanized.</note>
+  <subject authority="lcsh">
+    <topic>Israel-Arab War, 1973</topic>
+    <topic>Humor</topic>
+  </subject>
+  <classification authority="lcc">DS128.11 .H34 1974</classification>
+  <identifier type="lccn">82450941</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">860508</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608022645.7</recordChangeDate>
+    <recordIdentifier>8143896</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Ha&#x301;lo&#x301; ne&#x301;lku&#x308;l</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Jobba&#x301;gy, Ka&#x301;roly.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">hu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Budapest</placeTerm>
+    </place>
+    <agent>
+      <namePart>Magveto&#x30B; Ko&#x308;nyvkiado&#x301;</namePart>
+    </agent>
+    <dateIssued>1965</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">hun</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>174 p. : ill., port. ; 19 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PH3241.J57 H3</classification>
+  <identifier type="lccn">78243863</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830613</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608051839.2</recordChangeDate>
+    <recordIdentifier>9983156</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Vindura men virla&#x304;pu</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ha&#x304;lo, Muh&#x323;ammadu Jumman,</namePart>
+    <namePart type="date">1911-1977</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Kara&#x304;ci&#x304;</placeTerm>
+    </place>
+    <agent>
+      <namePart>A. Ha&#x304;lo</namePart>
+    </agent>
+    <dateIssued>1991</dateIssued>
+    <edition>Cha&#x304;po 1.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">snd</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>8, 125 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Muh&#x323;ammadu Jumman Ha&#x304;lo ; murattib, As&#x323;g&#x332;h&#x332;aro Ha&#x304;lo.</note>
+  <note>Poems.</note>
+  <note>In Sindhi.</note>
+  <classification authority="lcc">MLCSA 93/01759 (P)</classification>
+  <identifier type="lccn">91931015</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">930527</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606164308.4</recordChangeDate>
+    <recordIdentifier>1084985</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>EchoHalo</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">wau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2009</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Olympia, Wa.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Wayfarer Records</namePart>
+    </agent>
+    <dateIssued>[2009]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Magic moment -- Vivid -- As the candle burns -- A new hope -- Something will change -- Vivid -- In trance -- Interlude X -- Sinking heart -- Rush hour -- Pulse unpredictable -- The switch -- The glass man -- Twilight fire -- Last exit -- Dreamer.</tableOfContents>
+  <note>Lyrics on container insert.</note>
+  <note>Recordable compact disc.</note>
+  <note>Brief record.</note>
+  <note type="creation/production credits">Produced by Dave Luxton.</note>
+  <note type="performers">EchoHalo (Tresza Hutcheson, vocals ; Aaron Gates, Rhodes).</note>
+  <subject authority="lcsh">
+    <topic>Ambient music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Electronic dance music</topic>
+  </subject>
+  <classification authority="lcc">ICD 84615</classification>
+  <identifier type="lccn">2017629968</identifier>
+  <identifier type="issue number">070109-04 Wayfarer Records</identifier>
+  <identifier type="upc">884502098273</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170815</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607081323.3</recordChangeDate>
+    <recordIdentifier>19901270</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo taxi</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bobic&#x301;, &#x110;or&#x111;e,</namePart>
+    <namePart type="date">1935-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">yu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Beograd</placeTerm>
+    </place>
+    <agent>
+      <namePart>Akademska misao</namePart>
+    </agent>
+    <dateIssued>2003</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">srp</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>190 p. ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">&#x110;or&#x111;e Bobic&#x301;.</note>
+  <note type="language">In Serbian (roman).</note>
+  <classification authority="lcc">PG1420.12.O25 H35 2003</classification>
+  <identifier type="isbn">8674660924</identifier>
+  <identifier type="isbn">9788674660928</identifier>
+  <identifier type="lccn">2005454265</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">050817</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606221151.2</recordChangeDate>
+    <recordIdentifier>14077209</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>hidden halo</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Disney's Beauty and the beast The hidden halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rossiter, Laura M.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Somers, Stan,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1997</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York?]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Mouse Works</namePart>
+    </agent>
+    <dateIssued>c1997</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill. ; 11 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">preschool</targetAudience>
+  <note type="statement of responsibility">[written by Laura Rossiter ; penciled by Stan Somers ; painted by John &amp; Philip Horn].</note>
+  <note>"Based on Disney's The enchanted Christmas"--P. [4] of cover.</note>
+  <note>On board pages.</note>
+  <subject authority="lcshac">
+    <topic>Christmas</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ7.R7222 Hi 1997</classification>
+  <classification authority="ddc" edition="21">[E]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Roly poly little shimmer book</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">1570826730</identifier>
+  <identifier type="isbn">9781570826733</identifier>
+  <identifier type="lccn">98100413</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">980102</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607170150.7</recordChangeDate>
+    <recordIdentifier>4510416</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>brimstone halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Troy, Una.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1965</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hodder and Stoughton</namePart>
+    </agent>
+    <dateIssued>[1965]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>223 p. 20 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ4.T865 Br</classification>
+  <classification authority="lcc">PR6039.R73</classification>
+  <identifier type="lccn">65044727</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">810709</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608025641.6</recordChangeDate>
+    <recordIdentifier>8463368</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>halo effect</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rose, M. J.,</namePart>
+    <namePart type="date">1953-2024</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Suspense fiction.</genre>
+  <genre authority="gsafd">Medical novels.</genre>
+  <genre authority="gsafd">Mystery fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">onc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2004</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Don Mills, Ontario</placeTerm>
+    </place>
+    <agent>
+      <namePart>MIRA Books</namePart>
+    </agent>
+    <dateIssued>c2004</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>344 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">M. J. Rose.</note>
+  <note>"A Butterfield Institute novel"--Cover.</note>
+  <note>Includes excerpt from Delilah complex (p. [341]-344).</note>
+  <subject authority="lcsh">
+    <topic>Women psychotherapists</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Prostitutes</topic>
+    <topic>Crimes against</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Serial murders</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">CPB Box no. 2221 vol. 1</classification>
+  <identifier type="isbn">0778320804 (pbk.) :</identifier>
+  <identifier type="isbn">9780778320807</identifier>
+  <identifier type="lccn">2004596890</identifier>
+  <identifier type="oclc">55759504</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OCO</recordContentSource>
+    <recordCreationDate encoding="marc">040629</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260315090834.1</recordChangeDate>
+    <recordIdentifier>13730926</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Luna Halo</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Luna Halo (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2007</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Los Angeles, Calif.]</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York, NY</placeTerm>
+    </place>
+    <agent>
+      <namePart>American Recordings</namePart>
+    </agent>
+    <agent>
+      <namePart>Manufactured and distributed by Columbia</namePart>
+    </agent>
+    <dateIssued>p2007</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital, stereo. ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Kings &amp; queens -- Untouchable -- Medicate -- I'm alright -- On my way -- On your side -- The fool -- Big escape -- Falling down -- English boys -- World on fire.</tableOfContents>
+  <note>Compact disc.</note>
+  <note type="performers">Luna Halo.</note>
+  <subject authority="lcsh">
+    <topic>Alternative rock music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <classification authority="lcc">SDC 03833</classification>
+  <identifier type="lccn">2011620500</identifier>
+  <identifier type="issue number">88697141542 American Recordings</identifier>
+  <identifier type="oclc">176059983</identifier>
+  <identifier type="upc">886971415421</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">110610</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607043143.1</recordChangeDate>
+    <recordIdentifier>16821191</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Halo, Davos</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Z&#x30C;drale, Radovan,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Poetry</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">rb</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Novi Sad :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Prometej,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2018.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">srp</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>95 pages ; 21 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Radovan Z&#x30C;drale.</note>
+  <note type="language">Serbian Cyrillic.</note>
+  <classification authority="lcc">PG1419.36.D7 H35 2018</classification>
+  <identifier type="isbn">9788651514398</identifier>
+  <identifier type="lccn">2021368609</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210617</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607110006.4</recordChangeDate>
+    <recordIdentifier>22091748</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>guarded halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Pedler, Margaret.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Garden City, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Doubleday, Doran &amp; company, inc.</namePart>
+    </agent>
+    <dateIssued>1929</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>p. cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.P339 Gu2</classification>
+  <classification authority="lcc">PR6031.E275</classification>
+  <identifier type="lccn">29010180</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821217</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608040646.2</recordChangeDate>
+    <recordIdentifier>9211826</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>adjustable halo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Anderson, Ken,</namePart>
+    <namePart type="date">1917-2006</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">txu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1968</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Waco, Tex</placeTerm>
+    </place>
+    <agent>
+      <namePart>Word Books</namePart>
+    </agent>
+    <dateIssued>[1968]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>303 p. 23 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ4.A5478 Ad</classification>
+  <classification authority="lcc">PS3551.N374</classification>
+  <classification authority="ddc">813/.5/4</classification>
+  <identifier type="lccn">68031103</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">710318</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607161856.6</recordChangeDate>
+    <recordIdentifier>4067684</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Halo"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

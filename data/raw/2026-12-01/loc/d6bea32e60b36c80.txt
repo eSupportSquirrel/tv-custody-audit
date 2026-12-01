@@ -1,0 +1,378 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>4</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>time traveler's wife</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Niffenegger, Audrey.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Fantasy fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <copyrightDate encoding="marc">2003</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>First Scribner trade paperback edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Scribner,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2014.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xviii, 571 pages ; 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"The beloved, mega bestselling first novel from Audrey Niffenegger, "a soaring celebration of the victory of love over time" (Chicago Tribune).  A most untraditional love story, this is the celebrated tale of Henry DeTamble, a dashing, adventuresome librarian who inadvertently travels through time, and Clare Abshire, an artist whose life takes a natural sequential course. Henry and Clare's passionate affair endures across a sea of time and captures them in an impossibly romantic trap that tests the strength of fate and basks in the bonds of love.  "The Time Traveler's Wife is an odd and enchanting love story. Most of us meet the person we love when we are adults, when the children we were are long gone. Henry and Clare--through the decidedly mixed blessing of Henry's Chrono-Displacement Disorder--have it both ways. It is a story of intense devotion filtered through time--of two people who share the best and worst of growing up as soulmates in a world that can change in an instant"(Charles Dickinson, author of A Shortcut in Time)"-- Provided by publisher.</abstract>
+  <abstract type="Summary">"A most untraditional love story, this is the celebrated tale of Henry DeTamble, a dashing, adventuresome librarian who inadvertently travels through time, and Clare Abshire, an artist whose life takes a natural sequential course. Henry and Clare's passionate affair endures across a sea of time and captures them in an impossibly romantic trap that tests the strength of fate and basks in the bonds of love"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Audrey Niffenegger.</note>
+  <subject authority="lcsh">
+    <topic>Librarians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Time travel</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Married people</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women art students</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>FICTION / Literary</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>FICTION / Historical</topic>
+  </subject>
+  <classification authority="lcc">PS3564.I362 T56 2014</classification>
+  <classification authority="ddc" edition="23">813/.54</classification>
+  <classification authority="bisacsh">FIC019000 FIC014000</classification>
+  <identifier type="isbn">9781476764832</identifier>
+  <identifier type="lccn">2014008111</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140304</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060059.0</recordChangeDate>
+    <recordIdentifier>18053935</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>time traveler's wife</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Niffenegger, Audrey.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcsh">Domestic fiction.</genre>
+  <genre authority="gsafd">Fantasy fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">flu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2003</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Orlando</placeTerm>
+    </place>
+    <agent>
+      <namePart>Harcourt</namePart>
+    </agent>
+    <dateIssued>c2003</dateIssued>
+    <edition>1st Harvest ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x, 546 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Audrey Niffenegger.</note>
+  <note>"Harvest reading guide"--P. [4] of cover.</note>
+  <subject authority="lcsh">
+    <topic>Librarians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Time travel</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Married people</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women art students</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3564.I362 T56 2003b</classification>
+  <classification authority="ddc" edition="22">813/.54</classification>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/har051/2004003577.html</url>
+  </location>
+  <location>
+    <url displayLabel="Sample text" usage="primary display">http://www.loc.gov/catdir/samples/har051/2004003577.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/har051/2004003577.html</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>A Harvest book</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">015602943X</identifier>
+  <identifier type="lccn">2004003577</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/har051/2004003577.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/har051/2004003577.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">040220</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606204931.8</recordChangeDate>
+    <recordIdentifier>13496391</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>time traveler's wife</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Schwentke, Robert,</namePart>
+    <namePart type="date">1968-</namePart>
+    <role>
+      <roleTerm type="text">direction</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Wechsler, Nick,</namePart>
+    <role>
+      <roleTerm type="text">production</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Gardner, Dede,</namePart>
+    <role>
+      <roleTerm type="text">production</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Rubin, Bruce Joel,</namePart>
+    <role>
+      <roleTerm type="text">writing</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>McAdams, Rachel,</namePart>
+    <namePart type="date">1978-</namePart>
+    <role>
+      <roleTerm type="text">cast</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Bana, Eric,</namePart>
+    <role>
+      <roleTerm type="text">cast</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>New Line Cinema Corporation.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Plan B Entertainment.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Nick Wechsler Productions.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Warner Bros. Pictures (1969- )</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Romance films.</genre>
+  <genre authority="lcgft">Science fiction films.</genre>
+  <genre authority="lcgft">Feature films.</genre>
+  <genre authority="lcgft">Fiction films.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States</placeTerm>
+    </place>
+    <agent>
+      <namePart>Warner Bros.</namePart>
+    </agent>
+    <dateIssued>2009</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">motion picture</form>
+    <form authority="marcsmd">film reel</form>
+    <form type="media" authority="rdamedia">projected</form>
+    <form type="carrier" authority="rdacarrier">film reel</form>
+    <extent>viewing print 12 film reels of 12 on 6 (108 min., 9,720 ft.) : anamorphic, sd., col. ; 35 mm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A Chicago librarian suffers from a rare genetic disorder that sends him hurtling through time whenever he is under extreme duress; despite the fact that he vanishes at inordinately frequent and lengthy intervals, he attempts to build a stable future with the beautiful young heiress he loves. Eric Bana and Rachel McAdams star in this dramatic fantasy, which is directed by Robert Schwentke and based on the best-selling book by author Audrey Niffenegger"--Allmovie.com, viewed August 30, 2017.</abstract>
+  <targetAudience>MPAA rating: PG-13.</targetAudience>
+  <note type="statement of responsibility">a New Line Cinema presentation of a Plan B/Nick Wechsler production ; directed by Robert Schwentke ; produced by Nick Wechsler, Dede Gardner ; screenplay by Bruce Joel Rubin.</note>
+  <note>Based on the novel by Audrey Niffenegger.</note>
+  <note>Aspect ratio is 2.35:1.</note>
+  <note>Not viewed.</note>
+  <note>Sources used: Internet movie database, August 30, 2017; Variety, August 17-23, 2009; Copyright catalog online.</note>
+  <note type="creation/production credits">Executive producers, Brad Pitt, Richard Brener, Michele Weiss, Justis Greene; camera, Florian Ballhaus; editor, Thorn Nobe; music, Mychael Danna; production designer, Jon Hutman; art director, Peter Grundy; set designers, Elis Lam, John MacNeil; set decorator, Patricia Cuccia; sound, Robert F. Scherer; supervising sound editor, Dave McMoyler; visual effects supervisor, David M.V. Jones; special effects supervisor, Alex Burdett.</note>
+  <note type="performers">Eric Bana, Rachel McAdams, Ron Livingston.</note>
+  <subject authority="lcsh">
+    <topic>Time travel</topic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Librarians</topic>
+    <genre>Drama</genre>
+  </subject>
+  <classification authority="lcc">CGE 4971-4976 (viewing print)</classification>
+  <relatedItem>
+    <titleInfo>
+      <title>Time traveler's wife</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Niffenegger, Audrey.</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="original">
+    <titleInfo>
+      <title>The time traveler's wife</title>
+    </titleInfo>
+    <note>AVCMS</note>
+    <identifier type="local">(DLC) 1841844</identifier>
+  </relatedItem>
+  <identifier type="lccn">2017603188</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170830</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607081933.8</recordChangeDate>
+    <recordIdentifier>19970378</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>time traveler's wife</title>
+    <subTitle>a novel</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Niffenegger, Audrey.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcsh">Domestic fiction.</genre>
+  <genre authority="gsafd">Fantasy fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2003</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">San Francisco, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>MacAdam/Cage</namePart>
+    </agent>
+    <dateIssued>c2003</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>518 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Audrey Niffenegger.</note>
+  <subject authority="lcsh">
+    <topic>Librarians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Time travel</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Married people</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women art students</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3564.I362 T56 2003</classification>
+  <classification authority="ddc" edition="21">813/.54</classification>
+  <identifier type="isbn">1931561648</identifier>
+  <identifier type="isbn">9781931561648</identifier>
+  <identifier type="lccn">2003010159</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030502</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606200937.4</recordChangeDate>
+    <recordIdentifier>13184072</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="The Time Traveler's Wife"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

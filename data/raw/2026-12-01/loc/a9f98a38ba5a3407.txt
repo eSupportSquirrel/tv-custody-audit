@@ -1,0 +1,574 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>5</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Waffles + Mochi</title>
+    <subTitle>get cooking!</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Waffles + Mochi get cooking</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Waffles + Mochi (Television program</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Komolafe, Yewande,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Marshall, Kelly,</namePart>
+    <namePart type="termsOfAddress">(Photographer)</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Obama, Michelle,</namePart>
+    <namePart type="date">1964-</namePart>
+    <role>
+      <roleTerm type="text">writer of foreword</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Cookbooks.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Clarkson Potter,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2021]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>109 pages : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Explore the globe with Waffles + Mochi and learn about the stories behind the food we eat in this accessible, child-friendly cookbook, based on the Netflix children's show from Higher Ground, President Barack Obama and Michelle Obama's production company in partnership with Netflix. Join Waffles and Mochi for recipes and cooking adventures that take you around the world--from Delicioso Stew inspired by Peru to a Pani Puri Party in California to making Hands-on Onigiri in Japan. These best friends discover how chefs mix fresh ingredients to create delicious dishes that make our taste buds happy. Each chapter begins with a simple recipe to master--like creating magical salts to dust over your dishes, boiling eggs four ways, and baking a potato that's anything but ordinary. Then the recipes build from there. Before you know it, you'll be whipping up Tenacious Tomato Salad, Chicken Sancocho, Kimchi Grilled Cheese, and Cloud Meringues. Are you ready?"-- $c Amazon</abstract>
+  <tableOfContents type="Contents">Cook like a pro! -- Recipes: Tomato -- Salt -- Potato -- Pickles -- Rice -- Egg -- Herbs &amp; spices -- Corn -- Mushroom -- Water.</tableOfContents>
+  <targetAudience displayLabel="Audience">Ages 3 - 7 Clarkson Potter</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">recipes by Yewande Komolafe ; foreword by Michelle Obama ; photographs by Kelly Marshall.</note>
+  <note>Includes index.</note>
+  <note>"Learn to cook tomato candy, gratitouille, and other tasty recipes."</note>
+  <note>"Based on the Netflix series Waffles + Mochi, created by Erika Thormahlen and Jeremy Konner, featuring Michelle Obama."</note>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Waffles + Mochi (Television program)</title>
+    </titleInfo>
+  </subject>
+  <subject authority="lcsh">
+    <topic>International cooking</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Cooking</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>International cooking</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Cooking</topic>
+  </subject>
+  <classification authority="lcc">TX770 .W29 2021</classification>
+  <classification authority="ddc" edition="23">641.81/53</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Waffles + Mochi</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Clarkson Potter, 2021</publisher>
+    </originInfo>
+    <identifier type="isbn">9780593234105</identifier>
+    <identifier type="local">(DLC) 2021018914</identifier>
+  </relatedItem>
+  <identifier type="isbn">9780593234099</identifier>
+  <identifier type="isbn" invalid="yes">9780593234105</identifier>
+  <identifier type="lccn">2021018913</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210421</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607105337.0</recordChangeDate>
+    <recordIdentifier>22006150</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Waffles + Mochi</title>
+    <subTitle>get cooking!</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Waffles + Mochi get cooking</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Waffles + Mochi (Television program</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Komolafe, Yewande,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Marshall, Kelly,</namePart>
+    <namePart type="termsOfAddress">(Photographer)</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Obama, Michelle,</namePart>
+    <namePart type="date">1964-</namePart>
+    <role>
+      <roleTerm type="text">writer of foreword</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Cookbooks.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Clarkson Potter,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2021.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Explore the globe with Waffles + Mochi and learn about the stories behind the food we eat in this accessible, child-friendly cookbook, based on the Netflix children's show from Higher Ground, President Barack Obama and Michelle Obama's production company in partnership with Netflix. Join Waffles and Mochi for recipes and cooking adventures that take you around the world--from Delicioso Stew inspired by Peru to a Pani Puri Party in California to making Hands-on Onigiri in Japan. These best friends discover how chefs mix fresh ingredients to create delicious dishes that make our taste buds happy. Each chapter begins with a simple recipe to master--like creating magical salts to dust over your dishes, boiling eggs four ways, and baking a potato that's anything but ordinary. Then the recipes build from there. Before you know it, you'll be whipping up Tenacious Tomato Salad, Chicken Sancocho, Kimchi Grilled Cheese, and Cloud Meringues. Are you ready?"-- $c Amazon</abstract>
+  <tableOfContents type="Contents">Cook like a pro! -- Recipes: Tomato -- Salt -- Potato -- Pickles -- Rice -- Egg -- Herbs &amp; spices -- Corn -- Mushroom -- Water.</tableOfContents>
+  <targetAudience displayLabel="Audience">Ages 3 - 7 Clarkson Potter</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">recipes by Yewande Komolafe ; foreword by Michelle Obama ; photographs by Kelly Marshall.</note>
+  <note>"Learn to cook tomato candy, gratitouille, and other tasty recipes."</note>
+  <note>"Based on the Netflix series Waffles + Mochi, created by Erika Thormahlen and Jeremy Konner, featuring Michelle Obama."</note>
+  <note>Includes index.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Waffles + Mochi (Television program)</title>
+    </titleInfo>
+  </subject>
+  <subject authority="lcsh">
+    <topic>International cooking</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Cooking</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>International cooking</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Cooking</topic>
+  </subject>
+  <classification authority="lcc">TX770</classification>
+  <classification authority="ddc" edition="23">641.81/53</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Waffles + Mochi</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Clarkson Potter, 2021</publisher>
+    </originInfo>
+    <identifier type="isbn">9780593234099</identifier>
+    <identifier type="local">(DLC) 2021018913</identifier>
+  </relatedItem>
+  <identifier type="isbn">9780593234105</identifier>
+  <identifier type="isbn" invalid="yes">9780593234099</identifier>
+  <identifier type="lccn">2021018914</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210421</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607105412.2</recordChangeDate>
+    <recordIdentifier>22015578</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Waffles + Mochi</title>
+    <subTitle>egg-cellent egg-venture</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Waffles and Mochi</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Egg-cellent egg-venture</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Excellent adventure</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Waffles + Mochi (Television program</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Thormahlen, Erika,</namePart>
+    <namePart type="date">1983-</namePart>
+    <role>
+      <roleTerm type="text">creator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Konner, Jeremy,</namePart>
+    <role>
+      <roleTerm type="text">creator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Board books.</genre>
+  <genre authority="lcgft">Picture books.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Random House,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2022]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : color illustrations ; 18 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Join best friends Waffles and Mochi for an egg hunt around the world!"--Back cover.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">created by Erika Thormahlen and Jeremy Konner.</note>
+  <note>"A Netflix series"--Front cover.</note>
+  <note>Cover title.</note>
+  <subject authority="lcsh">
+    <topic>Board books</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Friendship</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Adventure and adventurers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Eggs</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Board books</topic>
+  </subject>
+  <classification authority="lcc">PZ7.1 .W329 2022</classification>
+  <classification authority="ddc" edition="23">813.6 [E]</classification>
+  <identifier type="isbn">9780593431900</identifier>
+  <identifier type="isbn">9780593431917</identifier>
+  <identifier type="lccn">2022287270</identifier>
+  <identifier type="oclc">1258219961</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">220607</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607114227.5</recordChangeDate>
+    <recordIdentifier>22639305</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Find my family</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title:">
+    <title>Waffles + Mochi</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Waffles + Mochi (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Nakamura, Mei,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Rebar, Sarah,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Lewis, Lyric,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <copyrightDate encoding="marc">2022</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>Golden Books edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Golden Books, an imprint of Random House Children's Books, a division of Penguin Random House LLC,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2022]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : color illustrations ; 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Who are Mochi's ancestors? Join Waffles as she helps her best friend trace his family tree. It's a journey that takes them on a food-filled adventure around the world and reveals the different forms family can take.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">adapted by Mei Nakamura ; illustrated by Sarah Rebar.</note>
+  <note>"A Little Golden Book. A Netflix series"--Cover.</note>
+  <note>"Based on the teleplay "Rice" by Lyric Lewis."--Title page.</note>
+  <classification authority="lcc">MLCS 2023/42726 (P)</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Waffles + Mochi</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Little golden book classic</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780593483336</identifier>
+  <identifier type="isbn" invalid="yes">9780593483343</identifier>
+  <identifier type="lccn">2022287888</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">IMF</recordContentSource>
+    <recordCreationDate encoding="marc">220901</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607115249.7</recordChangeDate>
+    <recordIdentifier>22775074</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Follow that food!</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title:">
+    <title>Waffles + Mochi</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Waffles + Mochi (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Webster, Christy,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Rebar, Sarah,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Obama, Michelle,</namePart>
+    <namePart type="date">1964-</namePart>
+    <role>
+      <roleTerm type="text">writer of introduction</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Thormahlen, Erika,</namePart>
+    <namePart type="date">1983-</namePart>
+    <role>
+      <roleTerm type="text">creator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Konner, Jeremy,</namePart>
+    <role>
+      <roleTerm type="text">creator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Picture books.</genre>
+  <genre authority="fast">Fiction.</genre>
+  <genre authority="fast">Juvenile works.</genre>
+  <genre authority="fast">Picture books.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <copyrightDate encoding="marc">2021</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Random House,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2021]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : color illustrations ; 27 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Join Waffles and Mochi ... as they go on fearless food journeys."--Back cover.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Christy Webster ; illustrated by Sarah Rebar ; with an introduction by Michelle Obama.</note>
+  <note>"Based on the Netflix original series Waffles &amp; Mochi, created by Erika Thormahlen &amp; Jeremy Konner"--Title page.</note>
+  <note>"A Netflix Original Series"--Cover.</note>
+  <subject authority="lcsh">
+    <topic>Food</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Friendship</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Food</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Supermarkets</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Best friends</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Friendship</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Puppets</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00930458">
+    <topic>Food</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00935174">
+    <topic>Friendship</topic>
+  </subject>
+  <classification authority="lcc">PZ7.W38977 Fo 2021</classification>
+  <classification authority="ddc" edition="23">813.6 [E]</classification>
+  <identifier type="isbn">9780593425527</identifier>
+  <identifier type="isbn">0593425529</identifier>
+  <identifier type="isbn" invalid="yes">9780593425534</identifier>
+  <identifier type="lccn">2021354509</identifier>
+  <identifier type="oclc">1240729552</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">SO$</recordContentSource>
+    <recordCreationDate encoding="marc">210927</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607111221.7</recordChangeDate>
+    <recordIdentifier>22253832</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Waffles + Mochi"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

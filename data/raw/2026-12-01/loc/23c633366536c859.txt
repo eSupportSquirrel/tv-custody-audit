@@ -1,0 +1,1095 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>9</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>art of the Legend of Vox Machina</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kecskemety, Meredith,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Milwaukie, OR :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dark Horse Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2024]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Explore Exandria with the rowdy, ragtag band of misfits known as Vox Machina! This beautiful hardcover is the perfect travel companion to follow The Legend of Vox Machina's journey from tabletop to television. Penned by animated series writer Meredith Kecskemety, featuring interviews with art director Arthur Loftis and lead character designer Phil Bourassa, a foreword by showrunner Brandon Aumon, and introductions by Critical Role's own Matthew Mercer, Sam Riegel, and Travis Willingham, this is the ultimate behind-the-scenes look at the record-breaking animated series!"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">written by Meredith Kecskemety ; foreword by Brandon Aumon ; introductions by Matthew Mercer, Sam Riegel, Travis Willingham.</note>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Legend of Vox Machina (Television program)</title>
+    </titleInfo>
+  </subject>
+  <classification authority="lcc">PN1992.77.L443 K43 2024</classification>
+  <classification authority="ddc" edition="23/eng/20240906">791.45/72</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Art of the Legend of Vox Machina</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Milwaukie, OR : Dark Horse Books, [2024]</publisher>
+      <edition>First edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9781506748085</identifier>
+    <identifier type="local">(DLC) 2024021554</identifier>
+    <name>
+      <namePart>Kecskemety, Meredith.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781506747590</identifier>
+  <identifier type="isbn">9781506747606</identifier>
+  <identifier type="isbn" invalid="yes">9781506748085</identifier>
+  <identifier type="lccn">2024021553</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240528</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607130247.7</recordChangeDate>
+    <recordIdentifier>23710269</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>art of the Legend of Vox Machina</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kecskemety, Meredith,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Milwaukie, OR :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dark Horse Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2024]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Explore Exandria with the rowdy, ragtag band of misfits known as Vox Machina! This beautiful hardcover is the perfect travel companion to follow The Legend of Vox Machina's journey from tabletop to television. Penned by animated series writer Meredith Kecskemety, featuring interviews with art director Arthur Loftis and lead character designer Phil Bourassa, a foreword by showrunner Brandon Aumon, and introductions by Critical Role's own Matthew Mercer, Sam Riegel, and Travis Willingham, this is the ultimate behind-the-scenes look at the record-breaking animated series!"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">written by Meredith Kecskemety ; foreword by Brandon Aumon ; introductions by Matthew Mercer, Sam Riegel, Travis Willingham.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Legend of Vox Machina (Television program)</title>
+    </titleInfo>
+  </subject>
+  <classification authority="lcc">PN1992.77.L443</classification>
+  <classification authority="ddc" edition="23/eng/20240906">791.45/72</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Art of the Legend of Vox Machina</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Milwaukie, OR : Dark Horse Books, [2024]</publisher>
+      <edition>First edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9781506747590</identifier>
+    <identifier type="local">(DLC) 2024021553</identifier>
+    <name>
+      <namePart>Kecskemety, Meredith.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781506748085</identifier>
+  <identifier type="isbn" invalid="yes">9781506747590</identifier>
+  <identifier type="isbn" invalid="yes">9781506747606</identifier>
+  <identifier type="lccn">2024021554</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240528</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607131351.4</recordChangeDate>
+    <recordIdentifier>23858630</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>legend of Vox Machina</title>
+    <subTitle>the Whitestone chronicles</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Whitestone chronicles</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Critical role (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/n2015051064">
+    <namePart>Nijkamp, Marieke</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2015051064</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2009032464">
+    <namePart>Or, Aviv</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/art</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2009032464</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/nb2013018060">
+    <namePart>Walpole, Tyler</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/art</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/nb2013018060</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2019011464">
+    <namePart>Hymel, Travis</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/art</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2019011464</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2021003959">
+    <namePart>Sousa, Diana</namePart>
+    <role>
+      <roleTerm type="text">colorist</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/clr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2021003959</nameIdentifier>
+  </name>
+  <name type="corporate" valueURI="http://id.loc.gov/authorities/names/nb2010012023">
+    <namePart>Comicraft (Firm)</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ltr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/nb2010012023</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/sti" authority="rdacontent">still image</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026331">Fantasy comics</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026216">Action and adventure comics</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026362">Graphic novels</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026339">Fiction</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2027</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+    <edition>Library edition collection.</edition>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Milwaukie, OR :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dark Horse Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2027.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"This book collects The Legend of Vox Machina: The Whitestone Chronicles Volume 1-Ripley, The Legend of Vox Machina: The Whitestone Chronicles Volume 2-Cassandra, and The Legend of Vox Machina: The Whitestone Chronicles Volume 3-The Briarwoods"-- Provided by publisher.</abstract>
+  <tableOfContents type="Contents">Ripley / art &amp; colors, Tyler Walpole -- Cassandra / art, Travis Hymel ; colors, Diana Sousa -- The Briarwoods / art, Aviv Or ; colors, Diana Sousa.</tableOfContents>
+  <note type="statement of responsibility">scripts, Marieke Nijkamp ; letters, COMICRAFT ; collection cover art, Aviv Or.</note>
+  <note>"Created by the cast of Critical Role."</note>
+  <classification authority="lcc">PN6728.C6996 N46 2027</classification>
+  <classification authority="ddc" edition="23/eng/20260713">741.5/973</classification>
+  <identifier type="isbn">9781506758480</identifier>
+  <identifier type="lccn">2026021099</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260713</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260820153005.5</recordChangeDate>
+    <recordIdentifier>in00024801444</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>legend of Vox Machina, the Whitestone chronicles</title>
+    <subTitle>Ripley</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Whitestone chronicles</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Ripley</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title:">
+    <title>Critical role</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Critical role (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Nijkamp, Marieke,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Walpole, Tyler,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Starkings, Richard,</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Betancourt, Jimmy,</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Fantasy comics.</genre>
+  <genre authority="lcgft">Action and adventure comics.</genre>
+  <genre authority="lcgft">Graphic novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Milwaukie, OR :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dark Horse Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2024.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Fans of The Legend of Vox Machina, the record-breaking animated series from Critical Role and Amazon Studios, won't want to miss the first of three interconnected prequel stories, written by Marieke Nijkamp with art by Tyler Walpole, in collaboration with the cast of Critical Role! Tragedy strikes the renowned de Rolo family of Whitestone when they're massacred by the vicious Briarwoods. Luckily for Dr. Anna Ripley, the bloodshed and regime change presents the perfect opportunity for her to further her own dark plans in service to Whitestone's new ruling family. But just how much of her loyalty lies with the family, when compared to her work?"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">written by Marieke Nijkamp, with the cast of Critical role ; art by Tyler Walpole ; letters by Richard Starkings &amp; Comicraft's Jimmy Betancourt.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <classification authority="lcc">PN6728.C6996</classification>
+  <classification authority="ddc" edition="23/eng/20240422">741.5/973</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Legend of Vox Machina, the Whitestone chronicles</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Milwaukie, OR : Dark Horse Books, 2024</publisher>
+      <edition>First edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9781506732275</identifier>
+    <identifier type="local">(DLC) 2024001465</identifier>
+    <name>
+      <namePart>Nijkamp, Marieke.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781506732107</identifier>
+  <identifier type="isbn" invalid="yes">9781506732275</identifier>
+  <identifier type="lccn">2024001466</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240422</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607130023.5</recordChangeDate>
+    <recordIdentifier>23677133</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>legend of Vox Machina, the Whitestone chronicles</title>
+    <subTitle>Ripley</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Whitestone chronicles</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Ripley</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title:">
+    <title>Critical role</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Critical role (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Nijkamp, Marieke,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Walpole, Tyler,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Starkings, Richard,</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Betancourt, Jimmy,</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Fantasy comics.</genre>
+  <genre authority="lcgft">Action and adventure comics.</genre>
+  <genre authority="lcgft">Graphic novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Milwaukie, OR :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dark Horse Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2024.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Fans of The Legend of Vox Machina, the record-breaking animated series from Critical Role and Amazon Studios, won't want to miss the first of three interconnected prequel stories, written by Marieke Nijkamp with art by Tyler Walpole, in collaboration with the cast of Critical Role! Tragedy strikes the renowned de Rolo family of Whitestone when they're massacred by the vicious Briarwoods. Luckily for Dr. Anna Ripley, the bloodshed and regime change presents the perfect opportunity for her to further her own dark plans in service to Whitestone's new ruling family. But just how much of her loyalty lies with the family, when compared to her work?"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">written by Marieke Nijkamp, with the cast of Critical role ; art by Tyler Walpole ; letters by Richard Starkings &amp; Comicraft's Jimmy Betancourt.</note>
+  <classification authority="lcc">PN6728.C6996 N55 2024</classification>
+  <classification authority="ddc" edition="23/eng/20240422">741.5/973</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Legend of Vox Machina, The Whitestone chronicles</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Milwaukie, OR : Dark Horse Books, 2024</publisher>
+      <edition>First edition</edition>
+    </originInfo>
+    <identifier type="isbn">9781506732107</identifier>
+    <identifier type="local">(DLC) 2024001466</identifier>
+    <name>
+      <namePart>Nijkamp, Marieke.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781506732275</identifier>
+  <identifier type="isbn" invalid="yes">9781506732107</identifier>
+  <identifier type="lccn">2024001465</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240422</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607125837.1</recordChangeDate>
+    <recordIdentifier>23653666</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>legend of Vox Machina, the Whitestone chronicles</title>
+    <subTitle>Cassandra</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Whitestone chronicles</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Cassandra</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Critical role (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/n2015051064">
+    <namePart>Nijkamp, Marieke</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2015051064</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2019011464">
+    <namePart>Hymel, Travis</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/art</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2019011464</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2021003959">
+    <namePart>Sousa, Diana</namePart>
+    <role>
+      <roleTerm type="text">colorist</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/clr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2021003959</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2002026493">
+    <namePart>Starkings, Richard</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ltr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2002026493</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2009056724">
+    <namePart>Betancourt, Jimmy</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ltr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2009056724</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/sti" authority="rdacontent">still image</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026331">Fantasy comics</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026216">Action and adventure comics</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026362">Graphic novels</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026339">Fiction</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Milwaukie :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dark Horse Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>79 pages color illustrations 27 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustrations</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Color content">color</form>
+  </physicalDescription>
+  <abstract type="Summary">"Critically injured and seemingly abandoned by her brother after the murder of her family, Cassandra de Rolo finds herself at the mercy of Whitestone's usurpers. Much to her shock, Delilah and Sylas Briarwood treat her with the utmost care-almost like a daughter-as she recovers within the relative safety of her own childhood bedroom. On edge and suspicious of their motives, Cassandra adapts to survive while processing the trauma of her family's demise and Percy's abandonment"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">written by Marieke Nijkamp, with the cast of Critical Role ; art by Travis Hymel ; colors by Diana Sousa ; letters by Richard Starkings &amp; Comicraft's Jimmy Betancourt.</note>
+  <classification authority="lcc">PN6728.C6996 N47 2026</classification>
+  <classification authority="ddc" edition="23/eng/20250421">741.5/973</classification>
+  <relatedItem type="otherFormat" otherType="Online version" displayLabel="Online version">
+    <titleInfo>
+      <title>The legend of Vox Machina, the Whitestone chronicles</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Milwaukie: Dark Horse Books, 2026</publisher>
+      <edition>First edition</edition>
+    </originInfo>
+    <identifier type="isbn">9781506740355</identifier>
+    <identifier type="local">(DLC)  2025019339</identifier>
+    <name>
+      <namePart>Nijkamp, Marieke</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781506740331</identifier>
+  <identifier type="isbn" invalid="yes">9781506740355</identifier>
+  <identifier type="lccn">2025019338</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250421</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260603163905.4</recordChangeDate>
+    <recordIdentifier source="DLC">24164154</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>legend of Vox Machina, the Whitestone chronicles</title>
+    <subTitle>Cassandra</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Whitestone chronicles</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Cassandra</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Critical role (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/n2015051064">
+    <namePart>Nijkamp, Marieke</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2015051064</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Hymel, Travis</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/art</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2019011464</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Sousa, Diana</namePart>
+    <role>
+      <roleTerm type="text">colorist</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/clr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2021003959</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Starkings, Richard</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ltr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2002026493</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Betancourt, Jimmy</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ltr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2009056724</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026331">Fantasy comics</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026216">Action and adventure comics</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026362">Graphic novels</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Milwaukie :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dark Horse Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Critically injured and seemingly abandoned by her brother after the murder of her family, Cassandra de Rolo finds herself at the mercy of Whitestone's usurpers. Much to her shock, Delilah and Sylas Briarwood treat her with the utmost care-almost like a daughter-as she recovers within the relative safety of her own childhood bedroom. On edge and suspicious of their motives, Cassandra adapts to survive while processing the trauma of her family's demise and Percy's abandonment"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">written by Marieke Nijkamp, with the cast of Critical Role ; art by Travis Hymel ; colors by Diana Sousa ; letters by Richard Starkings &amp; Comicraft's Jimmy Betancourt.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <classification authority="lcc">PN6728.C6996</classification>
+  <classification authority="ddc" edition="23/eng/20250421">741.5/973</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Legend of Vox Machina, the Whitestone chronicles</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Milwaukie : Dark Horse Books, 2026</publisher>
+      <edition>First edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9781506740331</identifier>
+    <identifier type="local">(DLC) 2025019338</identifier>
+    <name>
+      <namePart>Nijkamp, Marieke</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781506740355</identifier>
+  <identifier type="isbn" invalid="yes">9781506740331</identifier>
+  <identifier type="lccn">2025019339</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250421</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607133617.0</recordChangeDate>
+    <recordIdentifier>24166860</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>legend of Vox Machina: the Whitestone chronicles</title>
+    <subTitle>the Briarwoods</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Whitestone chronicles: the Briarwoods</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Briarwoods</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Critical role (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/n2015051064">
+    <namePart>Nijkamp, Marieke</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2015051064</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2009032464">
+    <namePart>Or, Aviv</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/art</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2009032464</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2021003959">
+    <namePart>Sousa, Diana</namePart>
+    <role>
+      <roleTerm type="text">colorist</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/clr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2021003959</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2002026493">
+    <namePart>Starkings, Richard</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ltr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2002026493</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2009056724">
+    <namePart>Betancourt, Jimmy</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ltr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2009056724</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/sti" authority="rdacontent">still image</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026331">Fantasy comics</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026216">Action and adventure comics</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026362">Graphic novels</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026339">Fiction</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Milwaukie, OR :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dark Horse Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) color illustrations 27 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustrations</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Color content">color</form>
+  </physicalDescription>
+  <note type="statement of responsibility">written by Marieke Nijkamp, with the cast of Critical Role ; art by Aviv Or ; colors by Diana Sousa ; letters by Richard Starkings &amp; Comicraft's Jimmy Betancourt.</note>
+  <classification authority="lcc">PN6728.C6996 N58 2026</classification>
+  <classification authority="ddc" edition="23/eng/20250421">741.5/973</classification>
+  <relatedItem type="otherFormat" otherType="Online version" displayLabel="Online version">
+    <titleInfo>
+      <title>The legend of Vox Machina, the Whitestone chronicles</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Milwaukie, OR: Dark Horse Books, 2026</publisher>
+      <edition>First edition</edition>
+    </originInfo>
+    <identifier type="isbn">9781506740362</identifier>
+    <identifier type="local">(DLC)  2025019343</identifier>
+    <name>
+      <namePart>Nijkamp, Marieke</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781506740348</identifier>
+  <identifier type="isbn" invalid="yes">9781506740362</identifier>
+  <identifier type="lccn">2025019342</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250421</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260827144717.8</recordChangeDate>
+    <recordIdentifier source="DLC">24164115</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>legend of Vox Machina, the Whitestone chronicles</title>
+    <subTitle>the briarwoods</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Whitestone chronicles</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Briarwoods</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Critical role (Television program</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/n2015051064">
+    <namePart>Nijkamp, Marieke</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2015051064</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Or, Aviv</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/art</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2009032464</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Sousa, Diana</namePart>
+    <role>
+      <roleTerm type="text">colorist</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/clr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2021003959</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Starkings, Richard</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ltr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2002026493</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Betancourt, Jimmy</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ltr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2009056724</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026331">Fantasy comics</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026216">Action and adventure comics</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026362">Graphic novels</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Milwaukie, OR :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dark Horse Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">written by Marieke Nijkamp, with the cast of Critical Role ; art by Aviv Or ; colors by Diana Sousa ; letters by Richard Starkings &amp; Comicraft's Jimmy Betancourt.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <classification authority="lcc">PN6728.C6996</classification>
+  <classification authority="ddc" edition="23/eng/20250421">741.5/973</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Legend of Vox Machina, the Whitestone chronicles</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Milwaukie, OR : Dark Horse Books, 2026</publisher>
+      <edition>First edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9781506740348</identifier>
+    <identifier type="local">(DLC) 2025019342</identifier>
+    <name>
+      <namePart>Nijkamp, Marieke</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781506740362</identifier>
+  <identifier type="isbn" invalid="yes">9781506740348</identifier>
+  <identifier type="lccn">2025019343</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250421</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607133617.0</recordChangeDate>
+    <recordIdentifier>24166862</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="The Legend of Vox Machina"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

@@ -1,0 +1,142 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>1</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Self made</title>
+    <subTitle>inspired by the the life of Madam C.J. Walker</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Formerly published as:">
+    <title>On her own ground</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bundles, A'Lelia Perry,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">narrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-nonmusical</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">spoken word</genre>
+  <genre authority="Medical Subject Headings">Biography</genre>
+  <genre authority="fast">Audiobooks.</genre>
+  <genre authority="fast">Biographies.</genre>
+  <genre authority="fast">History.</genre>
+  <genre authority="lcgft">Audiobooks.</genre>
+  <genre authority="lcgft">Biographies.</genre>
+  <genre authority="rvmgf">Livres audio.</genre>
+  <genre authority="rvmgf">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <copyrightDate encoding="marc">2020</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>Unabridged.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[New York, N.Y.] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon &amp; Schuster Audio,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2020]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>13 audio discs (16.5 hr.) : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">1.4 m/s</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <abstract type="Summary">The daughter of slaves, Madam C.J. Walker was orphaned at seven, married at fourteen and widowed at twenty. She spent the better part of the next two decades laboring as a washerwoman for $1.50 a week. Then, with the discovery of a revolutionary hair care formula for black women, everything changed. By her death in 1919, Walker managed to overcome astonishing odds: building a storied beauty empire from the ground up, amassing wealth unprecedented among black women and devoting her life to philanthropy and social activism. Drawn from more than two decades of exhaustive research, the first comprehensive biography of the African American icon is enriched by the author's exclusive access to personal letters, records, and never-before-seen photographs from the family collection. Bundles also showcases Walker's complex relationship with her daughter, A'Lelia Walker, a celebrated hostess of the Harlem Renaissance and renowned friend to both Langston Hughes and Zora Neale Hurston.</abstract>
+  <note type="statement of responsibility">A'Lelia Bundles.</note>
+  <note>Title from container.</note>
+  <note>Recordable compact discs.</note>
+  <note>In container (16 x 18 cm).</note>
+  <note type="performers">Read by the author.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Walker, C. J.,</namePart>
+      <namePart type="termsOfAddress">Madam,</namePart>
+      <namePart type="date">1867-1919</namePart>
+    </name>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Walker, C. J.,</namePart>
+      <namePart type="termsOfAddress">Madam,</namePart>
+      <namePart type="date">1867-1919</namePart>
+      <nameIdentifier>https://id.oclc.org/worldcat/entity/E39PBJhMmT7wCR9DvTc6fY3PcP</nameIdentifier>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>African American women executives</topic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Cosmetics industry</topic>
+    <geographic>United States</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Cosme&#x301;tiques</topic>
+    <topic>Industrie</topic>
+    <geographic>E&#x301;tats-Unis</geographic>
+    <topic>Histoire</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>BIOGRAPHY &amp; AUTOBIOGRAPHY</topic>
+    <topic>Women</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00799494">
+    <topic>African American women executives</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00880532">
+    <topic>Cosmetics industry</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01204155">
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">RZC 8246</classification>
+  <classification authority="ddc" edition="23">338.7/66855092 B</classification>
+  <identifier type="isbn">9781508296133</identifier>
+  <identifier type="lccn">2024615727</identifier>
+  <identifier type="oclc">1140075522</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">TEFMT</recordContentSource>
+    <recordCreationDate encoding="marc">240604</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607130312.3</recordChangeDate>
+    <recordIdentifier>23718339</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Self Made: Inspired by the Life of Madam C. J. Walker"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

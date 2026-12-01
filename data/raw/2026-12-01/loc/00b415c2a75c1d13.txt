@@ -1,0 +1,3242 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>776</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Henderson, Anna Minerva,</namePart>
+    <namePart type="date">1887-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nkc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1967</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Fredericton, N.B</placeTerm>
+    </place>
+    <agent>
+      <namePart>Printed by Unipress</namePart>
+    </agent>
+    <dateIssued>c1967]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>31 p. 21 cm.</extent>
+  </physicalDescription>
+  <note>Poems.</note>
+  <classification authority="lcc">PR6058.E492 C5</classification>
+  <classification authority="ddc">811/.5/4</classification>
+  <identifier type="lccn">73478531</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">700713</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607105501.2</recordChangeDate>
+    <recordIdentifier>2202617</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Citadel</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>British Council.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ua</placeTerm>
+    </place>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Annual</frequency>
+    <place>
+      <placeTerm type="text">Cairo</placeTerm>
+    </place>
+    <agent>
+      <namePart>British Council]</namePart>
+    </agent>
+    <frequency>Unknown</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v. illus. 20 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">AP9 .C5</classification>
+  <identifier type="lccn">47041771</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">811231</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608020230.1</recordChangeDate>
+    <recordIdentifier>7882053</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>citadel</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Data-Bank-A (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Lowell, MA</placeTerm>
+    </place>
+    <agent>
+      <namePart>K.O. City Studio</namePart>
+    </agent>
+    <dateIssued>1984</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : analog, 33 1/3 rpm ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">The milky way -- Shape of love -- Echoes of you -- Signals to Russia -- A thousand Mondays -- Dead-weight -- Drug-God -- The citadel.</tableOfContents>
+  <note>Brief record.</note>
+  <note type="performers">Performed by Data-Bank-A.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>1981-1990</temporal>
+  </subject>
+  <classification authority="lcc">K.O. City Studio KO2</classification>
+  <identifier type="lccn">94759142</identifier>
+  <identifier type="issue number">KO2 K.O. City Studio</identifier>
+  <identifier type="oclc">31005846</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">940825</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607224047.8</recordChangeDate>
+    <recordIdentifier>5717923</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Citadel</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Vidor, King,</namePart>
+    <namePart type="date">1894-1982</namePart>
+    <role>
+      <roleTerm type="text">direction</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Dalrymple, Ian,</namePart>
+    <namePart type="date">1903-1989</namePart>
+    <role>
+      <roleTerm type="text">writing</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Wead, Frank W. (Frank Wilber),</namePart>
+    <namePart type="date">1895-1947</namePart>
+    <role>
+      <roleTerm type="text">writing</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Hill, Elizabeth,</namePart>
+    <role>
+      <roleTerm type="text">writing</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Donat, Robert,</namePart>
+    <namePart type="date">1905-1958</namePart>
+    <role>
+      <roleTerm type="text">cast</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Russell, Rosalind,</namePart>
+    <role>
+      <roleTerm type="text">cast</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="mim">Doctor films and programs.</genre>
+  <genre authority="mim">Melodrama.</genre>
+  <genre authority="mim">Features.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Great Britain</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">United States</placeTerm>
+    </place>
+    <agent>
+      <namePart>Metro-Goldwyn-Mayer</namePart>
+    </agent>
+    <agent>
+      <namePart>Metro-Goldwyn-Mayer</namePart>
+    </agent>
+    <dateIssued>1938</dateIssued>
+    <dateIssued>1938</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">motion picture</form>
+    <form authority="marcsmd">film reel</form>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">projected</form>
+    <form type="carrier" authority="rdacarrier">film reel</form>
+    <extent>1 videocassette of 1 (VHS) (ca. 114 min.) : sd., col. ; 1/2 in. viewing copy.</extent>
+    <extent>11 reels of 11 on 6 (ca. 10080 ft.) : sd., b&amp;w ; 35 mm. arch pos.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Metro-Goldwyn-Mayer British Studios, Inc. ; directed by King Vidor ; produced by Victor Saville ; screenplay by Ian Dalrymple, Frank Wead, Elizabeth Hill.</note>
+  <note>Copyright: Loew's, Inc.; 18Oct38; LP8384.</note>
+  <note>Minor change version: [Colorized version]. -- United States : Turner Entertainment Co., 1992.</note>
+  <note>Copyright for minor change version: [Claimant, DCR and REG unknown] PUB 9Aug92; PA599-607.</note>
+  <note>Copyright notice for minor change version on video: Turner Entertainment, Co. ; 1991.</note>
+  <note>LC probably has the original U.S. release copy. DLC</note>
+  <note>Archival positive to be used as theatrical projection print. DLC</note>
+  <note>Based on the novel The citadel by A.J. Cronin.</note>
+  <note>Sources used: Monthly film bulletin, v. 5, no. 60, p. 276; New York times, 4/27/38; Variety, 10/26/38; International motion picture almanac, 1940-1941, p. 870.</note>
+  <note type="creation/production credits">Additional dialogue, Emlyn Williams ; photography, Harry Stradling ; film editor, Charles Frend ; musical score, Louis Levy.</note>
+  <note type="performers">Robert Donat, Rosalind Russell, Ralph Richardson, Rex Harrison.</note>
+  <note type="acquisition">Received: 3/2/93; viewing copy; copyright deposit--RNR; Copyright Collection.</note>
+  <note type="acquisition">Received: 3/2/93; arch pos; deposited with colorized version received as copyright deposit--RNR; Copyright Collection.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-uk-wl</geographicCode>
+    <geographicCode authority="marcgac">e-uk---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Physicians</topic>
+    <geographic>Wales</geographic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Coal miners</topic>
+    <topic>Health and hygiene</topic>
+    <geographic>Wales</geographic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Tuberculosis</topic>
+    <topic>Treatment</topic>
+    <geographic>Great Britain</geographic>
+    <genre>Drama</genre>
+  </subject>
+  <classification authority="lcc">VAC 5428 (viewing copy)</classification>
+  <classification authority="lcc">FQA 8455-8460 (arch pos)</classification>
+  <identifier type="lccn">93504368</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">930329</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606174619.7</recordChangeDate>
+    <recordIdentifier>11616419</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cronin, A. J. (Archibald Joseph),</namePart>
+    <namePart type="date">1896-1981</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown, and company</namePart>
+    </agent>
+    <dateIssued>1937</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 p. l., [3]-401 p. 22 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Physicians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ3.C8772 Ci2</classification>
+  <classification authority="lcc">PR6005.R68</classification>
+  <identifier type="lccn">37027496</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820104</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608032533.4</recordChangeDate>
+    <recordIdentifier>8773348</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cronin, A. J. (Archibald Joseph),</namePart>
+    <namePart type="date">1896-1981</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <dateIssued>1937</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Physicians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ3.C8772 Ci11</classification>
+  <classification authority="lcc">PR6005.R68</classification>
+  <identifier type="lccn">unk81040377</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">811119</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608030937.8</recordChangeDate>
+    <recordIdentifier>8601369</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cronin, A. J. (Archibald Joseph),</namePart>
+    <namePart type="date">1896-1981</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown, and company</namePart>
+    </agent>
+    <dateIssued>1937</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 p. l., [3]-401 p. 22 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Physicians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ3.C8772 Ci7</classification>
+  <classification authority="lcc">PR6005.R68</classification>
+  <identifier type="lccn">unk81043943</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820104</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606153722.5</recordChangeDate>
+    <recordIdentifier>10006905</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Citadel</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Vidor, King,</namePart>
+    <namePart type="date">1894-1982</namePart>
+    <role>
+      <roleTerm type="text">direction</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Dalrymple, Ian,</namePart>
+    <namePart type="date">1903-1989</namePart>
+    <role>
+      <roleTerm type="text">writing</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Wead, Frank W. (Frank Wilber),</namePart>
+    <namePart type="date">1895-1947</namePart>
+    <role>
+      <roleTerm type="text">writing</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Hill, Elizabeth,</namePart>
+    <role>
+      <roleTerm type="text">writing</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Donat, Robert,</namePart>
+    <namePart type="date">1905-1958</namePart>
+    <role>
+      <roleTerm type="text">cast</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Russell, Rosalind,</namePart>
+    <role>
+      <roleTerm type="text">cast</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Richardson, Ralph,</namePart>
+    <namePart type="termsOfAddress">Sir,</namePart>
+    <namePart type="date">1902-1983</namePart>
+    <role>
+      <roleTerm type="text">cast</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Aubinoe (Alvin L., Jr.) Family Film Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Medical films (Motion pictures)</genre>
+  <genre authority="lcgft">Melodramas (Motion pictures)</genre>
+  <genre authority="lcgft">Feature films.</genre>
+  <genre authority="lcgft">Fiction films.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Great Britain</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">United States</placeTerm>
+    </place>
+    <agent>
+      <namePart>Metro-Goldwyn-Mayer</namePart>
+    </agent>
+    <agent>
+      <namePart>Metro-Goldwyn-Mayer</namePart>
+    </agent>
+    <dateIssued>1938</dateIssued>
+    <dateIssued>1938</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">motion picture</form>
+    <form authority="marcsmd">film reel</form>
+    <form type="media" authority="rdamedia">projected</form>
+    <form type="carrier" authority="rdacarrier">film reel</form>
+    <extent>viewing print. 3 film reels of 3 (ca. 112 min., ca. 4,032 ft.) : sd., b&amp;w ; 16mm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Andrew, a young physician, starts out with high ideals and determination to help humanity. When Welsh miners object to his research to prevent tuberculosis in the community, he goes to London, gets in with a group of rich doctors who brush aside medical ethics in their chase for money. Snapped out of his new surroundings by a bungling operation on his best friend, Andrew discards the shams of money for his original ideals.</abstract>
+  <note type="statement of responsibility">Metro-Goldwyn-Mayer British Studios, Inc. ; directed by King Vidor ; produced by Victor Saville ; screenplay by Ian Dalrymple, Frank Wead, Elizabeth Hill.</note>
+  <note>Copyright: Loew's, Inc.; 18Oct38; LP8384.</note>
+  <note>Summary from Variety, 10/26/1938.</note>
+  <note>Based on the novel The citadel by A.J. Cronin.</note>
+  <note>Sources used: Monthly film bulletin, v. 5, no. 60, p. 276; New York times, 4/27/38; Variety, 10/26/38; International motion picture almanac, 1940-1941, p. 870.</note>
+  <note type="creation/production credits">Additional dialogue, Emlyn Williams ; photography, Harry Stradling ; film editor, Charles Frend ; musical score, Louis Levy.</note>
+  <note type="performers">Robert Donat, Rosalind Russell, Ralph Richardson, Rex Harrison, Emlyn Williams, Penelope Dudley Ward, Francis Sullivan, Mary Clare.</note>
+  <note type="acquisition">Received: 1/21/1998; viewing print; gift; Aubinoe (Alvin L., Jr.) Family Film Collection.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-uk-wl</geographicCode>
+    <geographicCode authority="marcgac">e-uk---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Physicians</topic>
+    <geographic>Wales</geographic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Coal miners</topic>
+    <topic>Health and hygiene</topic>
+    <geographic>Wales</geographic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Tuberculosis</topic>
+    <topic>Treatment</topic>
+    <geographic>Great Britain</geographic>
+    <genre>Drama</genre>
+  </subject>
+  <classification authority="lcc">FCB 5283-5285 (viewing print)</classification>
+  <identifier type="lccn">2002637900</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020213</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606192117.0</recordChangeDate>
+    <recordIdentifier>12678442</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cronin, A. J. (Archibald Joseph),</namePart>
+    <namePart type="date">1896-1981</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Cronin, A. J. (Archibald Joseph),</namePart>
+    <namePart type="date">1896-1981</namePart>
+    <role>
+      <roleTerm type="text">inscriber</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Asprey &amp; Co.,</namePart>
+    <role>
+      <roleTerm type="text">binder</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Aramont Library Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1937</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Boston :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown and Company,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1937.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>401 pages ; 21 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Book format">8vo</form>
+  </physicalDescription>
+  <note type="statement of responsibility">by A.J. Cronin.</note>
+  <note>"Published August 1937"--Title page verso.</note>
+  <note>LC copy inscribed by author on front flyleaf: "With all good wishes and kindest regards to Florence Williams from A.J. Cronin, 30: 8: 39." DLC</note>
+  <note>LC copy rebound by Asprey &amp; Co. in full black morocco. Single gilt rule on upper and lower covers, as well as along edges. Raised spine bands with gilt rules and gilt tooling, title and author in gilt. Inner dentelles with double gilt rules. Blue-green and orange marbled endpapers. All edges gilt. DLC</note>
+  <subject authority="lcsh">
+    <topic>Physicians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">Aramont Library no. 114</classification>
+  <classification authority="lcc">PR6005.R68 C5 1937</classification>
+  <relatedItem type="isReferencedBy">
+    <titleInfo>
+      <title>Rare and beautiful books from the Bonel Library,</title>
+    </titleInfo>
+    <part>
+      <detail type="part">
+        <number>56</number>
+      </detail>
+    </part>
+  </relatedItem>
+  <identifier type="lccn">2023767528</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230424</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607121439.6</recordChangeDate>
+    <recordIdentifier>23078950</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cronin, A. J. (Archibald Joseph),</namePart>
+    <namePart type="date">1896-1981</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>V. Gollancz</namePart>
+    </agent>
+    <dateIssued>1937</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>446 p. 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by A. J. Cronin.</note>
+  <subject authority="lcsh">
+    <topic>Physicians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ3.C8772 Ci</classification>
+  <classification authority="lcc">PR6005.R68</classification>
+  <identifier type="lccn">37016223</identifier>
+  <identifier type="oclc">2494263</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">761011</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608045256.5</recordChangeDate>
+    <recordIdentifier>9709438</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Sprackland, Martha,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Poetry.</genre>
+  <genre authority="lcgft">Poetry.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Liverpool :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Liverpool University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2020.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>53 pages ; 19 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Martha Sprackland.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="fast">
+    <temporal>2000-2099</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>English poetry</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00912278">
+    <topic>English poetry</topic>
+  </subject>
+  <classification authority="lcc">PR6119.P73 C58 2020</classification>
+  <classification authority="ddc" edition="23">821/.92</classification>
+  <relatedItem type="otherFormat" otherType="Electronic version:" displayLabel="Electronic version:">
+    <titleInfo>
+      <title>Citadel</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Liverpool : Liverpool University Press, 2020</publisher>
+    </originInfo>
+    <identifier type="isbn">1789627494</identifier>
+    <identifier type="local">(OCoLC)1156012263</identifier>
+    <name>
+      <namePart>Sprackland, Martha.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781789621020</identifier>
+  <identifier type="isbn">178962102X</identifier>
+  <identifier type="lccn">2020475090</identifier>
+  <identifier type="oclc">1122728501</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">191011</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607104435.2</recordChangeDate>
+    <recordIdentifier>21885458</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cronin, A. J. (Archibald Joseph),</namePart>
+    <namePart type="date">1896-1981</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1953</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Globe Book Co.</namePart>
+    </agent>
+    <dateIssued>[1953]</dateIssued>
+    <edition>A school ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>552 p. illus. 21 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Physicians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ3.C8772 Ci20</classification>
+  <classification authority="lcc">PR6005.R68</classification>
+  <identifier type="lccn">53020876</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820104</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608033300.2</recordChangeDate>
+    <recordIdentifier>8850426</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cronin, A. J. (Archibald Joseph),</namePart>
+    <namePart type="date">1896-1981</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown and company</namePart>
+    </agent>
+    <dateIssued>1937</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 p. l., [3]-401 p. 22 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Physicians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ3.C8772 Ci 10</classification>
+  <classification authority="lcc">PR6005.R68</classification>
+  <identifier type="lccn">unk81043939</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820104</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608014219.3</recordChangeDate>
+    <recordIdentifier>7664937</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cronin, A. J. (Archibald Joseph),</namePart>
+    <namePart type="date">1896-1981</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown, and company</namePart>
+    </agent>
+    <dateIssued>1938</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 p. l., [3]-401 p. 22 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Physicians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ3.C8772 Ci15</classification>
+  <classification authority="lcc">PR6005.R68</classification>
+  <identifier type="lccn">unk81043941</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820104</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608022554.5</recordChangeDate>
+    <recordIdentifier>8133573</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ennis, Garth,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Holden, P. J.,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Atiyeh, Michael,</namePart>
+    <role>
+      <roleTerm type="text">colourist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Steen, Rob,</namePart>
+    <namePart type="date">1964-</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Hannaford, Isaac,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="Library of Congress Subject Headings">Comic books, strips, etc.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Milwaukie, OR :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dark Horse Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>January 2019.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : chiefly color illustrations ; 26 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Inspired by the online game World of Tanks, two tank crews--one German, one Soviet--fight for survival in the mighty Battle of Kursk, in this action-packed story of armored combat in World War II. A Russian tank crew begins an unwelcome mission in a very unwelcome Matilda tank, and soon find themselves at odds with both the war and each other. Meanwhile, two German tankers find themselves deep behind enemy lines--cut off, on their own, and without their beloved Panzer IV"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">script by Garth Ennis ; art by P.J. Holden ; colors by Michael Atiyeh ; letters by Rob Steen ; cover and chapter break art by Isaac Hannaford.</note>
+  <note>"This volume collects and reprints the comic book series World of Tanks: Citadel #1-#5."--Title page verso.</note>
+  <subject authority="lcsh">
+    <topic>World War, 1939-1945</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Tanks</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>COMICS &amp; GRAPHIC NOVELS / Media Tie-In</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>COMICS &amp; GRAPHIC NOVELS / General</topic>
+  </subject>
+  <classification authority="lcc">PN6728.W68 E53 2019</classification>
+  <classification authority="ddc" edition="23">741.5/973</classification>
+  <classification authority="bisacsh">CGN004060 CGN000000</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>World of tanks</title>
+      <partNumber>2</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781506707525</identifier>
+  <identifier type="lccn">2018035801</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180801</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607090925.2</recordChangeDate>
+    <recordIdentifier>20609435</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cronin, A. J. (Archibald Joseph),</namePart>
+    <namePart type="date">1896-1981</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown, and company</namePart>
+    </agent>
+    <dateIssued>1937</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 p. l., [3]-401 p. 22 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Physicians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ3.C8772 Ci3</classification>
+  <classification authority="lcc">PR6005.R68</classification>
+  <identifier type="lccn">unk81043945</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820104</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608001513.9</recordChangeDate>
+    <recordIdentifier>6728482</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cronin, A. J. (Archibald Joseph),</namePart>
+    <namePart type="date">1896-1981</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown, and company</namePart>
+    </agent>
+    <dateIssued>1938</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 p. l., [3]-401 p. 22 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Physicians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ3.C8772 Ci13</classification>
+  <classification authority="lcc">PR6005.R68</classification>
+  <identifier type="lccn">unk81043940</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820104</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608043712.5</recordChangeDate>
+    <recordIdentifier>9538513</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Peirce, Gerry,</namePart>
+    <namePart type="date">1900-</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">19uu</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[19--]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : drypoint ; 20 x 25.1 cm.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">Rights status not evaluated. For general information see "Copyright and Other Restrictions..." (http://lcweb.loc.gov/rr/print/195_copr.html)</accessCondition>
+  <note>15/50. Signed in pencil. DLC</note>
+  <note>Title and other information from Beall.</note>
+  <note type="acquisition">Purchase; Pennell fund.</note>
+  <classification authority="lcc">FP - XX - P383, no. 1</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+  </location>
+  <relatedItem type="isReferencedBy">
+    <titleInfo>
+      <title>American prints in the Library of Congress : a catalog of the collection / compiled by Karen F. Beall... Baltimore : John Hopkins Press, 1970,</title>
+    </titleInfo>
+    <part>
+      <detail type="part">
+        <number>p. 333</number>
+      </detail>
+    </part>
+  </relatedItem>
+  <identifier type="lccn">2003672656</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030630</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606201709.4</recordChangeDate>
+    <recordIdentifier>13257987</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Citadel</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Campbell playhouse (Radio program</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Welles, Orson,</namePart>
+    <namePart type="date">1915-1985</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Fitzgerald, Geraldine,</namePart>
+    <namePart type="date">1913-2005</namePart>
+  </name>
+  <typeOfResource>sound recording-nonmusical</typeOfResource>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ctu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1970</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">1979</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Sandy Hook, Conn</placeTerm>
+    </place>
+    <agent>
+      <namePart>Radio Yesteryear</namePart>
+    </agent>
+    <dateIssued>197-? 15293]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="gmd">sound recording</form>
+    <extent>p. 1 reel. 7 1/2 ips. 1/2-track. 7 in.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PN1991.77</classification>
+  <relatedItem>
+    <titleInfo>
+      <title>Citadel</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Cronin, A. J. (Archibald Joseph),</namePart>
+      <namePart type="date">1896-1981</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">80740342</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">860513</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606162226.0</recordChangeDate>
+    <recordIdentifier>10470091</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cronin, A. J. (Archibald Joseph),</namePart>
+    <namePart type="date">1896-1981</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown, and company</namePart>
+    </agent>
+    <dateIssued>1937</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 p. l., [3]-401 p. 22 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Physicians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ3.C8772 Ci4</classification>
+  <classification authority="lcc">PR6005.R68</classification>
+  <identifier type="lccn">unk81043942</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820104</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606162257.6</recordChangeDate>
+    <recordIdentifier>10475319</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lopez, Pat,</namePart>
+    <namePart type="date">1954-</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Courtroom sketches-1990-2000.</genre>
+  <genre authority="gmgpc">Drawings-Color-1990-2000.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">scu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1994</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[1994 September 16]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">drawing</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 drawing on lavendar paper : colored pencil over graphite underdrawing ; sheet 48.2 x 62.6 cm.</extent>
+  </physicalDescription>
+  <abstract type="Subject">Drawing shows interior of the courtroom during the discrimination case against the Citadel, a Charleston, South Carolina, military academy; at lower left, Shannon Faulkner sits with her attorney Bob Black; attorneys for the Citadel are sitting in the background on the left, a court reporter sits on the right and Judge C. Weston Houck presides from the background on the right.</abstract>
+  <accessCondition type="restriction on access">Served by appointment only (Unprocessed). To make a request, see "Access to Unprocessed Materials,"</accessCondition>
+  <accessCondition type="use and reproduction">Rights status not evaluated. For general information see "Copyright and Other Restrictions...,"</accessCondition>
+  <note type="statement of responsibility">Pat Lopez.</note>
+  <note>Caption label from exhibit Drawing Justice: The Citadel    Shannon Richey Faulkner had won coveted admission to the Citadel in 1993, but after the elite all-male military college discovered she was female, it withdrew her acceptance. She fought in court for two years, eventually winning the right to be admitted as a day student, until the appeals process was completed: Faulkner v. Jones, 585 F.Supp. 552 (1994). In 1994, Pat Lopez drew her sitting next to one of her lawyers, Robert Black, as well as an unidentified lawyer. Judge C. Weston Houck presided over the U.S. District Court in Charleston, South Carolina. In August 1995, Faulkner was admitted as a cadet but quit after just one week as a result of harassment. Nevertheless, other women have pursued admission and today comprise eight percent of the cadets.</note>
+  <note>Title from item.</note>
+  <note>Signed on lower right. DLC</note>
+  <note>Inscribed on lower right: Fed court Charleston, S.C. DLC</note>
+  <note type="acquisition">Gift/Purchase; Pat Lopez; 2014; (DLC/PP-2014:178.314).</note>
+  <note type="exhibitions">Exhibited: "Drawing Justice" at the Library of Congress Thomas Jefferson Building, Washington, D.C., April - October 2017.</note>
+  <subject>
+    <name type="personal">
+      <namePart>Faulkner, Shannon</namePart>
+    </name>
+    <topic>Trials, litigation, etc</topic>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Houck, C. Weston (Charles Weston),</namePart>
+      <namePart type="date">1933-2017</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Black, Robert R..</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Citadel Academy (Charleston, S.C.)</namePart>
+    </name>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Judicial proceedings</topic>
+    <geographic>South Carolina</geographic>
+    <geographic>Charleston</geographic>
+    <temporal>1990-2000</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Courtrooms</topic>
+    <geographic>South Carolina</geographic>
+    <geographic>Charleston</geographic>
+    <temporal>1990-2000</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Military academies</topic>
+    <geographic>South Carolina</geographic>
+    <geographic>Charleston</geographic>
+    <temporal>1990-2000</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Sexism</topic>
+    <geographic>South Carolina</geographic>
+    <geographic>Charleston</geographic>
+    <temporal>1990-2000</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Discrimination</topic>
+    <geographic>South Carolina</geographic>
+    <geographic>Charleston</geographic>
+    <temporal>1990-2000</temporal>
+  </subject>
+  <classification authority="lcc">Unprocessed in PR 13 CN 2014:178, no. 314</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original item" usage="primary display">http://hdl.loc.gov/loc.pnp/ppmsca.51150</url>
+  </location>
+  <identifier type="lccn">2017645126</identifier>
+  <identifier type="stock number">LC-DIG-ppmsca-51150 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/ppmsca.51150</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170111</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607073705.1</recordChangeDate>
+    <recordIdentifier>19436785</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Citadel</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Starcastle (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1977</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Epic</namePart>
+    </agent>
+    <dateIssued>p1977</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : analog, 33 1/3 rpm, stereo. ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Shine on brightly -- Shadows of song -- Can't think twice -- Wings of white -- Evening wind -- Change in time -- Could this be love -- Why have they gone.</tableOfContents>
+  <note>Brief record.</note>
+  <note type="performers">Performed by Starcastle.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>1971-1980</temporal>
+  </subject>
+  <classification authority="lcc">Epic PE 34935</classification>
+  <identifier type="lccn">93728919</identifier>
+  <identifier type="issue number">PE 34935 Epic</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">931029</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607223824.0</recordChangeDate>
+    <recordIdentifier>5693866</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Clark, Walter Appleton,</namePart>
+    <namePart type="date">1876-1906</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Paintings-Color.</genre>
+  <genre authority="gmgpc">Periodical illustrations.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1904</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[1904?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">painting</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 painting : oil.</extent>
+  </physicalDescription>
+  <accessCondition type="restriction on access">Restricted access: Materials in this collection are often extremely fragile; most originals cannot be served.</accessCondition>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note type="acquisition">(DLC/PP-1933:0079).</note>
+  <note type="publications">Published in: "Chateau Gaillard" by Thomas A. Janvier, Harper's magazine, 109:347 (Aug. 1904).</note>
+  <note>Forms part of: Cabinet of American illustration (Library of Congress).</note>
+  <subject authority="lctgm">
+    <topic>Forts &amp; fortifications</topic>
+  </subject>
+  <classification authority="lcc">CAI - Clark, no. 34</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from intermediary roll film copy" usage="primary display">http://hdl.loc.gov/loc.pnp/cai.2a12052</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Cabinet of American illustration (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC)   95849474</identifier>
+  </relatedItem>
+  <identifier type="lccn">2010715428</identifier>
+  <identifier type="hdl">hdl:loc.pnp/cai.2a12052</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">060123</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607041337.5</recordChangeDate>
+    <recordIdentifier>16562305</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ringo, John,</namePart>
+    <namePart type="date">1963-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Science fiction, American.</genre>
+  <genre authority="gsafd">Science fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Riverdale, NY</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Baen</namePart>
+    </agent>
+    <agent>
+      <namePart>Distributed by Simon &amp; Schuster</namePart>
+    </agent>
+    <dateIssued>2011</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>8, 389 p. ; 25 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Earth has managed to recapture the Sol system from their Horvath conquerors and begin entering the galactic millieu. But when the Rangora Empire rapidly crushes humanity's only ally it becomes clear the war is just beginning, and Troy (a two trillion ton nickel-iron battlestation) is humanity's best hope of survival.</abstract>
+  <note type="statement of responsibility">John Ringo.</note>
+  <subject authority="lcsh">
+    <topic>Space warfare</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3568.I577 C49 2011</classification>
+  <classification authority="ddc" edition="22">813/.54</classification>
+  <identifier type="isbn">9781439134009</identifier>
+  <identifier type="isbn">1439134006</identifier>
+  <identifier type="lccn">2010042091</identifier>
+  <identifier type="oclc">656775039</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">101012</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040907.4</recordChangeDate>
+    <recordIdentifier>16498716</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Randle, Kevin D.,</namePart>
+    <namePart type="date">1949-</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Science fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Berkley Publishing Group</namePart>
+    </agent>
+    <dateIssued>1994</dateIssued>
+    <edition>Ace ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>188 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Kevin Randle.</note>
+  <classification authority="lcc">CPB Box no. 250 vol. 22</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Ace Books</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Ace Science fiction</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>ACE</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>An Ace Book</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Galactic MI</title>
+      <partNumber>3</partNumber>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Randle, Kevin D.,</namePart>
+      <namePart type="date">1949-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780441000562</identifier>
+  <identifier type="isbn">0441000568</identifier>
+  <identifier type="lccn">2011459434</identifier>
+  <identifier type="oclc">30150830</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">CLE</recordContentSource>
+    <recordCreationDate encoding="marc">110804</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607043728.8</recordChangeDate>
+    <recordIdentifier>16903855</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Citadel star tracks</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Citadel (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2007</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">California]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Whitman Enterprises</namePart>
+    </agent>
+    <dateIssued>[2007]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">MWMC prelude (instrumental solo) -- Silence of surrender (SOS Fletch remix) -- Standing alone (Fletch mix) -- E1010x2/Life (Fletch mix) -- Schoolmaster (MWMD Fletch mix) -- Stygian barque (Whitman solo) -- The Citadel overture (Freedom song) (Whitman solo) -- Dungeons of war (Fletch mix).</tableOfContents>
+  <note type="statement of responsibility">Citadel.</note>
+  <note>Remastered from the original 1979 Star Track Studios analog tapes.</note>
+  <note>Hand signed edition of 2016; WE official issue.</note>
+  <note>Printed lyrics and program notes included.</note>
+  <note>Recordable compact disc.</note>
+  <note>Brief record.</note>
+  <note type="performers">Citadel.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>1971-1980</temporal>
+  </subject>
+  <classification authority="lcc">ICD 35049</classification>
+  <identifier type="lccn">2008649652</identifier>
+  <identifier type="upc">634479557781</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">080520</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607024136.0</recordChangeDate>
+    <recordIdentifier>15297988</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Mosse, Kate,</namePart>
+    <namePart type="date">1961-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Historical fiction</genre>
+  <genre authority="gsafd">War stories</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>William Morrow, an imprint of HarperCollins Publishers,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2012]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>686 pages ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Combining the rugged action of Labyrinth with the haunting mystery of Sepulchre, #1 bestselling author Kate Mosse's eagerly awaited Citadel is a mesmerizing World War II story of daring and courage, in which a group of determined women fighting for the French Resistance risk their lives to save their homeland and protect astonishing secrets buried in time in France, 1942. In Carcassonne, a colorful historic village nestled deep in the Pyrenees, a group of courageous women are engaged in a lethal battle. Like their ancestors who fought to protect their land from Northern invaders seven hundred years before, these members of the resistance--codenamed Citadel--fight to liberate their home from the Nazis.But smuggling refugees over the mountains into neutral territory and sabotaging their German occupiers at every opportunity is only part of their mission. These women must also protect an ancient secret that, if discovered by their ruthless enemies, could change the course of history.A superb blend of rugged action and haunting mystery, Citadel is a vivid and richly atmospheric story of love, faith, heroism, and danger--and a group of extraordinary women who dare the impossible to survive"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Kate Mosse.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-fr---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1939-1945</topic>
+    <topic>Underground movements</topic>
+    <geographic>France</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1939-1945</topic>
+    <topic>Women</topic>
+    <geographic>France</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women guerrillas</topic>
+    <geographic>France</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>FICTION / Thrillers</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>FICTION / Fantasy / Epic</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>FICTION / Historical</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>France</geographic>
+    <topic>History</topic>
+    <temporal>German occupation, 1940-1945</temporal>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PR6113.O884 C68 2014</classification>
+  <classification authority="ddc" edition="23">813/.6</classification>
+  <classification authority="bisacsh">FIC031000 FIC009020 FIC014000</classification>
+  <identifier type="isbn">9780062281258</identifier>
+  <identifier type="isbn">9780062281272</identifier>
+  <identifier type="isbn" invalid="yes">9780062281289 (ebook)</identifier>
+  <identifier type="lccn">2013043887</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">131122</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607055325.5</recordChangeDate>
+    <recordIdentifier>17951561</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cronin, A. J. (Archibald Joseph),</namePart>
+    <namePart type="date">1896-1981</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown and Company</namePart>
+    </agent>
+    <dateIssued>1938</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 p. l., [3]-401 p. 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by A. J. Cronin.</note>
+  <note>"Published September 1937 ... reprinted March 1938."</note>
+  <subject authority="lcsh">
+    <topic>Physicians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ3.C8772 Ci17</classification>
+  <classification authority="lcc">PR6005.R68</classification>
+  <identifier type="lccn">38013110</identifier>
+  <identifier type="oclc">676623</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">730814</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608040948.3</recordChangeDate>
+    <recordIdentifier>9244313</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>citadel</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Keys of the kingdom</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cronin, A. J. (Archibald Joseph),</namePart>
+    <namePart type="date">1896-1981</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1959</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown</namePart>
+    </agent>
+    <dateIssued>[1959?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>508 p. 22 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Physicians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ3.C8772 Ci25</classification>
+  <classification authority="lcc">PR6005.R68</classification>
+  <identifier type="lccn">59007631</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820104</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608020846.7</recordChangeDate>
+    <recordIdentifier>7950260</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Doherty, Robert.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Spy stories.</genre>
+  <genre authority="gsafd">War stories.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Harper</namePart>
+    </agent>
+    <dateIssued>2007</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>330 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Robert Doherty.</note>
+  <subject authority="lcsh">
+    <topic>Undercover operations</topic>
+    <geographic>United States</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">CPB Box no. 2551 vol. 1</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Harper fiction</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780060735852</identifier>
+  <identifier type="isbn">0060735856</identifier>
+  <identifier type="lccn">2007577943</identifier>
+  <identifier type="oclc">122261202</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0911/2007577943-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0911/2007577943-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">B@L</recordContentSource>
+    <recordCreationDate encoding="marc">070403</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607020835.8</recordChangeDate>
+    <recordIdentifier>14863466</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Van Lente, Fred.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Henry, Clayton,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Graphic novels.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Edina, Minn</placeTerm>
+    </place>
+    <agent>
+      <namePart>Spotlight</namePart>
+    </agent>
+    <dateIssued>2010</dateIssued>
+    <edition>Reinforced library bound ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill. ; 27 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Fred Van Lente, writer ; Clayton Henry, artist.</note>
+  <note>"Marvel age"--Cover.</note>
+  <subject authority="lcshac">
+    <topic>Graphic novels</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Superheroes</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.7.V26 Ci 2010</classification>
+  <classification authority="ddc" edition="22">741.5/973</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Wolverine, first class</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781599616704</identifier>
+  <identifier type="lccn">2009010135</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">090324</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607030948.7</recordChangeDate>
+    <recordIdentifier>15672172</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cronin, A. J. (Archibald Joseph),</namePart>
+    <namePart type="date">1896-1981</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown, and company</namePart>
+    </agent>
+    <dateIssued>1937</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 p. l., [3]-401 p. 22 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Physicians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ3.C8772 Ci5</classification>
+  <classification authority="lcc">PR6005.R68</classification>
+  <identifier type="lccn">unk81043944</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820104</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608005845.9</recordChangeDate>
+    <recordIdentifier>7196905</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cronin, A. J. (Archibald Joseph),</namePart>
+    <namePart type="date">1896-1981</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Armed Services Editions Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1945</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Editions for the Armed Services</namePart>
+    </agent>
+    <dateIssued>Apr. 1945</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. ; 11 cm.</extent>
+  </physicalDescription>
+  <note>No. T-33 of the Armed Services editions.</note>
+  <subject authority="lcsh">
+    <topic>Physicians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">ASE no. T-33</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Armed Services editions (Series)</title>
+      <partNumber>T-33</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2021775242</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220423</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607113218.7</recordChangeDate>
+    <recordIdentifier>22521165</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kloos, Marko,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Space operas (Fiction)</genre>
+  <genre authority="lcgft">Science fiction.</genre>
+  <genre authority="lcgft">Novels.</genre>
+  <genre authority="fast">Fiction.</genre>
+  <genre authority="fast">Science fiction.</genre>
+  <genre authority="fast">Space operas (Fiction)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">wau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Seattle :</placeTerm>
+    </place>
+    <agent>
+      <namePart>47North,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2021]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>320 pages ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"The war should have been over. But it's not for a group of nationalists grabbing for control. It's been two weeks since a missile with a nuclear warhead tore through the planetary defenses in the most blistering large-scale attack ever committed in the history of the Gaia system. Commander Dunstan Park of the Rhodian navy has been handpicked to command an experimental cruiser that could dictate the course of the escalating conflict. All he has to do is keep the ship from falling into the wrong hands. On Gretia, the powder keg is beyond control. A terrorist attack against civilians draws Idina Chaudhary into a costly battle. It also forces a cautious Aden Jansen back into the fray. Now dedicated to a just cause, he's still keeping his past hidden. The risk of exposing his former alliance could twist not only his fate but also that of his sister, Solveig, heir to the family empire. With no time to waste, Dunstan hits the ground running. But as insurgents threaten the unstable peace, what's ahead for both sides could change the destiny of the Gaia system forever."--Provided by publisher</abstract>
+  <note type="statement of responsibility">Marko Kloos.</note>
+  <subject authority="lcsh">
+    <topic>Imaginary wars and battles</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Interplanetary voyages</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Military occupation</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00967580">
+    <topic>Imaginary wars and battles</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00977455">
+    <topic>Interplanetary voyages</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01021341">
+    <topic>Military occupation</topic>
+  </subject>
+  <classification authority="lcc">PS3611.L663 C58 2021</classification>
+  <classification authority="ddc" edition="23">813.6</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The Palladium Wars</title>
+      <partNumber>[3]</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781542027250</identifier>
+  <identifier type="isbn">154202725X</identifier>
+  <identifier type="isbn">9781542027243</identifier>
+  <identifier type="isbn">1542027241</identifier>
+  <identifier type="lccn">2022277211</identifier>
+  <identifier type="oclc">1182845981</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">220825</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607115204.2</recordChangeDate>
+    <recordIdentifier>22764695</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Proud citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Smith, Dorothy Evelyn.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dutton</namePart>
+    </agent>
+    <dateIssued>1953</dateIssued>
+    <edition>[1st ed.]</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>319 p. 22 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.S64525 Pr</classification>
+  <classification authority="lcc">PR6037.M39</classification>
+  <identifier type="lccn">53006097</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830202</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608024904.1</recordChangeDate>
+    <recordIdentifier>8381135</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>High citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bagley, Desmond,</namePart>
+    <namePart type="date">1923-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Collins</namePart>
+    </agent>
+    <dateIssued>1965</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>318 p. 21 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ4.B147 Hi2</classification>
+  <classification authority="lcc">PR6052.A315</classification>
+  <identifier type="lccn">65002495</identifier>
+  <identifier type="oclc">5823149</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">791226</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608000157.6</recordChangeDate>
+    <recordIdentifier>6585941</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Citadel cadets</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Law, Thomas Hart,</namePart>
+    <namePart type="date">1838-1923</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Law, John Adger,</namePart>
+    <namePart type="date">1869-1949</namePart>
+    <role>
+      <roleTerm type="text">ed</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">scu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1941</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Clinton, S.C</placeTerm>
+    </place>
+    <agent>
+      <namePart>P. C. press</namePart>
+    </agent>
+    <dateIssued>[c1941]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>2 p.l., vii, 346 p. front. (port.) plates, map, facsims. 28 cm.</extent>
+  </physicalDescription>
+  <subject>
+    <geographicCode authority="marcgac">n-us-sc</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Citadel Academy (Charleston, S.C.)</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">U430 .S585</classification>
+  <identifier type="lccn">42000073</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">811123</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608045436.1</recordChangeDate>
+    <recordIdentifier>9726542</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Strong citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Burt, Katharine Newlin,</namePart>
+    <namePart type="date">1882-1977</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>C. Scribner's Sons</namePart>
+    </agent>
+    <dateIssued>1949</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>281 p. 21 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.B947 Sv</classification>
+  <classification authority="lcc">PS3503.U6899</classification>
+  <identifier type="lccn">49007880</identifier>
+  <identifier type="oclc">1266498</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">750410</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608041423.8</recordChangeDate>
+    <recordIdentifier>9293536</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Winged citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kristmann Gu&#xF0;mundsson,</namePart>
+    <namePart type="date">1901-1983</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1940</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>H. Holt</namePart>
+    </agent>
+    <dateIssued>[c1940]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>409 p. 21 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.K89 Wi</classification>
+  <identifier type="lccn">40033362</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830614</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606155517.7</recordChangeDate>
+    <recordIdentifier>10189882</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>S&#x327;ahika (Citadel)</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Citadel. Turkish. [from old catalog]</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Cronin, A. J. (Archibald Joseph),</namePart>
+    <namePart type="date">1896-1981</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Dog&#x306;rul, O&#x308;mer R&#x131;za, </namePart>
+    <role>
+      <roleTerm type="text">tr</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">tu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">I&#x307;stanbul</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ahmet Halit kitabevi</namePart>
+    </agent>
+    <dateIssued>1943</dateIssued>
+    <edition>(3. bas&#x131;l&#x131;s&#x327;)</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">tur</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>284 p. 21 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PR6005.R68 C564 1943</classification>
+  <identifier type="lccn">49035437</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">840503</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608024708.6</recordChangeDate>
+    <recordIdentifier>8359682</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>S&#x327;ahika (Citadel)</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Citadel. Turkish. [from old catalog]</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Cronin, A. J. (Archibald Joseph),</namePart>
+    <namePart type="date">1896-1981</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Dog&#x306;rul, O&#x308;mer R&#x131;za, </namePart>
+    <role>
+      <roleTerm type="text">tr</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">tu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">I&#x307;stanbul</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ahmet Halit kitabevi</namePart>
+    </agent>
+    <dateIssued>1943</dateIssued>
+    <edition>(3. bas&#x131;l&#x131;s&#x327;)</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">tur</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>284 p. 21 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PR6005.R68 C564 1943</classification>
+  <identifier type="lccn">49035437</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">840503</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608024708.6</recordChangeDate>
+    <recordIdentifier>8359682</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Citadel daily</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">newspaper</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Newspapers.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026132">Newspapers.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">gh</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">198u</dateIssued>
+    <dateIssued encoding="marc" point="end">uuuu</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Weekly</frequency>
+    <place>
+      <placeTerm type="text">Accra, Ghana</placeTerm>
+    </place>
+    <agent>
+      <namePart>Citadel Press</namePart>
+    </agent>
+    <frequency>Weekly</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v. : ill. ; 40 cm.</extent>
+  </physicalDescription>
+  <note>Description based on: Vol. 3, no. 2 (Oct. 10/17, 1984).</note>
+  <subject>
+    <geographicCode authority="marcgac">f-gh---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Accra (Ghana)</geographic>
+    <genre>Newspapers</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01205301">
+    <geographic>Ghana</geographic>
+    <geographic>Accra</geographic>
+  </subject>
+  <subject>
+    <hierarchicalGeographic>
+      <country>Ghana</country>
+      <city>Accra</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">Newspaper</classification>
+  <identifier type="lccn">sn 88063378</identifier>
+  <identifier type="oclc">17943851</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">880512</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606171812.6</recordChangeDate>
+    <recordIdentifier>11336374</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Woodland Citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Darbyshire, Bramwell.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1959</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Salvationist Pub. and Supplies</namePart>
+    </agent>
+    <dateIssued>[1959]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>80 p. illus. 24 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">PZ10.3.D24 Wo</classification>
+  <identifier type="lccn">60027652</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830721</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606160601.2</recordChangeDate>
+    <recordIdentifier>10300624</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>High citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bagley, Desmond,</namePart>
+    <namePart type="date">1923-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Garden City, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Doubleday</namePart>
+    </agent>
+    <dateIssued>1965</dateIssued>
+    <edition>[1st. ed.]</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>298 p. 22 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ4.B147 Hi</classification>
+  <classification authority="lcc">PR6052.A315</classification>
+  <identifier type="lccn">65011059</identifier>
+  <identifier type="oclc">1429546</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">750703</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608012903.1</recordChangeDate>
+    <recordIdentifier>7523907</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Citadel blues</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Akinlolu, Segun.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">novel</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nr</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Ikeja, Lagos, Nigeria</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Ottawa, Canada</placeTerm>
+    </place>
+    <agent>
+      <namePart>EniObanke Books</namePart>
+    </agent>
+    <dateIssued>2004</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>167 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Segun Akinlolu.</note>
+  <classification authority="lcc">PR9387.9.A389 C58 2004</classification>
+  <classification authority="ddc" edition="22">823/.92</classification>
+  <identifier type="isbn">0973427019</identifier>
+  <identifier type="isbn">9780973427011</identifier>
+  <identifier type="lccn">2004418647</identifier>
+  <identifier type="oclc">55661825</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OSU</recordContentSource>
+    <recordCreationDate encoding="marc">040825</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606211757.6</recordChangeDate>
+    <recordIdentifier>13698511</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>pensive citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Brombert, Victor,</namePart>
+    <namePart type="date">1923-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Wampole, Christy,</namePart>
+    <namePart type="date">1977-</namePart>
+    <role>
+      <roleTerm type="text">writer of foreword</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Essays.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Chicago :</placeTerm>
+    </place>
+    <agent>
+      <namePart>The University of Chicago Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiv, 158 pages ; 23 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Victor Brombert's title, borrowed from William Wordsworth's ingenious metaphor, "the pensive citadel," refers to the singular world of universities. In essays on the paradoxical nature of laughter, the art of rereading, Shakespeare, Montaigne (his model as essayist), and more, Brombert reflects on a lifetime of learning whose institutional supports have greatly changed since he began his university career in the 1950s. Yet, as Christy Wampole writes in her foreword, for all that has changed, so much of Brombert's long experience as a reader and teacher is richly familiar: "the angst of not doing enough during one's sabbatical, the stage fright before an important lecture, or the recurrent teaching-related nightmares. But also the good things: the joy of learning from one's students, of discovering something new each time you reread a book whose meanings you thought you'd depleted, or of realizing that you've changed the lives of many through your vocation." A veteran of D-Day and the Battle of the Bulge who witnessed history's worst nightmares first hand, Brombert nevertheless approaches literature with a lightness of spirit, making the case for intellectual mobility and an openness to change. Indeed, the central section of this deeply pleasurable book, entitled "The Ludic Mode," stresses the playful aspect of all serious commerce with ideas, of all good teaching and good learning"-- Provided by publisher.</abstract>
+  <tableOfContents type="Contents">In nostalgia. The pensive citadel; Between two worlds; What existentialism meant to us; Cleopatra at Yale; "Brombingo!" : learning from students -- The ludic mode. The paradox of laughter; In praise of jealousy?; On rereading -- The French connection. Lessons fo Montaigne; The audacities of Molie&#x300;re's Don Juan; The bitterness of Candide; Encounters with Monsieur Beyle; Baudelaire : visions of Paris; the year of the Eiffel Tower; Malraux and the world of violence -- The exit. The permanent sabbatical.</tableOfContents>
+  <note type="statement of responsibility">Victor Brombert ; foreword by Christy Wampole.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Brombert, Victor,</namePart>
+      <namePart type="date">1923-</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Literature teachers</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>French teachers</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Literary historians</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>College teachers</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>French literature</topic>
+    <topic>History and criticism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Literature</topic>
+    <topic>History and criticism</topic>
+  </subject>
+  <classification authority="lcc">PN75.B69 A3 2023</classification>
+  <classification authority="ddc" edition="24">388.408676</classification>
+  <identifier type="isbn">9780226828664</identifier>
+  <identifier type="isbn" invalid="yes">9780226828671</identifier>
+  <identifier type="lccn">2023004290</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">ICU/DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230201</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607120521.2</recordChangeDate>
+    <recordIdentifier>22952040</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Alien Citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hill, Douglas,</namePart>
+    <namePart type="date">1935-2007</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Atheneum</namePart>
+    </agent>
+    <dateIssued>1984</dateIssued>
+    <edition>1st American ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>124 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Finn, captured by the cruel Slavers at last, learns the truth about these alien rulers of Earth and the monstrous secret of the Citadel.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Douglas Hill.</note>
+  <note>"A Margaret K. McElderry book."</note>
+  <note>"Argo."</note>
+  <note>Third vol. of a trilogy of which the 1st is The huntsman and the 2nd, Warriors of the wasteland.</note>
+  <subject authority="lcshac">
+    <topic>Fantasy</topic>
+  </subject>
+  <classification authority="lcc">PZ7.H5493 Al 1984</classification>
+  <classification authority="ddc" edition="19">[Fic]</classification>
+  <identifier type="isbn">0689502818</identifier>
+  <identifier type="isbn">9780689502811</identifier>
+  <identifier type="lccn">83017142</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830729</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607172137.5</recordChangeDate>
+    <recordIdentifier>4714959</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>white citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Neider, Charles,</namePart>
+    <namePart type="date">1915-2001</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1954</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Twayne Publishers</namePart>
+    </agent>
+    <dateIssued>[1954]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>224 p. 23 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ4.N397 Wh</classification>
+  <classification authority="lcc">PS3564.E268</classification>
+  <identifier type="lccn">54007519</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830518</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608012221.9</recordChangeDate>
+    <recordIdentifier>7450237</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>silver citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Horowitz, Anthony,</namePart>
+    <namePart type="date">1955-</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcsh">Young adult fiction.</genre>
+  <genre authority="gsafd">Horror fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Berkley Books</namePart>
+    </agent>
+    <dateIssued>1986</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>150 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Anthony Horowitz.</note>
+  <note>"Pacer books for young adults."</note>
+  <subject authority="lcsh">
+    <topic>Twins</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">CPB Box no. 104 vol. 24</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Berkley Pacer fiction</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>A Berkley Pacer book</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>A Berkley book</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0425088901</identifier>
+  <identifier type="isbn">9780425088906</identifier>
+  <identifier type="lccn">2011489400</identifier>
+  <identifier type="oclc">14257874</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">IOS</recordContentSource>
+    <recordCreationDate encoding="marc">120315</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607045951.5</recordChangeDate>
+    <recordIdentifier>17211263</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Halifax Citadel</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cuthbertson, Brian,</namePart>
+    <namePart type="date">1936-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Beveridge, Julian.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026108">Guidebooks.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nsc</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Halifax, N.S</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Cincinnati, OH</placeTerm>
+    </place>
+    <agent>
+      <namePart>Formac Pub.</namePart>
+    </agent>
+    <agent>
+      <namePart>Distributed in the U.S. by Seven Hills Book Distributors</namePart>
+    </agent>
+    <dateIssued>2001</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>72 p. : ill. (some col.) ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Brian Cuthbertson ; photography by Julian Beveridge.</note>
+  <note>"Portrait of a military fortress"--Cover.</note>
+  <note>Includes index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-cn-ns</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Fortification</topic>
+    <geographic>Nova Scotia</geographic>
+    <geographic>Halifax</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Halifax Citadel (Halifax, N.S.)</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Halifax Citadel (Halifax, N.S.)</geographic>
+    <genre>Guidebooks</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Halifax (N.S.)</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Halifax (N.S.)</geographic>
+    <genre>Guidebooks</genre>
+  </subject>
+  <classification authority="lcc">F1039.5.H17 C88 2001</classification>
+  <classification authority="ddc" edition="21">971.6/225</classification>
+  <identifier type="isbn">0887805175</identifier>
+  <identifier type="isbn">9780887805172</identifier>
+  <identifier type="lccn">2001409887</identifier>
+  <identifier type="oclc">46703925</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">NLC</recordContentSource>
+    <recordCreationDate encoding="marc">010720</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606190105.1</recordChangeDate>
+    <recordIdentifier>12477747</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Citadel"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

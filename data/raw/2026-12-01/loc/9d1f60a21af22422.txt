@@ -1,0 +1,3925 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>164</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paper girls</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Comics (Graphic works)</genre>
+  <genre authority="fast">Science fiction comics.</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Science fiction comics.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2015</dateIssued>
+    <dateIssued encoding="marc" point="end">2019</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <frequency>Monthly (except none published March-May 2016, November 2016-January 2017, July-September 2017, January-May 2018, and September 2018-February 2019)</frequency>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Berkeley, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Image Comics, Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2015-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>30 numbers : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustration</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Color content">polychrome</form>
+  </physicalDescription>
+  <note type="date/sequential designation">Began with #1 (October 2015); ceased with no. 30 (July 2019).</note>
+  <note>Description based on: #1 (October 2015); title from indicia.</note>
+  <note>Latest issue consulted: #26 (March 2019).</note>
+  <subject authority="lcsh">
+    <topic>Papergirls</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Girls</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00942866">
+    <topic>Girls</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01052635">
+    <topic>Papergirls</topic>
+  </subject>
+  <classification authority="lcc">Comic Book 12814</classification>
+  <classification authority="ddc" edition="23">741.5</classification>
+  <identifier type="issn">2475-7969</identifier>
+  <identifier type="lccn">2017218528</identifier>
+  <identifier type="oclc">970661739</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170130</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260831104940.0</recordChangeDate>
+    <recordIdentifier>19471092</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paper girls</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Vaughan, Brian K.,</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Chiang, Cliff,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Wilson, Matthew,</namePart>
+    <namePart type="date">1981-</namePart>
+    <role>
+      <roleTerm type="text">colourist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Fletcher, Jared K.,</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Science fiction comics.</genre>
+  <genre authority="lcgft">Action and adventure comics.</genre>
+  <genre authority="lcgft">Coming-of-age comics.</genre>
+  <genre authority="lcgft">Graphic novels.</genre>
+  <genre authority="fast">Action and adventure comics.</genre>
+  <genre authority="fast">Comic books, strips, etc.</genre>
+  <genre authority="fast">Comics (Graphic works)</genre>
+  <genre authority="fast">Graphic novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2017</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>Deluxe edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Portland, OR :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Image Comics,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2017-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>volumes : chiefly illustrations (chiefly color) ; 28 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">In the early hours after Halloween of 1988, four 12-year-old newspaper delivery girls uncover the most important story of all time. Suburban drama and otherworldly mysteries collide in this critically acclaimed story about nostalgia, first jobs, and the last days of childhood.</abstract>
+  <targetAudience>Rated: T+/Teen plus.</targetAudience>
+  <note type="statement of responsibility">writer, Brian K. Vaughan ; artist, Cliff Chiang ; colors, Matt Wilson ; letters, Jared K. Fletcher.</note>
+  <note>Book one: "Originally published in single magazine form as Paper Girls #1-10"--Title page verso.</note>
+  <note>Book two: "Originally published in single magazine form as Paper Girls #11-20"--Title page verso.</note>
+  <note>Book three: "Originally published in single magazine form as Paper Girls #21-30"--Title page verso.</note>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01151176">
+    <topic>Time travel</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00869145">
+    <topic>Comic books, strips, etc</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01052635">
+    <topic>Papergirls</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01204155">
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">PN6728.P36 V39 2017</classification>
+  <classification authority="ddc" edition="23">741.5/973</classification>
+  <identifier type="isbn">9781534303348</identifier>
+  <identifier type="isbn">1534303340</identifier>
+  <identifier type="isbn">9781534310612</identifier>
+  <identifier type="isbn">1534310614</identifier>
+  <identifier type="isbn">9781534316485</identifier>
+  <identifier type="isbn">1534316485</identifier>
+  <identifier type="lccn">2018295037</identifier>
+  <identifier type="oclc">990027842</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">180404</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607085713.9</recordChangeDate>
+    <recordIdentifier>20431891</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paper Girls</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Vaughan, Brian K 4e author.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Berkeley, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Image Comics,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged)  ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Brian K. Vaughan, Cliff Chiang.</note>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Volume 1</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781534332362</identifier>
+  <identifier type="lccn">2025487319</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260127</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260127204643.9</recordChangeDate>
+    <recordIdentifier>in00024426479</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paper girls</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Vaughan, Brian K.,</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Chiang, Cliff,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Wilson, Matthew,</namePart>
+    <namePart type="date">1981-</namePart>
+    <role>
+      <roleTerm type="text">colourist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Fletcher, Jared K.,</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="Library of Congress Subject Headings">Comic books, strips, etc.</genre>
+  <genre authority="Source not specified">Graphic novels-United States.</genre>
+  <genre authority="Source not specified">Young adult fiction.</genre>
+  <genre authority="fast">Comics (Graphic works)</genre>
+  <genre authority="fast">Comic books, strips, etc.</genre>
+  <genre authority="fast">Graphic novels.</genre>
+  <genre authority="fast">Paranormal comics.</genre>
+  <genre authority="fast">Science fiction comics.</genre>
+  <genre authority="lcgft">Graphic novels.</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Science fiction comics.</genre>
+  <genre authority="lcgft">Paranormal comics.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2016</dateIssued>
+    <dateIssued encoding="marc" point="end">2019</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Berkeley, CA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Image Comics,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2016-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>6 volumes (unpaged) : chiefly color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"In the early hours after Halloween of 1988, four 12-year-old newspaper delivery girls uncover the most important story of all time. Suburban drama and supernatural mysteries collide in this smash-hit series about nostalgia, first jobs, and the last days of childhood"--Back cover.</abstract>
+  <tableOfContents type="Contents">v. 1. Nos. 1-5 -- v. 2. Nos. 6-10 -- v. 3. Nos. 11-15 -- v. 4. Nos. 16-20 -- v. 5. Nos. 21-25 -- v. 6. Nos. 26-30.</tableOfContents>
+  <targetAudience displayLabel="Audience">Rated T+, teen plus.</targetAudience>
+  <note type="statement of responsibility">Brian K. Vaughan, writer ; Cliff Chiang, artist ; Matt Wilson, colors ; Jared K. Fletcher, letters.</note>
+  <note>Volumes 3-5 published by Image Comics in Portland, OR</note>
+  <note>"Originally published in single magazine form as Paper Girls"--Title page verso.</note>
+  <note>Texas Maverick Graphic Novels Reading List, 2017.</note>
+  <note>Volume 1.</note>
+  <subject authority="bisacsh">
+    <topic>FICTION / Science Fiction</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01052635">
+    <topic>Papergirls</topic>
+  </subject>
+  <classification authority="lcc">PN6728.P36 V38 2016</classification>
+  <classification authority="ddc" edition="23">741.5973</classification>
+  <identifier type="isbn">9781632156747</identifier>
+  <identifier type="isbn">1632156741</identifier>
+  <identifier type="isbn">9781632158956</identifier>
+  <identifier type="isbn">1632158957</identifier>
+  <identifier type="isbn">9781534302235</identifier>
+  <identifier type="isbn">1534302239</identifier>
+  <identifier type="isbn">9781534305106</identifier>
+  <identifier type="isbn">1534305106</identifier>
+  <identifier type="isbn">9781534308671</identifier>
+  <identifier type="isbn">1534308679</identifier>
+  <identifier type="isbn">9781534313248</identifier>
+  <identifier type="isbn">1534313249</identifier>
+  <identifier type="lccn">2017299405</identifier>
+  <identifier type="oclc">945699780</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">ON8</recordContentSource>
+    <recordCreationDate encoding="marc">171024</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607082921.0</recordChangeDate>
+    <recordIdentifier>20089077</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paper Girls</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Vaughan, Brian, K.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Portland, OR :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Image Comics,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : color illustrations ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Brian K. Vaughan, Cliff Chiang.</note>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Volime 2</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781534332782</identifier>
+  <identifier type="lccn">2026374717</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">261020</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20261020135115.2</recordChangeDate>
+    <recordIdentifier>in00024929291</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Image firsts</title>
+    <partName>Paper girls</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Paper girls</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Vaughan, Brian K.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Chiang, Cliff,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Wilson, Matthew,</namePart>
+    <namePart type="date">1981-</namePart>
+    <role>
+      <roleTerm type="text">colorist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Fletcher, Jared K.,</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Science fiction comics.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2022</dateIssued>
+    <dateIssued encoding="marc" point="end">2022</dateIssued>
+    <issuance>serial</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Portland, OR :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Image Comics, Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2022.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 number : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <note type="date/sequential designation">Began and ceased with: #1 (May 2022).</note>
+  <note>Brian K. Vaughan, writer ; Cliff Chang, artist ; Matt Wilson, colors ; Jared K. Fletcher, letter + design.</note>
+  <note>"In the early hours after Halloween of 1988, four 12-year-old newspaper delivery girls uncover the most important story of all time. Stand By Me meets War of the Worlds in this mysterious young adult adventure."--Publisher's description, publisher's website, last viewed June 12, 2026.</note>
+  <note>Published as a one-shot.</note>
+  <note>Description based on: #1 (May 2022); title from indicia.</note>
+  <note>Latest issue consulted: #1 (May 2022).</note>
+  <subject authority="lcsh">
+    <topic>Papergirls</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Preteen girls</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Time travel</topic>
+  </subject>
+  <classification authority="lcc">Comic Book 24578</classification>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260612</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260612160739.5</recordChangeDate>
+    <recordIdentifier>in00024773151</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Girls' friendly magazine.  A paper for all girls</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Girls' friendly society in America</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Completely irregular</frequency>
+    <frequency>Unknown</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+  </physicalDescription>
+  <identifier type="lccn">ca 10002704</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">911122</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606162812.4</recordChangeDate>
+    <recordIdentifier>10534956</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Queen's gardens</title>
+    <subTitle>a paper for girls</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Presbyterian Church in the U.S.A.</namePart>
+    <namePart>Board of Christian Education.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">inu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1915</dateIssued>
+    <dateIssued encoding="marc" point="end">uuuu</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Weekly</frequency>
+    <place>
+      <placeTerm type="text">Crawfordsville, Ind</placeTerm>
+    </place>
+    <agent>
+      <namePart>Publication Dept. of the Board of Christian Education of the Presbyterian Church in the U.S.A.</namePart>
+    </agent>
+    <frequency>Weekly</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <extent>v. : ill. ; 40 cm.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustration</form>
+  </physicalDescription>
+  <note type="date/sequential designation">Began in 1915. Cf. National union catalog.</note>
+  <note>Published by the Presbyterian Board of Publication and Sabbath School Work, Jan. 1915-July 1923; by the Publication Dept. of the Board of Christian Education of the Presbyterian Church in the U.S.A., Aug. 1923-</note>
+  <note>Description based on: Vol. 20, no. 40 (Oct. 6, 1934); title from caption.</note>
+  <note>Latest issue consulted: Vol. 20, no. 52 (Dec. 29, 1934).</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <classification authority="lcc">AP201 .Q4</classification>
+  <identifier type="lccn">35016121</identifier>
+  <identifier type="lccn" invalid="yes">sn 91037470</identifier>
+  <identifier type="oclc">24649587</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">PIT</recordContentSource>
+    <recordCreationDate encoding="marc">911030</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20261115105311.1</recordChangeDate>
+    <recordIdentifier>11139510</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Portal</title>
+    <subTitle>a paper for girls</subTitle>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ohu</placeTerm>
+    </place>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Annual</frequency>
+    <place>
+      <placeTerm type="text">Cincinnati</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Methodist book concern</namePart>
+    </agent>
+    <dateIssued>19 ]</dateIssued>
+    <frequency>Weekly</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v. illus. 34 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Methodist Episcopal Church</namePart>
+    </name>
+    <genre>Periodicals</genre>
+  </subject>
+  <classification authority="lcc">AP201 .P65</classification>
+  <identifier type="lccn">unk82085350</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830309</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608043756.3</recordChangeDate>
+    <recordIdentifier>9547053</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>paper girls show origami craft book</title>
+    <subTitle>21 paper folding creations</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Origami craft book</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/sti" authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <copyrightDate encoding="marc">2024</copyrightDate>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Mount Joy, PA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Happy Fox Books, an imprint of Fox Chapel Publishing Company, Inc,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2024]</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>312 pages color illustrations 26 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustrations</form>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh2008108718">
+    <topic>Origami</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Origami</topic>
+    <genre>Handbooks, manuals, etc</genre>
+  </subject>
+  <classification authority="lcc">TT872.5 .P36 2024</classification>
+  <classification authority="ddc" edition="23">736.982</classification>
+  <identifier type="isbn">9781641243483</identifier>
+  <identifier type="isbn">1641243481</identifier>
+  <identifier type="lccn">2024393425</identifier>
+  <identifier type="oclc">1428319697</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">BIB</recordContentSource>
+    <recordCreationDate encoding="marc">253009</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250930124439.0</recordChangeDate>
+    <recordIdentifier>in00024336185</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>In a paper suit</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Knoxville Girls (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2001</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Burbank, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>In the Red</namePart>
+    </agent>
+    <dateIssued>p2001</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital, stereo. ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Any reason to celebrate -- (Any other) loving cup -- Oh, baby, what you gonna do now? -- Sophisticated boom boom -- In a paper suit -- Baby wedding bell blues -- That's alright with me -- 'Neath a cold gray tomb of stone -- 50 feet high, 50 feet down -- One last thing -- Butcher knife -- Drop dead gorgeous -- My new dinner -- By the lonesome river -- 5:28.</tableOfContents>
+  <note type="statement of responsibility">Knoxville Girls.</note>
+  <note>Country rock music.</note>
+  <note>Compact disc.</note>
+  <note type="performers">Knoxville Girls : (Bob Bert, drums, percussion ; Jerry Teel, vocals, guitar, blues harmonica ; Barry London, organ, piano, jaws harp ; Kid Congo Powers, guitar, vocals ; Jack Martin, guitar.)</note>
+  <note type="venue">Recorded at Jolly Roger, summer 2000.</note>
+  <subject authority="lcsh">
+    <topic>Country rock music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <classification authority="lcc">SDB 68490</classification>
+  <identifier type="lccn">2008646831</identifier>
+  <identifier type="issue number">ITR 075 In the Red</identifier>
+  <identifier type="oclc">62775989</identifier>
+  <identifier type="upc">759718507522</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">ZAB</recordContentSource>
+    <recordCreationDate encoding="marc">080201</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607023141.2</recordChangeDate>
+    <recordIdentifier>15164654</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Girls of paper and fire</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title:">
+    <title>James Patterson presents</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ngan, Natasha,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Hiroto, Alison,</namePart>
+    <role>
+      <roleTerm type="text">narrator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Patterson, James,</namePart>
+    <namePart type="date">1947-</namePart>
+    <role>
+      <roleTerm type="text">presenter</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-nonmusical</typeOfResource>
+  <genre authority="marcgt">fiction</genre>
+  <genre authority="rdacontent">spoken word</genre>
+  <genre authority="Library of Congress Subject Headings">Young Adult fiction.</genre>
+  <genre authority="Source not specified">Young Adult.</genre>
+  <genre authority="fast">Audiobooks.</genre>
+  <genre authority="fast">Fantasy fiction.</genre>
+  <genre authority="fast">Fiction.</genre>
+  <genre authority="fast">Young adult works.</genre>
+  <genre authority="gsafd">Fantasy fiction-Sound recordings.</genre>
+  <genre authority="lcgft">Audiobooks.</genre>
+  <genre authority="lcgft">Fantasy fiction.</genre>
+  <genre authority="rvmgf">Livres audio.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <copyrightDate encoding="marc">2018</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>Unabridged.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hachette Audio,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2018]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>12 audio discs (14 hr., 30 min.) : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">1.4 m/s</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <abstract type="Summary">Each year, eight beautiful girls are chosen as Paper Girls to serve the king. It's the highest honor they could hope for, and the cruelest. But this year, there's a ninth girl. Instead of paper, she's made of fire. Lei isn't content to watch her fate consume her. Instead, she does the unthinkable, she falls in love. Her forbidden romance becomes enmeshed with an explosive plot and Lei must decide just how far she's willing to go for justice and revenge.</abstract>
+  <targetAudience displayLabel="Interest age level">15 &amp; up.</targetAudience>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">Natasha Ngan.</note>
+  <note>Title from container.</note>
+  <note type="performers">Read by Allison Hiroto.</note>
+  <subject authority="lcsh">
+    <topic>Lesbians</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Courtesans</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Social classes</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Kings and rulers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Revolutions</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Young adult fiction</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Teenagers</topic>
+    <topic>Sexual behavior</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Courtesans</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Social classes</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Kings, queens, rulers, etc</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Revolutions</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Imaginary creatures</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Fantasy</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Lesbiennes</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Courtisanes</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Classes sociales</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Rois et souverains</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Re&#x301;volutions</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Roman pour jeunes adultes</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Adolescents</topic>
+    <topic>Sexualite&#x301;</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>YOUNG ADULT FICTION</topic>
+    <topic>Romance</topic>
+    <topic>LGBT</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>YOUNG ADULT FICTION</topic>
+    <topic>Fantasy</topic>
+    <topic>Epic</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>YOUNG ADULT FICTION</topic>
+    <topic>Fantasy</topic>
+    <topic>Dark Fantasy</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>YOUNG ADULT FICTION</topic>
+    <topic>Animals</topic>
+    <topic>Mythical Creatures</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>YOUNG ADULT FICTION</topic>
+    <topic>Legends, Myths, Fables</topic>
+    <topic>General</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01183080">
+    <topic>Young adult fiction</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01145644">
+    <topic>Teenagers</topic>
+    <topic>Sexual behavior</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00996540">
+    <topic>Lesbians</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00881707">
+    <topic>Courtesans</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00987694">
+    <topic>Kings and rulers</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01096737">
+    <topic>Revolutions</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01122346">
+    <topic>Social classes</topic>
+  </subject>
+  <classification authority="lcc">SDD 67407</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <identifier type="isbn">9781478992691</identifier>
+  <identifier type="isbn">1478992697</identifier>
+  <identifier type="isbn">9781549176357</identifier>
+  <identifier type="isbn">1549176358</identifier>
+  <identifier type="lccn">2023623228</identifier>
+  <identifier type="issue number">2-X9269 Hachette Audio</identifier>
+  <identifier type="oclc">1056158037</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">TEFMT</recordContentSource>
+    <recordCreationDate encoding="marc">230626</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607122434.0</recordChangeDate>
+    <recordIdentifier>23200357</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paper girls</title>
+    <subTitle>the complete story</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Vaughan, Brian K.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Chiang, Cliff,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Wilson, Matthew,</namePart>
+    <namePart type="date">1981-</namePart>
+    <role>
+      <roleTerm type="text">colorist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Fletcher, Jared K.,</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Time-travel comics.</genre>
+  <genre authority="fast">Science fiction comics.</genre>
+  <genre authority="fast">Graphic novels.</genre>
+  <genre authority="fast">Comics (Graphic works)</genre>
+  <genre authority="fast">Action and adventure comics.</genre>
+  <genre authority="lcgft">Time-travel comics.</genre>
+  <genre authority="lcgft">Science fiction comics.</genre>
+  <genre authority="lcgft">Action and adventure comics.</genre>
+  <genre authority="lcgft">Graphic novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Portland, OR :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Image Comics,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2022]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : chiefly color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Four twelve-year-old newspaper delivery girls from the year 1988 uncover the most important story of all time. Suburban drama and otherworldly mysteries collide in this critically acclaimed series about nostalgia, first jobs, and the last days of childhood."--Publisher's website.</abstract>
+  <note type="statement of responsibility">Brian K. Vaughan, writer ; Cliff Chiang, artist ; Matt Wilson, colors ; Jared K. Fletcher, letters.</note>
+  <note>"Contains material originally published in single magazine form as Paper Girls #1-30" -- Title page verso.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Erin</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Vaughan)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>KJ</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Vaughan)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Mac</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Vaughan)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Tiffany</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Vaughan)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Time travel</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Papergirls</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01151176">
+    <topic>Time travel</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01052635">
+    <topic>Papergirls</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00869145">
+    <topic>Comic books, strips, etc</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01108613">
+    <topic>Science fiction comic books, strips, etc</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01204155">
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">PN6728.P36 V46 2022</classification>
+  <classification authority="ddc" edition="23/eng/20230614">741.5/973</classification>
+  <identifier type="isbn">9781534319998</identifier>
+  <identifier type="isbn">1534319999</identifier>
+  <identifier type="lccn">2022279932</identifier>
+  <identifier type="oclc">1248692506</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">230327</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607121119.6</recordChangeDate>
+    <recordIdentifier>23035359</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Girls of paper and fire</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ngan, Natasha,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York : Boston :</placeTerm>
+    </place>
+    <agent>
+      <namePart>JIMMY Patterson Books, Little, Brown and Company,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2018.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>385 pages ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">When Lei, seventeen, is stolen from her home to become one of nine Paper Girls, the Demon King's concubines, she proves to be more fire than paper.</abstract>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">Natasha Ngan ; foreword by James Patterson.</note>
+  <subject authority="lcshac">
+    <topic>Courtesans</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Social classes</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Kings, queens, rulers, etc</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Revolutions</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Imaginary creatures</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Fantasy</topic>
+  </subject>
+  <classification authority="lcc">PZ7.N48845 Gir 2018</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <identifier type="isbn">9780316561365</identifier>
+  <identifier type="isbn">9780316530408</identifier>
+  <identifier type="isbn">9780316453523</identifier>
+  <identifier type="isbn">9780316452205</identifier>
+  <identifier type="isbn">9780316561358</identifier>
+  <identifier type="lccn">2018024788</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180629</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607090612.1</recordChangeDate>
+    <recordIdentifier>20562963</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>100 girls on cheap paper</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>One hundred girls on cheap paper</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Berning, Tina.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Seidel, Claudia.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">San Francisco</placeTerm>
+    </place>
+    <agent>
+      <namePart>Chronicle Books</namePart>
+    </agent>
+    <dateIssued>2009</dateIssued>
+    <edition>1st Chronicle Books LLC ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : ill. (chiefly col.) ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">drawings by Tina Berning ; introduction by Claudia Seidel.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Berning, Tina.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women in art</topic>
+  </subject>
+  <classification authority="lcc">N6888.B462182 A4 2009</classification>
+  <classification authority="ddc" edition="22">741.973</classification>
+  <identifier type="isbn">9780811867191</identifier>
+  <identifier type="isbn">0811867196</identifier>
+  <identifier type="lccn">2009075157</identifier>
+  <identifier type="oclc">318057927</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1010/2009075157-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1010/2009075157-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">090402</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607031038.7</recordChangeDate>
+    <recordIdentifier>15683893</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Girls of the paper mills, Appleton, Wis</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Detroit Publishing Co.,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Dry plate negatives.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1880</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[between 1880 and 1899]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">photonegative</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 negative : glass ; 8 x 10 in.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Date based on Detroit, Catalogue F (1899).</note>
+  <note>"477" on negative.</note>
+  <note>Detroit Publishing Co. no. 04784.</note>
+  <note type="acquisition">Gift; State Historical Society of Colorado; 1949.</note>
+  <subject authority="lctgm">
+    <topic>Railroads</topic>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Women</topic>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Employment</topic>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Paper industry</topic>
+  </subject>
+  <subject>
+    <hierarchicalGeographic>
+      <country>United States</country>
+      <state>Wisconsin</state>
+      <city>Appleton</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">LC-D4-4784</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original" usage="primary display">http://hdl.loc.gov/loc.pnp/det.4a04224</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Detroit Publishing Company photograph collection (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC)   93845504</identifier>
+  </relatedItem>
+  <identifier type="lccn">2016797797</identifier>
+  <identifier type="stock number">LC-DIG-det-4a04224 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/det.4a04224</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">940101</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607082952.7</recordChangeDate>
+    <recordIdentifier>20093888</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Junior Catholic messenger</title>
+    <subTitle>a ... paper for boys and girls</subTitle>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Completely irregular</frequency>
+    <place>
+      <placeTerm type="text">Dayton, Ohio</placeTerm>
+    </place>
+    <agent>
+      <namePart>G.A. Pflaum]</namePart>
+    </agent>
+    <dateIssued>1941-</dateIssued>
+    <frequency>Unknown</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v. illus. 24-30 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Catholic Church</namePart>
+    </name>
+    <genre>Periodicals</genre>
+  </subject>
+  <classification authority="lcc">BX2370 .J8</classification>
+  <identifier type="lccn">45042554</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">920414</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606164903.1</recordChangeDate>
+    <recordIdentifier>10969739</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>ugly-girl papers</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Power, S. D. (Susan Dunning)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Harper &amp; brothers</namePart>
+    </agent>
+    <dateIssued>1875</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 p.l., vii, [1] 283 p. 17 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Beauty, Personal</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Hygiene</topic>
+  </subject>
+  <classification authority="lcc">RA778 .P8</classification>
+  <identifier type="lccn">06029622</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830624</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606154429.1</recordChangeDate>
+    <recordIdentifier>10082064</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Girl's own paper</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1880</dateIssued>
+    <dateIssued encoding="marc" point="end">1908</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Weekly</frequency>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Printed by W. Clowes and sons, limited]</namePart>
+    </agent>
+    <dateIssued>18</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v. illus., plates (partly col.) ports. (partly col.) 29 cm.</extent>
+  </physicalDescription>
+  <note>Serial.</note>
+  <classification authority="lcc">AP201 .G46</classification>
+  <identifier type="lccn">ca 07001945</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821218</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607233840.5</recordChangeDate>
+    <recordIdentifier>6337347</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>ugly-girl papers</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Power, S. D. (Susan Dunning)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Harper &amp; brothers</namePart>
+    </agent>
+    <dateIssued>1877</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 p.l., vii, [9]-283 p. 17 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Women</topic>
+    <topic>Health and hygiene</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Beauty, Personal</topic>
+  </subject>
+  <classification authority="lcc">RA778 .P88</classification>
+  <identifier type="lccn">06017708</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830624</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607225456.4</recordChangeDate>
+    <recordIdentifier>5866599</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Girl's own paper</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Girl's own annual</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Periodicals.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1880</dateIssued>
+    <dateIssued encoding="marc" point="end">1908</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Weekly</frequency>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>"The Leisure Hour" Office</namePart>
+    </agent>
+    <dateIssued>1880-1908</dateIssued>
+    <frequency>Weekly</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">microfilm</form>
+    <form authority="marccategory">microform</form>
+    <form authority="marcsmd">microfilm reel</form>
+    <form type="media" authority="rdamedia">microform</form>
+    <form type="carrier" authority="rdacarrier">microfilm reel</form>
+    <extent>29 volumes : illustrations (some color) ; 27 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustration</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Color content">polychrome</form>
+  </physicalDescription>
+  <note type="date/sequential designation">Vol. 1, no. 1 (Jan. 3, 1880)-v. 29, no. 1499 (Sept. 26, 1908).</note>
+  <note type="reproduction">Microfilm. v.3:no. 103;v.21-25 (1889-1904):[Gaps] Washington, D.C. : Library of Congress Preservation Microfilming Program : Available from Library of Congress Photoduplication Service. microfilm reels ; 35 mm.</note>
+  <subject authority="lcsh">
+    <topic>Children's literature</topic>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01759351">
+    <topic>Children's literature</topic>
+  </subject>
+  <classification authority="lcc">Microfilm (o) 82/5026</classification>
+  <relatedItem type="otherFormat">
+    <identifier type="local">(OCoLC)8182908</identifier>
+  </relatedItem>
+  <relatedItem type="succeeding">
+    <titleInfo>
+      <title>Girl's own paper and woman's magazine</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">sf 85009973</identifier>
+  <identifier type="oclc">12562822</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850916</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260828104906.7</recordChangeDate>
+    <recordIdentifier>11293770</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>New guide, paper for young people--boys &amp; girls</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Wilbur, Charles E., </namePart>
+    <role>
+      <roleTerm type="text">ed</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Annual</frequency>
+    <place>
+      <placeTerm type="text">Pittsburg, Pa</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">and Baltimore, Md</placeTerm>
+    </place>
+    <agent>
+      <namePart>Methodist Protestant board of publication</namePart>
+    </agent>
+    <dateIssued>[n.d.]</dateIssued>
+    <frequency>Unknown</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v. illus. 41 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">AP201 .N6</classification>
+  <identifier type="lccn">ca 08003099</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830331</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608010607.8</recordChangeDate>
+    <recordIdentifier>7278383</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Little Christian, a Sunday-school paper for boys and girls</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Completely irregular</frequency>
+    <frequency>Unknown</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+  </physicalDescription>
+  <identifier type="lccn">10026187</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">920514</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606162813.7</recordChangeDate>
+    <recordIdentifier>10535253</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Little Christian</title>
+    <subTitle>a Sunday-school paper for boys and girls</subTitle>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>Bost. 1871</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v. cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">BV4560 .L5</classification>
+  <identifier type="lccn">unk82057258</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821203</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607233219.6</recordChangeDate>
+    <recordIdentifier>6266841</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>[Girl paper doll]</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Eames, Ray,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Paper dolls-1930-1960.</genre>
+  <originInfo>
+    <dateIssued encoding="marc">1930</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[between 1930 and 1952]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">drawing</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 item : paper doll.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">Publication may be restricted. For information see "The Work of Charles and Ray Eames" (http://lcweb.loc.gov/rr/print/res/069_eame.html)</accessCondition>
+  <note>Title devised by Library staff.</note>
+  <note type="exhibitions">Exhibited: Charles and Ray Eames.</note>
+  <note>Forms part of the collection known as the "Work of Charles and Ray Eames."</note>
+  <subject authority="lctgm">
+    <topic>Girls</topic>
+    <temporal>1930-1960</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Children</topic>
+    <topic>Clothing &amp; dress</topic>
+    <temporal>1930-1960</temporal>
+  </subject>
+  <classification authority="lcc">LOT 13239-1, no. 245</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original" usage="primary display">http://hdl.loc.gov/loc.pnp/ppmsca.06034</url>
+  </location>
+  <identifier type="lccn">2004675262</identifier>
+  <identifier type="stock number">LC-DIG-ppmsca-06034 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/ppmsca.06034</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">040812</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606211620.8</recordChangeDate>
+    <recordIdentifier>13685996</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>paper mill girl</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Young, Glenda,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Fiction.</genre>
+  <genre authority="fast">Historical fiction.</genre>
+  <genre authority="lcgft">Historical fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Headline,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2021.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>356 pages : maps ; 20 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Seventeen-year-old Ruth Hardy works long hours at Grange Paper Works, with her younger sister Bea, and spends her free time caring for their ailing parents. Their meagre income barely covers their needs, so when Bea reveals that she is pregnant out of wedlock, Ruth knows even tougher times are ahead. Ruth's hard work at the mill does not go unnoticed and it looks as though luck might turn when she's promoted. But when the arrival of Bea's baby girl ends in tragedy, Ruth is left with no choice but to bring up her niece herself. However, news of Ruth's plan brings a threatening menace close. Although Ruth's friendship with the girls at the mill, and the company of charming railway man, Mick Carson, sustain her, ultimately Ruth bears the responsibility for keeping her family safe. Will she ever find happiness of her own?</abstract>
+  <note type="statement of responsibility">Glenda Young.</note>
+  <subject authority="lcsh">
+    <topic>Young women</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Families</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Pregnancy</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Jeunes femmes</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Familles</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Grossesse</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01183301">
+    <topic>Young women</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01075102">
+    <topic>Pregnancy</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01728849">
+    <topic>Families</topic>
+  </subject>
+  <classification authority="lcc">PR6125.O856 P37 2021</classification>
+  <classification authority="ddc" edition="23">823.92</classification>
+  <identifier type="isbn">9781472268563</identifier>
+  <identifier type="isbn">1472268563</identifier>
+  <identifier type="lccn">2023287981</identifier>
+  <identifier type="oclc">1233311979</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UKMGB</recordContentSource>
+    <recordCreationDate encoding="marc">230911</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607123252.6</recordChangeDate>
+    <recordIdentifier>23313823</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>pretty girl papers</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Walker, Emma Elizabeth,</namePart>
+    <namePart type="date">1864-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown, and company</namePart>
+    </agent>
+    <dateIssued>1910</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 306 p. 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Emma E. Walker, M.D.</note>
+  <note type="additional physical form">Also available in digital form.</note>
+  <subject authority="lcsh">
+    <topic>Beauty, Personal</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Toilets</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women</topic>
+    <topic>Health and hygiene</topic>
+  </subject>
+  <classification authority="lcc">RA778 .W2</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.gdc/scd0001.00221692846</url>
+  </location>
+  <identifier type="lccn">10023407</identifier>
+  <identifier type="oclc">2168686</identifier>
+  <identifier type="hdl">hdl:loc.gdc/scd0001.00221692846</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">760511</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608023413.5</recordChangeDate>
+    <recordIdentifier>8224418</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>girl from the papers</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wright, Jennifer L.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Christian fiction.</genre>
+  <genre authority="Library of Congress Subject Headings">Historical fiction.</genre>
+  <genre authority="fast">Christian fiction</genre>
+  <genre authority="fast">Fiction</genre>
+  <genre authority="fast">Historical fiction</genre>
+  <genre authority="gsafd">Christian fiction.</genre>
+  <genre authority="lcgft">Christian fiction.</genre>
+  <genre authority="lcgft">Historical fiction.</genre>
+  <genre authority="lcgft">Novels.</genre>
+  <genre authority="rvmgf">Romans chr&#xE9;tiens.</genre>
+  <genre authority="rvmgf">Romans.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Carol Stream, Illinois :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Tyndale House Publishers,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2023]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (365 pages)</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Beatrice Carraway has dreams. Although she's aged out of the childhood pageant circuit, she's intent on carrying her talents all the way to the big screen--if only she can escape the poverty of West Dallas first. But as the Great Depression drags the working class further and further under, Beatrice struggles just to keep herself, her mother, and her younger sister afloat. After a string of failed auditions, she feels defeated. And then in walks Jack Turner. Though Beatrice is determined to pull herself up by her bootstraps, Jack has decided on a different path out of the gutters. It isn't long before Beatrice is swept into an exciting and glamorous life of crime beside the man she loves. Keeping one step ahead of the law, she sees her dreams of fame come true when her name and picture are plastered in newspapers across the country. Yet as their infamy grows, the distance between them widens. While Jack begins seeking bigger payouts and publicity, Beatrice starts to long for a safe, quiet life and something deeper to fill the emptiness in her soul. But when the danger of Jack's schemes ratchets up, Beatrice fears her dreams--and her future--will end up going down in a hail of bullets"-- Provided by publisher</abstract>
+  <note type="statement of responsibility">Jennifer L. Wright.</note>
+  <note>Includes discussion questions (pages 361-362).</note>
+  <note>"Inspired by one of America's most notorious couples, Bonnie and Clyde."</note>
+  <note>Description based on print version record; resource not viewed.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="fast">
+    <temporal>1929</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Man-woman relationships</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Criminals</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Fame</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Depressions</topic>
+    <temporal>1929</temporal>
+    <geographic>United States</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Christian life</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Relations entre hommes et femmes</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Criminels</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Renomm&#xE9;e</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Crises &#xE9;conomiques</topic>
+    <temporal>1929</temporal>
+    <geographic>&#xC9;tats-Unis</geographic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Vie chr&#xE9;tienne</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="fast">
+    <topic>Criminals</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Depressions</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Man-woman relationships</topic>
+  </subject>
+  <subject authority="fast">
+    <geographic>Texas</geographic>
+  </subject>
+  <classification authority="lcc">PS3623.R5396</classification>
+  <classification authority="ddc" edition="23/eng/20220919">813/.6</classification>
+  <relatedItem type="otherFormat" otherType="Print Version:" displayLabel="Print Version:">
+    <titleInfo>
+      <title>The girl from the papers</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Carol Stream, Illinois : Tyndale House Publishers, [2023]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781496477569</identifier>
+    <identifier type="local">(DLC) 2024443796</identifier>
+  </relatedItem>
+  <identifier type="isbn">9781496477590</identifier>
+  <identifier type="isbn" invalid="yes">9781496477569</identifier>
+  <identifier type="isbn" invalid="yes">1496477561</identifier>
+  <identifier type="isbn" invalid="yes">149647757X</identifier>
+  <identifier type="isbn" invalid="yes">9781496477576</identifier>
+  <identifier type="lccn">2026670372</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260908</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20261007133328.5</recordChangeDate>
+    <recordIdentifier>in00024896010</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>paper girl of Paris</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Taylor, Jordyn,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">War fiction.</genre>
+  <genre authority="fast">Romance fiction.</genre>
+  <genre authority="fast">Fiction.</genre>
+  <genre authority="fast">Historical fiction.</genre>
+  <genre authority="fast">History.</genre>
+  <genre authority="fast">Young adult works.</genre>
+  <genre authority="gsafd">Historical fiction.</genre>
+  <genre authority="lcgft">Historical fiction.</genre>
+  <genre authority="lcgft">War fiction.</genre>
+  <genre authority="lcgft">Romance fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <copyrightDate encoding="marc">2020</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>HarperTeen, an imprint of HarperCollinsPublishers,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2020]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>359 pages ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Sixteen-year-old Alice is spending the summer in Paris, but she isn't there for pastries and walks along the Seine. When her grandmother passed away two months ago, she left Alice an apartment in France that no one knew existed. An apartment that has been locked for more than seventy years. Alice is determined to find out why the apartment was abandoned and why her grandmother never once mentioned the family she left behind when she moved to America after World War II. With the help of Paul, a charming Parisian student, she sets out to uncover the truth. However, the more time she spends digging through the mysteries of the past, the more she realizes there are secrets in the present that her family is still refusing to talk about. Then, sixteen-year-old Adalyn doesn't recognize Paris anymore. Everywhere she looks, there are Nazis, and every day brings a new horror of life under the occupation. When she meets Luc, the dashing and enigmatic leader of a resistance group, Adalyn feels she finally has a chance to fight back. But keeping up the appearance of being a much-admired socialite while working to undermine the Nazis is more complicated than she could have imagined. As the war goes on, Adalyn finds herself having to make more and more compromises--to her safety, to her reputation, and to her relationships with the people she loves the most.</abstract>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">Jordyn Taylor.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-fr---</geographicCode>
+  </subject>
+  <subject authority="fast">
+    <temporal>1939-1945</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Teenage girls</topic>
+    <geographic>France</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Inheritance and succession</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Apartments</topic>
+    <geographic>France</geographic>
+    <geographic>Paris</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Family secrets</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>World War, 1939-1945</topic>
+    <topic>Underground movements</topic>
+    <geographic>France</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Inheritance and succession</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>World War, 1939-1945</topic>
+    <topic>Underground movements</topic>
+    <geographic>France</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Family secrets</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Grandmothers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>YOUNG ADULT FICTION</topic>
+    <topic>Romance</topic>
+    <topic>General</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>YOUNG ADULT FICTION</topic>
+    <topic>Social Themes</topic>
+    <topic>New Experience</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>YOUNG ADULT FICTION</topic>
+    <topic>Family</topic>
+    <topic>Multigenerational</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00811207">
+    <topic>Apartments</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01737651">
+    <topic>Family secrets</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00973371">
+    <topic>Inheritance and succession</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01145412">
+    <topic>Teenage girls</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01355184">
+    <topic>Underground movements, War</topic>
+  </subject>
+  <subject authority="sears">
+    <topic>Teenagers</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="sears">
+    <topic>Inheritance and succession</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="sears">
+    <topic>Apartments</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="sears">
+    <topic>World War, 1939-1945</topic>
+    <topic>Underground movements</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="sears">
+    <topic>Grandmothers</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="sears">
+    <topic>Teenagers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="sears">
+    <topic>Inheritance and succession</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="sears">
+    <topic>Apartments</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="sears">
+    <topic>World War, 1939-1945</topic>
+    <topic>Underground movements</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="sears">
+    <topic>Grandmothers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Paris (France)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>France</geographic>
+    <topic>History</topic>
+    <temporal>German occupation, 1940-1945</temporal>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>Paris (France)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>France</geographic>
+    <topic>History</topic>
+    <temporal>German occupation, 1940-1945</temporal>
+    <genre>Fiction</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01204289">
+    <geographic>France</geographic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01205283">
+    <geographic>France</geographic>
+    <geographic>Paris</geographic>
+  </subject>
+  <subject authority="sears">
+    <geographic>Paris (France)</geographic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="sears">
+    <geographic>France</geographic>
+    <topic>History</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="sears">
+    <geographic>Paris (France)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="sears">
+    <geographic>France</geographic>
+    <topic>History</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3620.A94656 P36 2020</classification>
+  <classification authority="ddc">[Fic]</classification>
+  <identifier type="isbn">9780062936622</identifier>
+  <identifier type="isbn">006293662X</identifier>
+  <identifier type="lccn">2021285674</identifier>
+  <identifier type="oclc">1114505672</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">210709</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607110213.0</recordChangeDate>
+    <recordIdentifier>22122439</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>girl from the papers</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wright, Jennifer L.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Christian fiction.</genre>
+  <genre authority="Library of Congress Subject Headings">Historical fiction.</genre>
+  <genre authority="fast">Christian fiction</genre>
+  <genre authority="fast">Fiction</genre>
+  <genre authority="fast">Historical fiction</genre>
+  <genre authority="gsafd">Christian fiction.</genre>
+  <genre authority="lcgft">Christian fiction.</genre>
+  <genre authority="lcgft">Historical fiction.</genre>
+  <genre authority="lcgft">Novels.</genre>
+  <genre authority="rvmgf">Romans chre&#x301;tiens.</genre>
+  <genre authority="rvmgf">Romans.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Carol Stream, Illinois :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Tyndale House Publishers,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2023]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>365 pages ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Beatrice Carraway has dreams. Although she's aged out of the childhood pageant circuit, she's intent on carrying her talents all the way to the big screen--if only she can escape the poverty of West Dallas first. But as the Great Depression drags the working class further and further under, Beatrice struggles just to keep herself, her mother, and her younger sister afloat. After a string of failed auditions, she feels defeated. And then in walks Jack Turner. Though Beatrice is determined to pull herself up by her bootstraps, Jack has decided on a different path out of the gutters. It isn't long before Beatrice is swept into an exciting and glamorous life of crime beside the man she loves. Keeping one step ahead of the law, she sees her dreams of fame come true when her name and picture are plastered in newspapers across the country. Yet as their infamy grows, the distance between them widens. While Jack begins seeking bigger payouts and publicity, Beatrice starts to long for a safe, quiet life and something deeper to fill the emptiness in her soul. But when the danger of Jack's schemes ratchets up, Beatrice fears her dreams--and her future--will end up going down in a hail of bullets"-- Provided by publisher</abstract>
+  <note type="statement of responsibility">Jennifer L. Wright.</note>
+  <note>Includes discussion questions (pages 361-362).</note>
+  <note>"Inspired by one of America's most notorious couples, Bonnie and Clyde."</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="fast">
+    <temporal>1929</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Man-woman relationships</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Criminals</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Fame</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Depressions</topic>
+    <temporal>1929</temporal>
+    <geographic>United States</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Christian life</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Relations entre hommes et femmes</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Criminels</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Renomme&#x301;e</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Crises e&#x301;conomiques</topic>
+    <temporal>1929</temporal>
+    <geographic>E&#x301;tats-Unis</geographic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Vie chre&#x301;tienne</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="fast">
+    <topic>Criminals</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Depressions</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Man-woman relationships</topic>
+  </subject>
+  <subject authority="fast">
+    <geographic>Texas</geographic>
+  </subject>
+  <classification authority="lcc">PS3623.R5396 G57 2023b</classification>
+  <classification authority="ddc" edition="23/eng/20220919">813/.6</classification>
+  <identifier type="isbn">9781496477569</identifier>
+  <identifier type="isbn">1496477561</identifier>
+  <identifier type="isbn">149647757X</identifier>
+  <identifier type="isbn">9781496477576</identifier>
+  <identifier type="lccn">2024443796</identifier>
+  <identifier type="oclc">1390800413</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">IMmBT</recordContentSource>
+    <recordCreationDate encoding="marc">240520</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607130210.6</recordChangeDate>
+    <recordIdentifier>23700769</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Papers for thoughtful girls</title>
+    <subTitle>with illustrative sketches of some girl's lives</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Tytler, Sarah,</namePart>
+    <namePart type="date">1827-1914</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Crosby and Nichols</namePart>
+    </agent>
+    <agent>
+      <namePart>O. S. Felt</namePart>
+    </agent>
+    <dateIssued>1864</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 p.l., vi, 344 p. front., plates. 18 cm.</extent>
+  </physicalDescription>
+  <note type="additional physical form">Also available in digital form.</note>
+  <subject authority="lcsh">
+    <topic>Girls</topic>
+    <topic>Conduct of life</topic>
+  </subject>
+  <classification authority="lcc">BJ1681 .K4</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.gdc/scd0001.00058624561</url>
+  </location>
+  <identifier type="lccn">15023414</identifier>
+  <identifier type="hdl">hdl:loc.gdc/scd0001.00058624561</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830331</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608002457.0</recordChangeDate>
+    <recordIdentifier>6835200</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paper dolls and how to make them</title>
+    <subTitle>a book for little girls</subTitle>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Burke, Va</placeTerm>
+    </place>
+    <agent>
+      <namePart>Vintage Volumes</namePart>
+    </agent>
+    <dateIssued>2006</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>22 p., 8 leaves of plates (some col.) : ill. ; 18 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note>Originally published : Anson D.F. Randolph, New York, 856.</note>
+  <subject authority="lcsh">
+    <topic>Paper doll making</topic>
+  </subject>
+  <classification authority="lcc">TT175.7 .P36 2006</classification>
+  <classification authority="ddc" edition="22">769.5/3</classification>
+  <identifier type="isbn">0972011420</identifier>
+  <identifier type="isbn">9780972011426</identifier>
+  <identifier type="lccn">2006287421</identifier>
+  <identifier type="oclc">4278825</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">CtHT</recordContentSource>
+    <recordCreationDate encoding="marc">061219</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607015316.1</recordChangeDate>
+    <recordIdentifier>14675748</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Girls' Access to Education (367-0151)</title>
+    <subTitle>project paper, Nepal</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>AID Mission to Nepal.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1985</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Washington, D.C</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dept. of State, Agency for International Development</namePart>
+    </agent>
+    <dateIssued>[1985]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">microfiche</form>
+    <form authority="marccategory">microform</form>
+    <form authority="marcsmd">microfiche</form>
+    <form authority="gmd">microform</form>
+    <form type="media" authority="rdamedia">microform</form>
+    <form type="carrier" authority="rdacarrier">microfiche</form>
+    <extent>90 p. ; 28 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">USAID/Nepal.</note>
+  <note>Cover title.</note>
+  <note>Master microform held by: DLC.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <note type="reproduction">Microfiche. Washington, D.C. : Library of Congress Photoduplication Service, 1985. 2 microfiche ; 11 x 15 cm.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-np---</geographicCode>
+  </subject>
+  <classification authority="lcc">Microfiche 85/62624 (L)</classification>
+  <identifier type="lccn">85908835</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">860207</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608050726.6</recordChangeDate>
+    <recordIdentifier>986400</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Torchbearer</title>
+    <subTitle>a paper for girls ten to seventeen years of age</subTitle>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">tnu</placeTerm>
+    </place>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Completely irregular</frequency>
+    <place>
+      <placeTerm type="text">Nashville, Tenn</placeTerm>
+    </place>
+    <dateIssued>19</dateIssued>
+    <frequency>Unknown</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v. fol. cm.</extent>
+  </physicalDescription>
+  <note>Serial.</note>
+  <classification authority="lcc">AP201 .T73</classification>
+  <identifier type="lccn">unk83018716</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">930619</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606165409.0</recordChangeDate>
+    <recordIdentifier>11057880</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>[Dress for girl paper doll]</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Eames, Ray,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Watercolors-1930-1960.</genre>
+  <genre authority="gmgpc">Paper dolls-1930-1960.</genre>
+  <originInfo>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1930</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">1952</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[between 1930 and 1952]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">drawing</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 drawing : watercolor.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">Publication may be restricted. For information see "The Work of Charles and Ray Eames" (http://lcweb.loc.gov/rr/print/res/069_eame.html)</accessCondition>
+  <note>Title devised by Library staff.</note>
+  <note type="exhibitions">Exhibited: Charles and Ray Eames, Essen, Germany, 2003.</note>
+  <note>Finding aid available in Prints and Photographs Reading Room.</note>
+  <note>Forms part of the collection known as the "Work of Charles and Ray Eames."</note>
+  <subject authority="lctgm">
+    <topic>Dresses</topic>
+    <temporal>1910-1960</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Children</topic>
+    <topic>Clothing &amp; dress</topic>
+    <temporal>1910-1960</temporal>
+  </subject>
+  <classification authority="lcc">LOT 13239-1, no. 223</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original" usage="primary display">http://hdl.loc.gov/loc.pnp/ppmsca.03444</url>
+  </location>
+  <identifier type="lccn">2003675214</identifier>
+  <identifier type="stock number">LC-DIG-ppmsca-03444 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/ppmsca.03444</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030715</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606201858.6</recordChangeDate>
+    <recordIdentifier>13275038</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>[Hat for girl paper doll]</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Eames, Ray,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Watercolors-1930-1960.</genre>
+  <genre authority="gmgpc">Paper dolls-1930-1960.</genre>
+  <originInfo>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1930</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">1952</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[between 1930 and 1952]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">drawing</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 drawing : watercolor.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">Publication may be restricted. For information see "The Work of Charles and Ray Eames" (http://lcweb.loc.gov/rr/print/res/069_eame.html)</accessCondition>
+  <note>Title devised by Library staff.</note>
+  <note type="exhibitions">Exhibited: Charles and Ray Eames, Essen, Germany, 2003.</note>
+  <note>Finding aid available in Prints and Photographs Reading Room.</note>
+  <note>Forms part of the collection known as the "Work of Charles and Ray Eames."</note>
+  <subject authority="lctgm">
+    <topic>Hats</topic>
+    <temporal>1910-1960</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Children</topic>
+    <topic>Clothing &amp; dress</topic>
+    <temporal>1910-1960</temporal>
+  </subject>
+  <classification authority="lcc">LOT 13239-1, no. 214</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original" usage="primary display">http://hdl.loc.gov/loc.pnp/ppmsca.03442</url>
+  </location>
+  <identifier type="lccn">2003675212</identifier>
+  <identifier type="stock number">LC-DIG-ppmsca-03442 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/ppmsca.03442</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030715</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606201904.4</recordChangeDate>
+    <recordIdentifier>13275007</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>[Coat for girl paper doll]</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Eames, Ray,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Watercolors-1930-1960.</genre>
+  <genre authority="gmgpc">Paper dolls-1930-1960.</genre>
+  <originInfo>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1930</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">1952</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[between 1930 and 1952]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">drawing</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 drawing : watercolor.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">Publication may be restricted. For information see "The Work of Charles and Ray Eames" (http://lcweb.loc.gov/rr/print/res/069_eame.html)</accessCondition>
+  <note>Title devised by Library staff.</note>
+  <note type="exhibitions">Exhibited: Charles and Ray Eames, Essen, Germany, 2003.</note>
+  <note>Finding aid available in Prints and Photographs Reading Room.</note>
+  <note>Forms part of the collection known as the "Work of Charles and Ray Eames."</note>
+  <subject authority="lctgm">
+    <topic>Coats</topic>
+    <temporal>1910-1960</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Children</topic>
+    <topic>Clothing &amp; dress</topic>
+    <temporal>1910-1960</temporal>
+  </subject>
+  <classification authority="lcc">LOT 13239-1, no. 219</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original" usage="primary display">http://hdl.loc.gov/loc.pnp/ppmsca.03443</url>
+  </location>
+  <identifier type="lccn">2003675213</identifier>
+  <identifier type="stock number">LC-DIG-ppmsca-03443 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/ppmsca.03443</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030715</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606201858.7</recordChangeDate>
+    <recordIdentifier>13275021</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>[Dress for girl paper doll]</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Eames, Ray,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Watercolors-1930-1960.</genre>
+  <genre authority="gmgpc">Paper dolls-1930-1960.</genre>
+  <originInfo>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1930</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">1952</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[between 1930 and 1952]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">drawing</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 drawing : watercolor.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">Publication may be restricted. For information see "The Work of Charles and Ray Eames" (http://lcweb.loc.gov/rr/print/res/069_eame.html)</accessCondition>
+  <note>Title devised by Library staff.</note>
+  <note type="exhibitions">Exhibited: Charles and Ray Eames, Essen, Germany, 2003.</note>
+  <note>Finding aid available in Prints and Photographs Reading Room.</note>
+  <note>Forms part of the collection known as the "Work of Charles and Ray Eames."</note>
+  <subject authority="lctgm">
+    <topic>Dresses</topic>
+    <temporal>1910-1960</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Children</topic>
+    <topic>Clothing &amp; dress</topic>
+    <temporal>1910-1960</temporal>
+  </subject>
+  <classification authority="lcc">LOT 13239-1, no. 228</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original" usage="primary display">http://hdl.loc.gov/loc.pnp/ppmsca.03446</url>
+  </location>
+  <identifier type="lccn">2003675215</identifier>
+  <identifier type="stock number">LC-DIG-ppmsca-03446 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/ppmsca.03446</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030715</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606201859.2</recordChangeDate>
+    <recordIdentifier>13275053</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>[Outfit for girl paper doll]</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Eames, Ray,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Watercolors-1930-1960.</genre>
+  <genre authority="gmgpc">Paper dolls-1930-1960.</genre>
+  <originInfo>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1930</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">1952</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[between 1930 and 1952]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">drawing</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 drawing : watercolor.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">Publication may be restricted. For information see "The Work of Charles and Ray Eames" (http://lcweb.loc.gov/rr/print/res/069_eame.html)</accessCondition>
+  <note>Title devised by Library staff.</note>
+  <note type="exhibitions">Exhibited: Charles and Ray Eames, Essen, Germany, 2003.</note>
+  <note>Finding aid available in Prints and Photographs Reading Room.</note>
+  <note>Forms part of the collection known as the "Work of Charles and Ray Eames."</note>
+  <subject authority="lctgm">
+    <topic>Clothing &amp; dress</topic>
+    <temporal>1910-1960</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Children</topic>
+    <topic>Clothing &amp; dress</topic>
+    <temporal>1910-1960</temporal>
+  </subject>
+  <classification authority="lcc">LOT 13239-1, no. 225</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original" usage="primary display">http://hdl.loc.gov/loc.pnp/ppmsca.03445</url>
+  </location>
+  <identifier type="lccn">2003675217</identifier>
+  <identifier type="stock number">LC-DIG-ppmsca-03445 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/ppmsca.03445</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030715</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606201858.6</recordChangeDate>
+    <recordIdentifier>13275102</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Together we can end violence against women and girls</title>
+    <subTitle>a consultation paper</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Great Britain.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2009</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London]</placeTerm>
+    </place>
+    <agent>
+      <namePart>HM Government</namePart>
+    </agent>
+    <dateIssued>[2009]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>41 p. ; 31 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">HM Government.</note>
+  <note>Cover title.</note>
+  <note type="bibliography">Includes bibliographical references (p. 40-41).</note>
+  <subject>
+    <geographicCode authority="marcgac">e-uk---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women</topic>
+    <topic>Violence against</topic>
+    <geographic>Great Britain</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Girls</topic>
+    <topic>Violence against</topic>
+    <geographic>Great Britain</geographic>
+  </subject>
+  <classification authority="lcc">HV6250.4.W65 T64 2009</classification>
+  <identifier type="isbn">9781847268822</identifier>
+  <identifier type="lccn">2009415663</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">090507</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607031345.7</recordChangeDate>
+    <recordIdentifier>15727886</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>[Paper doll girl, with five outfits]</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Eames, Ray,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Watercolors-1910-1960.</genre>
+  <genre authority="gmgpc">Paper dolls-1910-1960.</genre>
+  <originInfo>
+    <dateIssued encoding="marc">1930</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[between 1930 and 1952]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">drawing</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>6 drawings : watercolor.</extent>
+  </physicalDescription>
+  <abstract type="Subject">Outfits include three dresses, a sweater set and skirt, and a sailor suit, with fold-over tabs.</abstract>
+  <accessCondition type="use and reproduction">Publication may be restricted. For information see "The Work of Charles and Ray Eames" (http://lcweb.loc.gov/rr/print/res/069_eame.html)</accessCondition>
+  <note>Exhibit object number: A-O2.S6.</note>
+  <note type="exhibitions">Exhibited: The work of Charles and Ray Eames : a legacy of invention, 2002.</note>
+  <note>Finding aid available in Prints and Photographs Reading Room.</note>
+  <note>Forms part of the collection known as the "Work of Charles and Ray Eames."</note>
+  <subject authority="lctgm">
+    <topic>Dresses</topic>
+    <temporal>1910-1960</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Girls</topic>
+    <temporal>1910-1960</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Children</topic>
+    <topic>Clothing &amp; dress</topic>
+    <temporal>1910-1960</temporal>
+  </subject>
+  <classification authority="lcc">LOT 13239-1, no. 234</classification>
+  <classification authority="lcc">LOT 13239-1, no. 235</classification>
+  <classification authority="lcc">LOT 13239-1, no. 236</classification>
+  <classification authority="lcc">LOT 13239-1, no. 237</classification>
+  <classification authority="lcc">LOT 13239-1, no. 238</classification>
+  <classification authority="lcc">LOT 13239-1, no. 246</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from color film copy transparency" usage="primary display">http://hdl.loc.gov/loc.pnp/cph.3g14218</url>
+  </location>
+  <identifier type="lccn">2002716793</identifier>
+  <identifier type="stock number">LC-USZC4-14218 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/cph.3g14218</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020816</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606194106.6</recordChangeDate>
+    <recordIdentifier>12897844</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Edmonton Girls' Charity School, 1778-1904</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hoare, Eddie.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1970</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Enfield]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Edmonton Hundred Historical Society</namePart>
+    </agent>
+    <dateIssued>[1970]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[1], 11 p., 2 plates. 1 illus., plan. 30 cm.</extent>
+  </physicalDescription>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Edmonton Girls' Charity School</namePart>
+    </name>
+    <topic>History</topic>
+  </subject>
+  <classification authority="lcc">DA690.E315 E3 no. 19</classification>
+  <classification authority="ddc">914.21/89 s</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Occasional paper (Edmonton Hundred Historical Society)</title>
+      <partNumber>new ser. no. 19</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0902922009</identifier>
+  <identifier type="isbn">9780902922006</identifier>
+  <identifier type="lccn">70854092</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">711029</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607170528.6</recordChangeDate>
+    <recordIdentifier>4548187</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Daughter's danger</title>
+    <subTitle>prize paper to girls of sixteen and upwards</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Drake, Emma F. Angell (Emma Frances Angell),</namePart>
+    <namePart type="date">1849-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1905</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Philadelphia</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Vir Publishing Company</namePart>
+    </agent>
+    <dateIssued>[1905]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>51 p. ; 15 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">By Mrs. Emma F. Angell Drake.</note>
+  <subject authority="lcsh">
+    <topic>Sex instruction for girls</topic>
+  </subject>
+  <classification authority="lcc">HQ51 .D8</classification>
+  <identifier type="lccn">05021025</identifier>
+  <identifier type="oclc">19040076</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">890119</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607233802.0</recordChangeDate>
+    <recordIdentifier>6330983</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Our boys and girls</title>
+    <subTitle>[A strictly amateur paper]</subTitle>
+    <partNumber>v. 1-2; Feb. 1899 - Jan. 1901</partNumber>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1899</dateIssued>
+    <dateIssued encoding="marc" point="end">1901</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <place>
+      <placeTerm type="text">Ridley Park, Pa</placeTerm>
+    </place>
+    <agent>
+      <namePart>[R. C. Newbold &amp; co.]</namePart>
+    </agent>
+    <dateIssued>1899-1901</dateIssued>
+    <frequency>Monthly.</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>2 v. illus. 23 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">AP201 .O65</classification>
+  <identifier type="lccn">23018569</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">921102</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606165138.3</recordChangeDate>
+    <recordIdentifier>11014914</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>[Jacket and skirt outfit for girl paper doll]</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Eames, Ray,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Watercolors-1930-1960.</genre>
+  <genre authority="gmgpc">Paper dolls-1930-1960.</genre>
+  <originInfo>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1930</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">1952</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[between 1930 and 1952]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">drawing</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 drawing : watercolor.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">Publication may be restricted. For information see "The Work of Charles and Ray Eames" (http://lcweb.loc.gov/rr/print/res/069_eame.html)</accessCondition>
+  <note>Title devised by Library staff.</note>
+  <note type="exhibitions">Exhibited: Charles and Ray Eames, Essen, Germany, 2003.</note>
+  <note>Finding aid available in Prints and Photographs Reading Room.</note>
+  <note>Forms part of the collection known as the "Work of Charles and Ray Eames."</note>
+  <subject authority="lctgm">
+    <topic>Suits (Clothing)</topic>
+    <temporal>1910-1960</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Children</topic>
+    <topic>Clothing &amp; dress</topic>
+    <temporal>1910-1960</temporal>
+  </subject>
+  <classification authority="lcc">LOT 13239-1, no. 229</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original" usage="primary display">http://hdl.loc.gov/loc.pnp/ppmsca.03447</url>
+  </location>
+  <identifier type="lccn">2003675216</identifier>
+  <identifier type="stock number">LC-DIG-ppmsca-03447 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/ppmsca.03447</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030715</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606201858.6</recordChangeDate>
+    <recordIdentifier>13275088</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>peer and the paper girl</title>
+    <subTitle>twenty minutes</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Percy, Edward,</namePart>
+    <namePart type="date">1891-1968</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1924</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>S. French, ltd.</namePart>
+    </agent>
+    <agent>
+      <namePart>S. French</namePart>
+    </agent>
+    <dateIssued>c1924</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>16 p. 19 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Edward Percy [pseud.]</note>
+  <classification authority="lcc">PR6037.M4 P4 1924</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>French's acting edition</title>
+      <partNumber>no. 2256</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">ca 25000055</identifier>
+  <identifier type="oclc">14873420</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">860723</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607234333.9</recordChangeDate>
+    <recordIdentifier>6390098</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Girls winding armatures</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Variant title:">
+    <title>Westinghouse works</title>
+    <partName>Girls winding armatures</partName>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Copyright title:">
+    <title>Girls winding armatures (Westinghouse works)</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Title in Biograph photo catalog:">
+    <title>Girls winding armature</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Variant title from MAVIS:">
+    <title>Westinghouse works--Paper Print Collection. Compilation reel 1</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Girls winding armatures (Motion picture)</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Bitzer, G. W.,</namePart>
+    <namePart type="date">1872-1944</namePart>
+    <role>
+      <roleTerm type="text">camera</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>American Mutoscope and Biograph Company.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Paper Print Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Industrial films.</genre>
+  <genre authority="lcgft">Actualities (Motion pictures)</genre>
+  <genre authority="lcgft">Silent films.</genre>
+  <genre authority="lcgft">Short films.</genre>
+  <genre authority="lcgft">Nonfiction films.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States</placeTerm>
+    </place>
+    <agent>
+      <namePart>American Mutoscope and Biograph Company</namePart>
+    </agent>
+    <dateIssued>1904</dateIssued>
+    <dateCaptured>19040419</dateCaptured>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">motion picture</form>
+    <form authority="marcsmd">film reel</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">photoprint</form>
+    <form type="media" authority="rdamedia">projected</form>
+    <form type="carrier" authority="rdacarrier">film reel</form>
+    <extent>viewing print 1 film reel (45 ft.) : si., b&amp;w ; 16 mm.</extent>
+    <extent>viewing print 1 film reel of 1 (115 ft.) : si., b&amp;w ; 35 mm.</extent>
+    <extent>dupe neg pic 1 film reel of 1 (45 ft.) : si., b&amp;w ; 16 mm.</extent>
+    <extent>paper pos 1 roll of 1 (ca. 115 ft.) : b&amp;w ; 35 mm.</extent>
+    <extent>paper pos (copy 2) 1 roll of 1 (ca. 115 ft.) : b&amp;w ; 35 mm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Numerous women sit in rows at machines where they appear to be winding some type of wire and tooling it onto machines. Two young men push spools of this wire down the aisle. Supervisors, male and female, walk down the aisle and observe the women's work, stopping for a while at one woman's station.</abstract>
+  <note type="statement of responsibility">American Mutoscope and Biograph Company.</note>
+  <note>Copyright: American Mutoscope &amp; Biograph Co.; 28Apr1904; H45003.</note>
+  <note>Original main title lacking. DLC</note>
+  <note>Duration: 1:55 at 16 fps.</note>
+  <note>Viewing print (16 mm.) on reel with eight other titles. DLC</note>
+  <note>Biograph production no. 2870.</note>
+  <note>Paper print shelf number (LC 2034) was changed when the paper prints were re-housed. DLC</note>
+  <note>Additional holdings for this title may be available. Contact reference librarian. DLC</note>
+  <note>Digital files are on the American Memory exhibit: Inside an American factory. See LC online catalog record no. 2002564464.</note>
+  <note>Sources used: Copyright catalog, motion pictures, 1894-1912; Niver, K.R. Early motion pictures, 1985, p. 358; AFI cat.: film beginnings, 1893-1910, 1995; Biograph photo catalog, v. 6 [MI]; Biograph Co. prod. records [MI]; the Internet movie database WWW site, viewed 10-23-2012; M/B/RS preliminary catalog card.</note>
+  <note type="creation/production credits">Camera, G.W. "Billy" Bitzer.</note>
+  <note type="venue">Filmed April 19, 1904, at the Westinghouse Electric &amp; Manufacturing Co. in East Pittsburgh, Pennsylvania.</note>
+  <note type="additional physical form">Available also through the Library of Congress Web site as digital files.</note>
+  <note type="publications">Early motion pictures : the Paper Print Collection in the Library of Congress / by Kemp R. Niver. Library of  Congress. 1985.</note>
+  <note>This film, along with 20 other short films, was selected for the National Film Registry under the title Westinghouse works.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-pa</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Westinghouse Electric &amp; Manufacturing Company.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Manufacturing processes</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>East Pittsburgh</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Armatures</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>East Pittsburgh</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Electric industry workers</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>East Pittsburgh</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Factories</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>East Pittsburgh</geographic>
+  </subject>
+  <classification authority="lcc">FLA 5896 (viewing print)</classification>
+  <classification authority="lcc">FYA 1217 (viewing print)</classification>
+  <classification authority="lcc">FRA 2942 (dupe neg pic)</classification>
+  <classification authority="lcc">Box 0050A (paper pos)</classification>
+  <classification authority="lcc">Box 5136D (paper pos, copy 2)</classification>
+  <location>
+    <physicalLocation>Library of Congress Motion Picture, Broadcasting and Recorded Sound Division Washington, D.C. 20540 USA</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.mbrsmi/westhpp.2034</url>
+  </location>
+  <relatedItem type="original">
+    <titleInfo>
+      <title>Girls winding armatures (Westinghouse works)</title>
+    </titleInfo>
+    <note>AVCMS</note>
+    <identifier type="local">(DLC) 45658</identifier>
+  </relatedItem>
+  <relatedItem type="original">
+    <titleInfo>
+      <title>Westinghouse works--Paper Print Collection. Compilation reel 1</title>
+    </titleInfo>
+    <note>AVCMS</note>
+    <identifier type="local">(DLC) 1890202</identifier>
+  </relatedItem>
+  <identifier type="lccn">96522180</identifier>
+  <identifier type="hdl">hdl:loc.mbrsmi/westhpp.2034</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">961023</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606175302.5</recordChangeDate>
+    <recordIdentifier>11685534</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Mary Jane papers</title>
+    <subTitle>a book for girls</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/no89021169">
+    <namePart>Plympton, A. G. (Almira George),</namePart>
+    <namePart type="date">1852-1939</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">ill</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no89021169</nameIdentifier>
+  </name>
+  <name type="corporate" valueURI="http://id.loc.gov/authorities/names/nr99032600">
+    <namePart>White, Stokes &amp; Allen</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/pbl</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/nr99032600</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026339">Fiction</genre>
+  <genre authority="rbmscv" valueURI="http://id.loc.gov/vocabulary/rbmscv/cv00985">Juvenile literature</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1884</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>White, Stokes &amp; Allen,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1884.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>127 pages illustrations 18 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustrations</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">plates</form>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by A.G. Plympton ; with numerous illustrations by the author.</note>
+  <classification authority="lcc">PZ7.P749 M</classification>
+  <identifier type="lccn">07037403</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821204</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260929154542.7</recordChangeDate>
+    <recordIdentifier source="DLC">9619003</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Amusement for little girls</title>
+    <subTitle>elegant new paper doll : figure cut out, 6 splendid dresses, 6 beautiful hats</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Elegant new paper doll</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>McLoughlin Bros.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1892</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New-York</placeTerm>
+    </place>
+    <agent>
+      <namePart>McLoughlin Bro's Publishers</namePart>
+    </agent>
+    <dateIssued>c1892</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 v. : chiefly col. ill. ; 28 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">[1] Fanny Field -- [2] Grace Green -- [3] Nellie North.</tableOfContents>
+  <note>Title from front of envelope.</note>
+  <note>Each vol. consists of an envelope containing 1 col. free-standing paper doll and 2 folded leaves of col. cutouts for hats and dresses. "Directions for making the paper dolls" are printed on the back flap of each envelope.</note>
+  <note>Copyright Office records indicate that 3 other paper dolls in a similar series were published in the same year: Jennie June, Karl King, and Lizzie Lane.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Paper dolls</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">TT175 .A56 1892</classification>
+  <classification authority="ddc" edition="20">769.5</classification>
+  <relatedItem type="isReferencedBy">
+    <titleInfo>
+      <title>Howard, M.B.  Those fascinating paper dolls,</title>
+    </titleInfo>
+    <part>
+      <detail type="part">
+        <number>p. 195-198</number>
+      </detail>
+    </part>
+  </relatedItem>
+  <identifier type="lccn">88193996</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">881017</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607151327.6</recordChangeDate>
+    <recordIdentifier>3391839</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>[Red-haired girl paper doll and five outfits]</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Eames, Ray,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Paper dolls-1930-1950.</genre>
+  <genre authority="gmgpc">Fashion design drawings-1930-1950.</genre>
+  <genre authority="gmgpc">Watercolors-1930-1950.</genre>
+  <originInfo>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1930</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">1950</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[between 1930 and 1950]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">technical drawing</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>7 drawings : watercolor, graphite ; 13 x 3.5 cm.</extent>
+  </physicalDescription>
+  <abstract type="Subject">Drawings show a red-haired girl paper doll and five outfits with fold over tabs.</abstract>
+  <accessCondition type="use and reproduction">Publication may be restricted. For information see "The Work of Charles and Ray Eames,"</accessCondition>
+  <note>Title devised by Library staff.</note>
+  <note type="exhibitions">Exhibited: The Work of Charles and Ray Eames : A Legacy of Invention, Library of Congress and other venues, 1995-2005.</note>
+  <note>Forms part of: "The Work of Charles and Ray Eames."</note>
+  <subject authority="lctgm">
+    <topic>Girls</topic>
+    <temporal>1930-1950</temporal>
+  </subject>
+  <classification authority="lcc">LOT 13239-1, no. 266-272</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original drawing" usage="primary display">http://hdl.loc.gov/loc.pnp/ppmsca.08854</url>
+  </location>
+  <identifier type="lccn">2006678941</identifier>
+  <identifier type="stock number">LC-DIG-ppmsca-08854 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/ppmsca.08854</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">060405</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607012546.3</recordChangeDate>
+    <recordIdentifier>14330168</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Paper Girls"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

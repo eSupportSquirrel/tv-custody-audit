@@ -1,0 +1,837 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>10</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Fubar</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gajdusek, Karl.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">drama</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Samuel French</namePart>
+    </agent>
+    <dateIssued>c2010</dateIssued>
+    <edition>Samuel French acting ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>79 p. : ill. ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Karl Gajdusek.</note>
+  <classification authority="lcc">MLCS 2011/40306 (P)</classification>
+  <identifier type="isbn">9780573697920</identifier>
+  <identifier type="lccn">2010284657</identifier>
+  <identifier type="oclc">555690330</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">YDXCP</recordContentSource>
+    <recordCreationDate encoding="marc">110119</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607041721.1</recordChangeDate>
+    <recordIdentifier>16615603</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Fubar II</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Fubar 2</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Fubar two</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Title from Internet movie database WWW site and Copyright application title:">
+    <title>Fubar: balls to the wall</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Variant title from Internet movie database WWW site:">
+    <title>Fubar: Gods of blunder</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Dowse, Michael,</namePart>
+    <role>
+      <roleTerm type="text">film producer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">screenwriter</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">film director</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Spence, Paul,</namePart>
+    <namePart type="date">1976-</namePart>
+    <role>
+      <roleTerm type="text">film producer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">screenwriter</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">actor</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">composer (expression)</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Harkema, Reginald,</namePart>
+    <role>
+      <roleTerm type="text">editor of moving image work</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Shore, Bobby,</namePart>
+    <role>
+      <roleTerm type="text">director of photography</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Alliance Films,</namePart>
+    <role>
+      <roleTerm type="text">presenter</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Telefilm Canada,</namePart>
+    <role>
+      <roleTerm type="text">presenter</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Alliance vivafilm (Firm),</namePart>
+    <role>
+      <roleTerm type="text">film distributor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Comedy films.</genre>
+  <genre authority="lcgft">Feature films.</genre>
+  <genre authority="lcgft">Fiction films.</genre>
+  <genre authority="lcgft">Video recordings for the hearing impaired.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <copyrightDate encoding="marc">2010</copyrightDate>
+    <issuance>monographic</issuance>
+    <dateCreated encoding="marc" point="start">2010</dateCreated>
+  </originInfo>
+  <originInfo eventType="distribution">
+    <place>
+      <placeTerm type="text">Montre&#x301;al, Que&#x301;bec :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Alliance Vivafilm,</namePart>
+      <role>
+        <roleTerm>distributor</roleTerm>
+      </role>
+    </agent>
+    <dateOther type="distribution">[2010]</dateOther>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videodisc</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videodisc</form>
+    <extent>viewing copy 1 videodisc (85 min.) : sound, color ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+    <form type="Recording medium">optical</form>
+    <form type="Configuration of playback channels">surround</form>
+    <form type="Special playback characteristics">Dolby Digital 5.1</form>
+  </physicalDescription>
+  <abstract type="Summary">Dean and Terry take off on a road trip looking for a paycheck and gigs. But when Terry meets a great woman and considers reordering his priorities, Dean refuses to give up his dreams of taking his band to the big time.</abstract>
+  <note type="statement of responsibility">Alliance Films and Telefilm Canada present a Busted Tranny Productions and Cardinal Film Inc co-production ; producers, Michael Dowse, Dave Lawrence, Paul J. Spence ; written by Dave Lawrence and Paul J. Spence and Michael Dowse ; directed by Michael Dowse.</note>
+  <note>Widescreen (1.78:1).</note>
+  <note>Originally released as a motion picture in 2010.</note>
+  <note>Title from container.</note>
+  <note>Special features: commentaries by the director, producer, cinematographer and editor; feature commentary with Terry and Deaner; deleted scenes; "Terry and Deaner on Vacation."</note>
+  <note>Sources used: videodisc container; Copyright catalog online; Copyright description; Internet movie database WWW site, viewed July 10, 2019.</note>
+  <note type="creation/production credits">Editor, Reginald Harkema ; composer, Paul J. Spence ; director of photography, Bobby Shore.</note>
+  <note type="performers">David Lawrence, Paul Spence.</note>
+  <note type="language">English dialogue; English subtitles for the deaf and hard of hearing (SDH).</note>
+  <subject authority="lcsh">
+    <topic>Male friendship</topic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Men</topic>
+    <topic>Conduct of life</topic>
+    <genre>Drama</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Heavy metal (Music)</topic>
+    <genre>Drama</genre>
+  </subject>
+  <classification authority="lcc">DVE 3952 (viewing copy)</classification>
+  <identifier type="lccn">2019605287</identifier>
+  <identifier type="videorecording identifier">117051 Alliance Vivafilm</identifier>
+  <identifier type="oclc">978147571</identifier>
+  <identifier type="upc">065935842477</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190710</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607094117.1</recordChangeDate>
+    <recordIdentifier>21066363</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>American odyssey</title>
+    <partName>Fubar Bundy</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Fubar Bundy</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Thrillers (Television programs)</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>2015-06-07</dateIssued>
+    <dateCaptured>20150607</dateCaptured>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy 1 videocassette of 1 (Betacam SP) (60 min.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <note>Episode no. F9710.</note>
+  <note>Production no. 01010.</note>
+  <note>Sources used: video container; Copyright catalog online; Copyright description.</note>
+  <classification authority="lcc">VBY 0046 (viewing copy)</classification>
+  <identifier type="lccn">2015607424</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">151124</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251222143151.4</recordChangeDate>
+    <recordIdentifier>18870936</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Flesh and bone</title>
+    <partNumber>Episode 106</partNumber>
+    <partName>F.U.B.A.R</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>F.U.B.A.R</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="lcgft">Ballet television programs.</genre>
+  <genre authority="lcgft">Television mini-series.</genre>
+  <genre authority="lcgft">Fiction television programs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>2015-12-13</dateIssued>
+    <dateCaptured>20151213</dateCaptured>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <form authority="marcsmd">videocassette</form>
+    <form type="media" authority="rdamedia">video</form>
+    <form type="carrier" authority="rdacarrier">videocassette</form>
+    <extent>viewing copy 1 videocassette of 1 (Digital Betacam) (60 min.) : sd., col. ; 1/2 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">directed by Sam Miller ; written by Adam Rapp.</note>
+  <note>Sources used: video container; Copyright catalog online; Copyright description; Wikipedia WWW site, viewed March 25, 2016.</note>
+  <note type="performers">Sarah Hay, Ben Daniels, Emily Tyra.</note>
+  <classification authority="lcc">VBY 1972 (viewing copy)</classification>
+  <identifier type="lccn">2016603353</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">160325</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251229142559.5</recordChangeDate>
+    <recordIdentifier>19030303</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Fubar</title>
+    <subTitle>Soldier Slang of World War II</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rottman, Gordon L.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2009</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Osprey Pub.</namePart>
+    </agent>
+    <dateIssued>2009, c2007</dateIssued>
+    <edition>Paperback ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>300 p. : ill. ; 19 cm.</extent>
+  </physicalDescription>
+  <note>"F***ed Up Beyond All Recognition"--Cover.</note>
+  <note type="bibliography">Includes bibliographical references (p. 298-300).</note>
+  <subject authority="lcsh">
+    <topic>World War, 1939-1945</topic>
+    <topic>Language</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Soldiers</topic>
+    <topic>Language</topic>
+  </subject>
+  <classification authority="lcc">PE3727.S7 R67 2009</classification>
+  <location>
+    <url displayLabel="Contributor biographical information">https://www.loc.gov/catdir/enhancements/fy1609/2010292023-b.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">https://www.loc.gov/catdir/enhancements/fy1609/2010292023-d.html</url>
+  </location>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">https://www.loc.gov/catdir/enhancements/fy1612/2010292023-t.html</url>
+  </location>
+  <identifier type="isbn">9781849081375</identifier>
+  <identifier type="isbn">1849081379</identifier>
+  <identifier type="lccn">2010292023</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">https://www.loc.gov/catdir/enhancements/fy1609/2010292023-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">https://www.loc.gov/catdir/enhancements/fy1609/2010292023-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">100426</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607034746.6</recordChangeDate>
+    <recordIdentifier>16203737</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>FUBAR</title>
+    <partNumber>Vol. 3</partNumber>
+    <partName>American history Z</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>American history Z</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>FUBAR</title>
+    <partName>American history Z</partName>
+  </titleInfo>
+  <name type="personal">
+    <namePart>McComsey, Jeff.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Becker, Steve</namePart>
+    <namePart type="termsOfAddress">(Graphic artist)</namePart>
+  </name>
+  <name type="personal">
+    <namePart>McClelland, Jeff.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Small Press Expo Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Horror comics.</genre>
+  <genre authority="lcgft">Graphic novels.</genre>
+  <genre authority="fast">Comics (Graphic works)</genre>
+  <genre authority="fast">Graphic novels.</genre>
+  <genre authority="fast">Horror comics.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Fubar Press</namePart>
+    </agent>
+    <dateIssued>2012</dateIssued>
+    <edition>First edition.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : chiefly illustrations ; 19 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"FUBAR: American history Z spans all of American history's most famous and infamous events. From the horrifying discovery of the new world to the modern battlefields of the middle east, this 42 story 432 page epic volume shows what happens when 12 generations of Americans come face to face with the walking dead"--Page 4 of cover.</abstract>
+  <targetAudience>"Mature readers"--Page 4 of cover.</targetAudience>
+  <note type="statement of responsibility">editor in chief, Jeff McComsey ; art director, Steve Becker ; story editor, Jeff McClelland.</note>
+  <subject authority="lcsh">
+    <topic>Zombies</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Zombies</topic>
+    <genre>Bandes dessine&#x301;es</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01184595">
+    <topic>Zombies</topic>
+  </subject>
+  <classification authority="lcc">PN6728.F786 F85 2012</classification>
+  <classification authority="ddc" edition="23/eng/20250123">741.5/973</classification>
+  <identifier type="isbn">9781934985274</identifier>
+  <identifier type="isbn">1934985279</identifier>
+  <identifier type="lccn">2024440974</identifier>
+  <identifier type="oclc">825181407</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">YDXCP</recordContentSource>
+    <recordCreationDate encoding="marc">250123</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607132353.7</recordChangeDate>
+    <recordIdentifier>24002753</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>F.U.B.A.R</title>
+    <subTitle>America's right-wing nightmare</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>FUBAR</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>America's right-wing nightmare</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Seder, Sam.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Sherrill, Stephen.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>HarperCollins</namePart>
+    </agent>
+    <dateIssued>2006</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>206 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Sam Seder &amp; Stephen Sherrill.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Bush, George W. (George Walker),</namePart>
+      <namePart type="date">1946-</namePart>
+    </name>
+    <topic>Ethics</topic>
+    <topic>Humor</topic>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Republican Party (U.S. : 1854- )</namePart>
+    </name>
+    <topic>Humor</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Political satire, American</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Political culture</topic>
+    <geographic>United States</geographic>
+    <topic>Humor</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Politics and government</topic>
+    <topic>Humor</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Social conditions</topic>
+    <topic>Humor</topic>
+  </subject>
+  <classification authority="lcc">PN6231.P6 S43 2006</classification>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/toc/fy0702/2006281312.html</url>
+  </location>
+  <identifier type="isbn">9780060846718</identifier>
+  <identifier type="isbn">0060846712</identifier>
+  <identifier type="isbn">9780060846718</identifier>
+  <identifier type="lccn">2006281312</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">ZAB</recordContentSource>
+    <recordCreationDate encoding="marc">060826</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607014102.4</recordChangeDate>
+    <recordIdentifier>14521660</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>FUBAR</title>
+    <subTitle>soldier slang of World War II</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rottman, Gordon L.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2007</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Botley, Oxford, U.K. ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Osprey Pub.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">New York, NY, USA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Osprey Pub.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2007.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (296 pages) : illustrations.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Gordon L. Rottman.</note>
+  <note type="bibliography">Includes bibliographical references (pages 294-296)</note>
+  <note>Description based on print version record; resource not viewed.</note>
+  <subject authority="lcsh">
+    <topic>World War, 1939-1945</topic>
+    <topic>Language</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Soldiers</topic>
+    <topic>Language</topic>
+  </subject>
+  <classification authority="lcc">PE3727.S7</classification>
+  <classification authority="ddc" edition="22">427.09</classification>
+  <relatedItem type="otherFormat" otherType="Print Version:" displayLabel="Print Version:">
+    <titleInfo>
+      <title>FUBAR</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Botley, Oxford, U.K. ; New York, NY, USA : Osprey Pub., 2007</publisher>
+    </originInfo>
+    <identifier type="isbn">9781846031755</identifier>
+    <identifier type="local">(DLC) 2009275296</identifier>
+  </relatedItem>
+  <identifier type="isbn">9781849086530</identifier>
+  <identifier type="isbn" invalid="yes">9781846031755</identifier>
+  <identifier type="isbn" invalid="yes">1846031753</identifier>
+  <identifier type="isbn" invalid="yes">9781846031762</identifier>
+  <identifier type="isbn" invalid="yes">1846031761</identifier>
+  <identifier type="lccn">2024731817</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240826</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607132231.0</recordChangeDate>
+    <recordIdentifier>23983224</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>FUBAR</title>
+    <subTitle>soldier slang of World War II</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rottman, Gordon L.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Botley, Oxford, U.K</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York, NY, USA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Osprey Pub.</namePart>
+    </agent>
+    <dateIssued>2007</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>296 p. : ill. ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Gordon L. Rottman.</note>
+  <note type="bibliography">Includes bibliographical references (p. 294-296)</note>
+  <subject authority="lcsh">
+    <topic>World War, 1939-1945</topic>
+    <topic>Language</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Soldiers</topic>
+    <topic>Language</topic>
+  </subject>
+  <classification authority="lcc">PE3727.S7 R67 2007</classification>
+  <classification authority="ddc" edition="22">427.09</classification>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0905/2009275296-b.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0905/2009275296-d.html</url>
+  </location>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">https://www.loc.gov/catdir/enhancements/fy1612/2009275296-t.html</url>
+  </location>
+  <identifier type="isbn">9781846031755</identifier>
+  <identifier type="isbn">1846031753</identifier>
+  <identifier type="isbn">9781846031762</identifier>
+  <identifier type="isbn">1846031761</identifier>
+  <identifier type="lccn">2009275296</identifier>
+  <identifier type="oclc">148836287</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0905/2009275296-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0905/2009275296-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">090127</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607030432.7</recordChangeDate>
+    <recordIdentifier>15601127</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sign evoking a World-War II-style fighter plane cartoon outside the Fubar pizza bar in Fort Walton Beach, in the "Panhandle" portion of the state above the Gulf of Mexico</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Highsmith, Carol M.,</namePart>
+    <namePart type="date">1946-</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Digital photographs-Color-2020.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>2020-01-01</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">picture</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 photograph : digital, tiff file, color. </extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title, date, and keywords based on information provided by the photographer.</note>
+  <note>Mural artist: name not given.</note>
+  <note type="acquisition">Purchase; Carol M. Highsmith Photography, Inc.; 2019; (DLC/PP-2019:069).</note>
+  <note>Forms part of Carol M. Highsmith's America Project in the Carol M. Highsmith Archive.</note>
+  <subject>
+    <topic>America</topic>
+    <topic>Florida Panhandle</topic>
+    <topic>Fubar Pizza Bar</topic>
+    <topic>Murals</topic>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>Florida</state>
+      <county>Okaloosa County</county>
+      <city>Fort Walton Beach</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">LC-DIG-highsm- 61990</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="original digital file" usage="primary display">https://hdl.loc.gov/loc.pnp/highsm.61990</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Carol M. Highsmith Archive</title>
+    </titleInfo>
+    <identifier type="local">(DLC)  00650024</identifier>
+    <name>
+      <namePart>Highsmith, Carol M., 1946-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">2020720255</identifier>
+  <identifier type="stock number">LC-DIG-highsm-61990 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">201110</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607103846.1</recordChangeDate>
+    <recordIdentifier>21810310</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="FUBAR"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

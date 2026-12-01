@@ -1,0 +1,3163 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>37</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>American rust</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Meyer, Philipp,</namePart>
+    <namePart type="date">1974-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Mystery fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Spiegel &amp; Grau</namePart>
+    </agent>
+    <dateIssued>2009</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>367 p. ; 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Philipp Meyer.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-pa</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Murder</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Fayette County (Pa.)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3613.E976 A84 2009</classification>
+  <classification authority="ddc" edition="22">813/.6</classification>
+  <identifier type="isbn">9780385527514</identifier>
+  <identifier type="lccn">2008022461</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">080521</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607024140.2</recordChangeDate>
+    <recordIdentifier>15299002</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>American record label book</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rust, Brian,</namePart>
+    <namePart type="date">1922-2011</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Da Capo Press</namePart>
+    </agent>
+    <dateIssued>1984</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>336 p. : ill. ; 27 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Brian Rust.</note>
+  <note>Reprint. Originally published: New Rochelle : Arlington House, 1978.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Record labels</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">ML156.2 .R83 1984</classification>
+  <classification authority="ddc" edition="19">621.389/32</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The Roots of jazz</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0306762110</identifier>
+  <identifier type="isbn">9780306762116</identifier>
+  <identifier type="lccn">83018921</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830906</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607124813.5</recordChangeDate>
+    <recordIdentifier>2351057</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>American record label book</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rust, Brian,</namePart>
+    <namePart type="date">1922-2011</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1978</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New Rochelle, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Arlington House</namePart>
+    </agent>
+    <dateIssued>c1978</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>336 p. : ill. ; 26 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Brian Rust.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Record labels</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">ML156.2 .R83</classification>
+  <classification authority="ddc">621.389/32</classification>
+  <identifier type="isbn">087000414X</identifier>
+  <identifier type="lccn">78016583</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">780606</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607162726.3</recordChangeDate>
+    <recordIdentifier>4155450</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Dog's hair sacrament</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2005</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Minnesota?]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Yardgoat Music</namePart>
+    </agent>
+    <dateIssued>[2005]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Candle black -- 64th time -- Paris green -- Drive a daydream -- Sister fauna -- Unbridled lies -- My crown of thorns -- A cut in the grain -- The nest/arms of redemption.</tableOfContents>
+  <note type="statement of responsibility">American Rust.</note>
+  <note>Compact disc.</note>
+  <note>Brief record.</note>
+  <note type="performers">American Rust.</note>
+  <subject authority="lcsh">
+    <topic>Heavy metal (Music)</topic>
+  </subject>
+  <classification authority="lcc">SDC 28519</classification>
+  <identifier type="lccn">2013624310</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">130923</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607054928.7</recordChangeDate>
+    <recordIdentifier>17895229</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Soybean rust</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bromfield, Kenneth R.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">St. Paul, Minn</placeTerm>
+    </place>
+    <agent>
+      <namePart>American Phytopathological Society</namePart>
+    </agent>
+    <dateIssued>1984</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v, 65 p. : ill. (some col.) ; 26 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Kenneth R. Bromfield.</note>
+  <note type="bibliography">Bibliography: p. 58-65.</note>
+  <subject authority="lcsh">
+    <topic>Soybean rust disease</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Phakopsora pachyrhizi</topic>
+    <topic>Control</topic>
+  </subject>
+  <classification authority="lcc">SB608.S7 B76 1984</classification>
+  <classification authority="ddc" edition="19">635/.65594</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Monograph (American Phytopathological Society)</title>
+      <partNumber>no. 11</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0890540624</identifier>
+  <identifier type="isbn">9780890540626</identifier>
+  <identifier type="lccn">84081533</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850515</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607163745.5</recordChangeDate>
+    <recordIdentifier>4262136</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>American dance band discography 1917-1942</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rust, Brian,</namePart>
+    <namePart type="date">1922-2011</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">discography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026088">Discographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1975</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New Rochelle, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Arlington House</namePart>
+    </agent>
+    <dateIssued>c1975</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>2 v. (v, 2066 p.) ; 24 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">v. 1.  Irving Aaronson to Arthur Lange.--v. 2.  Arthur Lange to Bob Zurke.</tableOfContents>
+  <note type="statement of responsibility">Brian Rust.</note>
+  <note>Includes index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>United States</geographic>
+    <genre>Discography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Dance orchestra music</topic>
+    <genre>Discography</genre>
+  </subject>
+  <classification authority="lcc">ML156.4.P6 R87</classification>
+  <classification authority="ddc">016.7899/12</classification>
+  <identifier type="isbn">0870002481</identifier>
+  <identifier type="isbn">9780870002489</identifier>
+  <identifier type="lccn">75033689</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">751002</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607051701.4</recordChangeDate>
+    <recordIdentifier>1745179</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Postindustrial DIY</title>
+    <subTitle>recovering American rust belt icons</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Postindustrial Do It Yourself</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Campo, Daniel,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Illustrated works.</genre>
+  <genre authority="rvmgf">Ouvrages illustre&#x301;s.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <copyrightDate encoding="marc">2024</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Fordham University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2024.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>425 pages : illustrations (some color), maps ; 23 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Chronicles grassroots efforts to recover, rebuild, and enjoy architecturally iconic but economically obsolete places in the American Rust Belt." book flap.</abstract>
+  <note type="statement of responsibility">Daniel Campo.</note>
+  <note type="bibliography">Includes bibliographical references (pages 385-417) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-usc--</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Architecture, Industrial</topic>
+    <geographic>Middle West</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Architecture, American</topic>
+    <geographic>Middle West</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Abandoned buildings</topic>
+    <geographic>Middle West</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Industrial buildings</topic>
+    <topic>Remodeling for other use</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Industrial buildings</topic>
+    <topic>Preservation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Architecture, Industrial</topic>
+    <geographic>New England</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Architecture, American</topic>
+    <geographic>New England</geographic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Architecture industrielle</topic>
+    <geographic>Midwest (E&#x301;tats-Unis)</geographic>
+    <topic>Histoire</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Architecture industrielle</topic>
+    <geographic>Nouvelle-Angleterre</geographic>
+    <topic>Histoire</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Architecture ame&#x301;ricaine</topic>
+    <geographic>Midwest (E&#x301;tats-Unis)</geographic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Architecture ame&#x301;ricaine</topic>
+    <geographic>Nouvelle-Angleterre</geographic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Constructions industrielles</topic>
+    <topic>Reconversion</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Constructions industrielles</topic>
+    <topic>Conservation</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Constructions abandonne&#x301;es</topic>
+    <geographic>Midwest (E&#x301;tats-Unis)</geographic>
+    <topic>Histoire</topic>
+  </subject>
+  <classification authority="lcc">NA6402 .C36 2024</classification>
+  <classification authority="ddc" edition="23">725/.40973</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Polis (Fordham University Press)</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781531504670</identifier>
+  <identifier type="isbn">1531504671</identifier>
+  <identifier type="isbn">9781531504687</identifier>
+  <identifier type="isbn">153150468X</identifier>
+  <identifier type="lccn">2024405502</identifier>
+  <identifier type="oclc">1420215204</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">SRB</recordContentSource>
+    <recordCreationDate encoding="marc">250104</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607132126.9</recordChangeDate>
+    <recordIdentifier>23971758</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Prodigal daughters</title>
+    <subTitle>Susanna Rowson's early American women</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rust, Marion.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Omohundro Institute of Early American History &amp; Culture.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ncu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2008</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Chapel Hill</placeTerm>
+    </place>
+    <agent>
+      <namePart>Published for the Omohundro Institute of Early American History and Culture, Williamsburg, Virginia, by the University of North Carolina Press, Chapel Hill</namePart>
+    </agent>
+    <dateIssued>c2008</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x, 311 p. : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Marion Rust.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Rowson,</namePart>
+      <namePart type="termsOfAddress">Mrs.,</namePart>
+      <namePart type="date">1762-1824</namePart>
+    </name>
+    <topic>Criticism and interpretation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women and literature</topic>
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>18th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women and literature</topic>
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>19th century</temporal>
+  </subject>
+  <classification authority="lcc">PS2736.R3 Z86 2008</classification>
+  <classification authority="ddc" edition="22">813/.2</classification>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/toc/ecip0727/2007037349.html</url>
+  </location>
+  <identifier type="isbn">9780807831403</identifier>
+  <identifier type="isbn">0807831409</identifier>
+  <identifier type="isbn">9780807858929</identifier>
+  <identifier type="isbn">0807858927</identifier>
+  <identifier type="lccn">2007037349</identifier>
+  <identifier type="oclc">171049919</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">070910</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607021937.4</recordChangeDate>
+    <recordIdentifier>15001276</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rust Belt boy</title>
+    <subTitle>stories of an American childhood</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hertneky, Paul,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nhu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Peterborough, New Hampshire :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Bauhan Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2016.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>223 pages : maps ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"These stories are specific to one legendary riverfront plateau and one boy's journey, but are emblematic of immigrant life and blue-collar aspirations during the heyday of American industry and its crash, foreshadowing one of the largest internal migrations in U.S. history. Approximately six million baby boomers, like the narrator, fled the Rust Belt. Another six million remained and stories of their youth, struggles, and aspirations echo throughout this book. Pittsburgh alone attracts die-hard affinity with its scattered natives."--Provided by publisher.</abstract>
+  <tableOfContents type="Contents">A turning tide -- Horns in the hollow -- Rust and restlessness -- Milk and honey -- Where stories went to die -- The front pew -- Sanctuary -- The nation's first economy -- The prurient power of pierogi -- Life as they found it -- Rough and ready, tough and tender -- Moms who put out -- A flame that water fed -- Popularity, politics, and patronage -- Humility and its opposite -- Sure but not at all certain -- Curiosity as curse -- Light and nature -- More snoop than solicitor -- Of heroes and helpers -- Untethered -- Dodging a bullet -- Itching all over -- Like Ambridge with a "c" -- Rust: the patina of possibility -- Rescue amid the ruins.</tableOfContents>
+  <note type="statement of responsibility">Paul Hertneky.</note>
+  <note>"Maps inside covers and cover flaps."</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-pa</geographicCode>
+    <geographicCode authority="marcgac">n-us---z</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Hertneky, Paul.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Iron and steel workers</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Pittsburgh</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Students</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Pittsburgh</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Baby boom generation</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Pittsburgh</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Baby boom generation</topic>
+    <topic>Economic aspects</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Working class</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Pittsburgh</geographic>
+    <topic>Social life and customs</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Ambridge (Pa.)</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Pittsburgh (Pa.)</geographic>
+    <topic>Social life and customs</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <classification authority="lcc">F159.A55 H47 2016</classification>
+  <classification authority="ddc" edition="23">974.8/86043092 B</classification>
+  <identifier type="isbn">9780872332225</identifier>
+  <identifier type="lccn">2015049926</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">160119</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607070254.4</recordChangeDate>
+    <recordIdentifier>18941548</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Diamonds in the rust</title>
+    <subTitle>American junkyard jewels</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kytola, Pat,</namePart>
+    <namePart type="date">1951-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Kytola, Larry,</namePart>
+    <namePart type="date">1942-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">wiu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Osceola, WI</placeTerm>
+    </place>
+    <agent>
+      <namePart>Motorbooks International</namePart>
+    </agent>
+    <dateIssued>1989</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>128 p. : col. ill. ; 27 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Pat Kytola and Larry Kytola.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Automobile graveyards</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">TD795.4 .K98 1989</classification>
+  <classification authority="ddc" edition="20">779/.9629222</classification>
+  <identifier type="isbn">0879383682</identifier>
+  <identifier type="isbn">9780879383688</identifier>
+  <identifier type="lccn">89009468</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">890424</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607223227.8</recordChangeDate>
+    <recordIdentifier>563215</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>American heritage: prognosis A.D. 2000</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ruste, R. G.,</namePart>
+    <namePart type="date">1892-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1968</dateIssued>
+    <copyrightDate encoding="marc">1967</copyrightDate>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Exposition Press</namePart>
+    </agent>
+    <dateIssued>[1968, c1967]</dateIssued>
+    <edition>[1st ed.]</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>112 p. 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[by] R. G. Ruste.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Twenty-first century</topic>
+    <topic>Forecasts</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Civilization</topic>
+    <temporal>1945-</temporal>
+  </subject>
+  <classification authority="lcc">CB161 .R87</classification>
+  <classification authority="ddc">917.3/03/92</classification>
+  <identifier type="lccn">67030512</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">731207</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607170423.1</recordChangeDate>
+    <recordIdentifier>4536479</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Before the quagmire</title>
+    <subTitle>American intervention in Laos, 1954-1961</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rust, William J.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">kyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Lexington, Ky. :</placeTerm>
+    </place>
+    <agent>
+      <namePart>The University Press of Kentucky,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2012]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x, 323 pages : [16] unnumbered plates, maps ; 24 cm</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">The most difficult post in the entire foreign service -- A frontier country in the Cold War -- Behind the scenes -- Dangerously unstable -- Drawing the line -- Dichotomy -- Normal dishonesty -- Unacceptable developments -- Who the hell is our boy? -- Virtually a traitor -- Epilogue: a legacy of strife and confusion.</tableOfContents>
+  <note type="statement of responsibility">William J. Rust.</note>
+  <note type="bibliography">Includes bibliographical references (pages 297-305) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+    <geographicCode authority="marcgac">a-ls---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Foreign relations</topic>
+    <geographic>Laos</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Laos</geographic>
+    <topic>Foreign relations</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Foreign relations</topic>
+    <temporal>1953-1961</temporal>
+  </subject>
+  <classification authority="lcc">E183.8.L3 R87 2012</classification>
+  <classification authority="ddc" edition="23">327.73059409/045</classification>
+  <identifier type="isbn">9780813135786</identifier>
+  <identifier type="isbn" invalid="yes">9780813135793 (ebook)</identifier>
+  <identifier type="lccn">2012003860</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120203</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607045508.7</recordChangeDate>
+    <recordIdentifier>17148313</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Manufacturing decline</title>
+    <subTitle>race, the conservative movement, and the American rust belt</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hackworth, Jason R.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Columbia University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2019]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Othering the deprived city -- Racial threat and urban decline -- Urban decline as conservative bonding capital -- The conservative myth of Detroit -- Depriving the othered city -- Conservative city limits -- Land market fundamentalism -- Demolition as urban policy -- Saving the city to kill it.</tableOfContents>
+  <note type="statement of responsibility">Jason Hackworth.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Shrinking cities</topic>
+    <topic>Political aspects</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Racism</topic>
+    <topic>Political aspects</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Conservatism</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Urban policy</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Race relations</topic>
+    <topic>Political aspects</topic>
+  </subject>
+  <classification authority="lcc">HT384.U5</classification>
+  <classification authority="ddc" edition="23">307.760973</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Manufacturing decline</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Columbia University Press, [2019]</publisher>
+    </originInfo>
+    <identifier type="isbn">9780231193726 (cloth)</identifier>
+    <identifier type="local">(DLC) 2019010795</identifier>
+    <name>
+      <namePart>Hackworth, Jason R..</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780231550475</identifier>
+  <identifier type="isbn" invalid="yes">9780231193726 (cloth)</identifier>
+  <identifier type="lccn">2019980587</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190408</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607094412.3</recordChangeDate>
+    <recordIdentifier>21101958</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>City on the edge</title>
+    <subTitle>hard choices in the American rust belt</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Streissguth, Michael,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2017026140">Case studies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Albany :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Excelsior editions, an imprint of State University of New York Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2020]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x, 271 pages ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Why do people stay in a failing city? City on the Edge deals with that very question through the lives of five people in Syracuse, New York, the quintessential rust-belt metropolis which sorely needs the brainpower, sweat, and leadership of citizens if it is to thrive again. Once a booming industrial center with a dynamic civic life and prominence on the world stage, Syracuse has been brutalized by decades of economic depression, absent-minded political leadership, crime, drugs, and population decline. Only its people remain to point toward a better day. The people in this book-a former teenage drug dealer, a refugee from Cuba, an urban farmer, a community activist, and a city elder, each of whom find a way to make life work against formidable odds-suggest there's reason for optimism in struggling cities across middle America. Michael Streissguth spent more than two years interviewing the men and women he calls the Syracuse Five as they turned their ideas, frustrations, and disadvantages into new hope for the city. He contextualizes their extended commentary and storytelling with appealing secondary characters and various episodes, such as a tragic Father's Day riot and the trial that followed, sidewalk fistfights, and a regional consolidation proposal that may slip through the city's hands. He also pays particular attention to the family of one of the Syracuse Five who arrived in town during the late 1940s Great Migration of African American people. Representing a 60-year-long thread, the family's story tracks many of the city's crucial issues: racism, urban renewal in the 1960s, drug abuse, the hope of upward mobility and, most importantly, the question over whether to leave the city or stay"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Michael Streissguth.</note>
+  <note type="bibliography">Includes bibliographical references (pages 261-262) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ny</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Deindustrialization</topic>
+    <geographic>New York</geographic>
+    <geographic>Syracuse</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Deindustrialization</topic>
+    <geographic>Lake States</geographic>
+    <genre>Case studies</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Syracuse (N.Y.)</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Syracuse (N.Y.)</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Syracuse (N.Y.)</geographic>
+    <topic>Social conditions</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Syracuse (N.Y.)</geographic>
+    <topic>Economic conditions</topic>
+  </subject>
+  <classification authority="lcc">F129.S8 S733 2020</classification>
+  <classification authority="ddc" edition="23">974.7/66</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Excelsior editions</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781438479903</identifier>
+  <identifier type="isbn" invalid="yes">9781438479897</identifier>
+  <identifier type="lccn">2019037042</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190823</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607094744.3</recordChangeDate>
+    <recordIdentifier>21148704</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>City on the edge</title>
+    <subTitle>hard choices in the American rust belt</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Streissguth, Michael,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2017026140">Case studies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Albany :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Excelsior editions, an imprint of State University of New York Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2020]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (x, 271 pages)</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Why do people stay in a failing city? City on the Edge deals with that very question through the lives of five people in Syracuse, New York, the quintessential rust-belt metropolis which sorely needs the brainpower, sweat, and leadership of citizens if it is to thrive again. Once a booming industrial center with a dynamic civic life and prominence on the world stage, Syracuse has been brutalized by decades of economic depression, absent-minded political leadership, crime, drugs, and population decline. Only its people remain to point toward a better day. The people in this book-a former teenage drug dealer, a refugee from Cuba, an urban farmer, a community activist, and a city elder, each of whom find a way to make life work against formidable odds-suggest there's reason for optimism in struggling cities across middle America. Michael Streissguth spent more than two years interviewing the men and women he calls the Syracuse Five as they turned their ideas, frustrations, and disadvantages into new hope for the city. He contextualizes their extended commentary and storytelling with appealing secondary characters and various episodes, such as a tragic Father's Day riot and the trial that followed, sidewalk fistfights, and a regional consolidation proposal that may slip through the city's hands. He also pays particular attention to the family of one of the Syracuse Five who arrived in town during the late 1940s Great Migration of African American people. Representing a 60-year-long thread, the family's story tracks many of the city's crucial issues: racism, urban renewal in the 1960s, drug abuse, the hope of upward mobility and, most importantly, the question over whether to leave the city or stay"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Michael Streissguth.</note>
+  <note type="bibliography">Includes bibliographical references (pages 261-262) and index.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ny</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Deindustrialization</topic>
+    <geographic>New York</geographic>
+    <geographic>Syracuse</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Deindustrialization</topic>
+    <geographic>Lake States</geographic>
+    <genre>Case studies</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Syracuse (N.Y.)</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Syracuse (N.Y.)</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Syracuse (N.Y.)</geographic>
+    <topic>Social conditions</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Syracuse (N.Y.)</geographic>
+    <topic>Economic conditions</topic>
+  </subject>
+  <classification authority="lcc">F129.S8</classification>
+  <classification authority="ddc" edition="23">974.7/66</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Excelsior editions</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>City on the edge</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Albany : Excelsior editions, an imprint of State University of New York Press, [2020]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781438479903</identifier>
+    <identifier type="local">(DLC)  2019037042</identifier>
+  </relatedItem>
+  <identifier type="isbn">9781438479897</identifier>
+  <identifier type="isbn" invalid="yes">9781438479903</identifier>
+  <identifier type="lccn">2021702240</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190823</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607113524.5</recordChangeDate>
+    <recordIdentifier>22562279</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>fight for women's right to vote in American history</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Nash, Carol Rust.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nju</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Springfield, NJ</placeTerm>
+    </place>
+    <agent>
+      <namePart>Enslow Publishers</namePart>
+    </agent>
+    <dateIssued>c1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>128 p. : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Discusses the people and events connected to the struggle to achieve women's rights, including the right to vote, from its origins in the mid-1800s through the ratification of the Nineteenth Amendment to the Constitution.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Carol Rust Nash.</note>
+  <note type="bibliography">Includes bibliographical references (p. 119-125) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women</topic>
+    <topic>Suffrage</topic>
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women's rights</topic>
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Women's suffrage</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Women's rights</topic>
+    <topic>History</topic>
+  </subject>
+  <classification authority="lcc">JK1898 .N37 1998</classification>
+  <classification authority="ddc" edition="21">324.6/23/0973</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>In American history</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">089490986X</identifier>
+  <identifier type="lccn">97018043</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">970616</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607165949.6</recordChangeDate>
+    <recordIdentifier>4489001</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Coffee rust in the Americas</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Fulton, Robert H.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">conference publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1984</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">St. Paul, Minn</placeTerm>
+    </place>
+    <agent>
+      <namePart>American Phytopathological Society</namePart>
+    </agent>
+    <dateIssued>c1984</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>120 p. : ill. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">edited by Robert H. Fulton ; with a foreword by Richard A. Frederiksen.</note>
+  <note>"Presentations from a symposium ... held in conjunction with the annual meeting of the American Phytopathological Society, August 9, 1982, in Salt Lake City, UT"--T.p. verso.</note>
+  <note type="bibliography">Bibliography: p. 105-120.</note>
+  <subject>
+    <geographicCode authority="marcgac">cl-----</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Coffee rust disease</topic>
+    <geographic>Latin America</geographic>
+    <topic>Congresses</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Hemileia vastatrix</topic>
+    <topic>Control</topic>
+    <geographic>Latin America</geographic>
+    <topic>Congresses</topic>
+  </subject>
+  <classification authority="lcc">SB608.C6 C63 1984</classification>
+  <classification authority="ddc" edition="19">633.7/39425</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Symposium book (American Phytopathological Society)</title>
+      <partNumber>no. 2</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0890540640</identifier>
+  <identifier type="isbn">9780890540640</identifier>
+  <identifier type="lccn">84072461</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850806</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607130244.8</recordChangeDate>
+    <recordIdentifier>2370943</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Mormon trail and the Latter-day Saints in American history</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Nash, Carol Rust.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nju</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1999</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Springfield, NJ</placeTerm>
+    </place>
+    <agent>
+      <namePart>Enslow Publishers</namePart>
+    </agent>
+    <dateIssued>c1999</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>128 p. ; ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Explores the founding of the Latter-Day Saints by Joseph Smith, their persecution, the migration west led by Brigham Young, the church's legacy, and its present role in society.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Carol Rust Nash.</note>
+  <note type="bibliography">Includes bibliographical references (p. 121-125) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Church of Jesus Christ of Latter-day Saints</namePart>
+    </name>
+    <topic>History</topic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <subject authority="lcshac">
+    <name type="corporate">
+      <namePart>Church of Jesus Christ of Latter-Day Saints.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Latter Day Saint churches</topic>
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Latter Day Saint churches</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Mormon Pioneer National Historic Trail</geographic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>Mormon Pioneer National Historic Trail</geographic>
+  </subject>
+  <classification authority="lcc">BX8611 .N37 1999</classification>
+  <classification authority="ddc" edition="21">289.3/73</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>In American history</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0894909886</identifier>
+  <identifier type="isbn">9780894909887</identifier>
+  <identifier type="lccn">98035588</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">980626</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608010532.3</recordChangeDate>
+    <recordIdentifier>727259</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>American steel</title>
+    <subTitle>hot metal men and the resurrection of the Rust Belt</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Preston, Richard,</namePart>
+    <namePart type="date">1954-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1991</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Prentice Hall Press</namePart>
+    </agent>
+    <dateIssued>c1991</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x, 278 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Richard Preston.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Steel industry and trade</topic>
+    <geographic>United States</geographic>
+    <topic>Case studies</topic>
+  </subject>
+  <classification authority="lcc">HD9515 .P76 1991</classification>
+  <classification authority="ddc" edition="20">338.4/7669142/0973</classification>
+  <identifier type="isbn">013029604X :</identifier>
+  <identifier type="lccn">90020280</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">901001</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607160136.5</recordChangeDate>
+    <recordIdentifier>3887883</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Passionate detachments</title>
+    <subTitle>technologies of vision and violence in American cinema, 1967-1974</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rust, Amy,</namePart>
+    <namePart type="date">1974-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Albany :</placeTerm>
+    </place>
+    <agent>
+      <namePart>SUNY Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2017]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xv, 191 pages : illustrations ; 24 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Introduction: The logic of film violence, or, figuring the sense in sensation -- A parallax view: the violent synchrony of multiple-speed montage -- Violence incarnate: squibs, artificial blood, and wounds that speak -- Hitting the "ve&#x301;rite&#x301; jackpot": the ecstatic profits of freeze-framed violence -- Extraction and exchange: the zoom and environmental intension -- Conclusion: Passionate detachments.</tableOfContents>
+  <note type="statement of responsibility">Amy Rust.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Violence in motion pictures</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Motion pictures</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Motion pictures</topic>
+    <topic>Social aspects</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">PN1995.9.V5 R87 2017</classification>
+  <classification authority="ddc" edition="23">791.43/6552</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>SUNY series, horizons of cinema</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Passionate detachments</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Albany : State University of New York Press, [2017]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781438465418</identifier>
+    <identifier type="local">(DLC) 2016047975</identifier>
+    <name>
+      <namePart>Rust, Amy, 1974- author.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781438465395</identifier>
+  <identifier type="lccn">2016031447</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">161017</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607073021.0</recordChangeDate>
+    <recordIdentifier>19338265</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Passionate detachments</title>
+    <subTitle>technologies of vision and violence in American Cinema, 1967-1974</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rust, Amy,</namePart>
+    <namePart type="date">1974-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Albany, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>State University of New York Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2017]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource : illustrations.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Introduction: The logic of film violence, or, figuring the sense in sensation -- A parallax view: the violent synchrony of multiple-speed montage -- Violence incarnate: squibs, artificial blood, and wounds that speak -- Hitting the "ve&#x301;rite&#x301; jackpot": the ecstatic profits of freeze-framed violence -- Extraction and exchange: the zoom and environmental intension -- Conclusion: Passionate detachments.</tableOfContents>
+  <note type="statement of responsibility">Amy Rust.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <note>Description based on online resource; title from PDF title page (Site, viewed 06/29/2022).</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Violence in motion pictures</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Motion pictures</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Motion pictures</topic>
+    <topic>Social aspects</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">PN1995.9.V5</classification>
+  <classification authority="ddc" edition="23">791.43/6552</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>SUNY series, horizons of cinema</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Passionate detachments</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Albany : State University of New York Press, [2017]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781438465395</identifier>
+    <identifier type="local">(DLC)  2016031447</identifier>
+    <name>
+      <namePart>Rust, Amy, 1974- author.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781438465418</identifier>
+  <identifier type="isbn" invalid="yes">9781438465395</identifier>
+  <identifier type="lccn">2016047975</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">161018</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607073031.2</recordChangeDate>
+    <recordIdentifier>19338925</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Manufacturing decline</title>
+    <subTitle>how racism and the conservative movement crush the American Rust Belt</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hackworth, Jason R.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Columbia University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2019]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xviii, 316 pages : illustrations ; 23 cm</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Othering the deprived city -- Racial threat and urban decline -- Urban decline as conservative bonding capital -- The conservative myth of Detroit -- Depriving the othered city -- Conservative city limits -- Land market fundamentalism -- Demolition as urban policy -- Saving the city to kill it.</tableOfContents>
+  <note type="statement of responsibility">Jason Hackworth.</note>
+  <note type="bibliography">Includes bibliographical references (pages [277]-305) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Shrinking cities</topic>
+    <topic>Political aspects</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Racism</topic>
+    <topic>Political aspects</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Conservatism</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Urban policy</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Race relations</topic>
+    <topic>Political aspects</topic>
+  </subject>
+  <classification authority="lcc">HT384.U5 H34 2019</classification>
+  <classification authority="ddc" edition="23">307.760973</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Manufacturing decline</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Columbia University Press, [2019]</publisher>
+    </originInfo>
+    <identifier type="isbn">9780231550475</identifier>
+    <identifier type="local">(DLC)  2019980587</identifier>
+    <name>
+      <namePart>Hackworth, Jason R., author.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780231193726</identifier>
+  <identifier type="isbn" invalid="yes">9780231550475 (ebook)</identifier>
+  <identifier type="lccn">2019010795</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190408</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607093039.4</recordChangeDate>
+    <recordIdentifier>20919901</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reorganizing the Rust Belt</title>
+    <subTitle>an inside study of the American labor movement</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lopez, Steven Henry,</namePart>
+    <namePart type="date">1968-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2017026140">Case studies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2004</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Berkeley</placeTerm>
+    </place>
+    <agent>
+      <namePart>University of California Press</namePart>
+    </agent>
+    <dateIssued>c2004</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xxii, 292 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Steven Henry Lopez.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-pa</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Service Employees International Union.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Service industries workers</topic>
+    <topic>Labor unions</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Pittsburgh</geographic>
+    <genre>Case studies</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Labor movement</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Pittsburgh</geographic>
+  </subject>
+  <classification authority="lcc">HD6515.S45 L67 2004</classification>
+  <classification authority="ddc" edition="21">331.88/11/000974886</classification>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/ucal052/2003014236.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/ucal042/2003014236.html</url>
+  </location>
+  <location>
+    <url displayLabel="Table of contents" usage="primary display">http://www.loc.gov/catdir/toc/ecip045/2003014236.html</url>
+  </location>
+  <identifier type="isbn">0520232801</identifier>
+  <identifier type="isbn">0520235657</identifier>
+  <identifier type="isbn">9780520232808</identifier>
+  <identifier type="isbn">9780520235656</identifier>
+  <identifier type="lccn">2003014236</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/ucal052/2003014236.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/ucal042/2003014236.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030620</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606201600.9</recordChangeDate>
+    <recordIdentifier>13246549</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>So much to lose</title>
+    <subTitle>John F. Kennedy and American policy in Laos</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>John F. Kennedy and American policy in Laos</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rust, William J.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">kyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Lexington, Kentucky :</placeTerm>
+    </place>
+    <agent>
+      <namePart>University Press of Kentucky,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2014]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xii, 345 pages : illustrations, maps ; 24 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Introduction: we've got so much to lose if that thing goes sour -- We cannot enforce what we would like -- A wide measure of discretion -- Less precise language than we desire -- A disagreeable, hard, and dangerous fact -- A severe loss of face -- A very hazardous course -- A colossal booby trap -- We do not have the power of decision -- Tenuous at best -- A piece of war -- We're going to have to take some action -- Epilogue: an awful mess.</tableOfContents>
+  <note type="statement of responsibility">William J. Rust.</note>
+  <note type="bibliography">Includes bibliographical references (pages 277-321) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+    <geographicCode authority="marcgac">a-ls---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Kennedy, John F. (John Fitzgerald),</namePart>
+      <namePart type="date">1917-1963</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Foreign relations</topic>
+    <geographic>Laos</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Laos</geographic>
+    <topic>Foreign relations</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Foreign relations</topic>
+    <temporal>1961-1963</temporal>
+  </subject>
+  <classification authority="lcc">E183.8.L3 R88 2014</classification>
+  <classification authority="ddc" edition="23">327.730594090/46</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Studies in conflict, diplomacy and peace</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780813144764</identifier>
+  <identifier type="isbn" invalid="yes">9780813144788 (pdf)</identifier>
+  <identifier type="isbn" invalid="yes">9780813144771 (epub)</identifier>
+  <identifier type="lccn">2013045089</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Book review (H-Net)">http://www.h-net.org/reviews/showrev.php?id=41896</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">131216</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607055449.9</recordChangeDate>
+    <recordIdentifier>17972872</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">An  </nonSort>
+    <title>archaeology of unchecked capitalism</title>
+    <subTitle>from the American rust belt to the developing world</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Shackel, Paul A.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Berghahn Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2020]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x, 145 pages ; 25 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"The racialization of immigrant labor and the labor strife in the coal and textile communities in northeastern Pennsylvania appears to be an isolated incident in history. Rather this history can serve as a touchstone, connecting the history of the exploited laborers to today's labor in the global economy. By drawing parallels between the past and present - for example, the coal mines of the nineteenth-century northeastern Pennsylvania and the sweatshops of the twenty-first century in Bangladesh - we can have difficult conversations about the past and advance our commitment to address social justice issues"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Paul A. Shackel.</note>
+  <note type="bibliography">Includes bibliographical references (pages 121-142) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-pa</geographicCode>
+    <geographicCode authority="marcgac">a-bg---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Coal miners</topic>
+    <geographic>Pennsylvania</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Coal mines and mining</topic>
+    <geographic>Pennsylvania</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Textile workers</topic>
+    <geographic>Bangladesh</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sweatshops</topic>
+    <geographic>Bangladesh</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Capitalism</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Social justice</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Archaeology</topic>
+  </subject>
+  <classification authority="lcc">HD8039.M62 U66827 2020</classification>
+  <classification authority="ddc" edition="23">331.6/209748309034</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>An archaeology of unchecked capitalism</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Berghahn Books, 2019</publisher>
+      <edition>First edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9781789205480</identifier>
+    <identifier type="local">(DLC) 2019041781</identifier>
+    <name>
+      <namePart>Shackel, Paul A.,</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781789205473</identifier>
+  <identifier type="isbn" invalid="yes">9781789205480</identifier>
+  <identifier type="lccn">2019041780</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">191121</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607100013.8</recordChangeDate>
+    <recordIdentifier>21301538</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mapping AsiaTown Cleveland</title>
+    <subTitle>race and redevelopment in the Rust Belt</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Race and redevelopment in the Rust Belt</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kinney, Rebecca J.,</namePart>
+    <namePart type="date">1979-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Philadelphia :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Temple University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Cleveland's AsiaTown presents a unique opportunity to analyze the role of regional racial formation in the community development of an Asian American urban center in a midsize Rust Belt city, underscoring the contextual and mutable understanding of place"-- Provided by publisher.</abstract>
+  <tableOfContents type="Contents">Chapter 1: Mapping AsiaTown: Race, Space, and Placekeeping in the Urban Midwest -- Chapter 2: Wartime Resettlement to the "Arsenal of Democracy": Japanese American Neighbors and the Cleveland Colorline -- Chapter 3: The Provisions of Life: Restaurants, Grocery Stores, and the Anchors of Community Development -- Chapter 4: The Politics of Visibility: AsiaTown Advisory Committee as Organizing Hub -- Chapter 5: The Cleveland Asian Festival as Scenario: Performing and Unsettling Racial Scripts -- Conclusion: Imagine AsiaTown: "We're Growing Home."</tableOfContents>
+  <note type="statement of responsibility">Rebecca Jo Kinney.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <note>Description based on print version record.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-oh</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Asian American neighborhoods</topic>
+    <geographic>Ohio</geographic>
+    <geographic>Cleveland</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Asian Americans</topic>
+    <geographic>Ohio</geographic>
+    <geographic>Cleveland</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Asian Americans</topic>
+    <geographic>Ohio</geographic>
+    <geographic>Cleveland</geographic>
+    <topic>Social conditions</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Community development</topic>
+    <geographic>Ohio</geographic>
+    <geographic>Cleveland</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>AsiaTown (Cleveland, Ohio)</geographic>
+    <topic>History</topic>
+  </subject>
+  <classification authority="lcc">F499.C66</classification>
+  <classification authority="ddc" edition="23/eng/20250212">305.8951077/132</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Mapping AsiaTown Cleveland</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Philadelphia : Temple University Press, 2025</publisher>
+    </originInfo>
+    <identifier type="isbn">9781439924754</identifier>
+    <identifier type="local">(DLC) 2024053868</identifier>
+    <name>
+      <namePart>Kinney, Rebecca J., 1979-</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Asian American history and culture</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781439924778</identifier>
+  <identifier type="isbn" invalid="yes">9781439924754</identifier>
+  <identifier type="isbn" invalid="yes">9781439924761</identifier>
+  <identifier type="lccn">2024053869</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">241118</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20261023172120.4</recordChangeDate>
+    <recordIdentifier>24027639</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Remaking the rust belt</title>
+    <subTitle>the postindustrial transformation of North America</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Neumann, Tracy</namePart>
+    <namePart type="termsOfAddress">(Historian),</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Philadelphia :</placeTerm>
+    </place>
+    <agent>
+      <namePart>University of Pennsylvania Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2016]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>270 pages : illustrations, maps ; 24 cm</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Introduction: Cities and the Postindustrial Imagination -- The Roots of Postindustrialism -- Forging Growth Partnerships -- Postindustrialism and Its Critics -- The New Geography of Downtown -- Spaces of Production and Spaces of Consumption -- Marketing Postindustrialism -- Epilogue: Cities for Whom?.</tableOfContents>
+  <note type="statement of responsibility">Tracy Neumann.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-pa</geographicCode>
+    <geographicCode authority="marcgac">n-cn-on</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Industrialization</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Pittsburgh</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Industrialization</topic>
+    <geographic>Ontario</geographic>
+    <geographic>Hamilton</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Urban renewal</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Pittsburgh</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Urban renewal</topic>
+    <geographic>Ontario</geographic>
+    <geographic>Hamilton</geographic>
+  </subject>
+  <classification authority="lcc">HC95 .N48 2016</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>American business, politics, and society</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0812248279</identifier>
+  <identifier type="isbn">9780812248272</identifier>
+  <identifier type="lccn">2016298005</identifier>
+  <identifier type="oclc">927401141</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDXCP</recordContentSource>
+    <recordCreationDate encoding="marc">161024</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607073056.1</recordChangeDate>
+    <recordIdentifier>19345363</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Who we are is where we are</title>
+    <subTitle>making home in the American Rust Belt</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lequieu, Amanda McMillan,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Columbia University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2024]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiii, 365 pages : illustrations, maps ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">""Running his fingers along the top of his old mining helmet, 93 year old Charles glanced with a measured gaze. Sixty years ago the last underground iron mine in the Lake Superior region closed and he lost the only job that he, his father, and his grandfather had ever known. Charles watched fellow unemployed miners leave their homes and in search of other work, never to return. Charles remained because he made the choice to stick it out. Why do people choose to remain in places that have lost their industrial employment base? How do they make it work? In Here to Stay, Amanda McMillan Lequieu explains the draw of deindustrialized regions and places. She re-envisions a process typically understood as economic in light of the surprising persistence of the social construction of place. Across six chapters of interview, ethnography, and local history, she links the past to the present, rural to urban, to illuminate the futures of post-industrialized communities scattered across the United States. She argues that vestiges of industrial infrastructure and localized ideas of place remain. Transportation, housing, and regulatory infrastructures continue to inform the ideas that people have concerning what their places are, and should be about.""-- Provided by publisher.</abstract>
+  <tableOfContents type="Contents">Capitalism makes place: constructing an industrial home -- Home without the company: deindustrializing the American Midwest -- How to stay in the American rustbelt: work, choice, and home in the decade after company closure -- House, landscape, community: telling the stories of home the long declines of deindustrialization -- The next best thing: iron county -- Reimagining land use in contemporary Southeast Chicago.</tableOfContents>
+  <note type="statement of responsibility">Amanda McMillan Lequieu.</note>
+  <note type="bibliography">Includes bibliographical references (pages 273-352) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-usc--</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Deindustrialization</topic>
+    <geographic>Middle West</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Economic development</topic>
+    <geographic>Middle West</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Middle West</geographic>
+    <topic>Economic conditions</topic>
+  </subject>
+  <classification authority="lcc">HC107.A14 L37 2024</classification>
+  <classification authority="ddc" edition="23/eng/20240212">338.977</classification>
+  <identifier type="isbn">9780231198752</identifier>
+  <identifier type="isbn">9780231198745</identifier>
+  <identifier type="isbn" invalid="yes">9780231552790</identifier>
+  <identifier type="lccn">2023050926</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607125037.2</recordChangeDate>
+    <recordIdentifier>23543602</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mapping AsiaTown Cleveland</title>
+    <subTitle>race and redevelopment in the Rust Belt</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Race and redevelopment in the Rust Belt</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kinney, Rebecca J.,</namePart>
+    <namePart type="date">1979-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Philadelphia :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Temple University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Cleveland's AsiaTown presents a unique opportunity to analyze the role of regional racial formation in the community development of an Asian American urban center in a midsize Rust Belt city, underscoring the contextual and mutable understanding of place"-- Provided by publisher.</abstract>
+  <tableOfContents type="Contents">Chapter 1: Mapping AsiaTown: Race, Space, and Placekeeping in the Urban Midwest -- Chapter 2: Wartime Resettlement to the "Arsenal of Democracy": Japanese American Neighbors and the Cleveland Colorline -- Chapter 3: The Provisions of Life: Restaurants, Grocery Stores, and the Anchors of Community Development -- Chapter 4: The Politics of Visibility: AsiaTown Advisory Committee as Organizing Hub -- Chapter 5: The Cleveland Asian Festival as Scenario: Performing and Unsettling Racial Scripts -- Conclusion: Imagine AsiaTown: "We're Growing Home."</tableOfContents>
+  <note type="statement of responsibility">Rebecca Jo Kinney.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-oh</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Asian American neighborhoods</topic>
+    <geographic>Ohio</geographic>
+    <geographic>Cleveland</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Asian Americans</topic>
+    <geographic>Ohio</geographic>
+    <geographic>Cleveland</geographic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Asian Americans</topic>
+    <geographic>Ohio</geographic>
+    <geographic>Cleveland</geographic>
+    <topic>Social conditions</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Community development</topic>
+    <geographic>Ohio</geographic>
+    <geographic>Cleveland</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>AsiaTown (Cleveland, Ohio)</geographic>
+    <topic>History</topic>
+  </subject>
+  <classification authority="lcc">F499.C66 A23 2025</classification>
+  <classification authority="ddc" edition="23/eng/20250212">305.8951077/132</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Mapping AsiaTown Cleveland</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Philadelphia : Temple University Press, 2025</publisher>
+    </originInfo>
+    <identifier type="isbn">9781439924778</identifier>
+    <identifier type="local">(DLC) 2024053869</identifier>
+    <name>
+      <namePart>Kinney, Rebecca J., 1979-</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Asian American history and culture</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781439924754</identifier>
+  <identifier type="isbn">9781439924761</identifier>
+  <identifier type="isbn" invalid="yes">9781439924778</identifier>
+  <identifier type="lccn">2024053868</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">PPT/DLC</recordContentSource>
+    <recordCreationDate encoding="marc">241118</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607131903.0</recordChangeDate>
+    <recordIdentifier>23938584</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Transactions of the American society of landscape architects, 1909-1921</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>American Society of Landscape Architects.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Parker, Carl Rust,</namePart>
+    <namePart type="date">1882-1966</namePart>
+    <role>
+      <roleTerm type="text">ed</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Pond, Bremer W. (Bremer Whidden),</namePart>
+    <namePart type="date">1884-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Hubbard, Theodora Kimball,</namePart>
+    <namePart type="date">1887-1935</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1922</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Amsterdam, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Recorder press]</namePart>
+    </agent>
+    <dateIssued>c1922</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>165 p. plates, port., plan (part fold.) 28 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">compiled and edited by: Carl Rust Parker, Bermer W. Pond, Theodora Kimball.</note>
+  <subject authority="lcsh">
+    <topic>Landscape gardening</topic>
+    <topic>Societies</topic>
+  </subject>
+  <classification authority="lcc">SB469 .A6 1909-1921</classification>
+  <identifier type="lccn">24008890</identifier>
+  <identifier type="oclc">4408598</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">781130</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608040522.4</recordChangeDate>
+    <recordIdentifier>9197760</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Missions to the sun</title>
+    <subTitle>8-9 August 1996, Denver, Colorado</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Rust, D. M.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Society of Photo-optical Instrumentation Engineers.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>North American Remote Sensing Industries Association.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>American Society of Photogrammetry.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">conference publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">wau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1996</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Bellingham, Wash., USA</placeTerm>
+    </place>
+    <agent>
+      <namePart>SPIE</namePart>
+    </agent>
+    <dateIssued>c1996</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xi, 302 p. : ill. ; 28 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">David M. Rust, chair/editor ; sponsored ... by SPIE--the International Society for Optical Engineering ; cooperating organizations, NARSIA--North American Remote Sensing Industries Association [and] ASPRS--American Society for Photogrammetry and Remote Sensing.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Solar activity</topic>
+    <topic>Measurement</topic>
+    <topic>Congresses</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Orbiting solar observatories</topic>
+    <topic>Congresses</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Astronautics in astronomy</topic>
+    <topic>Congresses</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Sun</geographic>
+    <topic>Observations</topic>
+    <topic>Congresses</topic>
+  </subject>
+  <classification authority="lcc">QB520 .M57 1996</classification>
+  <classification authority="ddc" edition="21">523.7</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Proceedings of SPIE--the International Society for Optical Engineering</title>
+      <partNumber>v. 2804</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0819421928</identifier>
+  <identifier type="isbn">9780819421920</identifier>
+  <identifier type="lccn">96068302</identifier>
+  <identifier type="oclc">36273610</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">CUS</recordContentSource>
+    <recordCreationDate encoding="marc">960517</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607174407.1</recordChangeDate>
+    <recordIdentifier>4947303</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>History of the organization of the National Society, Daughters of the American Colonists</title>
+    <subTitle>and biennial book of the National Society, Daughters of the American Colonists in the State of Missouri, 1940-1942</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Daughters of the American Colonists.</namePart>
+    <namePart>Missouri.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Rust, Mary Lou Harris,</namePart>
+    <role>
+      <roleTerm type="text">compiler</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Steininger, Katheryn Estep,</namePart>
+    <role>
+      <roleTerm type="text">compiler</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1942</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">n. p</placeTerm>
+    </place>
+    <dateIssued>1942?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>157 (i.e. 159) p. illus. (1 col.) 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">compiled by Mrs. Marshall Rust, state regent [and] Mrs. Walter H. Steininger, state recording secretary.</note>
+  <note>"Fac-simile of the original minutes of the organization meeting, National Society, Daughters of the American Colonists at the Planters Hotel, St. Louis, Missouri, December 9th, 1920" (2 p. l., 16 p.) inserted.</note>
+  <note>"Missouri membership": p. 125-151.</note>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Daughters of the American Colonists.</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">E186.99.D3 M63</classification>
+  <identifier type="lccn">43015921</identifier>
+  <identifier type="oclc">5361579</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">790911</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608020028.2</recordChangeDate>
+    <recordIdentifier>7859878</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mathis, Carlton, Shelley of Virginia, North Carolina, Tennessee, since 1618</title>
+    <subTitle>and allied American families, Clay, Drew, Harris, Hoskins, Johnson/Johnston, Malloy, Mason, Rust, Smithwick, Swan, Woollard</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dean, Frances F.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Washington, DC :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Frances Forsythe Dean, Bernard Mathis Malloy,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2015]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vii, 304 pages : illustrations ; 29 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Frances Forsythe Dean, PhD, Bernard Mathis Malloy, MD.</note>
+  <note>"Updated April 2015."</note>
+  <note>Includes lines of descent.</note>
+  <note type="bibliography">Includes bibliographical references (pages 292-301).</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-va</geographicCode>
+    <geographicCode authority="marcgac">n-us-nc</geographicCode>
+    <geographicCode authority="marcgac">n-us-tn</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Mathis family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Carlton family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Shelley family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Clay family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Drew family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Harris family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Hoskins family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Johnson family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Malloy family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Mason family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Rust family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Smithwick family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Swann family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Woollard family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Virginia</geographic>
+    <genre>Genealogy</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>North Carolina</geographic>
+    <genre>Genealogy</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Tennessee</geographic>
+    <genre>Genealogy</genre>
+  </subject>
+  <classification authority="lcc">CS71.M4373 2015</classification>
+  <classification authority="ddc" edition="23">929.20973</classification>
+  <identifier type="lccn">2016417650</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">160720</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607071859.3</recordChangeDate>
+    <recordIdentifier>19183552</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>rusted barge docked on the Mississippi River in Hannibal, a city along the Mississippi River in northeast Missouri, so famous as the boyhood home of the legendary writer and wit, later called "the Father of American Literature" by fellow author William Faulkner, where images, signs, and stories of Twain, born Samuel Langhorne Clemens, can be found on what seems like every block in town</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Highsmith, Carol M.,</namePart>
+    <namePart type="date">1946-</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Digital photographs-Color-2020-2030.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>2021-03-06</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">picture</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 photograph : digital, tiff file, color.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title, date, keywords, and additional description details based on information provided by the photographer.</note>
+  <note type="acquisition">Purchase; Carol M. Highsmith Photography, Inc.; 2020; (DLC/PP-2020:133).</note>
+  <note>Forms part of Carol M. Highsmith's America Project in the Carol M. Highsmith Archive.</note>
+  <subject>
+    <topic>America</topic>
+    <topic>Mark Twain</topic>
+    <topic>Barges</topic>
+    <topic>Mississippi River</topic>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>Missouri</state>
+      <city>Hannibal</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">LC-DIG-highsm- 66870</classification>
+  <location>
+    <physicalLocation>Library of Congress   Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="original digital file" usage="primary display">https://hdl.loc.gov/loc.pnp/highsm.66870</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Carol M. Highsmith Archive</title>
+    </titleInfo>
+    <identifier type="local">(DLC)  00650024</identifier>
+    <name>
+      <namePart>Highsmith, Carol M., 1946-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">2020742428</identifier>
+  <identifier type="stock number">LC-DIG-highsm-66870 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210707</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607110246.1</recordChangeDate>
+    <recordIdentifier>22128692</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Woollard family of Virginia, Kentucky, and Tennessee since 1650, and allied American families: Alston, Ashton, Burdett, Bysshe, Carlton, Cass, Charnock, Clarke, Clements, Cooke, Cotton, Cox, English, Fielding, Garner, Graves, Green, Hardy, Harris, Hinton, Jones, Keene, Kilgore, Lake, Lamkin, Lancaster, Laxton, Lillington, Malloy, Mathis, McGehee, McNeilly, Metcalf, Mills, Mott, Newman, Palin, Presley, Price, Rucker, Rust, Shelley, Shippey, Sucre, Sugar/Sugan, Thomas, Thompson, Turner, Walker, Williams, Yates, and others</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dean, Frances F.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Malloy, Bernard Mathis,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Washington, DC :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Frances Forsythe Dean, Bernard Mathis Malloy,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2016.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x, 166 pages : illustrations, facsimiles, genealogical tables, maps ; 28 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Frances Forsythe Dean, PhD, Bernard Mathis Malloy, PhD.</note>
+  <note>"Alston, Ashton, Burdett, Bysshe, Carlton, Cass, Charnock, Clarke, Clements, Cooke, Cotton, Cox, English, Fielding, Garner, Graves, Green, Hardy, Harris, Hinton, Jones, Keene, Kilgore, Lake, Lamkin, Lancaster, Laxton, Lillington, Malloy, Mathis, McGehee, McNeilly, Metcalf, Mills, Mott, Newman, Palin, Presley, Price, Rucker, Rust, Shelley, Shippey, Sucre, Sugar/Sugan, Thomas, Thompson, Turner, Walker, Williams, Yates, and others."</note>
+  <note type="bibliography">Includes bibliographical references (pages 157-166).</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-tn</geographicCode>
+    <geographicCode authority="marcgac">n-us-va</geographicCode>
+    <geographicCode authority="marcgac">n-us-ky</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Woollard family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Tennessee</geographic>
+    <genre>Genealogy</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Virginia</geographic>
+    <genre>Genealogy</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Kentucky</geographic>
+    <genre>Genealogy</genre>
+  </subject>
+  <classification authority="lcc">CS71.W9147 2016</classification>
+  <classification authority="ddc" edition="23">929.20973</classification>
+  <identifier type="isbn">9781537064161</identifier>
+  <identifier type="isbn">1537064169</identifier>
+  <identifier type="lccn">2017433479</identifier>
+  <identifier type="oclc">978252624</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">VIC</recordContentSource>
+    <recordCreationDate encoding="marc">180315</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607085535.8</recordChangeDate>
+    <recordIdentifier>20407572</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Six generations of La Rues and allied families</title>
+    <subTitle>containing sketch of Isaac La Rue, senior, who died in Frederick County, Virginia, in 1795, and some account of his American ancestors and three generations of his descendants and families who were connected by intermarriage, among others, Carman, Hodgen, Helm, Buzan, Rust, McDonald, Castleman, Walters, Alexander, Medley, McMahon, Vertrees, Keith, Wintersmith, Clay, Neill, Grantham, Vanmeter and Enlow ; copies of six old wills and other old documents; various incidents connected with the settlement of the Nolynn Valley in Kentucky; also a chapter on the La Rue family and the child Abraham Lincoln</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Sketch of Isaac La Rue, senior, who died in Frederick County, Virginia, in 1795, and some account of his American ancestors and three generations of his descendants and families who were connected by intermarriage, among others, Carman, Hodgen, Helm, Buzan, Rust, McDonald, Castleman, Walters, Alexander, Medley, McMahon, Vertrees, Keith, Wintersmith, Clay, Neill, Grantham, Vanmeter and Enlow ; copies of six old wills and other old documents; various incidents connected with the settlement of the Nolynn Valley in Kentucky; also a chapter on the La Rue family and the child Abraham Lincoln</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Mather, Otis May,</namePart>
+    <namePart type="date">1868-1950</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">kyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Hodgenville, Ky</placeTerm>
+    </place>
+    <dateIssued>1921</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiii, 198 p. front., illus. (incl. ports., facsim., geneal. tab.) 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Otis M. Mather.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Larue family.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Hodgen family.</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">CS71.L328 1921</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://catalog.hathitrust.org/Record/005731277</url>
+  </location>
+  <identifier type="lccn">21011584</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830617</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608002623.1</recordChangeDate>
+    <recordIdentifier>6849600</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>One thrill a minute on this road. One thousand foot above the Bay of Cattaro on the Montenegrin coast. The road to the harbor below clumbs the precipitous hillside in 28 hairpin turns without ever losing sight of the bay below. At the sharp turns scores of Austrian camions lie rusting, having gone over the roadside in the snow during the forced retreat of 1918. At one bend lie 18 wrecked motor trunks, with the skeletons of their soldier-chaufferus lying nearby. One of the triumphs of the American Red Cross motor transport in Montenegro is that it has operated its trunks over this road for a full year, making several trips daily, without the loss of a single car</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Glass negatives.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1920</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>March 1920 [date received]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">photonegative</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 negative : glass ; 5 x 7 in.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication. For information, see "American National Red Cross photograph collection,"</accessCondition>
+  <note>Title, date and notes from Red Cross caption card.</note>
+  <note>Photographer name or source of original from caption card or negative sleeve: Paris Office.</note>
+  <note>Data: T.T. &amp; C., Dr. Green, Mch. 22, 1920.</note>
+  <note>Group title: Montenegro.</note>
+  <note type="acquisition">Gift; American National Red Cross 1944 and 1952.</note>
+  <note xmlns:xlink="http://www.w3.org/1999/xlink" type="biographical/historical" xlink:href="http://hdl.loc.gov/loc.pnp/pp.anrc">General information about the American National Red Cross photograph collection is available at http://hdl.loc.gov/loc.pnp/pp.anrc</note>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>American Red Cross.</namePart>
+    </name>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>Montenegro</country>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">LC-A6197- RC-119-Cx</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original" usage="primary display">http://hdl.loc.gov/loc.pnp/anrc.10464</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>American National Red Cross photograph collection (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 2009632518</identifier>
+  </relatedItem>
+  <identifier type="lccn">2017676217</identifier>
+  <identifier type="stock number">LC-DIG-anrc-10464 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/anrc.10464</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">161207</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607074301.1</recordChangeDate>
+    <recordIdentifier>19515655</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="American Rust"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

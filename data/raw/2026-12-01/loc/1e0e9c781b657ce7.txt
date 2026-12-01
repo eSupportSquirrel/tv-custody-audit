@@ -1,0 +1,4025 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>155</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki</title>
+    <subTitle>the official guide : what makes a Loki a Loki?</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>What makes a Loki a Loki?</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title:">
+    <title>Marvel Studios</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Loki</title>
+    <subTitle>the official Marvel Studios collector special</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Titan Magazines (Firm),</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Disney Publishing Worldwide,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Marvel Comics Group,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="aat">interviews.</genre>
+  <genre authority="fast">Adaptations</genre>
+  <genre authority="fast">Illustrated works</genre>
+  <genre authority="fast">Interviews</genre>
+  <genre authority="fast">Trivia and miscellanea</genre>
+  <genre authority="lcgft">Illustrated works.</genre>
+  <genre authority="lcgft">Interviews.</genre>
+  <genre authority="rvmgf">Ouvrages illustre&#x301;s.</genre>
+  <genre authority="rvmgf">Interviews.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026201">Trivia and miscellanea.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Titan Magazine, a division of Titan Publishing Group Limited,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>Novembr 2022.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>94 pages : color illustrations ; 29 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">A behind-the-scenes look at Marvel Studios' Loki.   Featuring interviews with the cast and crew including Loki himself, Tom Hiddleston, and co-stars Owen Wilson (Mobius), Sophia Di Martino (Sylvie), this collector's edition explores the making of the dazzling special effects, action packed fights and stunts, and the stunning costume departments with stunning photos and art.  The book also delves into the complexities of the timeline with infographics, fun facts, and even a quiz.</abstract>
+  <targetAudience authority="marctarget">adult</targetAudience>
+  <note>The official souvenir collector's guide to Marvel Studios' Loki, the television program from Disney+.</note>
+  <note>Minimal Level Cataloging Plus. DLC</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Marvel Comics Group)</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Marvel Studios</namePart>
+    </name>
+    <topic>Characters</topic>
+  </subject>
+  <subject authority="fast">
+    <name type="corporate">
+      <namePart>Marvel Studios</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Loki (Television program)</title>
+    </titleInfo>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Avengers (Fictitious characters)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Superheroes</topic>
+    <genre>Miscellanea</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Superhero television programs</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Science fiction television programs</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Science fiction comic books, strips, etc</topic>
+    <genre>Adaptations</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Avengers (Personnages fictifs)</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Superhe&#x301;ros</topic>
+    <genre>Miscellane&#x301;es</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>E&#x301;missions de superhe&#x301;ros te&#x301;le&#x301;vise&#x301;es</topic>
+    <geographic>E&#x301;tats-Unis</geographic>
+  </subject>
+  <subject authority="rvm">
+    <topic>E&#x301;missions de science-fiction te&#x301;le&#x301;vise&#x301;es</topic>
+    <geographic>E&#x301;tats-Unis</geographic>
+  </subject>
+  <subject authority="fast">
+    <topic>Avengers (Fictitious characters)</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Characters and characteristics</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Science fiction comic books, strips, etc</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Science fiction television programs</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Superhero television programs</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Superheroes</topic>
+  </subject>
+  <subject authority="fast">
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">MLCM 2025/44110 (P)</classification>
+  <relatedItem otherType="Based on (work) :" type="constituent">
+    <titleInfo>
+      <title>Loki (Television program)</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781787738737</identifier>
+  <identifier type="isbn">1787738736</identifier>
+  <identifier type="lccn">2024404674</identifier>
+  <identifier type="oclc">1263341859</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">240917</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250914204631.7</recordChangeDate>
+    <recordIdentifier>23868155</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dume&#x301;zil, Georges,</namePart>
+    <namePart type="date">1898-1986</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">fr</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1948</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Paris</placeTerm>
+    </place>
+    <agent>
+      <namePart>G.P. Maisonneuve</namePart>
+    </agent>
+    <dateIssued>[1948]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>293 p. 21 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mythology, Norse</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Folklore</topic>
+    <geographic>Scandinavia</geographic>
+  </subject>
+  <classification authority="lcc">BL870.L6 D8</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Les Dieux et les hommes</title>
+      <partNumber>v. 1</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">50019667</identifier>
+  <identifier type="oclc">3720323</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">780315</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608024728.8</recordChangeDate>
+    <recordIdentifier>8364020</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Loki (New York, N.Y.)</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2010</dateIssued>
+    <dateIssued encoding="marc" point="end">2011</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <frequency>Monthly, April-May 2011</frequency>
+    <frequency>Bimonthly, December 2010-February 2011</frequency>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Marvel Worldwide, Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2010-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>4 numbers : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustration</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Color content">polychrome</form>
+  </physicalDescription>
+  <note type="date/sequential designation">Began with no. 1 (December 2010); ceased with no. 4 (May 2011).</note>
+  <note>Description based on: No. 1 (December 2010); title from indicia.</note>
+  <note>Lastest issue consulted: No. 3 (April 2011).</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Marvel Comics Group)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Supervillains</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01763401">
+    <topic>Supervillains</topic>
+  </subject>
+  <classification authority="lcc">Comic Book 11794</classification>
+  <classification authority="ddc" edition="23">741.5</classification>
+  <identifier type="issn">2374-6483</identifier>
+  <identifier type="lccn">2014218555</identifier>
+  <identifier type="oclc">890023338</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140905</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260831105006.5</recordChangeDate>
+    <recordIdentifier>18292248</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Loki (New York, N.Y. : 2023)</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Watters, Dan,</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Peralta, Germa&#x301;n,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Spicer, Michael</namePart>
+    <namePart type="termsOfAddress">(Colorist)</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Lanham, Travis,</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Superhero comics.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2023</dateIssued>
+    <dateIssued encoding="marc" point="end">2023</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <frequency>Monthly</frequency>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Marvel Worldwide, Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>4 numbers : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <note type="date/sequential designation">Began with no. 1 (August 2023); ceased with no. 4 (November 2023).</note>
+  <note>Has variant covers.</note>
+  <note>"LOKI SAVES THE MARVEL UNIVERSE? He may be the "benevolent" God of Stories now, but Loki's past as the God of Lies returns to haunt him when ancient, powerful weapons he once built end up scattered across the Ten Realms! Loki must track down these weapons before they fall into the wrong hands and bring about Ragnarok! Surprising guest stars, exciting new characters and startling twists await in this all-new miniseries by rising stars Dan Watters (Sword of Azrael) and Germ&#xE1;n Peralta (BLACK PANTHER)!"--publisher&#x2019;s description, publisher&#x2019;s website, last viewed December 22, 2025.</note>
+  <note>No. 1 (August 2023); title from indicia.</note>
+  <note>No. 3 (October 2023).</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Marvel Comics Group)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <classification authority="lcc">Comic Book 23510</classification>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">251222</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251222184531.3</recordChangeDate>
+    <recordIdentifier>in00024370814</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Loki (New York, N.Y. : 2019)</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2019</dateIssued>
+    <dateIssued encoding="marc" point="end">2020</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <frequency>Monthly</frequency>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Marvel Worldwide, Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2019-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>5 numbers : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustration</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Color content">polychrome</form>
+  </physicalDescription>
+  <note type="date/sequential designation">Began with no. 1 (September 2019); ceased with no. 5 (January 2020).</note>
+  <note>Has variant covers.</note>
+  <note>No. 1 (September 2019); title from indicia.</note>
+  <note>No. 4 (December 2019).</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Marvel Comics Group)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Supervillains</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject>
+    <topic>Fantasy comic books, strips, etc</topic>
+  </subject>
+  <subject>
+    <topic>Superhero comic books, strips, etc</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01763401">
+    <topic>Supervillains</topic>
+  </subject>
+  <classification authority="lcc">Comic Book 18803</classification>
+  <classification authority="lcc">PN6728.8.M3 L59</classification>
+  <classification authority="ddc" edition="23">741.5</classification>
+  <identifier type="issn">2833-5082</identifier>
+  <identifier type="lccn">2022218663</identifier>
+  <identifier type="oclc">1257968209</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">EEM</recordContentSource>
+    <recordCreationDate encoding="marc">210629</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260829104915.3</recordChangeDate>
+    <recordIdentifier>22770934</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Loki (New York, N.Y. : 2004)</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Superhero comics.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2004</dateIssued>
+    <dateIssued encoding="marc" point="end">2004</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <frequency>Monthly, October-November 2004</frequency>
+    <frequency>Biweekly, September 2004</frequency>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Marvel Comics,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2004-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>4 numbers : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <note type="date/sequential designation">Began with no. 1 (September, 2004); ceased with no. 4 (November, 2004).</note>
+  <note>No. 1 (September, 2004); title from indicia.</note>
+  <note>No. 1 (September, 2004).</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Marvel Comics Group)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Thor</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Marvel Comics Group)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Odin</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Supervillains</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <classification authority="lcc">Comic Book 07274</classification>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">090821</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607032443.1</recordChangeDate>
+    <recordIdentifier>15876973</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Worley, Rob M.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>McKinney, Brandon,</namePart>
+    <namePart type="date">1970-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2011</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Edina, Minn</placeTerm>
+    </place>
+    <agent>
+      <namePart>Magic Wagon</namePart>
+    </agent>
+    <dateIssued>c2011</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>32 p. : col. ill. ; 22 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">adapted by Rob M. Worley ; illustrated by Brandon McKinney.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">BL870.L6 W67 2011</classification>
+  <classification authority="ddc" edition="22">398.209363/01</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Short tales. Myths</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781602705678</identifier>
+  <identifier type="lccn">2008032539</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">080724</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607024745.9</recordChangeDate>
+    <recordIdentifier>15379437</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Loh-Hagan, Virginia,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Ann Arbor, Michigan :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Cherry Lake Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2019]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>32 pages ; illustrations (some color) ; 25 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Loki the giant trickster -- Loki the hero -- Evil Loki -- Punwashed! -- The last trick.</tableOfContents>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Virginia Loh-Hagan.</note>
+  <note type="bibliography">Includes bibliographical references (page 31) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">ev-----</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">BL870.L6 L64 2019</classification>
+  <classification authority="ddc" edition="23">293/.2113</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Gods and goddesses of the ancient world</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781534129467</identifier>
+  <identifier type="isbn">9781534132665</identifier>
+  <identifier type="isbn" invalid="yes">9781534131163 (pdf)</identifier>
+  <identifier type="isbn" invalid="yes">9781534134362 (hosted ebook)</identifier>
+  <identifier type="lccn">2018003336</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180130</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607084906.9</recordChangeDate>
+    <recordIdentifier>20323038</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dume&#x301;zil, Georges,</namePart>
+    <namePart type="date">1898-1986</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">fr</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1986</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Paris]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Flammarion</namePart>
+    </agent>
+    <dateIssued>c1986</dateIssued>
+    <edition>Nouv. e&#x301;d. ref.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>261 p. : ill. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Georges Dume&#x301;zil.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject>
+    <geographicCode authority="marcgac">ev-----</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mythology, Norse</topic>
+  </subject>
+  <classification authority="lcc">BL870.L6 D8 1986</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Nouvelle bibliothe&#x300;que scientifique</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">2082111598 :</identifier>
+  <identifier type="isbn">9782082111591</identifier>
+  <identifier type="lccn">86217749</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">871009</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607073718.0</recordChangeDate>
+    <recordIdentifier>1944007</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki! Loki! Where are you?</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/no2005032651">
+    <namePart>Hartman, Kurt</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">ill</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2005032651</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2024038522">
+    <namePart>Anderson, Kim</namePart>
+    <namePart type="termsOfAddress">(Children's author)</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2024038522</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2016083482">
+    <namePart>Parisi, Andrea</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2016083482</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/sti" authority="rdacontent">still image</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026339">Fiction</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2018026073">Superhero fiction</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2016026096">Picture books</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Los Angeles :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Marvel,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) color illustrations 23 x 27 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustrations</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Color content">color</form>
+  </physicalDescription>
+  <abstract type="Summary">"It's time for a picnic, but Loki has gone missing! Thor and his pals search all over Asgard for the trickster in this brightly illustrated picture book. Join young Thor, god of thunder, and his trickster brother, Loki, for what's supposed to be the perfect day for a picnic in the magical realm of Asgard. But thanks to Loki's tricks, it soon becomes a cat-and-mouse game to find Loki. Along the way, Thor is joined by his friends as they search high and low for Loki. Tricky Loki cleverly disguises himself throughout this bright and beautiful picture book."-- Amazon.com.</abstract>
+  <targetAudience displayLabel="Interest age level">03-07.</targetAudience>
+  <targetAudience displayLabel="Interest grade level">P-02.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">written by Kurt Hartman and Kim Anderson ; illustrated by Kurt Hartman and Andrea Parisi.</note>
+  <note>Minimal Level Cataloging Plus. DLC</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Marvel Comics Group)</namePart>
+      <nameIdentifier>http://id.loc.gov/rwo/agents/no2020040641</nameIdentifier>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Thor</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Marvel Comics Group)</namePart>
+      <nameIdentifier>http://id.loc.gov/rwo/agents/no2018096683</nameIdentifier>
+    </name>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh2007009593">
+    <topic>Superheroes</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85017223">
+    <topic>Brothers</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh00002103">
+    <topic>Hide-and-seek</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcshac" xlink:href="http://id.loc.gov/authorities/childrensSubjects/sj2021050376">
+    <topic>Superheroes</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcshac" xlink:href="http://id.loc.gov/authorities/childrensSubjects/sj2021050773">
+    <topic>Brothers</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcshac" xlink:href="http://id.loc.gov/authorities/childrensSubjects/sj2021050168">
+    <topic>Hide-and-seek</topic>
+  </subject>
+  <classification authority="lcc">MLCM 2026/06777 (P)</classification>
+  <identifier type="isbn">9781368078894</identifier>
+  <identifier type="isbn">1368078893</identifier>
+  <identifier type="lccn">2024937696</identifier>
+  <identifier type="oclc">on1499169204</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">IG#</recordContentSource>
+    <recordCreationDate encoding="marc">240501</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20261117210143.5</recordChangeDate>
+    <recordIdentifier source="DLC">23670418</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Conley, Kate A.,</namePart>
+    <namePart type="date">1977-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <copyrightDate encoding="marc">2024</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Minneapolis, Minnesota :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Kids Core, an imprint of Abdo Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2024]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>32 pages : color illustrations ; 26 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Kate Conley.</note>
+  <note type="bibliography">Includes bibliographical references (page 31) and index.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Gods, Norse</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mythology, Norse</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">BL870.L6 C66 2024</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Norse mythology</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781098291204</identifier>
+  <identifier type="isbn" invalid="yes">9781098277383</identifier>
+  <identifier type="lccn">2022949115</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">221028</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607115745.9</recordChangeDate>
+    <recordIdentifier>22845438</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/n2003041465">
+    <namePart>O'Connor, George</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2003041465</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>First Second,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">George O'Connor.</note>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Asgardians</title>
+      <partNumber>3</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781250760814</identifier>
+  <identifier type="isbn">9781250760807</identifier>
+  <identifier type="lccn">2024948822</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">241021</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260609193449.2</recordChangeDate>
+    <recordIdentifier source="DLC">23897830</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Braun, Eric,</namePart>
+    <namePart type="date">1971-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Mankato, Minnesota :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Black Rabbit Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2018]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>31 pages : color illustrations, color map ; 24 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Through engaging text and dynamic infographics, describes the mythical stories of the Norse god Loki"-- Provided by publisher.</abstract>
+  <targetAudience displayLabel="Interest age level">Age 9-12.</targetAudience>
+  <targetAudience displayLabel="Interest grade level">Grade 4 to 6.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Eric Braun.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">ev-----</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mythology, Norse</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">BL870.L6 B73 2018</classification>
+  <classification authority="ddc" edition="23">398.209368/01</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Bolt. Gods of legend</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Loki</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Mankato, Minnesota : Black Rabbit Books, [2018]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781680722024</identifier>
+    <identifier type="local">(DLC) 2016058511</identifier>
+    <name>
+      <namePart>Braun, Eric, 1971- author.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781680721386</identifier>
+  <identifier type="lccn">2016049942</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">161219</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607073521.1</recordChangeDate>
+    <recordIdentifier>19411111</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Braun, Eric,</namePart>
+    <namePart type="date">1971-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Mankato, Minnesota :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Black Rabbit Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2018]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Through engaging text and dynamic infographics, describes the mythical stories of the Norse god Loki"-- Provided by publisher.</abstract>
+  <targetAudience displayLabel="Interest age level">Age 9-12.</targetAudience>
+  <targetAudience displayLabel="Interest grade level">Grade 4 to 6.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Eric Braun.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <note>Description based on print version record and CIP data provided by publisher.</note>
+  <subject>
+    <geographicCode authority="marcgac">ev-----</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mythology, Norse</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">BL870.L6</classification>
+  <classification authority="ddc" edition="23">398.209368/01</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Bolt. Gods of legend</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Loki</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Mankato, Minnesota : Black Rabbit Books, [2018]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781680721386</identifier>
+    <identifier type="local">(DLC)  2016049942</identifier>
+    <name>
+      <namePart>Braun, Eric, 1971- author.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781680722024</identifier>
+  <identifier type="isbn">1680722026</identifier>
+  <identifier type="isbn" invalid="yes">9781680721386 (library binding)</identifier>
+  <identifier type="isbn" invalid="yes">1680721380 (library binding)</identifier>
+  <identifier type="isbn" invalid="yes">9780716693116</identifier>
+  <identifier type="isbn" invalid="yes">0716693119</identifier>
+  <identifier type="lccn">2016058511</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">161220</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607073525.9</recordChangeDate>
+    <recordIdentifier>19412433</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Conley, Kate A.,</namePart>
+    <namePart type="date">1977-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <copyrightDate encoding="marc">2024</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Minneapolis, Minnesota :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Kids Core, an imprint of Abdo Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2024]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (32 pages) : illustrations.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Kate Conley.</note>
+  <note type="bibliography">Includes bibliographical references (page 31) and index.</note>
+  <note>Description based on print version record; resource not viewed.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Gods, Norse</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mythology, Norse</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">BL870.L6</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Norse mythology</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Print Version:" displayLabel="Print Version:">
+    <titleInfo>
+      <title>Loki</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Minneapolis, Minnesota : Kids Core, an imprint of Abdo Publishing, [2024]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781098291204</identifier>
+    <identifier type="local">(DLC) 2022949115</identifier>
+  </relatedItem>
+  <identifier type="isbn">9781098277383</identifier>
+  <identifier type="isbn">9781098291204</identifier>
+  <identifier type="isbn" invalid="yes">9781098291204</identifier>
+  <identifier type="lccn">2024725933</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240826</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607132152.1</recordChangeDate>
+    <recordIdentifier>23977212</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kaplan, Arie,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Mengert, Hollie,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Marvel Animation (Firm)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Random House Children's Books.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Fiction.</genre>
+  <genre authority="fast">Juvenile works.</genre>
+  <genre authority="fast">Picture books.</genre>
+  <genre authority="lcgft">Picture books.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Golden Book,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2021]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : color illustrations ; 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">In Asgard and beyond, Thor's brother Loki is the master of mischief and loves pulling pranks with his mystical powers of illusion.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Arie Kaplan ; illustrated by Hollie Mengert.</note>
+  <note>At head of title: Marvel.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Marvel Comics Group)</namePart>
+    </name>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Marvel Comics Group)</namePart>
+    </name>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Superheroes</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Magic</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Superheroes</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Magic</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01005468">
+    <topic>Magic</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01765254">
+    <topic>Superheroes</topic>
+  </subject>
+  <classification authority="lcc">PZ7.K12896 Lo 2021</classification>
+  <classification authority="ddc" edition="23">[E]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Little golden books</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0593304241</identifier>
+  <identifier type="isbn">9780593304242</identifier>
+  <identifier type="lccn">2021289529</identifier>
+  <identifier type="oclc">1162735794</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">210909</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607111016.8</recordChangeDate>
+    <recordIdentifier>22227636</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Vote Loki</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2016</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <frequency>Monthly</frequency>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Marvel Worldwide, Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2016-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>numbers : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustration</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Color content">polychrome</form>
+  </physicalDescription>
+  <note type="date/sequential designation">Began with no. 1 (August 2016).</note>
+  <note>Description based on: No. 1 (August 2016); title from indicia.</note>
+  <note>Lastest issue consulted: No. 4 (November 2016).</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Presidents</topic>
+    <geographic>United States</geographic>
+    <topic>Election</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Supervillains</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01075747">
+    <topic>Presidents</topic>
+    <topic>Election</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01763401">
+    <topic>Supervillains</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01204155">
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">Comic Book 12748</classification>
+  <classification authority="ddc" edition="23">741.5</classification>
+  <identifier type="issn">2474-6754</identifier>
+  <identifier type="lccn">2016218714</identifier>
+  <identifier type="oclc">960809744</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">161017</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260829104850.8</recordChangeDate>
+    <recordIdentifier>19337283</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>This is Loki</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="At head of title:">
+    <title>Marvel Loki</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/n94035946">
+    <namePart>Bondor, Rebecca,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n94035946</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2023130295">
+    <namePart>Lee, Anthony J.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2023130295</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2019141169">
+    <namePart>Taylor, Devin</namePart>
+    <namePart type="termsOfAddress">(Illustrator),</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2019141169</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2019043633">
+    <namePart>Efremova, Vita,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ill</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2019043633</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/sti" authority="rdacontent">still image</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026339">Fiction</genre>
+  <genre authority="fast" valueURI="http://id.worldcat.org/fast/1423787">Fiction</genre>
+  <genre authority="fast" valueURI="http://id.worldcat.org/fast/1726483">Readers (Elementary)</genre>
+  <genre authority="fast" valueURI="http://id.worldcat.org/fast/1919959">Readers (Publications)</genre>
+  <genre authority="fast" valueURI="http://id.worldcat.org/fast/2002774">Superhero fiction</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026160">Readers (Publications)</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2018026073">Superhero fiction</genre>
+  <genre authority="Library of Congress Subject Headings">Readers (Elementary)</genre>
+  <genre authority="aat">readers</genre>
+  <genre authority="fast">Juvenile works</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+    <edition>First paperback edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Los Angeles ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Marvel,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Marvel,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>32 pages : color illustrations ; 23 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustrations</form>
+  </physicalDescription>
+  <abstract type="Summary">This Is Loki introduces the Asgardian trickster and brother to Thor: Loki! After Thor leaves on an adventure, Loki seems to be up to some kind of trickery back in Asgard. But what is he up to?</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">written by Rebecca Bondor and Anthony J. Lee ; illustrated by Devin Taylor and Vita Efremova.</note>
+  <note>"Marvel Loki."</note>
+  <note>"Based on the Marvel comic book character Loki."</note>
+  <note>Minimal Level Cataloging Plus.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Marvel Comics Group)</namePart>
+    </name>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Thor</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Marvel Comics Group)</namePart>
+    </name>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Marvel Comics Group)</namePart>
+    </name>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <name type="personal">
+      <namePart>Thor</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Marvel Comics Group)</namePart>
+    </name>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="fast">
+    <name type="personal" valueURI="http://id.worldcat.org/fast/2042879">
+      <namePart>Thor</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Marvel Comics Group)</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Superheroes</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Superheroes</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Good and evil</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="fast">
+    <topic>Superheroes</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Superh&#xE9;ros</topic>
+    <genre>Romans, nouvelles, etc. pour la jeunesse</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Reader - Intermediate</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Action &amp; Adventure</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>JUVENILE FICTION / Superheroes</topic>
+  </subject>
+  <classification authority="lcc">MLCM 2026/00168 (P)</classification>
+  <classification authority="ddc" edition="23/eng/20220217">[E]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>World of reading. Level 2</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781368097383</identifier>
+  <identifier type="isbn">1368097383</identifier>
+  <identifier type="isbn">9781518291753</identifier>
+  <identifier type="isbn">1518291759</identifier>
+  <identifier type="lccn">2023936533</identifier>
+  <identifier type="oclc">1358083405</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">230121</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260112220531.8</recordChangeDate>
+    <recordIdentifier source="DLC">23065096</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Treji loki</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rainis, Ja&#x304;nis,</namePart>
+    <namePart type="date">1865-1929</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1920</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">1921</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Riga&#x304;</placeTerm>
+    </place>
+    <agent>
+      <namePart>A. Gulbis</namePart>
+    </agent>
+    <dateIssued>192-?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">lav</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 pt. in 1 v. 18 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PG9048.P5 T7</classification>
+  <identifier type="lccn">21006015</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">840917</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607234241.4</recordChangeDate>
+    <recordIdentifier>6380908</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>LOKIS</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">uuuu</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[no date recorded on caption card]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print (poster).</extent>
+  </physicalDescription>
+  <abstract type="Subject">Poster advertisement.</abstract>
+  <accessCondition type="use and reproduction">Rights status not evaluated. For general information see "Copyright and Other Restrictions..." (http://lcweb.loc.gov/rr/print/195_copr.html).</accessCondition>
+  <note>Color lithograph by Stviowiezski.</note>
+  <note>This record contains unverified data from caption card.</note>
+  <classification authority="lcc">POS - Pol .S77, no. 1</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="b&amp;w film copy neg." usage="primary display">http://hdl.loc.gov/loc.pnp/cph.3b23642</url>
+  </location>
+  <identifier type="lccn">2002698558</identifier>
+  <identifier type="stock number">LC-USZ62-76453 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/cph.3b23642</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020204</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606192022.8</recordChangeDate>
+    <recordIdentifier>12667954</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Siege</title>
+    <partName>Loki</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Loki</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Gillen, Kieron,</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>McKelvie, Jamie,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Superhero comics.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2010</dateIssued>
+    <dateIssued encoding="marc" point="end">2010</dateIssued>
+    <issuance>serial</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Marvel Publishing, Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2010.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 number : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <note type="date/sequential designation">Began and ceased with no. 1 (June, 2010).</note>
+  <note>Published as a one-shot.</note>
+  <note>No. 1 (June, 2010); title from indicia.</note>
+  <note>No. 1 (June, 2010).</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Marvel Comics Group)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Supervillains</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <classification authority="lcc">Comic Book 11259</classification>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120329</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607050112.0</recordChangeDate>
+    <recordIdentifier>17232130</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Tha&#x304;t lo&#x304;ki&#x304;</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Si&#x304;rat Satha&#x304;panawat.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1960</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Odeon Store</placeTerm>
+    </place>
+    <dateIssued>[1960]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">tha</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>976 p. 16 cm.</extent>
+  </physicalDescription>
+  <note>Romanized.</note>
+  <classification authority="lcc">PL4209.S5 T55</classification>
+  <identifier type="lccn">71245956</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">840814</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608034438.7</recordChangeDate>
+    <recordIdentifier>8975125</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Loki wolf</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Slade, Arthur G. (Arthur Gregory)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">wau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2000</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Custer, WA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Orca Book Publishers</namePart>
+    </agent>
+    <dateIssued>c2000</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>190 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <targetAudience displayLabel="Interest age level">"Ages 8-12"--P. 4 of cover.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Arthur G. Slade.</note>
+  <subject authority="lcshac">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Monsters</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Wolves</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Dreams</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Horror stories</topic>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>Iceland</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.S628835 Lo 2000</classification>
+  <classification authority="ddc" edition="21">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Northern frights</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Slade, Arthur G. (Arthur Gregory).</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">1551431459</identifier>
+  <identifier type="isbn">9781551431451</identifier>
+  <identifier type="lccn">00100929</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">000210</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606181150.8</recordChangeDate>
+    <recordIdentifier>11908147</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Khyac&#x2BB; loki&#x304;</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Maha&#x304; Chve,</namePart>
+    <namePart type="date">1900-1953</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">br</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1948</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Rangoon]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Tak&#x2BB; Lam&#x2BB;&#x2BA; Ca&#x304; pe T&#x323;ha&#x304;na</namePart>
+    </agent>
+    <dateIssued>[19]48</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">bur</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>186 p. ; 17 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Maha&#x304; Chve.</note>
+  <note>Novel.</note>
+  <note>In Burmese.</note>
+  <classification authority="lcc">MLCSE 88/00422 (P)</classification>
+  <identifier type="lccn">83915832</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">890413</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607172303.6</recordChangeDate>
+    <recordIdentifier>4730778</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki's Ring</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Leicht, Stina,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Space operas (Fiction)</genre>
+  <genre authority="lcgft">Thrillers (Fiction)</genre>
+  <genre authority="lcgft">Science fiction.</genre>
+  <genre authority="lcgft">Novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Saga Press trade paperback edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Saga Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>502 pages ; 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">When Ri, the AI she trained from inception, is trapped in the depths of Loki's Ring, an artificial alien-made solar system where everyone has been infected and killed by a mysterious contagion, Captain Gita Chithra must save Ri and her crew from the horrors they face at every turn.</abstract>
+  <note type="statement of responsibility">Stina Leicht.</note>
+  <subject authority="lcsh">
+    <topic>Artificial intelligence</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Interstellar travel</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3612.E35554 L65 2023</classification>
+  <classification authority="ddc" edition="23/eng/20230328">813/.6</classification>
+  <identifier type="isbn">9781982170639</identifier>
+  <identifier type="isbn">1982170638</identifier>
+  <identifier type="isbn" invalid="yes">9781982170653</identifier>
+  <identifier type="lccn">2022465623</identifier>
+  <identifier type="oclc">1373399497</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NjBwBT</recordContentSource>
+    <recordCreationDate encoding="marc">230327</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607121134.2</recordChangeDate>
+    <recordIdentifier>23037038</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki ascending</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bradley, Asa Maria,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">novel</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Love stories.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Naperville, Illinois :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Sourcebooks Casablanca,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2020.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>315 pages, 1 unnumbered page ; 18 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Although Scott Brisbane is human, he's developed an inner warrior--a berserker that wants to claim Irja Vainio as his own. Irja is an immortal Viking healer, but she hasn't used her true powers for centuries. The last time she did, someone close to her ended up dead. So instead she relies on medicine and science to protect her tribe while denying her feelings for Scott. But the Viking warriors are falling mysteriously ill, and without magic, Irja's knowledge of healing isn't enough. When the trickster god Loki offers her a cure, it comes with a steep price that could cost Irja everything. She needs Scott's help, the man whose loyalty to the Vikings is unmatched, whose love for Irja cannot be broken--and whose inner fury has yet to be unleashed</abstract>
+  <note type="statement of responsibility">Asa Maria Bradley.</note>
+  <subject authority="lcsh">
+    <topic>Women healers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Vikings</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Man-woman relationships</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Paranormal romance stories</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Magic</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">CPB Box no. 4392 vol. 11</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Viking warriors</title>
+      <partNumber>3</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781492618904</identifier>
+  <identifier type="isbn">149261890X</identifier>
+  <identifier type="lccn">2021387577</identifier>
+  <identifier type="oclc">1130590940</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NjBwBT</recordContentSource>
+    <recordCreationDate encoding="marc">230221</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607120728.3</recordChangeDate>
+    <recordIdentifier>22981365</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki&#x304; ratana&#x304;</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ma Ma Le&#x2BA;,</namePart>
+    <namePart type="date">1917-1982</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">br</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Ran&#x2BB; kun&#x2BB;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Kambha&#x304; Lum&#x323;&#x2BA; Ca&#x304; pe</namePart>
+    </agent>
+    <dateIssued>1996</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">bur</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>224 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Gya&#x304;nay&#x2BB; kyo&#x2BB; Ma Ma Le&#x2BA;.</note>
+  <note>Novel.</note>
+  <note type="language">In Burmese.</note>
+  <classification authority="lcc">PL3988.M25 L64 1996</classification>
+  <identifier type="lccn">98903125</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">980514</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606182842.2</recordChangeDate>
+    <recordIdentifier>1210554</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Avengers</title>
+    <partName>Loki unleashed</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Loki unleashed</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Stern, Roger.</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Lim, Ronald.</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Superhero comics</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2019</dateIssued>
+    <dateIssued encoding="marc" point="end">2019</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Unknown</frequency>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Marvel Worldwide, Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2019.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 number : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <note type="date/sequential designation">Began and ceased with no. 1 (November 2019).</note>
+  <note>Published as a one-shot.</note>
+  <note>Has a variant cover.</note>
+  <note>"Classic AVENGERS writer Roger Stern returns to Earth's Mightiest Heroes for an all-new adventure set during his time on the series - and with INFINITY WAR'S Ron Lim providing the art! The Siege of Avengers Mansion is over, and the Avengers are battered and in disarray! It's the worst time of all for Loki to discover a new source of mystic energies - one that connects to another classic villain and that will have dire consequences for all of reality unless those Avengers who remain standing are able to intercede!"--publisher's description, publisher's website last viewed October 7, 2020.</note>
+  <note>No. 1 (November 2019); title from indicia.</note>
+  <note>No. 1 (November 2019).</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Marvel Comics Group)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Avengers (Fictitious characters)</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <classification authority="lcc">Comic Book 11434</classification>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">201007</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607103348.9</recordChangeDate>
+    <recordIdentifier>21746073</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki's wolves</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Armstrong, Kelley.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Marr, Melissa.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown and Company</namePart>
+    </agent>
+    <dateIssued>2013</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>358 p. : ill. ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Matt Thorsen is a direct descendent of the order-keeping god Thor, and his classmates Fen and Laurie Brekke are descendents of the trickster god Loki. When Ragnarok--the apocalypse--threatens, the human descendents of the gods must fight monsters to stop the end of the world."-- Provided by publisher</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by K.L. Armstrong, M.A. Marr.</note>
+  <subject authority="lcshac">
+    <topic>Adventure and adventurers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Supernatural</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Shapeshifting</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Gods</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Monsters</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Norse mythology</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.A76638 Lok 2013</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The Blackwell pages</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780316204965</identifier>
+  <identifier type="lccn">2012029851</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120906</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250630011249.7</recordChangeDate>
+    <recordIdentifier>17454298</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Auf einen Kaffee mit Loki Schmidt</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Schmidt, Loki.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Lehberger, Reiner.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">gw</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Hamburg</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hoffmann und Campe</namePart>
+    </agent>
+    <dateIssued>2010</dateIssued>
+    <edition>1. Aufl.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">ger</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>204 p. : ill. ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Loki Schmidt, Reiner Lehberger.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Schmidt, Loki</namePart>
+    </name>
+    <genre>Interviews</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Statesmen's spouses</topic>
+    <geographic>Germany</geographic>
+    <genre>Interviews</genre>
+  </subject>
+  <classification authority="lcc">DD247.S3685 S357 2010</classification>
+  <identifier type="isbn">9783455501674</identifier>
+  <identifier type="lccn">2011402302</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">110103</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607041634.4</recordChangeDate>
+    <recordIdentifier>16604088</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki's revenge</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Tanouye, Nathan,</namePart>
+    <namePart type="date">1974-</namePart>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026952">Music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States?</placeTerm>
+    </place>
+    <agent>
+      <namePart>N. Tanouye], c2010.</namePart>
+    </agent>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">zxx</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (34 p.) ; 43 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Nathan Tanouye.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+    <genre>Songs and music</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Band music</topic>
+    <genre>Scores</genre>
+  </subject>
+  <classification authority="lcc">M1245 .T</classification>
+  <identifier type="lccn">2012562033</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120208</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607045539.8</recordChangeDate>
+    <recordIdentifier>17154883</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Gatam&#x323; lo&#x304;ki praya&#x304;n&#x323;am&#x323;</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Venkata Rao, Vasanta Rao,</namePart>
+    <namePart type="date">1909-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1975</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">tel</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>49 p. ; 20 cm.</extent>
+  </physicalDescription>
+  <note>Romanized.</note>
+  <classification authority="lcc">PL4780.9.V39483 G3</classification>
+  <identifier type="lccn">76900512</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830111</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606161944.4</recordChangeDate>
+    <recordIdentifier>10441904</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki</title>
+    <partName>Agent of Asgard</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Agent of Asgard</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Comics (Graphic works)</genre>
+  <genre authority="gsafd">Superhero comic books, strips, etc.</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2014</dateIssued>
+    <dateIssued encoding="marc" point="end">2015</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <frequency>Monthly (except none published September-October 2014)</frequency>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Marvel Worldwide, Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2014-2015.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>17 numbers : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustration</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Color content">polychrome</form>
+  </physicalDescription>
+  <note type="date/sequential designation">Began with no. 1 (April 2014); ceased with no. 17 (October 2015).</note>
+  <note>Description based on: No. 1 (April 2014); title from indicia.</note>
+  <note>Latest issue consulted: No. 17 (October 2015).</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Supervillains</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01763401">
+    <topic>Supervillains</topic>
+  </subject>
+  <classification authority="lcc">Comic Book 12641</classification>
+  <classification authority="lcc">PN6728.8.M3 L6</classification>
+  <classification authority="ddc" edition="23">741.5</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Marvel now</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="issn">2471-6219</identifier>
+  <identifier type="lccn">2016218568</identifier>
+  <identifier type="oclc">931777495</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">EEM</recordContentSource>
+    <recordCreationDate encoding="marc">151208</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260830104832.3</recordChangeDate>
+    <recordIdentifier>19034631</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>problem of Loki</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Vries, Jan de,</namePart>
+    <namePart type="date">1890-1964</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">fi</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Helsinki</placeTerm>
+    </place>
+    <agent>
+      <namePart>Suomalainen Tiedeakatemia, Societas Scientiarum Fennica</namePart>
+    </agent>
+    <dateIssued>1933</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>306 p. 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Jan de Vries.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mythology, Norse</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Folklore</topic>
+    <geographic>Scandinavia</geographic>
+  </subject>
+  <classification authority="lcc">GR1 .F55 no. 110</classification>
+  <classification authority="ddc">293 398.062471</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>FF communications</title>
+      <partNumber>no. 110</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">34010055</identifier>
+  <identifier type="oclc">13836618</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">860430</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607234626.2</recordChangeDate>
+    <recordIdentifier>6419185</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki</title>
+    <subTitle>Roman eines Gottes</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Jacobowski, Ludwig,</namePart>
+    <namePart type="date">1868-1900</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">sz</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Basel</placeTerm>
+    </place>
+    <agent>
+      <namePart>Zbinden Verlag</namePart>
+    </agent>
+    <dateIssued>1966</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">ger</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>ix, 174 p. port. 21 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PT2619.A267 L6 1966</classification>
+  <identifier type="lccn">68046562</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">831130</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606161224.6</recordChangeDate>
+    <recordIdentifier>10366363</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Lo&#x304;ki</title>
+    <subTitle>nin&#x332;aivukal&#x323;, matippi&#x304;t&#x323;ukal&#x323;</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Title on t.p. verso:">
+    <title>Lohi</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Jeyamo&#x304;kan&#x332;.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Cen&#x332;n&#x332;ai</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ka&#x304;vya&#x304;</namePart>
+    </agent>
+    <dateIssued>2009</dateIssued>
+    <edition>1. patippu.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">tam</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>128 p. : ill. ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Brief biographical sketch of E. Ke. Lo&#x304;hitada&#x304;s, Malayalam script-writer, by Jeyamokan, Tamil author; includes review of four films and an interview.</abstract>
+  <note type="statement of responsibility">Jeyamo&#x304;kan&#x332;.</note>
+  <note type="language">In Tamil.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-ii---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Lo&#x304;hitada&#x304;s, E. Ke.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Screenwriters</topic>
+    <geographic>India</geographic>
+    <geographic>Kerala</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Motion picture producers and directors</topic>
+    <geographic>India</geographic>
+    <geographic>Kerala</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Motion picture plays</topic>
+    <geographic>India</geographic>
+    <geographic>Kerala</geographic>
+    <topic>History and criticism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Kerala (India)</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">PL4718.9.L64 Z75 2009</classification>
+  <identifier type="isbn">9789380072357</identifier>
+  <identifier type="lccn">2010326079</identifier>
+  <identifier type="stock number">Library of Congress -- New Delhi Overseas Office</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">100419</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607034655.8</recordChangeDate>
+    <recordIdentifier>16192527</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki in Scandinavian mythology</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rooth, Anna Birgitta.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">no</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1961</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Lund</placeTerm>
+    </place>
+    <agent>
+      <namePart>C. W. K. Gleerup</namePart>
+    </agent>
+    <dateIssued>[1961]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>266 p. 25 cm.</extent>
+  </physicalDescription>
+  <note type="bibliography">Includes bibliographies.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mythology, Norse</topic>
+  </subject>
+  <classification authority="lcc">BL870.L6 R6</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Acta Reg. Societatis Humaniorum Litterarum Lundensis</title>
+      <partNumber>61</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">63005915</identifier>
+  <identifier type="oclc">1698371</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">751013</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608000035.8</recordChangeDate>
+    <recordIdentifier>6571937</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki</title>
+    <subTitle>Roman eines Gottes</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Jacobowski, Ludwig,</namePart>
+    <namePart type="date">1868-1900</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">sz</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Basel</placeTerm>
+    </place>
+    <agent>
+      <namePart>Zbinden Verlag</namePart>
+    </agent>
+    <dateIssued>1966</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">ger</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>ix, 174 p. port. 21 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PT2619.A267 L6 1966</classification>
+  <identifier type="lccn">68046562</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">831130</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606161224.6</recordChangeDate>
+    <recordIdentifier>10366363</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Lucy and Loki</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Buckmaster, Henrietta.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1958</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Scribner</namePart>
+    </agent>
+    <dateIssued>c1958</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[31] p. illus.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Henrietta Buckmaster [pseud.] illustrated by Barbara Cooney.</note>
+  <classification authority="lcc">PZ10.3.B7735 Lu</classification>
+  <identifier type="lccn">58005062</identifier>
+  <identifier type="oclc">1653101</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">750924</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606160429.1</recordChangeDate>
+    <recordIdentifier>10284947</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki</title>
+    <subTitle>a novel</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Burgess, Melvin,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">LGBTQ+ literature.</genre>
+  <genre authority="Library of Congress Subject Headings">Mythological fiction.</genre>
+  <genre authority="fast">Fiction</genre>
+  <genre authority="fast">Mythological fiction</genre>
+  <genre authority="homoit">LGBTQ+ literature.</genre>
+  <genre authority="lcgft">Mythological fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Pegasus books cloth edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pegasus Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>252 pages ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Loki, born within the heart of a fire in the hollow of a tree-trunk, arrives in Asgard as an outsider. Over time, he goes on to become one of Odin's closest allies and plays an integral role in the rise of the Golden Era of the Gods and their eventual destruction. This book, told from the perspective of Loki, the trickster god, charts the history of Norse mythology, starting with the creation of Heaven and Earth and leading to the eventual downfall of the gods. Told deftly with complexity and nuance, we hear the famous stories of Odin's self-sacrifice on the World Tree and the murder of Balder the Beautiful, and how Loki fathered Odin's horse Sleipnir. This is a retelling of the cycle of Norse myths for modern times, written with the vividness and earthy, sometimes shocking humour for which this prize-winning author is famous.</abstract>
+  <note type="statement of responsibility">Melvin Burgess.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Odin</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Odin</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mythology, Norse</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Mythologie nordique</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="fast">
+    <topic>Mythology, Norse</topic>
+  </subject>
+  <subject authority="homoit">
+    <topic>LGBTQ+ characters</topic>
+  </subject>
+  <classification authority="lcc">PR6052.U642 L65 2023</classification>
+  <classification authority="ddc" edition="23/eng/20230413">823/.914</classification>
+  <identifier type="isbn">1639364390</identifier>
+  <identifier type="isbn">9781639364398</identifier>
+  <identifier type="lccn">2024442727</identifier>
+  <identifier type="oclc">1347427451</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">240904</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607131342.4</recordChangeDate>
+    <recordIdentifier>23855894</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>What if?</title>
+    <partName>Dark. Loki</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Dark</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Loki</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Superhero comics.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2023</dateIssued>
+    <dateIssued encoding="marc" point="end">2023</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <frequency>Monthly</frequency>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Marvel Worldwide, Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 number : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <note type="date/sequential designation">Began and ceased with no. 1 (September 2023).</note>
+  <note>Has variant covers.</note>
+  <note>"Walter Simonson returns to his illustrious run on THOR&#x2026;but this time, Loki's in charge! A tale of one of Asgard's worst days - and one of Loki's best."--publisher's description, publisher's website July 29, 2025.</note>
+  <note>No. 1 (September 2023); title from indicia.</note>
+  <note>No. 1 (September 2023).</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Marvel Comics Group)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Supervillains</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <classification authority="lcc">Comic Book 22874</classification>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250729</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250729135548.5</recordChangeDate>
+    <recordIdentifier>in00024289790</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Phu&#x304;k nippha&#x304;n lo&#x304;ki&#x304;</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Subtitle on cover:">
+    <title>Ta&#x304;mra&#x304; ka&#x304;masu&#x304;t sancha&#x304;t Thai</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Sinlapawatthanatham (Bangkok, Thailand)</title>
+    <partName>Special number</partName>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>&#x2BB;Aphilak Kase&#x304;mphonkun.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">th</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2007</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Krung The&#x304;p</placeTerm>
+    </place>
+    <agent>
+      <namePart>Samnakphim Matichon</namePart>
+    </agent>
+    <dateIssued>2550 [2007]</dateIssued>
+    <edition>Phim khrang r&#xE6;&#x304;k.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">tha</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>23, 78 p. : ill. (some col.) ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">On the Thai kamasutra, ancient concept regarding human sexual behavior, as depicted on mural wall paintings in temples and transcribed in an ancient manuscript.</abstract>
+  <note type="statement of responsibility">&#x2BB;Aphilak Kase&#x304;mphonkun.</note>
+  <note>"Sinlapawatthanatham chabap phise&#x304;t."</note>
+  <note type="bibliography">Includes bibliographical references (p. [77]-78).</note>
+  <note type="language">In Thai.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-th---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Love</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sex</topic>
+  </subject>
+  <classification authority="lcc">HQ470.T5 A64 2007</classification>
+  <identifier type="isbn">9789743239083</identifier>
+  <identifier type="isbn" invalid="yes">9743239083</identifier>
+  <identifier type="lccn">2007305212</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">070418</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607020434.8</recordChangeDate>
+    <recordIdentifier>14813216</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">Batt </nonSort>
+    <title>le against Loki</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Marvel's The Avengers (Motion picture : 2012</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Palacios, Tomas.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Garbet, Lee,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Lucas, John,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Duhig, Lee,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Whedon, Joss,</namePart>
+    <namePart type="date">1964-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Marvel Press</namePart>
+    </agent>
+    <dateIssued>c2012</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : ill. ; 21 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">written by Tomas Palacios ; illustrated by Lee Garbet, John Lucas, and Lee Duhig.</note>
+  <note>At head of title: Marvel Avengers.</note>
+  <note>Based on Marvel's The Avengers motion picture written by Joss Whedon.</note>
+  <classification authority="lcc">MLCS 2012/44919 (P)</classification>
+  <identifier type="isbn">9781423154778</identifier>
+  <identifier type="isbn">1423154770</identifier>
+  <identifier type="lccn">2011287909</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1307/2011287909-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">121004</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607051919.9</recordChangeDate>
+    <recordIdentifier>17484822</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Loki takes guard</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Menaka Raman,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New Delhi :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Talking CUB, an imprint of Speaking Tiger Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2020]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>199 pages ; 20 cm</extent>
+  </physicalDescription>
+  <targetAudience displayLabel="Audience">Age 12 years and above.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Menaka Raman.</note>
+  <note>Children's story.</note>
+  <classification authority="lcc">PZ7.1.M46985 Lo 2020</classification>
+  <identifier type="isbn">9789389958935</identifier>
+  <identifier type="isbn">9789389958942</identifier>
+  <identifier type="lccn">2020331240</identifier>
+  <identifier type="stock number">Library of Congress -- New Delhi Overseas Office</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210205</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607104502.0</recordChangeDate>
+    <recordIdentifier>21893000</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>My cat Loki</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kurkoski, Bettina M.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Graphic novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2007</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Los Angeles</placeTerm>
+    </place>
+    <agent>
+      <namePart>Tokyopop</namePart>
+    </agent>
+    <dateIssued>2007-</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v. 2-    &gt; : chiefly ill. ; 19 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">story and art by Bettina M. Kurkoski.</note>
+  <classification authority="lcc">MLCS 2011/41762 (P)</classification>
+  <identifier type="isbn">9781598167320</identifier>
+  <identifier type="isbn">1598167324</identifier>
+  <identifier type="lccn">2008273076</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">080412</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607023840.4</recordChangeDate>
+    <recordIdentifier>15258998</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Bring on the bad guys</title>
+    <partName>Loki</partName>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Loki</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Oliveira, Anthony,</namePart>
+    <role>
+      <roleTerm type="text">writer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Morales, Jethro,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Nitro, Yen,</namePart>
+    <role>
+      <roleTerm type="text">colorist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Lanham, Travis,</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2025</dateIssued>
+    <dateIssued encoding="marc" point="end">2025</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <frequency>Monthly</frequency>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Marvel Worldwide, Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 number : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <note type="date/sequential designation">Began and ceased with no. 1 (September 2025).</note>
+  <note>Has variant covers.</note>
+  <note>"WHO GETS THE LAST LAUGH? Loki is the God of Mischief. Mephisto is the Lord of Lies. In a centuries-old battle of wits, Loki needs of a favor, and in exchange, Mephisto commands him to retrieve a soul - one belonging to an agent of Khonshu. But no one tells Loki what to do. Part FOUR of SEVEN Villainous One-Shots!"--publisher&#x2019;s description, publisher&#x2019;s website, last viewed May 20, 2026.</note>
+  <note>No. 1 (September 2025); title from indicia.</note>
+  <note>No. 1 (September 2025).</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Fictitious character from Marvel Comics Group).</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Supervillains</topic>
+  </subject>
+  <classification authority="lcc">Comic Book 24475</classification>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260520</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260520160445.6</recordChangeDate>
+    <recordIdentifier>in00024655851</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>gospel of Loki</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Harris, Joanne,</namePart>
+    <namePart type="date">1964-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Fantasy fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Saga Press edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Saga Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2015.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>280 pages ; 24 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Joanne M. Harris.</note>
+  <note>Originally published: Great Britain : Orion Publishing, 2014.</note>
+  <subject authority="lcsh">
+    <topic>Gods, Norse</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mythology, Norse</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Tricksters</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PR6058.A68828 G67 2015</classification>
+  <classification authority="ddc" edition="23">823/.914</classification>
+  <identifier type="isbn">9781481449465</identifier>
+  <identifier type="isbn" invalid="yes">9781481449489 (eBook)</identifier>
+  <identifier type="lccn">2015010230</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">150323</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607063510.6</recordChangeDate>
+    <recordIdentifier>18536995</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>spawn of Loki</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Henderson, Jason,</namePart>
+    <namePart type="date">1971-</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Fantasy fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1994</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Riverdale, NY</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York, NY</placeTerm>
+    </place>
+    <agent>
+      <namePart>Baen Pub. Enterprises</namePart>
+    </agent>
+    <agent>
+      <namePart>Distributed by Simon &amp; Schuster</namePart>
+    </agent>
+    <dateIssued>c1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>306 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Jason Henderson.</note>
+  <classification authority="lcc">CPB Box no. 549 vol. 3</classification>
+  <identifier type="isbn">067187635X (pbk.) :</identifier>
+  <identifier type="lccn">97815427</identifier>
+  <identifier type="oclc">31491651</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">CLE</recordContentSource>
+    <recordCreationDate encoding="marc">941121</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040325.3</recordChangeDate>
+    <recordIdentifier>16415178</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>testament of Loki</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Harris, Joanne,</namePart>
+    <namePart type="date">1964-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Fantasy fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Saga Press paperback edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Saga Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2019.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>258 pages ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Joanne M. Harris.</note>
+  <note>Internationally bestselling author"--Cover.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Loki</namePart>
+      <namePart type="termsOfAddress">(Norse deity)</namePart>
+    </name>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mythology, Norse</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Gods, Norse</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Tricksters</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PR6058.A68828 T47 2019</classification>
+  <classification authority="ddc" edition="23">823/.914</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The Loki trilogy</title>
+      <partNumber>Book 2</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781481449496</identifier>
+  <identifier type="isbn">9781481449502</identifier>
+  <identifier type="isbn" invalid="yes">9781481449519</identifier>
+  <identifier type="lccn">2017037036</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170822</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607081703.5</recordChangeDate>
+    <recordIdentifier>19939952</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>mask of Loki</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Zelazny, Roger,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Thomas, Thomas T.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Ruddell, Gary,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Science fiction.</genre>
+  <genre authority="gsafd">Fantasy fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1990</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Riverdale, New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Baen Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1990.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>340 pages ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Roger Zelazny, Thomas T. Thomas.</note>
+  <note>"A Baen Books original."--Title page verso.</note>
+  <note>Cover art by Gary Ruddell.</note>
+  <subject authority="lcsh">
+    <topic>Science fiction, American</topic>
+  </subject>
+  <classification authority="lcc">CPB Box no. 4302 vol. 10</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Baen fantasy</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780671720216</identifier>
+  <identifier type="isbn">067172021X</identifier>
+  <identifier type="lccn">2020414977</identifier>
+  <identifier type="oclc">22616640</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">IEP</recordContentSource>
+    <recordCreationDate encoding="marc">210609</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607105838.0</recordChangeDate>
+    <recordIdentifier>22074038</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Loki"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

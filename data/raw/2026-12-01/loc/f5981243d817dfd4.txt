@@ -1,0 +1,3467 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>2169</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow Willow Waley</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Fine, Sylvia</namePart>
+    <role>
+      <roleTerm type="text">Lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource manuscript="yes">text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>2 p. ; 28 cm x 21.5 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">lyric sheet</form>
+  </physicalDescription>
+  <targetAudience authority="marctarget">general</targetAudience>
+  <note>9/14/55</note>
+  <note>Location: Box 491, Folder 7.</note>
+  <note xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.music/eadmus.mu012007">For information about this resource, refer to finding aid available at https://hdl.loc.gov/loc.music/eadmus.mu012007</note>
+  <note>Record created through migration from the Performing Arts Encyclopedia Database.</note>
+  <classification authority="lcc">ML31 .K397</classification>
+  <location>
+    <physicalLocation>c-Music</physicalLocation>
+    <shelfLocator>Danny Kaye and Sylvia Fine Collection</shelfLocator>
+  </location>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.music/ihas.200185037</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Danny Kaye and Sylvia Fine collection, 1918-1992</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 2006560770</identifier>
+  </relatedItem>
+  <identifier type="lccn">2023862882</identifier>
+  <identifier type="hdl">hdl:loc.music/ihas.200185037</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240104</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607125438.8</recordChangeDate>
+    <recordIdentifier>23597613</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>"Willow, willow"</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Osborn, H.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1927</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Winthrop Rogers Ltd.</namePart>
+    </agent>
+    <agent>
+      <namePart>The Boston Music Co.</namePart>
+    </agent>
+    <dateIssued>c1927</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>6 p. 31 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">A song by H. Osborn Words by Shakespeare.</note>
+  <note>Pfte. acc.</note>
+  <classification authority="lcc">M1621 .O</classification>
+  <identifier type="lccn">unk85063158</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">860403</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607233515.2</recordChangeDate>
+    <recordIdentifier>6300746</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow from the willow</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Young, Margaret H. (Margaret Helen)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ohu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2002</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Cleveland, OH</placeTerm>
+    </place>
+    <agent>
+      <namePart>Cleveland State University Poetry Center</namePart>
+    </agent>
+    <dateIssued>c2002</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>58 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Margaret H. Young.</note>
+  <note>Poems.</note>
+  <classification authority="lcc">PS3625.O967 W55 2002</classification>
+  <classification authority="ddc" edition="22">811/.6</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Cleveland poets series</title>
+      <partNumber>no. 53</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">1880834545</identifier>
+  <identifier type="isbn">9781880834541</identifier>
+  <identifier type="lccn">2001097849</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">011101</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606191201.2</recordChangeDate>
+    <recordIdentifier>12578191</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Willow (Marvel Comics)</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Comics adaptations.</genre>
+  <genre authority="lcgft">Fantasy comics.</genre>
+  <genre authority="lcgft">Witch comics.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1988</dateIssued>
+    <dateIssued encoding="marc" point="end">1988</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <frequency>Monthly</frequency>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Marvel Comics,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1988.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 numbers : color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <note type="date/sequential designation">Began with no. 1 (August, 1988); ceased with no. 3 (October, 1988).</note>
+  <note>The official comics adaptation of the spectacular new movie from Lucasfilm!</note>
+  <note type="numbering">Has also volume numbering.</note>
+  <note>No. 1 (August, 1988); title from indicia.</note>
+  <note>No. 3 (October, 1988).</note>
+  <subject authority="lcsh">
+    <topic>Good and evil</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Magic</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Queens</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <classification authority="lcc">Comic Book 07139</classification>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">090619</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607031751.0</recordChangeDate>
+    <recordIdentifier>15782570</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Willow</title>
+    <partName>Wonderland</partName>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Parker, Jeff,</namePart>
+    <role>
+      <roleTerm type="text">screenwriter</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Ching, Brian,</namePart>
+    <role>
+      <roleTerm type="text">penciller</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Madsen, Michelle</namePart>
+    <namePart type="termsOfAddress">(Illustrator),</namePart>
+    <role>
+      <roleTerm type="text">colourist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Gorder, Jason,</namePart>
+    <role>
+      <roleTerm type="text">inker</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">2012</dateIssued>
+    <dateIssued encoding="marc" point="end">2013</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Monthly</frequency>
+    <place>
+      <placeTerm type="text">Milwaukie, Oregon</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dark Horse Comics</namePart>
+    </agent>
+    <dateIssued>2012-2013</dateIssued>
+    <frequency>Monthly</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume color illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <note>Many numbers issued with variant covers.</note>
+  <note>"Season 9" of the television program "Buffy, the vampire slayer."</note>
+  <note>Description based on: no. 1 (November 2012); title from indicia.</note>
+  <subject authority="lcsh">
+    <geographic>Comic books, strips, etc</geographic>
+    <genre>Periodicals</genre>
+  </subject>
+  <classification authority="lcc">Comic Book 12094</classification>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordCreationDate encoding="marc">141230</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607062645.4</recordChangeDate>
+    <recordIdentifier>18422282</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow road ; Under the willow tree</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Willow road</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Under the willow tree</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">19uu</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">United States : </placeTerm>
+    </place>
+    <agent>
+      <namePart>Cosmo</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc :  analog, 78 rpm, mono. ;  10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">shellac</form>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">78 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">coarse groove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">mono</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Willow road /  Torme and Wells (Tony Pastor and his Orchestra; Tony Pastor, vocalist) --  Under the willow tree /  Reid (Tony Pastor and his Orchestra; Tony Pastor, vocalist).</tableOfContents>
+  <note>MARC record derived from legacy system without cataloger review.</note>
+  <note type="performers">Tony Pastor and his Orchestra; Tony Pastor, vocalist</note>
+  <classification authority="lcc">Cosmo 487</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Willow road</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Under the willow tree</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025632119</identifier>
+  <identifier type="issue number">487 Cosmo</identifier>
+  <identifier type="matrix number">6096 Cosmo</identifier>
+  <identifier type="matrix number">6095 Cosmo</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">260519</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260519215248.2</recordChangeDate>
+    <recordIdentifier>in00024650031</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Miller, Linda Lael.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Historical fiction.</genre>
+  <genre authority="gsafd">Love stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1984</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pocket Books</namePart>
+    </agent>
+    <dateIssued>c1984</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>309 p. ; 17 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Linda Lael Miller.</note>
+  <classification authority="lcc">CPB Box no. 1333 vol. 14</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Tapestry romance</title>
+      <partNumber>51</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0671523570 (pbk.) :</identifier>
+  <identifier type="isbn">9780671523572</identifier>
+  <identifier type="lccn">98817230</identifier>
+  <identifier type="oclc">11681565</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">RCL</recordContentSource>
+    <recordCreationDate encoding="marc">850211</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040040.1</recordChangeDate>
+    <recordIdentifier>16382146</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow, willow ; The airs sung by Ophelia</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Willow, willow</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>The airs sung by Ophelia</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Sound recordings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">19uu</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">United States : </placeTerm>
+    </place>
+    <agent>
+      <namePart>Victor</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc :  analog, 78 rpm, mono. ;  10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Material base and configuration">shellac</form>
+  </physicalDescription>
+  <physicalDescription>
+    <extent>10 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">analog</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Playing speed">78 rpm</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Groove characteristic">coarse groove</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">mono</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Willow, willow /  (Marie Houston, soprano; Harpsichord: Frank LaForge) --  The airs sung by Ophelia /  (Marie Houston, soprano; Harpsichord: Frank LaForge).</tableOfContents>
+  <note>MARC record derived from legacy system without cataloger review.</note>
+  <note type="performers">Marie Houston, soprano; Harpsichord: Frank LaForge</note>
+  <classification authority="lcc">Victor 26706</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Willow, willow</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>The airs sung by Ophelia</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025738227</identifier>
+  <identifier type="issue number">26706 Victor</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">260521</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260521201032.8</recordChangeDate>
+    <recordIdentifier>in00024700169</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Popular music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Candescent</namePart>
+    </agent>
+    <dateIssued>p2010</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Spring has come -- Lost in Boston -- Bend -- People are people -- Sacrifice -- There you are -- Cut 'em loose -- Aphrodite -- It's all about you -- Whisper -- Snow White.</tableOfContents>
+  <note type="statement of responsibility">Suzanne McNeil.</note>
+  <note>Compact disc.</note>
+  <note>Brief record.</note>
+  <note type="performers">Suzanne McNeil, vocals ; with acc.</note>
+  <note type="venue">Recoded at 37o Productions.</note>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <classification authority="lcc">SDC 78551</classification>
+  <identifier type="lccn">2017616579</identifier>
+  <identifier type="upc">884501373340</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170206</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607074025.8</recordChangeDate>
+    <recordIdentifier>19482076</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Willow</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Title appears on item as:">
+    <title>Much admired ballad of the Willow</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Storace, Stephen,</namePart>
+    <namePart type="date">1762-1796</namePart>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft">Songs.</genre>
+  <genre authority="lcgft">Scores.</genre>
+  <genre authority="lcgft">Operas.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1798</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Philadelphia :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Printed &amp; sold at B: Carrs Musical Repository Philadelphia J: Carr's Baltimore &amp; J: Hewitt's New York &amp;c,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1798]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (2 pages) ; 34 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Composed by Storace sung by Mrs. Warrel.</note>
+  <note>Caption title.</note>
+  <note>For piano and high voice.</note>
+  <note>Includes part for guitar.</note>
+  <subject authority="lcsh">
+    <topic>Songs (High voice) with piano</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Songs (High voice) with instrumental ensemble</topic>
+  </subject>
+  <classification authority="lcc">M1.A1 S</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.music/musm1a1.12342</url>
+  </location>
+  <identifier type="lccn">2015562514</identifier>
+  <identifier type="lccn" invalid="yes">m 55001583</identifier>
+  <identifier type="hdl">hdl:loc.music/musm1a1.12342</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">150708</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607064553.0</recordChangeDate>
+    <recordIdentifier>18691641</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>willow</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Willow. Vocal score</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Braham, John,</namePart>
+    <namePart type="date">1774-1856</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Dibdin, Thomas,</namePart>
+    <namePart type="date">1771-1841</namePart>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026097">Excerpts.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1810</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">1819</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Printed &amp; sold at J. Hewitt's Musical Repository,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[between 1810 and 1819?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 vocal score (2 unnumbered pages) ; 33 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">written [by] Mr. T. Dibdin ; composed by Mr. J. Braham.</note>
+  <note>Caption title.</note>
+  <note>Originally for high voice and orchestra; accompaniment arranged for piano.</note>
+  <note>Includes part for flageolet or flute on page 2 of score.</note>
+  <note type="language">Staff notation.</note>
+  <subject authority="lcsh">
+    <topic>Operas</topic>
+    <genre>Excerpts</genre>
+    <genre>Vocal scores with piano</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Songs (High voice) with orchestra</topic>
+    <genre>Vocal scores with piano</genre>
+  </subject>
+  <classification authority="lcc">M1.A1 B</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.music/musm1a1.10662</url>
+  </location>
+  <identifier type="lccn">2014565711</identifier>
+  <identifier type="lccn" invalid="yes">unk84191962</identifier>
+  <identifier type="hdl">hdl:loc.music/musm1a1.10662</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">150202</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607063048.3</recordChangeDate>
+    <recordIdentifier>18474908</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hess, Norah.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Historical fiction.</genre>
+  <genre authority="gsafd">Love stories.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York City</placeTerm>
+    </place>
+    <agent>
+      <namePart>Leisure Books</namePart>
+    </agent>
+    <dateIssued>1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>397 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Norah Hess.</note>
+  <note>"Leisure historical romance"--Spine.</note>
+  <subject authority="lcsh">
+    <topic>Ranchers</topic>
+    <geographic>Texas</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Frontier and pioneer life</topic>
+    <geographic>Texas</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Texas</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">CPB Box no. 1245 vol. 16</classification>
+  <identifier type="isbn">0843943734 :</identifier>
+  <identifier type="isbn">9780843943733</identifier>
+  <identifier type="lccn">98815866</identifier>
+  <identifier type="oclc">38600353</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">SVP</recordContentSource>
+    <recordCreationDate encoding="marc">980313</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040220.3</recordChangeDate>
+    <recordIdentifier>16402874</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Willow (Motion picture)</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">motion picture</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <genre authority="mim">Fantasy.</genre>
+  <genre authority="mim">Features.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States</placeTerm>
+    </place>
+    <agent>
+      <namePart>Metro-Goldwyn-Mayer Pictures</namePart>
+    </agent>
+    <dateIssued>1988</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">motion picture</form>
+    <form authority="marcsmd">film reel</form>
+    <form type="media" authority="rdamedia">projected</form>
+    <form type="carrier" authority="rdacarrier">film reel</form>
+    <extent>12 reels of 12 on 6 (11250 ft.) : sd., col. ; 35 mm. ref print.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">a Lucasfilm, Ltd. production in association with Imagine Entertainment ; directed by Ron Howard ; producer, Nigel Wooll ; screenplay by Bob Dolman.</note>
+  <note>Copyright: Lucasfilm, Ltd. DCR 1988; PUB 20May88; REG 21Jul88; PA397-211.</note>
+  <note>Reference sources used: Monthly film bulletin, v. 55, p. 375; New York times, 5/20/1988; Variety, 5/13/1988.</note>
+  <note type="creation/production credits">Director of photography, Adrian Biddle ; executive producer, George Lucas ; music composed by James Horner ; story by George Lucas.</note>
+  <note type="performers">Val Kilmer (Madmartigan), Joanne Whalley (Sorsha), Warwick Davis (Willow), Billy Barty (High Aldwin), Jean Marsh (Queen Bavmorda).</note>
+  <note type="acquisition">Received: 10/27/89; ref print; copyright deposit--MPA; Copyright Collection.</note>
+  <classification authority="lcc">CGB 0159-0164 (ref print)</classification>
+  <relatedItem type="isReferencedBy">
+    <titleInfo>
+      <title>Variety,</title>
+    </titleInfo>
+    <part>
+      <detail type="part">
+        <number>5/13/1988</number>
+      </detail>
+    </part>
+  </relatedItem>
+  <identifier type="lccn">89715218</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">891027</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606173809.3</recordChangeDate>
+    <recordIdentifier>11530210</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Brennan-Nelson, Denise.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Brennan, Rosemarie.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Moore, Cyd,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2008</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Chelsea, MI</placeTerm>
+    </place>
+    <agent>
+      <namePart>Sleeping Bear Press</namePart>
+    </agent>
+    <dateIssued>c2008</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill. ; 29 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">In art class, neatness, conformity, and imitation are encouraged, but when Willow brings imagination and creativity to her projects, even straight-laced Miss Hawthorn is influenced.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Denise Brennan Nelson and Rosemarie Brennan ; illustrated by Cyd Moore.</note>
+  <subject authority="lcshac">
+    <topic>Art</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Painting</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Imagination</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.B75165 Wi 2008</classification>
+  <classification authority="ddc" edition="22">[E]</classification>
+  <identifier type="isbn">9781585363421</identifier>
+  <identifier type="lccn">2007034588</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">070927</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607022116.7</recordChangeDate>
+    <recordIdentifier>15024542</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bomer, Norm.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Myers, Stan D.,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Grand Rapids, Mich</placeTerm>
+    </place>
+    <agent>
+      <namePart>Baker Books</namePart>
+    </agent>
+    <dateIssued>c1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>32 p. : col. ill. ; 29 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Willow the rabbit thinks that she would rather be free than well cared for and loved by Rebecca and Benjamin, but when she does escape from her hutch she finds that her home is best just the way God planned it.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Norm Bomer ; watercolor illustrations by Stan D. Myers.</note>
+  <subject authority="lcshac">
+    <topic>Rabbits</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Freedom</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Christian life</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ7.B636545 Wi 1998</classification>
+  <classification authority="ddc" edition="21">[E]</classification>
+  <identifier type="isbn">080104362X</identifier>
+  <identifier type="lccn">97039857</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">970826</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607144243.0</recordChangeDate>
+    <recordIdentifier>3072657</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Benford, Mac.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Woodshed All-Stars.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Cambridge, MA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Rounder Records</namePart>
+    </agent>
+    <dateIssued>1996</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Wake Susan (2:35) -- Willow (5:07) -- Wagoner's lad (3:47) -- Sugar Hill (3:03) -- I'll be all smiles tonight (3:52) -- House of the rising sun (2:58) -- Boston boy (2:42) -- Little Willie (2:25) -- Kiss me quick and go (3:05) -- Indian nation (2:25) -- I heard the bluebirds sing (2:40) -- Gaither Carlton medley (3:34) -- Freight train boogie (3:28) -- River of sorrow (3:17) -- Katy Hill (2:34).</tableOfContents>
+  <note type="statement of responsibility">Mac Benford &amp; the Woodshed All-Stars.</note>
+  <note>Compact disc.</note>
+  <note>Program notes inserted in container</note>
+  <note type="performers">Mac Benford, banjo and vocals; with the Woodshed All-Stars: Marie Burns, mandolin, vocals ; John Kirk, fiddle, vocals ; John Rossbach, guitar, vocals ; Pete Sutherland, fiddle and vocals and Doug Henrie, bass.</note>
+  <subject authority="lcsh">
+    <topic>String band music</topic>
+  </subject>
+  <classification authority="lcc">SDD 14025</classification>
+  <identifier type="lccn">2019616457</identifier>
+  <identifier type="issue number">CD 0371 Rounder</identifier>
+  <identifier type="oclc">36375342</identifier>
+  <identifier type="upc">011661037120</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">IMD</recordContentSource>
+    <recordCreationDate encoding="marc">190204</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607092521.0</recordChangeDate>
+    <recordIdentifier>20838807</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Andrews, V. C. (Virginia C.)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Love stories.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2002</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pocket Books</namePart>
+    </agent>
+    <dateIssued>c2002</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>439 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">V.C. Andrews.</note>
+  <note>Series number from jacket.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-fl</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Rich people</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Palm Beach (Fla.)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3551.N454 W55 2002</classification>
+  <classification authority="ddc" edition="22">813/.54</classification>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/simon054/2004266999.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon053/2004266999.html</url>
+  </location>
+  <location>
+    <url displayLabel="Sample text" usage="primary display">http://www.loc.gov/catdir/enhancements/fy0705/2004266999-s.html</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>De Beers family series</title>
+      <partNumber>1st novel</partNumber>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Andrews, V. C. (Virginia C.).</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">067103989X</identifier>
+  <identifier type="lccn">2004266999</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/simon054/2004266999.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon053/2004266999.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">040115</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606204352.4</recordChangeDate>
+    <recordIdentifier>13459092</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Marvel</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Completely irregular</frequency>
+    <frequency>Unknown</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="gmd">Comic Book</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+  </physicalDescription>
+  <identifier type="lccn">sv 97027643</identifier>
+  <recordInfo>
+    <recordCreationDate encoding="marc">970913</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606165658.1</recordChangeDate>
+    <recordIdentifier>11121585</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Miller, Linda Lael.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Historical fiction.</genre>
+  <genre authority="gsafd">Love stories.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pocket Star Books</namePart>
+    </agent>
+    <dateIssued>2010, c1984</dateIssued>
+    <edition>Pocket Star Books pbk. ed., [Rev. exp. ed.].</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>374 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Dear Reader: Willow is a novel from early in my career, and it was originally shorter than many of my other historical romances. Now, I'm delighted to be able to share this brand-new edition with you. I've taken the opportunity to expand Willow to include the subplots, love scenes, and deeper characterization that are possible with a longer book. I hope you enjoy reading this retelling as much as I have enjoyed visiting these characters and this story once again.In 1883, the railroad had only recently come to Montana Territory, and outlaws still lurked in the hills. Willow Gallagher, who spent her early childhood in an outlaw camp until her father finally found her, is torn by divided loyalties. Newly married to handsome railroad baron Gideon Marshall, she finds fiery passion in Gideon's embrace, until she discovers he is on a mission ...</abstract>
+  <note type="statement of responsibility">Linda Lael Miller.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-mt</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Siblings</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>United States marshals</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Montana</geographic>
+    <topic>History</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">CPB Box no. 3207 vol. 1</classification>
+  <classification authority="ddc" edition="22">813/.54</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Pocket Star Books romance</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781416598558</identifier>
+  <identifier type="isbn">1416598553</identifier>
+  <identifier type="lccn">2011675751</identifier>
+  <identifier type="oclc">664837946</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">UUC</recordContentSource>
+    <recordCreationDate encoding="marc">120213</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607045616.3</recordChangeDate>
+    <recordIdentifier>17162220</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hegamin, Tonya,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Somerville, Massachusetts :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Candlewick Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2014.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>374 pages ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">In 1848 Willow, a fifteen-year-old educated slave girl, faces an inconceivable choice -- between bondage and freedom, family and love -- as free born, seventeen-year-old Cato, a black man, takes it upon himself to sneak as many fugitive slaves to freedom as he can on the Mason-Dixon Line.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Tonya Cherie Hegamin.</note>
+  <note>"A Junior Library Guild selection"--Jtk. flap.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Slavery</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Freed persons</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Bildungsromans</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Slavery</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Freed persons</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Slavery</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Freed persons</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Coming of age</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Mason-Dixon Line</geographic>
+    <temporal>19th century</temporal>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>19th century</temporal>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Mason-Dixon Line</geographic>
+    <temporal>19th century</temporal>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>19th century</temporal>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>Mason-Dixon Line</geographic>
+    <temporal>19th century</temporal>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>19th century</temporal>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.H35885 Wi 2014</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <identifier type="isbn">9780763657697</identifier>
+  <identifier type="isbn">0763657697</identifier>
+  <identifier type="lccn">2013946610</identifier>
+  <identifier type="oclc">869239713</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1408/2013946610-d.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1408/2013946610-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UPZ</recordContentSource>
+    <recordCreationDate encoding="marc">130730</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607054444.3</recordChangeDate>
+    <recordIdentifier>17831332</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Brown, Carolyn,</namePart>
+    <namePart type="date">1948-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Historical fiction.</genre>
+  <genre authority="gsafd">Love stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2003</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Avalon Books</namePart>
+    </agent>
+    <dateIssued>c2003</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>185 p. ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Carolyn Brown.</note>
+  <note>"An Avalon historical romance"--Jkt.</note>
+  <note>"A promised land romance"--Jkt.</note>
+  <classification authority="lcc">PS3552.R685275 W55 2003</classification>
+  <classification authority="ddc" edition="22">813/.54</classification>
+  <identifier type="isbn">0803496168</identifier>
+  <identifier type="isbn">9780803496163</identifier>
+  <identifier type="lccn">2003092450</identifier>
+  <identifier type="oclc">52960356</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">KG6</recordContentSource>
+    <recordCreationDate encoding="marc">050523</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606215752.1</recordChangeDate>
+    <recordIdentifier>13979363</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hecht, Daniel.</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1980</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Stanford</placeTerm>
+    </place>
+    <agent>
+      <namePart>CA (Box 9388, Stanford, CA 94305) : Windham Hill Records</namePart>
+    </agent>
+    <dateIssued>c1980</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="gmd">Sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <extent>p. 1 sound disc : 33 1/3 rpm, stereo. ; 12 in.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Guitar music</topic>
+  </subject>
+  <classification authority="lcc">M126</classification>
+  <identifier type="lccn">81760645</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">851025</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608001520.3</recordChangeDate>
+    <recordIdentifier>6729990</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hoban, Julia.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2009</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dial Books</namePart>
+    </agent>
+    <dateIssued>c2009</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>329 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Sixteen-year-old Willow, who was driving the car that killed both of her parents, copes with the pain and guilt by cutting herself, until she meets a smart and sensitive boy who is determined to help her stop.</abstract>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">Julia Hoban.</note>
+  <subject authority="lcshac">
+    <topic>Cutting (Self-mutilation)</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Self-mutilation</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Guilt</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Grief</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Orphans</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.H63487 Wi 2009</classification>
+  <identifier type="isbn">9780803733565</identifier>
+  <identifier type="lccn">2008033064</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0906/2008033064-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">080903</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607025223.5</recordChangeDate>
+    <recordIdentifier>15437046</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Swann, James,</namePart>
+    <namePart type="date">1905-1985</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1953</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Chicago</placeTerm>
+    </place>
+    <agent>
+      <namePart>Prairie Print Makers</namePart>
+    </agent>
+    <dateIssued>1953]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : drypoint ; 27.8 x 12.5 cm.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">Rights status not evaluated. For general information see "Copyright and Other Restrictions..." (http://lcweb.loc.gov/rr/print/195_copr.html)</accessCondition>
+  <note>Signed in pencil. DLC</note>
+  <note>Title and other information from Beall.</note>
+  <note type="acquisition">By subscription.</note>
+  <classification authority="lcc">FP - XX - S9724, no. 4</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+  </location>
+  <relatedItem type="isReferencedBy">
+    <titleInfo>
+      <title>American prints in the Library of Congress : a catalog of the collection / compiled by Karen F. Beall... Baltimore : John Hopkins Press, 1970,</title>
+    </titleInfo>
+    <part>
+      <detail type="part">
+        <number>p. 470</number>
+      </detail>
+    </part>
+  </relatedItem>
+  <identifier type="lccn">2003679247</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030916</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606202753.2</recordChangeDate>
+    <recordIdentifier>13345632</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow run</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Swarthout, Glendon,</namePart>
+    <namePart type="date">1918-1992</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1982</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>AMS Press</namePart>
+    </agent>
+    <dateIssued>[1982?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>237 p. ; 19 cm.</extent>
+  </physicalDescription>
+  <note>Reprint. Originally published: New York : Crowell, 1943.</note>
+  <subject authority="lcsh">
+    <topic>Labor movement</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PS3537.W3743 W5 1982</classification>
+  <classification authority="ddc" edition="19">813/.52</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The Labor movement in fiction and non-fiction</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0404584780</identifier>
+  <identifier type="isbn">9780404584788</identifier>
+  <identifier type="lccn">74026210</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820712</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607153604.3</recordChangeDate>
+    <recordIdentifier>3624289</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow smoke</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Grayson, Ethel Kirk.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>H. Vinal, ltd.</namePart>
+    </agent>
+    <dateIssued>1928</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>4 p.l., 343, [1] p. 20 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.G7952 Wi</classification>
+  <classification authority="lcc">PR9199</classification>
+  <identifier type="lccn">28029963</identifier>
+  <identifier type="oclc">25436030</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">910819</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608045005.4</recordChangeDate>
+    <recordIdentifier>9679053</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Green willow</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Mannin, Ethel,</namePart>
+    <namePart type="date">1900-1984</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1928</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Jarrolds limited</namePart>
+    </agent>
+    <dateIssued>[1928]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>317 p. 20 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.M3198 Gr2</classification>
+  <classification authority="lcc">PR6025.A477</classification>
+  <identifier type="lccn">28022874</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820908</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608002807.0</recordChangeDate>
+    <recordIdentifier>6868361</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Black willow</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Black willow poetry</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Periodicals.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1982</dateIssued>
+    <dateIssued encoding="marc" point="end">uuuu</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Semiannual</frequency>
+    <place>
+      <placeTerm type="text">Norristown, PA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Black Willow</namePart>
+    </agent>
+    <dateIssued>&#xA9;1982-</dateIssued>
+    <frequency>Semiannual</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>volumes : illustrations ; 23 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustration</form>
+  </physicalDescription>
+  <note type="date/sequential designation">#1 (fall '82)-</note>
+  <note>Title from cover.</note>
+  <note>Issues for fall '82- carry also numbering: Vol. 1, no. 1- = BW/1- of an untitled series which includes: Black willow chapbook series.</note>
+  <note>Latest issue consulted: 3 (fall/winter 1983).</note>
+  <subject authority="fast">
+    <temporal>1900-1999</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>American poetry</topic>
+    <temporal>20th century</temporal>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00807348">
+    <topic>American poetry</topic>
+  </subject>
+  <classification authority="lcc">PS580 .B575</classification>
+  <classification authority="ddc" edition="20">811.008/005</classification>
+  <relatedItem>
+    <titleInfo>
+      <title>Black willow chapbook series</title>
+    </titleInfo>
+    <identifier type="issn">0735-9616</identifier>
+    <identifier type="local">(DLC)sn 82008195</identifier>
+    <identifier type="local">(OCoLC)9040331</identifier>
+  </relatedItem>
+  <identifier type="issn">0733-0073</identifier>
+  <identifier type="lccn">92640619</identifier>
+  <identifier type="lccn" invalid="yes">sn 82004156</identifier>
+  <identifier type="oclc">8496862</identifier>
+  <identifier type="stock number">Black Willow, 3214 Sunset Ave., Norristown, Pa. 19403</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">NSD</recordContentSource>
+    <recordCreationDate encoding="marc">820607</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260726104915.8</recordChangeDate>
+    <recordIdentifier>11401093</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow springs</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Eastern Washington University.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">periodical</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Criticism, interpretation, etc.</genre>
+  <genre authority="fast">Periodicals.</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026139">Periodicals.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">wau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1981</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>serial</issuance>
+    <frequency authority="marcfrequency">Semiannual</frequency>
+    <place>
+      <placeTerm type="text">Cheney, Wash</placeTerm>
+    </place>
+    <agent>
+      <namePart>Eastern Washington University</namePart>
+    </agent>
+    <frequency>Semiannual</frequency>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>volumes : illustrations ; 23 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustration</form>
+  </physicalDescription>
+  <note type="date/sequential designation">No. 9 (fall 1981)-</note>
+  <note>Latest issue consulted: 26 (spring 1990).</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-wa</geographicCode>
+  </subject>
+  <subject authority="fast">
+    <temporal>1900-1999</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>American literature</topic>
+    <temporal>20th century</temporal>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>American literature</topic>
+    <temporal>20th century</temporal>
+    <topic>History and criticism</topic>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>American literature</topic>
+    <geographic>Washington (State)</geographic>
+    <temporal>20th century</temporal>
+    <genre>Periodicals</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00807113">
+    <topic>American literature</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01204703">
+    <geographic>Washington (State)</geographic>
+  </subject>
+  <classification authority="lcc">PS751.W2 W55</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Willow springs</title>
+    </titleInfo>
+    <identifier type="local">(OCoLC)760181141</identifier>
+  </relatedItem>
+  <relatedItem type="preceding">
+    <titleInfo>
+      <title>Willow springs magazine</title>
+    </titleInfo>
+    <identifier type="local">(DLC)sn 86021482</identifier>
+    <identifier type="local">(OCoLC)6027549</identifier>
+  </relatedItem>
+  <identifier type="issn">0739-1277</identifier>
+  <identifier type="lccn">sn 83004245</identifier>
+  <identifier type="oclc">9692524</identifier>
+  <identifier type="stock number">Willow Springs, PUB P.O. Box 1063, MS-1, Cheney, WA 99004</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">NSD</recordContentSource>
+    <recordCreationDate encoding="marc">830712</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260809104946.0</recordChangeDate>
+    <recordIdentifier>15965134</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow Grove Park airships, Willow Grove, Pa</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Photographic prints-1900-1910.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1907</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>c1907</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">photoprint</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 photographic print.</extent>
+  </physicalDescription>
+  <abstract type="Subject">Amusement ride at Willow Grove Park.</abstract>
+  <subject authority="lctgm">
+    <topic>Amusement parks</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Willow Grove</geographic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Amusement rides</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Willow Grove</geographic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <subject>
+    <geographic>Willow Grove Park (Willow Grove, Pa.)</geographic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <classification authority="lcc">SSF - Amusement parks &lt;item&gt;</classification>
+  <location>
+    <url displayLabel="b&amp;w film copy neg." usage="primary display">http://hdl.loc.gov/loc.pnp/cph.3c13427</url>
+  </location>
+  <identifier type="lccn">95509434</identifier>
+  <identifier type="stock number">LC-USZ62-113427 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/cph.3c13427</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">950621</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606174941.3</recordChangeDate>
+    <recordIdentifier>11651135</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow patterns</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Benaud, Richie,</namePart>
+    <namePart type="date">1930-2015</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Sydney</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hodder &amp; Stoughton</namePart>
+    </agent>
+    <dateIssued>1969</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>222 p. 24 plates, illus., ports. 23 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Cricket</topic>
+  </subject>
+  <classification authority="lcc">GV917 .B38</classification>
+  <classification authority="ddc">796.358</classification>
+  <identifier type="isbn">0340042761</identifier>
+  <identifier type="isbn">9780340042762</identifier>
+  <identifier type="lccn">78413933</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">691007</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607162844.0</recordChangeDate>
+    <recordIdentifier>4168176</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Tit-willow</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Egghard, Jule</namePart>
+    <role>
+      <roleTerm type="text">Arranger</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Sullivan, Arthur</namePart>
+    <role>
+      <roleTerm type="text">Composer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1886</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Richard A. Saalfield,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1886.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">notated music</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 score (4 pages)</extent>
+  </physicalDescription>
+  <location>
+    <physicalLocation>s-Online</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.music/muscopyright.muscopyright.100950</url>
+  </location>
+  <relatedItem type="original">
+    <note>Consult staff in the Performing Arts Reading Room for assistance in locating the original.</note>
+  </relatedItem>
+  <identifier type="lccn">2024744327</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">241121</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260105152549.0</recordChangeDate>
+    <recordIdentifier>in00024392797</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow Hill</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Whitney, Phyllis A.,</namePart>
+    <namePart type="date">1903-2008</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1947</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Reynal &amp; Hitchcock</namePart>
+    </agent>
+    <dateIssued>[1947]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x p., 243 p. 22 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <classification authority="lcc">PZ7.W616 Wg</classification>
+  <identifier type="lccn">47030165</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">751204</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608012438.0</recordChangeDate>
+    <recordIdentifier>747618</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow Valley Communities, visitor's map</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Willow Valley Communities (Organization),</namePart>
+    <role>
+      <roleTerm type="text">cartographer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <genre authority="lcgft">Tourist maps.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">2016</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Willow Street, Pa.?] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>WillowValleyCommunities.org,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2016?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">map</form>
+    <form authority="marcsmd">map</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 map : color ; on sheet 36 x 22 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Willow Valley Communities.</note>
+  <note>Visitor's orientation map of residential retirement complexes located adjacent to the village of Willow Street (Pa.).</note>
+  <note>Title from panel.</note>
+  <note>The 2 main sections of the map show: Manor campus -- Lakes campus.</note>
+  <note>Includes notes.</note>
+  <note>Text, location map (Lancaster metro-area with index of "local attractions"), and address directory of Willow Valley Communities campus/business offices on verso.</note>
+  <note type="acquisition">Gift; Charles B. Peterson III; August 2017. DLC</note>
+  <subject>
+    <cartographics>
+      <scale>"Map not to scale."</scale>
+    </cartographics>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Retirement communities</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Willow Street</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Willow Valley (Willow Street, Pa.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Lancaster (Pa.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Lancaster Metropolitan Area (Pa.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <classification authority="lcc">G3824.W736:2W5 2016 .W4</classification>
+  <identifier type="lccn">2017593380</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170927</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607082525.5</recordChangeDate>
+    <recordIdentifier>20039113</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Red Willow Band</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Red Willow Band.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">sdu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1976</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Sioux Falls, S.D</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lost Records</namePart>
+    </agent>
+    <dateIssued>[1976]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : analog, 33 1/3 rpm ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Magic bird -- Cryin'in the deep blue sea -- Today I smiled away -- Greasy hair -- Rock me tonight -- Finding my way (now and then) -- You can't get there from here -- Battle the bottle -- Snow -- Hell or high water -- C jam blues -- Very old friend.</tableOfContents>
+  <note type="statement of responsibility">Red Willow Band.</note>
+  <note type="performers">Performed by Red Willow Band ; with vocal and instrumental acc.</note>
+  <subject authority="lcsh">
+    <topic>Country music</topic>
+  </subject>
+  <classification authority="lcc">Lost Records RWB-1276</classification>
+  <identifier type="lccn">94761801</identifier>
+  <identifier type="issue number">RWB-1276 Lost Records</identifier>
+  <identifier type="oclc">22257892</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">SdSif</recordContentSource>
+    <recordCreationDate encoding="marc">900822</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607224101.5</recordChangeDate>
+    <recordIdentifier>5720451</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Weeping Willow</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Joplin, Scott,</namePart>
+    <namePart type="date">1868-1917</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="aat">sheet music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1903</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Place of publication not identified] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Val A. Reis,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1903.</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">notated music</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 score.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">general</targetAudience>
+  <note>Record created through migration from the Performing Arts Encyclopedia Database.</note>
+  <subject authority="lcsh">
+    <topic>Piano music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ragtime music</topic>
+  </subject>
+  <classification authority="lcc">M31 .J</classification>
+  <location>
+    <physicalLocation>c-Music</physicalLocation>
+    <shelfLocator>M31 .J Case</shelfLocator>
+  </location>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.music/ihas.200033284</url>
+  </location>
+  <identifier type="lccn">2023864270</identifier>
+  <identifier type="hdl">hdl:loc.music/ihas.200033284</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240130</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607130417.6</recordChangeDate>
+    <recordIdentifier>23731376</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow brook</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Lowell Oscar.</namePart>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ohu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1879</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Toledo :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Whitney, W. W.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1879.</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">notated music</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (1 score)</extent>
+  </physicalDescription>
+  <note>Record created through migration from the Performing Arts Encyclopedia Database.</note>
+  <subject authority="lcsh">
+    <topic>Organ music</topic>
+  </subject>
+  <location>
+    <physicalLocation>c-Music</physicalLocation>
+    <shelfLocator>Electronic resource</shelfLocator>
+  </location>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.music/sm1879.13105</url>
+  </location>
+  <relatedItem>
+    <titleInfo>
+      <title>Music for the nation : American sheet music</title>
+    </titleInfo>
+    <identifier type="local">(DLC)  98703496</identifier>
+  </relatedItem>
+  <identifier type="lccn">2023834041</identifier>
+  <identifier type="hdl">hdl:loc.music/sm1879.13105</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">231115</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607124237.9</recordChangeDate>
+    <recordIdentifier>23448365</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow Blossoms</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Sousa, John Philip,</namePart>
+    <namePart type="date">1854-1932</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="aat">sheet music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1916</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>T. B. Harms,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1916.</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">notated music</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>6 p. ; 10 1/2 x 13 1/4 in.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">general</targetAudience>
+  <note>Piano music</note>
+  <note xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.music/eadmus.mu023002">For information about this resource, refer to finding aid available at https://hdl.loc.gov/loc.music/eadmus.mu023002</note>
+  <note>Record created through migration from the Performing Arts Encyclopedia Database.</note>
+  <subject authority="lcsh">
+    <topic>Piano music</topic>
+  </subject>
+  <classification authority="lcc">M25 .S</classification>
+  <location>
+    <physicalLocation>c-Music</physicalLocation>
+    <shelfLocator>M25 .S</shelfLocator>
+  </location>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.music/ihas.200028121</url>
+  </location>
+  <identifier type="lccn">2023864398</identifier>
+  <identifier type="hdl">hdl:loc.music/ihas.200028121</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240110</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607125449.7</recordChangeDate>
+    <recordIdentifier>23598853</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Manor Campus walking : [Willow Valley Communities, Willow Street, Pa.]</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Willow Valley Communities (Organization),</namePart>
+    <role>
+      <roleTerm type="text">cartographer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <genre authority="lcgft">Maps.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Lancaster, Pa.] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>[Willow Valley Communities],</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2017]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">map</form>
+    <form authority="marcsmd">map</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>4 maps : color ; on sheets 22 x 28 cm</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Blue route sidewalks 2.30 miles -- Green route sidewalks 1.21 miles -- Orange route sidewalks 1.58 miles -- Purple route sidewalks 1.00 miles.</tableOfContents>
+  <note>Maps of recommended pavement (sidewalk) walking routes in the Manor Campus of the Willow Valley residential retirement complex near the village of Willow Street (Pa.).</note>
+  <note>Also shows building coverage, building names, and parking facilities.</note>
+  <note>Title from upper left on each sheet.</note>
+  <note>Some maps include notes.</note>
+  <note type="acquisition">Gift; Charles B. Peterson III; November 2017. DLC</note>
+  <subject>
+    <cartographics>
+      <scale>Scale approximately 1:2,400.</scale>
+    </cartographics>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Walking</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Willow Street</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sidewalks</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Willow Street</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Parking facilities</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Willow Street</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Retirement communities</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Willow Street</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Willow Valley (Willow Street, Pa.)</geographic>
+    <topic>Buildings, structures, etc</topic>
+    <genre>Maps</genre>
+  </subject>
+  <classification authority="lcc">G3824.W736:2W5E63 s2 .W5</classification>
+  <identifier type="lccn">2017593615</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">171204</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607083515.0</recordChangeDate>
+    <recordIdentifier>20163018</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Vistas at Providence Park</title>
+    <subTitle>[Willow Valley, Willow Street, Pa.]</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Willow Valley Communities (Organization),</namePart>
+    <role>
+      <roleTerm type="text">cartographer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>cartographic</typeOfResource>
+  <genre authority="marcgt">map</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <genre authority="lcgft">Pictorial maps.</genre>
+  <genre authority="lcgft">Facsimiles.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">2017</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Willow Street, Pa.?] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>[WillowValleyCommunities],</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2017?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">map</form>
+    <form authority="marcsmd">map</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 map : photocopy, color ; 19 x 27 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[prepared by Willow Valley Communities].</note>
+  <note>Pictorial house-numbering map of residences in the Vistas at Providence Park portion of the Willow Valley retirement communities.</note>
+  <note>Individual house numbers are given for each residence.</note>
+  <note>The residences are shown pictorially so as to resemble an aerial view.</note>
+  <note>Oriented with north toward the upper left.</note>
+  <note>Color xerographic photocopy.</note>
+  <note>Includes a legend that identifies the names of the several residence architectural styles.</note>
+  <note type="acquisition">Gift; Charles B. Peterson III; January 2018. DLC</note>
+  <subject>
+    <cartographics>
+      <scale>Scale approximately 1:2,500.</scale>
+    </cartographics>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Street addresses</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Willow Street</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Architecture, Domestic</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Willow Street</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Retirement communities</topic>
+    <geographic>Pennsylvania</geographic>
+    <geographic>Willow Street</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Willow Valley (Willow Street, Pa.)</geographic>
+    <genre>Maps</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Willow Valley (Willow Street, Pa.)</geographic>
+    <genre>Aerial views</genre>
+  </subject>
+  <classification authority="lcc">G3824.W736:2W5E73 2017 .W4</classification>
+  <identifier type="lccn">2018587060</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180207</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607085126.4</recordChangeDate>
+    <recordIdentifier>20349474</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow, willow</title>
+    <subTitle>(Anon.) From English lyrics, Elizabethan and Jacobean</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Warlock, Peter,</namePart>
+    <namePart type="date">1894-1930</namePart>
+    <role>
+      <roleTerm type="text">arranger</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1933</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Oxford university press</namePart>
+    </agent>
+    <dateIssued>[c1933]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3 p. 31 cm.</extent>
+  </physicalDescription>
+  <note>Song, pfte. acc.</note>
+  <classification authority="lcc">M1621 .W</classification>
+  <identifier type="lccn">unk84182124</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850128</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608010138.8</recordChangeDate>
+    <recordIdentifier>7228926</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>On the Willows</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Mayer, Charles.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1893</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">n.p.]</placeTerm>
+    </place>
+    <dateIssued>c1893</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>p. cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">MT241 .M46 Op. 61</classification>
+  <identifier type="lccn">unk84049709</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">841113</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608014357.2</recordChangeDate>
+    <recordIdentifier>7684705</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>willow cabin</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Frankau, Pamela,</namePart>
+    <namePart type="date">1908-1967</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1949</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>W. Heinemann</namePart>
+    </agent>
+    <dateIssued>[1949]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>422 p. 19 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PZ3.F8513 Wi2</classification>
+  <classification authority="lcc">PR6011.R28</classification>
+  <identifier type="lccn">49027615</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830617</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607235240.7</recordChangeDate>
+    <recordIdentifier>6485722</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow project</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Tinna Gunnarsdo&#x301;ttir,</namePart>
+    <namePart type="date">1968-</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Listaha&#x301;sko&#x301;li I&#x301;slands.</namePart>
+    <namePart>Department of Design and Architecture.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ic</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Reykjavi&#x301;k :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Partus Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2016.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>99 pages : illustrations (chiefly color) ; 24 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">editing, Tinna Gunnarsdo&#x301;ttir.</note>
+  <note>Limited and numbered edition of 200 copies.</note>
+  <note>"Accompanies the course Rendezvous at the Department of Design and Architecture at the Iceland Academy of the Arts. The course was led ty Tinna Gunnarsdo&#x301;ttir and Fri&#xF0;rik Steinn Fri&#xF0;riksson"--Page 4.</note>
+  <note>"In the autumn of 2015, the Product Design programme at the Iceland Academy of the Arts collaborated with The Reykjavik Forestry Association in a creative workshop on willow ... The research-based workshop rendered surprising material examples made entirely from willow, where nothing was added except heat and water. The material was boiled, peeled, split, burnt, smashed, distilled, twisted, and turned before it was reconstructed to create a collection of new materials with diverse properties"--Page 11.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-ic---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Product design</topic>
+    <geographic>Iceland</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Willows</topic>
+    <topic>Processing</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Willows</topic>
+    <topic>Research</topic>
+    <geographic>Iceland</geographic>
+  </subject>
+  <classification authority="lcc">NK1457 .W55 2016</classification>
+  <identifier type="isbn">9789935924988</identifier>
+  <identifier type="isbn">993592498X</identifier>
+  <identifier type="lccn">2017426064</identifier>
+  <identifier type="oclc">952958486</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">OHX</recordContentSource>
+    <recordCreationDate encoding="marc">170721</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607080922.4</recordChangeDate>
+    <recordIdentifier>19853565</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Willow's challenge</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Darlison, Aleesah,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Brailsford, Jill,</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Adventure fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">North Mankato, Minnesota :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Picture Window Books, a Capstone imprint,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2017]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>111 pages : color illustrations ; 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Head Rider Willow is sent on a mission to Arlen to bring a healing elixir to Lord Gildenfair, her uncle, whom she hates because she believes he ruined her family--but the Unicorn Riders arrive to find Arlen is under attack, and Willow must confront her past and find a way to save the city.</abstract>
+  <targetAudience displayLabel="Reading grade level">RL: 3-5.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Aleesah Darlison ; illustrations by Jill Brailsford.</note>
+  <subject authority="lcsh">
+    <topic>Unicorns</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Magic</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Uncles</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Memory</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Adventure stories</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Unicorns</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Magic</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Uncles</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Memory</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Adventure and adventurers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.1.D333 Wi 2017</classification>
+  <classification authority="ddc" edition="23">813.6 Fic</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Unicorn Riders</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781479565450</identifier>
+  <identifier type="isbn">9781479565535</identifier>
+  <identifier type="isbn" invalid="yes">9781479584840 (ebook (pdf))</identifier>
+  <identifier type="lccn">2016008024</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NJQ/DLC</recordContentSource>
+    <recordCreationDate encoding="marc">160223</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607070604.8</recordChangeDate>
+    <recordIdentifier>18990068</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Blue willow</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Washington-Hunt, Wendi.</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2004</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">S.l.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Wendi Washington-Hunt</namePart>
+    </agent>
+    <dateIssued>p2004</dateIssued>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">C'mon spring! -- Blue willow -- Tree swing -- Sun on the sea -- September 10th -- Lazy Saturday -- Carillons in the rain (J. Patrick Murphy, organ chimes) -- Kyrie (Bradley Fugate, countertenor ; Wendi Washington-Hunt, other vocals and piano) -- Dance for those who never got the chance -- Autumn field -- In the gray -- Carousel park -- Hammock lullaby -- Gymnope&#x301;die -- Watch me fly.</tableOfContents>
+  <note type="statement of responsibility">Wendi Washington-Hunt.</note>
+  <note>Compact disc.</note>
+  <note type="performers">Wendi Washington-Hunt, piano solos.</note>
+  <classification authority="lcc">SDB 13914</classification>
+  <identifier type="lccn">2004718382</identifier>
+  <identifier type="issue number">8253465453 Wendi Washington-Hunt</identifier>
+  <identifier type="upc">825346545325</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">041216</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606213507.2</recordChangeDate>
+    <recordIdentifier>13817157</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>XOXO, Willow</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Friedman, Laurie B.,</namePart>
+    <namePart type="date">1964-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Diaz, Roma&#x301;n</namePart>
+    <namePart type="termsOfAddress">(Illustrator),</namePart>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Readers (Publications)</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Crabtree Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2023]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Willow teaches Wendy a magic dance but they make so much noise that when Wendy's mother almost catches them together Willow decides she must leave to avoid discovery.</abstract>
+  <targetAudience displayLabel="Audience">Ages 8-10. Crabtree Publishing.</targetAudience>
+  <targetAudience displayLabel="Audience">Grades 4-6. Crabtree Publishing.</targetAudience>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">written by Laurie Friedman ; illustrated by Roma&#x301;n Di&#x301;az.</note>
+  <subject authority="lcsh">
+    <topic>Witches</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Magic</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Friendship</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Witches</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Magic</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Friendship</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.F89773 Xo 2023</classification>
+  <classification authority="ddc" edition="23/eng/20220816">813.6 E</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Wendy and Willow - A Leaves chapter books</title>
+      <partNumber>Book 6</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Xoxo, Willow</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Crabtree Publishing, 2023</publisher>
+    </originInfo>
+    <identifier type="isbn">9781039670990</identifier>
+    <identifier type="local">(DLC) 2022033949</identifier>
+    <name>
+      <namePart>Friedman, Laurie B, 1964-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781039661080</identifier>
+  <identifier type="isbn">9781039663039</identifier>
+  <identifier type="isbn" invalid="yes">9781039670990</identifier>
+  <identifier type="isbn" invalid="yes">9781039672970</identifier>
+  <identifier type="isbn" invalid="yes">9781039674950</identifier>
+  <identifier type="lccn">2022033948</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NJQ/DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220816</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607115111.0</recordChangeDate>
+    <recordIdentifier>22753409</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>willow whistle</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Meigs, Cornelia,</namePart>
+    <namePart type="date">1884-1973</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Juvenile Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Macmillan company</namePart>
+    </agent>
+    <dateIssued>1931</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>5 p. l., 144 p. col. front., illus. 19.5 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Cornelia Meigs, illus. by E. Boyd Smith.</note>
+  <classification authority="lcc">PZ7.M515 Wh</classification>
+  <identifier type="lccn">31023193</identifier>
+  <identifier type="oclc">1599607</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">750905</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608045100.4</recordChangeDate>
+    <recordIdentifier>9687781</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Blue willow</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Conrad, Pam.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Gallagher, Susan,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1999</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Philomel Books</namePart>
+    </agent>
+    <dateIssued>c1999</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill. ; 23 x 28 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Kung Shi Fair's wealthy father gives her everything she asks of him; but when she requests permission to marry, he learns too late the value of listening.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Pam Conrad ; illustrated by S. Saelig Gallagher.</note>
+  <subject authority="lcshac">
+    <topic>Fathers and daughters</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Listening</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ7.C76476 Bl 1999</classification>
+  <classification authority="ddc" edition="20">[Fic]</classification>
+  <identifier type="isbn">0399229043</identifier>
+  <identifier type="isbn">9780399229046</identifier>
+  <identifier type="lccn">95042867</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">950920</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607143903.2</recordChangeDate>
+    <recordIdentifier>3035212</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Amish willow</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Price, Samantha,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Copyright Paperback Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcsh">Religious fiction.</genre>
+  <genre authority="gsafd">Love stories.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">onc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Toronto, Ontario, Canada :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Harlequin Enterprises Limited,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2019]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>233 pages ; 17 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"The matchmakers have their eyes on romance--and in this small Amish community, no one is safe. Their sights are first set on plain, independent Willow, who's shocked when her parents try to marry her off to bachelor Samuel. But can she and Samuel evade their parents' meddling long enough to find love on their own? Then there's Valerie, a widow who's never recovered from losing the man she really loved. Now at her friend's urging, she and Ed have one last chance to find their own happiness ... if they can revive the spark that once promised a lifetime of love"--Page 4 of cover</abstract>
+  <note type="statement of responsibility">Samantha Price.</note>
+  <subject authority="lcsh">
+    <topic>Amish</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Man-woman relationships</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">CPB Box no. 4304 vol. 14</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Harlequin</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781335454928</identifier>
+  <identifier type="isbn">1335454926</identifier>
+  <identifier type="lccn">2020414572</identifier>
+  <identifier type="oclc">1097249384</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">CLE</recordContentSource>
+    <recordCreationDate encoding="marc">210903</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607110952.9</recordChangeDate>
+    <recordIdentifier>22221281</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Willow"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

@@ -1,0 +1,3554 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>204</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>small ray of light</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Turner, John Egbert.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">bcc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1977</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Saanichton, B.C</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hancock House</namePart>
+    </agent>
+    <dateIssued>c1977</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>112 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">John Egbert Turner.</note>
+  <subject authority="lcsh">
+    <topic>Twentieth century</topic>
+    <topic>Forecasts</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Philosophical anthropology</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Life on other planets</topic>
+  </subject>
+  <classification authority="lcc">CB161 .T87</classification>
+  <classification authority="ddc">001.9/42</classification>
+  <identifier type="isbn">0919654975 :</identifier>
+  <identifier type="isbn">9780919654976</identifier>
+  <identifier type="lccn">78320335</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">781215</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608030355.4</recordChangeDate>
+    <recordIdentifier>854061</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Light from a small brown bird</title>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Poems. Selections</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Ives, Rich,</namePart>
+    <namePart type="date">1951-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Fayetteville, New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Bitter Oleander Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2015]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>82 pages ; 23 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Rich Ives.</note>
+  <classification authority="lcc">PS3559.V45 A6 2015</classification>
+  <classification authority="ddc" edition="23">811/.54</classification>
+  <identifier type="isbn">9780988352582</identifier>
+  <identifier type="isbn">0988352583</identifier>
+  <identifier type="lccn">2015930370</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">150108</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607062828.6</recordChangeDate>
+    <recordIdentifier>18441966</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Light</title>
+    <subTitle>stories of a small kindness</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Carlstrom, Nancy White.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Desimini, Lisa,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1990</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown</namePart>
+    </agent>
+    <dateIssued>c1990</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>42 p. : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">A collection of seven short stories reflecting places as diverse as Mexico, Haiti, New York City, and Guatemala.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Nancy White Carlstrom ; illustrated by Lisa Desimini.</note>
+  <subject authority="lcsh">
+    <topic>Children's stories, American</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Short stories</topic>
+  </subject>
+  <classification authority="lcc">PZ7.C21684 Li 1990</classification>
+  <classification authority="ddc" edition="20">[Fic]</classification>
+  <identifier type="isbn">0316128570 :</identifier>
+  <identifier type="isbn">9780316128575</identifier>
+  <identifier type="lccn">90006552</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">900620</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607173304.4</recordChangeDate>
+    <recordIdentifier>4832967</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Light and color measurements of small light sources</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Merik, Boris.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ohu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1968</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Cleveland?]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Miniature Lamp Dept., General Electric</namePart>
+    </agent>
+    <dateIssued>[c1968]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>168 p. illus. 28 cm.</extent>
+  </physicalDescription>
+  <note type="bibliography">Bibliography: p. 159-162.</note>
+  <subject authority="lcsh">
+    <topic>Color</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Light</topic>
+    <topic>Measurement</topic>
+  </subject>
+  <classification authority="lcc">QC495 .M45</classification>
+  <classification authority="ddc">535.6</classification>
+  <identifier type="lccn">72192077</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">720915</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607140312.3</recordChangeDate>
+    <recordIdentifier>2664854</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Light scattering by small particles</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hulst, H. C. van de (Hendrik Christoffel van de),</namePart>
+    <namePart type="date">1918-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Wiley</namePart>
+    </agent>
+    <dateIssued>1957</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>470 p. illus. 24 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Light</topic>
+    <topic>Scattering</topic>
+  </subject>
+  <classification authority="lcc">QC431 .H8</classification>
+  <classification authority="ddc">535.4</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Structure of matter series</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">57005936</identifier>
+  <identifier type="oclc">2066998</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">760325</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608033509.7</recordChangeDate>
+    <recordIdentifier>8873552</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Small, dancing light</title>
+    <subTitle>a choral service for Advent</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Davis, Taylor,</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>York, Terry W.,</namePart>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <genre authority="lcgft">Advent music.</genre>
+  <genre authority="lcgft">Christmas music.</genre>
+  <genre authority="lcgft">Cantatas.</genre>
+  <genre authority="lcgft">Sacred music.</genre>
+  <genre authority="lcgft">Vocal scores.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mou</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <copyrightDate encoding="marc">2016</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">St. Louis, MO :</placeTerm>
+    </place>
+    <agent>
+      <namePart>MorningStar Music Publishers,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2016]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 vocal score (75 pages) ; 28 cm</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Small, dancing light -- Red leaves fall -- O little town of Bethlehem -- One silent melody -- Hark! the herald angels sing -- Someday -- A rising fountain -- Joy to the world -- In Bethlehem.</tableOfContents>
+  <note type="statement of responsibility">music by Taylor Scott Davis ; text by Terry W. York.</note>
+  <note>For mixed chorus (SATB), optional congregation and orchestra; accompaniment arranged for keyboard instrument.</note>
+  <note>Keyboard instrument accompaniment provided only for rehearsal.</note>
+  <note type="language">English words.</note>
+  <note type="language">Staff notation.</note>
+  <subject authority="lcsh">
+    <topic>Cantatas, Sacred</topic>
+    <genre>Vocal scores with keyboard instrument</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Choruses, Sacred (Mixed voices) with orchestra</topic>
+    <genre>Vocal scores with keyboard instrument</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Advent music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Christmas music</topic>
+  </subject>
+  <classification authority="lcc">M2023.D258 S63 2016</classification>
+  <identifier type="lccn">2018560208</identifier>
+  <identifier type="music plate">MSM-70-015 MorningStar Music Publishers</identifier>
+  <identifier type="music publisher">MSM-70-015 MorningStar Music Publishers</identifier>
+  <identifier type="oclc">958305672</identifier>
+  <identifier type="upc">688670700156</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">TSW</recordContentSource>
+    <recordCreationDate encoding="marc">181127</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607091949.3</recordChangeDate>
+    <recordIdentifier>20757060</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>small light</title>
+    <subTitle>ten songs of O'Connor of Carrigafoyle</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kennelly, Brendan.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ie</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Dublin</placeTerm>
+    </place>
+    <agent>
+      <namePart>Gallery Books</namePart>
+    </agent>
+    <dateIssued>1979</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>18 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Brendan Kennelly.</note>
+  <classification authority="lcc">PR6061.E6 S6</classification>
+  <classification authority="ddc" edition="19">821/.914</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Gallery books</title>
+      <partNumber>no. 48</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">81157645</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820617</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608035205.1</recordChangeDate>
+    <recordIdentifier>905318</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>[Very light sketch of landscape with small buildings on a plantation]</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Berryman, William,</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Landscape drawings-1800-1820.</genre>
+  <genre authority="gmgpc">Graphite drawings-1800-1820.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1808</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">1815</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[between 1808 and 1815]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">drawing</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 drawing : graphite ; 11.9 x 18.9 cm.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title devised by Library staff.</note>
+  <note xmlns:xlink="http://www.w3.org/1999/xlink" type="action" xlink:href="https://ask.loc.gov/preservation">Conserved; 08-83-413 1983 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda DLC</note>
+  <note>Unpublished finding aid, Drawings of Jamaica by William Berryman, available in LC Prints &amp; Photographs Reading Room.</note>
+  <subject authority="lctgm">
+    <topic>Plantations</topic>
+    <geographic>Jamaica</geographic>
+    <temporal>1800-1820</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Buildings</topic>
+    <geographic>Jamaica</geographic>
+    <temporal>1800-1820</temporal>
+  </subject>
+  <classification authority="lcc">DRWG 1 - Berryman, no. 121</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <identifier type="lccn">2010652213</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">101130</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250905123417.3</recordChangeDate>
+    <recordIdentifier>16558064</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>small radius of light</title>
+    <subTitle>G. Daniel Massad, a retrospective</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Massad, G. Daniel,</namePart>
+    <namePart type="date">1946-</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Robinson, Joyce Henri,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">University Park, Pennsylvania :</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Palmer Museum of Art, The Pennsylvania State University,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2018]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiii, 212 pages : chiefly color illustrations ; 30 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Examines the career of visual artist G. Daniel Massad. Includes a comprehensive, illustrated essay by Joyce Henri Robinson and forty-three short pieces by the artist on the sources and associations of selected works"--Provided by publisher.</abstract>
+  <tableOfContents type="Contents">A rare coincidence of life and art / Joyce Henri Robinson -- Backstories : the illusion of particularity.</tableOfContents>
+  <note type="statement of responsibility">Joyce Henri Robinson and G. Daniel Massad.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Massad, G. Daniel,</namePart>
+      <namePart type="date">1946-</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Pastel drawing, American</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Pastel drawing, American</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Still-life painting, American</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Still-life painting, American</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <classification authority="lcc">N6537.M3175 A35 2018</classification>
+  <classification authority="ddc" edition="23">741.2/350973</classification>
+  <identifier type="isbn">9780911209716</identifier>
+  <identifier type="isbn">9780911209723</identifier>
+  <identifier type="lccn">2018030297</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">PSt/DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180711</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607090724.3</recordChangeDate>
+    <recordIdentifier>20578867</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>One small light</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Resto, Louis.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2011</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">United States]</placeTerm>
+    </place>
+    <agent>
+      <namePart>[s.n.]</namePart>
+    </agent>
+    <dateIssued>[2011?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Nascentia : le&#x301;ger ; Maybury ; Arms -- Maybe -- Hello -- Taped confession -- Olivia -- Overpower me -- Apartment 19A -- Effigy -- Lullaby -- Just so you don't die alone -- We called it a day -- Scootch -- March on -- Till next time.</tableOfContents>
+  <note type="statement of responsibility">Louis Resto.</note>
+  <note>Compact disc.</note>
+  <note type="performers">Louis Resto, piano, vocals ; with acc.</note>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Piano music (Jazz)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Jazz vocals</topic>
+  </subject>
+  <classification authority="lcc">SDC 86559</classification>
+  <identifier type="lccn">2017627898</identifier>
+  <identifier type="upc">724101239021</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170718</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260820133621.8</recordChangeDate>
+    <recordIdentifier>19790867</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Woman wearing a light-colored kimono seated at a table examining a small sculpture</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Genthe, Arnold,</namePart>
+    <namePart type="date">1869-1942</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Portrait photographs.</genre>
+  <genre authority="gmgpc">Autochromes.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1906</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">1942</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>between 1906 and 1942</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">projected graphic</form>
+    <form authority="marcsmd">transparency</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 photograph : autochrome, color ; 5 x 7 in.</extent>
+  </physicalDescription>
+  <accessCondition type="restriction on access">Serve original by appointment only.</accessCondition>
+  <accessCondition type="use and reproduction">No known restrictions on publication. For information, see "Genthe photograph collection"</accessCondition>
+  <note>Title devised.</note>
+  <note type="preferred citation">Credit line: Genthe photograph collection, Library of Congress, Prints and Photographs Division.</note>
+  <note type="acquisition">Purchase; Genthe Estate; 1942 or 1943.</note>
+  <note xmlns:xlink="http://www.w3.org/1999/xlink" type="biographical/historical" xlink:href="https://hdl.loc.gov/loc.pnp/pp.agc">General information about the Genthe photograph collection is available at:  https://hdl.loc.gov/loc.pnp/pp.agc</note>
+  <note>Forms part of: Genthe photograph collection (Library of Congress)</note>
+  <classification authority="lcc">LC-G41- 0075</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="intermediary roll film" usage="primary display">https://hdl.loc.gov/loc.pnp/agc.7a17744</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Genthe photograph collection (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC)   94837677</identifier>
+  </relatedItem>
+  <identifier type="lccn">2018704767</identifier>
+  <identifier type="stock number">LC-G41-CT-0075 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">950915</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607094040.1</recordChangeDate>
+    <recordIdentifier>21060019</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>small light in the darkness</title>
+    <subTitle>and other short stories</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Weyland, Jack,</namePart>
+    <namePart type="date">1940-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">utu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1987</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Salt Lake City, Utah</placeTerm>
+    </place>
+    <agent>
+      <namePart>Deseret Book Co.</namePart>
+    </agent>
+    <dateIssued>c1987</dateIssued>
+    <dateCreated>(1988 printing)</dateCreated>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v, 202 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">A collection of sixteen short stories portraying Mormon youth in contemporary situations that test and prove their faith.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">by Jack Weyland.</note>
+  <subject authority="lcsh">
+    <topic>Latter Day Saints</topic>
+    <topic>Juvenile fiction</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Christian fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Mormons</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Christian life</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Short stories</topic>
+  </subject>
+  <classification authority="lcc">PZ7.W538 Sm 1987</classification>
+  <classification authority="ddc" edition="19">[Fic]</classification>
+  <identifier type="isbn">0875791050 :</identifier>
+  <identifier type="isbn">9780875791050</identifier>
+  <identifier type="lccn">87022281</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">870807</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607133949.7</recordChangeDate>
+    <recordIdentifier>2422451</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>O gladsome light</title>
+    <subTitle>no. 2</subTitle>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Svete tikhii&#x306;, mixed chorus</title>
+    <partNumber>no. 2 (small chorus)</partNumber>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Kastal&#x2B9;skii&#x306;, Aleksandr Dmitrievich,</namePart>
+    <namePart type="date">1856-1926</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Douglas, Winfred.</namePart>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1917</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>W.H. Gray</namePart>
+    </agent>
+    <dateIssued>c1917</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">chu</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 score (7 p.) ; 27 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by A. Kastalsky ; arrangement for four part choir by the composer ; the words paraphrased and adjusted to the music by Charles Winfred Douglas.</note>
+  <note>SATB.</note>
+  <note>Caption title.</note>
+  <note>Includes piano "for practice only."</note>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Russkai&#xFE20;a&#xFE21; pravoslavnai&#xFE20;a&#xFE21; t&#xFE20;s&#xFE21;erkov&#x2B9;</namePart>
+    </name>
+    <genre>Hymns</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Choruses, Sacred (Mixed voices, 4 parts), Unaccompanied</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Hymns, Russian</topic>
+  </subject>
+  <classification authority="lcc">M2100.2 .K</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>A cappella choruses</title>
+      <partNumber>no. 9</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2008560904</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">080425</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607023957.3</recordChangeDate>
+    <recordIdentifier>15276724</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>management of small municipal lighting plants</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bird, Frederick Lucien,</namePart>
+    <namePart type="date">1891-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York city</placeTerm>
+    </place>
+    <agent>
+      <namePart>Municipal administration service</namePart>
+    </agent>
+    <dateIssued>1932</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>iv p., 4 l., 145 p. tables (1 fold) diagrs. 26 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">HD4486 .B5 1932a</classification>
+  <identifier type="lccn">unk84219024</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850128</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608010154.3</recordChangeDate>
+    <recordIdentifier>7232341</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sean Lester</title>
+    <subTitle>the guardian of a small flickering light</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Fosse, Marit,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mdu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Lanham, Maryland :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hamilton Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2016]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vi, 222 pages ; 23 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Marit Fosse and John Fox.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Lester, Sean,</namePart>
+      <namePart type="date">1888-1959</namePart>
+    </name>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Lester, Sean,</namePart>
+      <namePart type="date">1888-1959</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">D413.L44 F67 2016</classification>
+  <classification authority="ddc" edition="23">341.22/092</classification>
+  <relatedItem type="otherFormat" otherType="ebook version :" displayLabel="ebook version :">
+    <identifier type="isbn">9780761866114</identifier>
+  </relatedItem>
+  <identifier type="isbn">0761866108</identifier>
+  <identifier type="isbn">9780761866107</identifier>
+  <identifier type="isbn" invalid="yes">9780761866114 (ePub ebook)</identifier>
+  <identifier type="lccn">2015956706</identifier>
+  <identifier type="oclc">957636466</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">151105</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607065612.2</recordChangeDate>
+    <recordIdentifier>18846388</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>situation analysis of SALW in Pakistan and its impact on security</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Small Arms and Light Weapons</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Shinwari, Naveed Ahmad.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Malik, Salma.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Peshawar]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Community Appraisal &amp; Motivation Programme</namePart>
+    </agent>
+    <dateIssued>2005</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>3, 77 p. : ill. ; 28 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Naveed Ahmad Shinwari &amp; Salma Malik.</note>
+  <note>Includes statistical tables.</note>
+  <note type="bibliography">Includes bibliographical references (p. 74-77)</note>
+  <subject>
+    <geographicCode authority="marcgac">a-pk---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Gun control</topic>
+    <geographic>Pakistan</geographic>
+  </subject>
+  <classification authority="lcc">HV7439.P24 S55 2005</classification>
+  <identifier type="lccn">2007378407</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">070315</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607020055.9</recordChangeDate>
+    <recordIdentifier>14769609</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Scattering, absorption, and emission of light by small particles</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Mishchenko, Michael I.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Travis, Larry D.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Lacis, Andrew A.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Cambridge</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Cambridge University Press</namePart>
+    </agent>
+    <dateIssued>2002</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xv, 445 p., [16] p. of plates : ill. (some col.) ; 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Michael I. Mishchenko, Larry D. Travis, Andrew A. Lacis.</note>
+  <note type="bibliography">Includes bibliographical references (p. 395-438) and index.</note>
+  <subject authority="lcsh">
+    <topic>Electromagnetic waves</topic>
+    <topic>Scattering</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Particles</topic>
+    <topic>Optical properties</topic>
+  </subject>
+  <classification authority="lcc">QC665.S3 M38 2002</classification>
+  <classification authority="ddc" edition="21">551.5</classification>
+  <location>
+    <url displayLabel="Table of contents" usage="primary display">http://www.loc.gov/catdir/toc/cam031/2002510635.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/cam0210/2002510635.html</url>
+  </location>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0731/2002510635-b.html</url>
+  </location>
+  <identifier type="isbn">052178252X</identifier>
+  <identifier type="lccn">2002510635</identifier>
+  <identifier type="oclc">48932103</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/cam0210/2002510635.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0731/2002510635-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">UKM</recordContentSource>
+    <recordCreationDate encoding="marc">020809</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606194014.7</recordChangeDate>
+    <recordIdentifier>12888615</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>small glimmer of light</title>
+    <subTitle>reflections on the book of Genesis</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Saltzman, Steven.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nju</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1996</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Hoboken, N.J</placeTerm>
+    </place>
+    <agent>
+      <namePart>KTAV Publishing House</namePart>
+    </agent>
+    <dateIssued>c1996</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xix, 202 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Steven Saltzman.</note>
+  <note type="bibliography">Includes bibliographical references (p. 179-202).</note>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Bible</title>
+      <partName>Genesis</partName>
+    </titleInfo>
+    <topic>Meditations</topic>
+  </subject>
+  <classification authority="lcc">BS1235.4 .S25 1996</classification>
+  <classification authority="ddc" edition="20">222/.1106</classification>
+  <identifier type="isbn">0881255491</identifier>
+  <identifier type="isbn">9780881255492</identifier>
+  <identifier type="lccn">96017502</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960402</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607174349.9</recordChangeDate>
+    <recordIdentifier>4943705</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>scope and implications of a tracing mechanism for small arms and light weapons</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United Nations Institute for Disarmament Research.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Small Arms Survey.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">sz</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Geneva, Switzerland</placeTerm>
+    </place>
+    <agent>
+      <namePart>UNIDIR</namePart>
+    </agent>
+    <dateIssued>2003</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiii, 224 p. : col. ill. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">United Nations Institute for Disarmament Research ; Small Arms Survey.</note>
+  <note>"UNIDIR/2002/20"</note>
+  <note>"Sales No. GV.E.03.0.7"--T.p. verso.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <topic>Gun control</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Firearms</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Illegal arms transfers</topic>
+    <topic>Prevention</topic>
+    <topic>International cooperation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Arms control</topic>
+  </subject>
+  <classification authority="lcc">HV7435 .S36 2003</classification>
+  <classification authority="ddc" edition="22">363.33</classification>
+  <identifier type="isbn">9290451475</identifier>
+  <identifier type="isbn">9789290451471</identifier>
+  <identifier type="lccn">2003443226</identifier>
+  <identifier type="oclc">51995668</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">UIU</recordContentSource>
+    <recordCreationDate encoding="marc">030408</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606200728.1</recordChangeDate>
+    <recordIdentifier>13164115</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Light scattering by small particles</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hulst, H. C. van de (Hendrik Christoffel),</namePart>
+    <namePart type="date">1918-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dover Publications</namePart>
+    </agent>
+    <dateIssued>1981</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>470 p. : ill. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by H.C. van de Hulst.</note>
+  <note>Reprint. Originally published: New York : Wiley, 1957. (Structure of matter series)</note>
+  <note type="bibliography">Includes bibliographical references and indexes.</note>
+  <subject authority="lcsh">
+    <topic>Light</topic>
+    <topic>Scattering</topic>
+  </subject>
+  <classification authority="lcc">QC427.4 .H84 1981</classification>
+  <classification authority="ddc" edition="19">535/.4</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Structure of matter series</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0486642283 (pbk.) :</identifier>
+  <identifier type="isbn">9780486642284</identifier>
+  <identifier type="lccn">81068483</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/dover031/81068483.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820406</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607163230.4</recordChangeDate>
+    <recordIdentifier>4207886</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Under the small lights</title>
+    <subTitle>a novella</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cotter, John,</namePart>
+    <namePart type="date">1976-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Schloss, David,</namePart>
+    <namePart type="date">1944-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">novel</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Psychological fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ohu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Oxford, Ohio</placeTerm>
+    </place>
+    <agent>
+      <namePart>Miami University Press</namePart>
+    </agent>
+    <dateIssued>c2010</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>189 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by John Cotter.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ma</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Young men</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Walden Pond (Middlesex County, Mass.)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3603.O86848 U63 2010</classification>
+  <classification authority="ddc" edition="22">813/.6</classification>
+  <identifier type="isbn">9781450700917</identifier>
+  <identifier type="isbn">1450700918</identifier>
+  <identifier type="lccn">2010001957</identifier>
+  <identifier type="oclc">501404254</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1107/2010001957-d.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1107/2010001957-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">100121</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607033740.3</recordChangeDate>
+    <recordIdentifier>16063274</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>light of small ones blinking</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Devlin, Ellen,</namePart>
+    <namePart type="date">1948-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026481">Poetry</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <copyrightDate encoding="marc">2025</copyrightDate>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Frankfort, KY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Broadstone,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2025]</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>70 pages 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Ellen Devlin's poems are "strangers with notes in their hands." The Light of Small Ones Blinking is composed in masterful bursts of visions: past lives, the past itself, and places we may or may not have been. Dedicated to the poet's grandchildren, this collection is an offering of the highest kind, one that acknowledges darkness that exists and continues through it. Devlin's writing is urgent. She wants us to brace ourselves for survival, for the aftermath of "wet family photos on your desk." The sentiment is crushing, but regardless of shadows, joyful light reenters in "the railroad builders, fishermen, laundry / baskets carried through Arles by wet-wash boys, / carpenters, cooks, and artists." While we will all become "ghosts at the edge/of place," Devlin reminds us, children's "sneakers tread, the light of / small one's blinking.""-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">poems by Ellen Devlin.</note>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh2007100768">
+    <topic>American poetry</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <classification authority="lcc">PS3604.E8867 L54 2025</classification>
+  <identifier type="isbn">9781966677048</identifier>
+  <identifier type="isbn">1966677049</identifier>
+  <identifier type="lccn">2025936166</identifier>
+  <identifier type="oclc">on1543158682</identifier>
+  <identifier type="oclc">1543158682</identifier>
+  <identifier type="oclc">1543158682</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">POETS</recordContentSource>
+    <recordCreationDate encoding="marc">260128</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260206133054.9</recordChangeDate>
+    <recordIdentifier source="DLC">24148460</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Samuel</title>
+    <subTitle>one small light</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Drazen, Daniel J.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mdu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2002</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Hagerstown, MD</placeTerm>
+    </place>
+    <agent>
+      <namePart>Review and Herald Pub. Association</namePart>
+    </agent>
+    <dateIssued>c2002</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>208 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Daniel J. Drazen.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Samuel</namePart>
+      <namePart type="termsOfAddress">(Biblical judge)</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Bible</title>
+      <partName>Old Testament</partName>
+    </titleInfo>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">BS580.S2 D7 2002</classification>
+  <identifier type="isbn">0828016097</identifier>
+  <identifier type="isbn">9780828016094</identifier>
+  <identifier type="lccn">2004304542</identifier>
+  <identifier type="oclc">49596288</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">EXN</recordContentSource>
+    <recordCreationDate encoding="marc">041123</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606213256.7</recordChangeDate>
+    <recordIdentifier>13797815</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Picasso suite</title>
+    <subTitle>light music for small orchestra</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Somers, Harry,</namePart>
+    <namePart type="date">1925-1999</namePart>
+  </name>
+  <typeOfResource>notated music</typeOfResource>
+  <genre authority="rdacontent">notated music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">onc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1969</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Toronto</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ricordi</namePart>
+    </agent>
+    <dateIssued>[1969]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>score (50 p.) 28 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Picasso, Pablo,</namePart>
+      <namePart type="date">1881-1973</namePart>
+    </name>
+    <topic>Songs and music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Suites (Chamber orchestra)</topic>
+    <genre>Scores</genre>
+  </subject>
+  <classification authority="lcc">M1003.S683 P5</classification>
+  <identifier type="lccn">70212458</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830823</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607232218.8</recordChangeDate>
+    <recordIdentifier>6158391</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>scattering of light by dielectrics of small particle size</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Stutz, George Frederick Adelbert,</namePart>
+    <namePart type="date">1900-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1930</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Lancaster, Pa</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lancaster press, inc.</namePart>
+    </agent>
+    <dateIssued>1930]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 p.l., p. 67-85. illus., diagrs. 24 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Light</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Dielectrics</topic>
+  </subject>
+  <classification authority="lcc">QC425 .S75 1929</classification>
+  <identifier type="lccn">30034250</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830422</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608040711.7</recordChangeDate>
+    <recordIdentifier>9216980</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Small arms and light weapons</title>
+    <subTitle>an annotated bibliography</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Miller, Ian,</namePart>
+    <namePart type="date">1971-</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Canada.</namePart>
+    <namePart>Department of Foreign Affairs and International Trade.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026048">Bibliographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">onc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1996</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Ottawa</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dept. of Foreign Affairs and International Trade</namePart>
+    </agent>
+    <dateIssued>1996]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v, 57 p. ; 28 cm.</extent>
+  </physicalDescription>
+  <note>Includes indexes.</note>
+  <subject authority="lcsh">
+    <topic>Firearms industry and trade</topic>
+    <genre>Bibliography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Weapons industry</topic>
+    <genre>Bibliography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Arms transfers</topic>
+    <genre>Bibliography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Arms control</topic>
+    <genre>Bibliography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Military assistance</topic>
+    <genre>Bibliography</genre>
+  </subject>
+  <classification authority="lcc">Z6724.M9 M55 1996</classification>
+  <classification authority="lcc">HD9744.F552</classification>
+  <identifier type="lccn">98180303</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">980806</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607170225.1</recordChangeDate>
+    <recordIdentifier>4515610</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Rangahau pae iti kahurangi =</title>
+    <subTitle>Research in a small world of light and shade</subTitle>
+  </titleInfo>
+  <titleInfo type="translated">
+    <title>Research in a small world of light and shade</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cleave, Peter.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nz</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2007</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Palmerston North [N.Z.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Campus Press</namePart>
+    </agent>
+    <dateIssued>[2007]</dateIssued>
+    <edition>2nd ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>122 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Peter Cleave.</note>
+  <note>Previous ed.: 1997.</note>
+  <note type="bibliography">Includes bibliographical references (p. 68-75).</note>
+  <subject>
+    <geographicCode authority="marcgac">u-nz---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ma&#x304;ori (New Zealand people)</topic>
+    <topic>Research</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ma&#x304;ori (New Zealand people)</topic>
+    <topic>Study and teaching (Higher)</topic>
+  </subject>
+  <subject authority="reo">
+    <topic>Rangahau</topic>
+  </subject>
+  <classification authority="lcc">DU423.A1 C57 2007</classification>
+  <classification authority="ddc" edition="22">001.4330711</classification>
+  <identifier type="isbn">9781877229237</identifier>
+  <identifier type="isbn">1877229237</identifier>
+  <identifier type="lccn">2008428145</identifier>
+  <identifier type="oclc">181914189</identifier>
+  <identifier type="stock number">Campus Press, 47 Argyle Ave, Palmerston North, N.Z.</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">Nz</recordContentSource>
+    <recordCreationDate encoding="marc">080724</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607024753.8</recordChangeDate>
+    <recordIdentifier>15380199</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Developing a mechanism to prevent illicit brokering in small arms and light weapons</title>
+    <subTitle>scope and implications</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United Nations Institute for Disarmament Research.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">sz</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Geneva</placeTerm>
+    </place>
+    <agent>
+      <namePart>United Nations</namePart>
+    </agent>
+    <dateIssued>2006</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xxvii, 190 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note>"United Nations Institute for Disarmament Research."</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <topic>Arms control</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Illegal arms transfers</topic>
+    <topic>Prevention</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Firearms</topic>
+    <topic>Licenses</topic>
+  </subject>
+  <classification authority="lcc">JZ5625 .D48 2006</classification>
+  <identifier type="isbn">9789290451884</identifier>
+  <identifier type="lccn">2007366338</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">070206</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607015719.5</recordChangeDate>
+    <recordIdentifier>14725814</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Internationalization of industry</title>
+    <subTitle>an assessment in the light of a small open economy (Switzerland)</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Borner, Silvio.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">gw</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1986</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Berlin</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Springer-Verlag</namePart>
+    </agent>
+    <dateIssued>c1986</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiii, 172 p. : ill. ; 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Silvio Borner.</note>
+  <note type="bibliography">Includes bibliographical references (p. [157]-172).</note>
+  <subject>
+    <geographicCode authority="marcgac">e-sz---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>International economic relations</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Investments, Foreign</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Industries</topic>
+    <geographic>Switzerland</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Switzerland</geographic>
+    <topic>Foreign economic relations</topic>
+  </subject>
+  <classification authority="lcc">HF1411 .B6679 1986</classification>
+  <classification authority="ddc" edition="19">338.09494</classification>
+  <identifier type="isbn">3540168729</identifier>
+  <identifier type="isbn">0387168729</identifier>
+  <identifier type="isbn">9783540168720</identifier>
+  <identifier type="isbn">9780387168722</identifier>
+  <identifier type="lccn">86015618</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">860626</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607180534.4</recordChangeDate>
+    <recordIdentifier>516522</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Shining a light on short texts</title>
+    <subTitle>small reading mentors that make a big impact</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Keim, Elizabeth,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Wright, Julie,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>1.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Routledge,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Short texts are everywhere and so are the readers who love them! Today's teachers are continually looking for resources to help support their literacy instruction in an engaging and effective way while also saving precious instructional hours and planning time. In this book, authors Julie Wright and Elizabeth Keim invite readers into the world of short texts and all they have to offer, providing teachers with ready to use lessons and guidance on identifying their own short text sources and tailoring lesson plans to their classroom of readers. Teachers need solutions, and short texts are plentiful, low-cost, and come in a variety of interest levels and a wide range of text complexity"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Elizabeth Keim, Julie Wright.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Shining a light on short texts</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Routledge, 2025</publisher>
+      <edition>1.</edition>
+    </originInfo>
+    <identifier type="isbn">9781003486206</identifier>
+    <identifier type="local">(DLC) 2025026832</identifier>
+    <name>
+      <namePart>Keim, Elizabeth.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781032740515</identifier>
+  <identifier type="isbn" invalid="yes">9781003486206</identifier>
+  <identifier type="lccn">2025026831</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260215</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260714130022.2</recordChangeDate>
+    <recordIdentifier>in00024465735</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>low cost boundary lighting system for small airports</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gilbert, Marcus S.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Washington</placeTerm>
+    </place>
+    <agent>
+      <namePart>U. S. Dept. of Commerce, Civil Aeronautics Administration</namePart>
+    </agent>
+    <dateIssued>1947</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>12 p. illus. 27 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Runways (Aeronautics)</topic>
+    <topic>Lighting</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Landing aids (Aeronautics)</topic>
+  </subject>
+  <classification authority="lcc">TL521 .A374 no. 53</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Civil Aeronautics Administration] Technical development report</title>
+      <partNumber>no. 53</partNumber>
+    </titleInfo>
+    <name type="corporate">
+      <namePart>[United States.</namePart>
+      <namePart/>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">49046027</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821202</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608024713.2</recordChangeDate>
+    <recordIdentifier>8360667</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>[Two women by small table lighted by candle]</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Benda, Wladyslaw T. (Wladyslaw Theodore),</namePart>
+    <namePart type="date">1873-1948</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Drawings.</genre>
+  <genre authority="gmgpc">Illustrations.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1890</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">1934</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[between 1890 and 1934]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">drawing</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 drawing : charcoal.</extent>
+  </physicalDescription>
+  <accessCondition type="restriction on access">Restricted access: Materials in this collection are often extremely fragile; most originals cannot be served.</accessCondition>
+  <accessCondition type="use and reproduction">No known restrictions on publication. For information see "Cabinet of American Illustration,"</accessCondition>
+  <note>Title devised by cataloger.</note>
+  <note>No publication information.</note>
+  <note type="acquisition">(DLC/PP-1934:0056).</note>
+  <note xmlns:xlink="http://www.w3.org/1999/xlink" type="action" xlink:href="https://ask.loc.gov/preservation">Conserved; 001090.4 1973 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda DLC</note>
+  <note>Forms part of: Cabinet of American illustration (Library of Congress).</note>
+  <subject authority="lctgm">
+    <topic>Interiors</topic>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Lamps</topic>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Lightning</topic>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Women</topic>
+  </subject>
+  <classification authority="lcc">CAI - Benda, no. 16</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.loc.gov/loc.pnp/pp.print">http://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from intermediary roll film copy" usage="primary display">http://hdl.loc.gov/loc.pnp/cai.2a11672</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Cabinet of American illustration (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC)   95849474</identifier>
+  </relatedItem>
+  <identifier type="lccn">2010715072</identifier>
+  <identifier type="hdl">hdl:loc.pnp/cai.2a11672</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">060123</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260127184256.0</recordChangeDate>
+    <recordIdentifier>16561942</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>small power electric light plant</title>
+    <subTitle>how to instal, operate, and maintain it</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Riddle, Herbert G.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1920</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>P. Marshall &amp; co.</namePart>
+    </agent>
+    <dateIssued>[1920]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>68 p. illus., diagrs. 19 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Herbert G. Riddle.</note>
+  <subject authority="lcsh">
+    <topic>Electric lighting</topic>
+    <topic>Amateurs' manuals</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Electric light plants</topic>
+  </subject>
+  <classification authority="lcc">TK9921 .R5</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The "Model engineer" series</title>
+      <partNumber>no. 40</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">25000186</identifier>
+  <identifier type="oclc">31157984</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">940922</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608032134.9</recordChangeDate>
+    <recordIdentifier>8731421</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Behind a veil of secrecy</title>
+    <subTitle>military small arms and light weapons production in Western Europe</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Military small arms and light weapons production in Western Europe</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Weidacher, Reinhilde.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">sz</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Geneva</placeTerm>
+    </place>
+    <agent>
+      <namePart>Small Arms Survey</namePart>
+    </agent>
+    <dateIssued>2005</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xvi, 99 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Reinhilde Weidacher.</note>
+  <note type="bibliography">Includes bibliographical references (p. 84-99).</note>
+  <subject>
+    <geographicCode authority="marcgac">e------</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Firearms industry and trade</topic>
+    <geographic>Europe</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Weapons industry</topic>
+    <geographic>Europe</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Military weapons</topic>
+    <geographic>Europe</geographic>
+  </subject>
+  <classification authority="lcc">HD9744.F553 E853 2005</classification>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/toc/fy1002/2008351248.html</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Occasional paper (Small Arms Survey)</title>
+      <partNumber>16</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">2828800652</identifier>
+  <identifier type="isbn">9782828800659</identifier>
+  <identifier type="lccn">2008351248</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">080103</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607022844.1</recordChangeDate>
+    <recordIdentifier>15126551</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Shining a light on small arms exports</title>
+    <subTitle>the record of state transparency</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Record of state transparency</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Haug, Maria.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Small Arms Survey.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Norwegian Initiative on Small Arms Transfers.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">sz</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2002</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Geneva</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Oslo</placeTerm>
+    </place>
+    <agent>
+      <namePart>Small Arms Survey, Graduate Institute of International Studies</namePart>
+    </agent>
+    <agent>
+      <namePart>Norwegian Initiative on Small Arms Transfers</namePart>
+    </agent>
+    <dateIssued>[2002]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v, 86 p. : ill. ; 30 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Maria Haug ... [et al.].</note>
+  <note>"January 2002."</note>
+  <note type="bibliography">Includes bibliographical references (p. 86).</note>
+  <subject authority="lcsh">
+    <topic>Arms control</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Illegal arms transfers</topic>
+    <topic>Prevention</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Export controls</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Arms transfers</topic>
+    <topic>Government policy</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Transparency (Ethics) in government</topic>
+  </subject>
+  <classification authority="lcc">JZ5687 .S55 2002</classification>
+  <classification authority="ddc" edition="22">382/.4562344</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Occasional paper (Small Arms Survey)</title>
+      <partNumber>no. 4</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2006388181</identifier>
+  <identifier type="oclc">55627298</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">UAB</recordContentSource>
+    <recordCreationDate encoding="marc">060329</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607012501.4</recordChangeDate>
+    <recordIdentifier>14321225</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>management of small municipal lighting plants</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Municipal lighting plants, The management of small</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bird, Frederick L. (Frederick Lucien),</namePart>
+    <namePart type="date">1891-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York City</placeTerm>
+    </place>
+    <agent>
+      <namePart>Municipal Administration Service</namePart>
+    </agent>
+    <dateIssued>1932</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>iv p., 4 l., 145 p. tables (1 fold.) diagr. 26 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Frederick L. Bird ... with a foreword by James C. Bonbright.</note>
+  <note>"Study of the municipally owned lighting plants of New York."--Introd., p. 2.</note>
+  <note>Without thesis note.</note>
+  <note type="thesis">Thesis (PH. D.)--Columbia University, 1932.</note>
+  <note type="bibliography">"Selected bibliography": p. 140-141.</note>
+  <subject authority="lcsh">
+    <topic>Municipal ownership</topic>
+    <geographic>New York (State)</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Electric light plants</topic>
+    <geographic>New York (State)</geographic>
+  </subject>
+  <classification authority="lcc">HD4486 .B5 1932</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>[Municipal Administration Service, New York]  Publication</title>
+      <partNumber>no. 28</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">32021385</identifier>
+  <identifier type="oclc">22224834</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">900816</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607234547.7</recordChangeDate>
+    <recordIdentifier>6412778</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Absorption and scattering of light by small particles</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bohren, Craig F.,</namePart>
+    <namePart type="date">1940-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Huffman, Donald R.,</namePart>
+    <namePart type="date">1935-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1983</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Wiley</namePart>
+    </agent>
+    <dateIssued>c1983</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiv, 530 p. : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Craig F. Bohren, Donald R. Huffman.</note>
+  <note>"A Wiley-Interscience publication."</note>
+  <note>Includes index.</note>
+  <note type="bibliography">Bibliography: p. 499-519.</note>
+  <subject authority="lcsh">
+    <topic>Aerosols</topic>
+    <topic>Optical properties</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Light absorption</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Light</topic>
+    <topic>Scattering</topic>
+  </subject>
+  <classification authority="lcc">QC882 .B63 1983</classification>
+  <classification authority="ddc" edition="19">535/.3</classification>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0704/82020312-b.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0704/82020312-d.html</url>
+  </location>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/enhancements/fy0704/82020312-t.html</url>
+  </location>
+  <identifier type="isbn">047105772X :</identifier>
+  <identifier type="lccn">82020312</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0704/82020312-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0704/82020312-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820927</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607171956.1</recordChangeDate>
+    <recordIdentifier>4697531</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Absorption and scattering of light by small particles</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/n82135032">
+    <namePart>Bohren, Craig F.,</namePart>
+    <namePart type="date">1940-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n82135032</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n82135031">
+    <namePart>Huffman, Donald R.,</namePart>
+    <namePart type="date">1935-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n82135031</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2006020842">
+    <namePart>Clothiaux, Eugene E. (Eugene Edmund),</namePart>
+    <namePart type="date">1961-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2006020842</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">gw</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+    <edition>Second edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Weinheim, Germany :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Wiley-VCH,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2026]</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"The comprehensive work explores the optical behavior of small particles, bridging fundamental theory and practical applications. Beginning with the physics of scattering, absorption, and emission, it addresses electromagnetic theory, particle-specific interactions, and approximations for various shapes and sizes. The work covers computed and measured optical constants, extinction phenomena, and surface modes, culminating in a detailed analysis of directional scattering and matrix symmetries. With chapters on spheres, ellipsoids, cylinders, and complex clusters, the book offers a rigorous yet accessible guide for researchers in molecular physics, optics, materials science, and atmospheric physics"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Craig F. Bohren, Distinguished Professor Emeritus Of Meteorology, The Pennsylvania State University, Donald R. Huffman, Regents' Professor Emeritus Of Physics, The University Of Arizona, Eugene E. Clothiaux, Professor Of Meteorology And Atmospheric Science, The Pennsylvania State University.</note>
+  <note>Previous edition: 1983.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject authority="lcsh">
+    <topic>Aerosols</topic>
+    <topic>Optical properties</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85000247">
+    <topic>Light absorption</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85076877">
+    <topic>Light</topic>
+    <topic>Scattering</topic>
+  </subject>
+  <classification authority="lcc">QC882</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Absorption and scattering of light by small particles</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Weinheim, Germany : Wiley-VCH, [2026]</publisher>
+      <edition>Second edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9783527406647</identifier>
+    <identifier type="local">(DLC) 2025046713</identifier>
+  </relatedItem>
+  <identifier type="isbn">9783527683963</identifier>
+  <identifier type="isbn">9783527683956</identifier>
+  <identifier type="isbn" invalid="yes">9783527406647</identifier>
+  <identifier type="lccn">2025046714</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260115</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260116013507.8</recordChangeDate>
+    <recordIdentifier>in00024412037</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Absorption and scattering of light by small particles</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/n82135032">
+    <namePart>Bohren, Craig F.,</namePart>
+    <namePart type="date">1940-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n82135032</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n82135031">
+    <namePart>Huffman, Donald R.,</namePart>
+    <namePart type="date">1935-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n82135031</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2006020842">
+    <namePart>Clothiaux, Eugene E. (Eugene Edmund),</namePart>
+    <namePart type="date">1961-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2006020842</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">gw</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+    <edition>Second edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Weinheim, Germany :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Wiley-VCH,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2026]</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"The comprehensive work explores the optical behavior of small particles, bridging fundamental theory and practical applications. Beginning with the physics of scattering, absorption, and emission, it addresses electromagnetic theory, particle-specific interactions, and approximations for various shapes and sizes. The work covers computed and measured optical constants, extinction phenomena, and surface modes, culminating in a detailed analysis of directional scattering and matrix symmetries. With chapters on spheres, ellipsoids, cylinders, and complex clusters, the book offers a rigorous yet accessible guide for researchers in molecular physics, optics, materials science, and atmospheric physics"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Craig F. Bohren, Distinguished Professor Emeritus Of Meteorology, The Pennsylvania State University, Donald R. Huffman, Regents' Professor Emeritus Of Physics, The University Of Arizona, Eugene E. Clothiaux, Professor Of Meteorology And Atmospheric Science, The Pennsylvania State University.</note>
+  <note>Previous edition: 1983.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Aerosols</topic>
+    <topic>Optical properties</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85000247">
+    <topic>Light absorption</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85076877">
+    <topic>Light</topic>
+    <topic>Scattering</topic>
+  </subject>
+  <classification authority="lcc">QC882 .B63 2026</classification>
+  <relatedItem type="otherFormat" otherType="Online version" displayLabel="Online version">
+    <titleInfo>
+      <title>Absorption and scattering of light by small particles</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Weinheim, Germany : Wiley-VCH, [2026]</publisher>
+      <edition>Second edition</edition>
+    </originInfo>
+    <identifier type="isbn">9783527683963</identifier>
+    <identifier type="local">(DLC) 2025046714</identifier>
+    <name>
+      <namePart>Bohren, Craig F., 1940-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9783527406647</identifier>
+  <identifier type="isbn" invalid="yes">9783527683963</identifier>
+  <identifier type="isbn" invalid="yes">9783527683956</identifier>
+  <identifier type="lccn">2025046713</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260115</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260115202244.2</recordChangeDate>
+    <recordIdentifier source="DLC">in00024411899</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Studio lighting anywhere</title>
+    <subTitle>the digital photographer's guide to lighting on location and in small spaces</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Farace, Joe.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2011</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Buffalo. NY</placeTerm>
+    </place>
+    <agent>
+      <namePart>Amherst Media</namePart>
+    </agent>
+    <dateIssued>c2011</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>126 p. : ill. (chiefly col.) ; 28 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Offers advice on creating a functional space for studio photography in any type of space and describes lighting techniques to produce studio-quality images-- Source other than Library of Congress.</abstract>
+  <note type="statement of responsibility">Joe Farace.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Photography</topic>
+    <topic>Lighting</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Photography</topic>
+    <topic>Digital techniques</topic>
+  </subject>
+  <subject authority="sears">
+    <topic>Photography</topic>
+    <topic>Lighting</topic>
+  </subject>
+  <subject authority="sears">
+    <topic>Portrait photography</topic>
+  </subject>
+  <subject authority="sears">
+    <topic>Digital photography</topic>
+  </subject>
+  <classification authority="lcc">TR590 .F375 2011</classification>
+  <classification authority="ddc" edition="23">777/.52</classification>
+  <identifier type="isbn">9781608952984</identifier>
+  <identifier type="isbn">1608952983</identifier>
+  <identifier type="lccn">2010940512</identifier>
+  <identifier type="oclc">690086781</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">101102</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607041106.9</recordChangeDate>
+    <recordIdentifier>16528353</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Crabtree &amp; Evelyn cookbook</title>
+    <subTitle>a book of light meals and small feasts</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Crabtree and Evelyn cookbook</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Kent, Elizabeth.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Baker, Christopher,</namePart>
+    <namePart type="date">1955 December 19-</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Crabtree &amp; Evelyn (Firm)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Cookbooks.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Stewart, Tabori &amp; Chang : Distributed by Workman Pub.</namePart>
+    </agent>
+    <dateIssued>1989</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>256 p. : col. ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[edited by Elizabeth Kent] ; photographs by Christopher Baker.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Crabtree &amp; Evelyn (Firm)</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Cooking</topic>
+  </subject>
+  <classification authority="lcc">TX714 .C72 1989</classification>
+  <classification authority="ddc" edition="19">641.5/68</classification>
+  <identifier type="isbn">0941434990 :</identifier>
+  <identifier type="isbn">9780941434997</identifier>
+  <identifier type="lccn">89030646</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">890126</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607151414.3</recordChangeDate>
+    <recordIdentifier>3399620</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Mukilteo Light, the central building with its light tower, in Mukilteo, a small community on the shore of Possession Sound, north of Seattle, Washington</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Highsmith, Carol M.,</namePart>
+    <namePart type="date">1946-</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Digital photographs-Color-2010-2020.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>2018-05-17</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">picture</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 photograph : digital, tiff file, color.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title, date and keywords based on information provided by the photographer.</note>
+  <note type="preferred citation">Credit line: Photographs in the Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division.</note>
+  <note type="acquisition">Purchase; Carol M. Highsmith Photography, Inc.; 2018; (DLC/PP-2016:103-13)</note>
+  <note>Forms part of Carol M. Highsmith's America Project in the Carol M. Highsmith Archive.</note>
+  <subject>
+    <topic>America</topic>
+    <topic>Mukilteo Light</topic>
+    <topic>Lighthouses</topic>
+    <topic>Carl Leick</topic>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>Washington (State)</state>
+      <county>King County</county>
+      <city>Mukilteo</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">LC-DIG-highsm- 50327</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="original digital file" usage="primary display">https://hdl.loc.gov/loc.pnp/highsm.50327</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Carol M. Highsmith Archive</title>
+    </titleInfo>
+    <identifier type="local">(DLC)   00650024</identifier>
+    <name>
+      <namePart>Highsmith, Carol M., 1946-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">2018698529</identifier>
+  <identifier type="stock number">LC-DIG-highsm-50327 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607093848.4</recordChangeDate>
+    <recordIdentifier>21036110</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Mukilteo Light, the central building with its light tower, in Mukilteo, a small community on the shore of Possession Sound, north of Seattle, Washington</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Highsmith, Carol M.,</namePart>
+    <namePart type="date">1946-</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Digital photographs-Color-2010-2020.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>2018-05-17</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">picture</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 photograph : digital, tiff file, color.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title, date and keywords based on information provided by the photographer.</note>
+  <note type="preferred citation">Credit line: Photographs in the Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division.</note>
+  <note type="acquisition">Purchase; Carol M. Highsmith Photography, Inc.; 2018; (DLC/PP-2016:103-13)</note>
+  <note>Forms part of Carol M. Highsmith's America Project in the Carol M. Highsmith Archive.</note>
+  <subject>
+    <topic>America</topic>
+    <topic>Mukilteo Light</topic>
+    <topic>Lighthouses</topic>
+    <topic>Carl Leick</topic>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>Washington (State)</state>
+      <county>King County</county>
+      <city>Mukilteo</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">LC-DIG-highsm- 50330</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="original digital file" usage="primary display">https://hdl.loc.gov/loc.pnp/highsm.50330</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Carol M. Highsmith Archive</title>
+    </titleInfo>
+    <identifier type="local">(DLC)   00650024</identifier>
+    <name>
+      <namePart>Highsmith, Carol M., 1946-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">2018698532</identifier>
+  <identifier type="stock number">LC-DIG-highsm-50330 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607093848.6</recordChangeDate>
+    <recordIdentifier>21036113</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">An  </nonSort>
+    <title>international register of small arms and light weapons</title>
+    <subTitle>issues and model</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Brown, Angus.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Canada.</namePart>
+    <namePart>Department of Foreign Affairs and International Trade.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">onc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Ottawa, Ontario</placeTerm>
+    </place>
+    <agent>
+      <namePart>Department of Foreign Affairs and International Trade</namePart>
+    </agent>
+    <dateIssued>1998]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>iv, 46 p. ; 28 cm.</extent>
+  </physicalDescription>
+  <note>Author: Angus Brown.</note>
+  <note type="bibliography">Includes bibliographical references (p. 38-46).</note>
+  <subject authority="lcsh">
+    <topic>Gun control</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Illegal arms transfers</topic>
+    <topic>Prevention</topic>
+  </subject>
+  <classification authority="lcc">HV7435 .B76 1998</classification>
+  <identifier type="lccn">99204170</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">990507</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607123932.6</recordChangeDate>
+    <recordIdentifier>234106</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Anchorage lights on small vessels and able seamen on sailing vessels</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House.</namePart>
+    <namePart>Committee on Merchant Marine and Fisheries.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Washington</placeTerm>
+    </place>
+    <agent>
+      <namePart>U. S. Govt. print. off.</namePart>
+    </agent>
+    <dateIssued>1940</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>p. cm.</extent>
+  </physicalDescription>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ships</topic>
+    <topic>Lighting</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sailors</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Merchant marine</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">VK373 .U6 1940</classification>
+  <identifier type="lccn">40010670</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">810225</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608041029.7</recordChangeDate>
+    <recordIdentifier>9251175</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>African commitments to controlling small arms and light weapons</title>
+    <subTitle>a review of eight NEPAD countries</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Sabala, Kizito.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">sa</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Pretoria]</placeTerm>
+    </place>
+    <agent>
+      <namePart>African Human Security Initiative</namePart>
+    </agent>
+    <dateIssued>2004</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x, 83 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Kizito Sabala.</note>
+  <note>The African Human Security Initiative (AHSI) is a network of seven African non-governmental research organisations that have come together to measure the performance of key African governments in promoting human security.  The project is inspired by a wish to contribute to the ambitions of the New Economic Partnership for Africa's Development (NEPAD) and the African Peer Review Mechanism. The AHSI partners are the South African Institute for International Affairs (SAIIA), the Institute for Human Rights and Development in Africa (IHRDA), the Southern Africa Human Rights Trust(SAHRIT), the West African Network for Peace (WANEP), the African Security Dialogue and Research (ASDR), the African Peace Forum (APFO) and the Institute for Security Studies (ISS)</note>
+  <subject>
+    <geographicCode authority="marcgac">f------</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Gun control</topic>
+    <geographic>Africa</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Firearms</topic>
+    <topic>Law and legislation</topic>
+    <geographic>Africa</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Arms control</topic>
+    <geographic>Africa</geographic>
+  </subject>
+  <classification authority="lcc">HV7439.A35 S33 2004</classification>
+  <identifier type="isbn">1919913548</identifier>
+  <identifier type="isbn">9781919913544</identifier>
+  <identifier type="lccn">2005352440</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">050203</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606214131.3</recordChangeDate>
+    <recordIdentifier>13860669</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Light chemical sea</title>
+    <subTitle>stories and small fictions</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/n2025513466">
+    <namePart>Wong, Jenny,</namePart>
+    <namePart type="date">1981-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2025513466</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026542">Short stories</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026339">Fiction</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ncu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Durham, NC :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Bull City Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Jenny Wong peeks into the lives of characters caught in lighthouses, subways, shorelines, Walmart aisles, and airports. With a talent for lingering and looking, with the elemental precision of a poet, her small mosaics imbue the quotidian with quiet wonder. The international traveler, the preteen chemistry student, and the perimenopausal millennial who spends her days in the sun are trail guides for landscapes saturated with solitude and vastness, the whispers of ancestors and the ironies of aging. Light Chemical Sea reports back from the transpacific diaspora, glimpsing into the liminal pause between what happened and what happens next"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Jenny Wong.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <classification authority="lcc">PR9199.4.W6524</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Light chemical sea</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Durham, NC : Bull City Press, 2026</publisher>
+    </originInfo>
+    <identifier type="isbn">9781949344714</identifier>
+    <identifier type="local">(DLC) 2025044541</identifier>
+  </relatedItem>
+  <identifier type="isbn">9781949344738</identifier>
+  <identifier type="isbn" invalid="yes">9781949344714</identifier>
+  <identifier type="lccn">2025044542</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250924</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250924185544.6</recordChangeDate>
+    <recordIdentifier>in00024331642</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Home-built lighting equipment for the small stage</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Fuchs, Theodore.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1939</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, N.Y., Los Angeles, Calif</placeTerm>
+    </place>
+    <agent>
+      <namePart>Samuel French</namePart>
+    </agent>
+    <dateIssued>[c1939]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vii, 39 numb. l. 16 fold. diagr. 28 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility"> by Theodore Fuchs ...</note>
+  <subject authority="lcsh">
+    <topic>Stage lighting</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Amateur theater</topic>
+  </subject>
+  <classification authority="lcc">PN2091.L7 F9</classification>
+  <identifier type="lccn">a 41000502</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">Chicago. Univ. Libr.</recordContentSource>
+    <recordCreationDate encoding="marc">770317</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607170332.1</recordChangeDate>
+    <recordIdentifier>4527584</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Light chemical sea</title>
+    <subTitle>stories and small fictions</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/n2025513466">
+    <namePart>Wong, Jenny,</namePart>
+    <namePart type="date">1981-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2025513466</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026542">Short stories</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026339">Fiction</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ncu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Durham, NC :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Bull City Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Jenny Wong peeks into the lives of characters caught in lighthouses, subways, shorelines, Walmart aisles, and airports. With a talent for lingering and looking, with the elemental precision of a poet, her small mosaics imbue the quotidian with quiet wonder. The international traveler, the preteen chemistry student, and the perimenopausal millennial who spends her days in the sun are trail guides for landscapes saturated with solitude and vastness, the whispers of ancestors and the ironies of aging. Light Chemical Sea reports back from the transpacific diaspora, glimpsing into the liminal pause between what happened and what happens next"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Jenny Wong.</note>
+  <classification authority="lcc">PR9199.4.W6524 L54 2026</classification>
+  <relatedItem type="otherFormat" otherType="Online version" displayLabel="Online version">
+    <titleInfo>
+      <title>Light chemical sea</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Durham, NC : Bull City Press, 2026</publisher>
+    </originInfo>
+    <identifier type="isbn">9781949344738</identifier>
+    <identifier type="local">(DLC) 2025044542</identifier>
+    <name>
+      <namePart>Wong, Jenny, 1981-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781949344714</identifier>
+  <identifier type="isbn" invalid="yes">9781949344738</identifier>
+  <identifier type="lccn">2025044541</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250924</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250924181329.0</recordChangeDate>
+    <recordIdentifier source="DLC">in00024331564</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Small arms and light weapons</title>
+    <subTitle>selected United Nations documents</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United Nations.</namePart>
+    <namePart>Office for Disarmament Affairs.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>United Nations</namePart>
+    </agent>
+    <dateIssued>2008</dateIssued>
+    <edition>2008 ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v, 99 p. ; 28 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Firearms</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Arms control</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Gun control</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Disarmament</topic>
+  </subject>
+  <classification authority="lcc">HV7435 .U65 2008</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display" note="Full Text (PDF)">http://disarmament.un.org/ddapublications/SALW/Small_Arms_2008-full.pdf</url>
+  </location>
+  <identifier type="isbn">9789211422641</identifier>
+  <identifier type="isbn">9211422647</identifier>
+  <identifier type="lccn">2008352152</identifier>
+  <identifier type="">E.08.IX.7</identifier>
+  <identifier type="oclc">234237908</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">CTB</recordContentSource>
+    <recordCreationDate encoding="marc">080731</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607024842.0</recordChangeDate>
+    <recordIdentifier>15390400</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="A Small Light"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

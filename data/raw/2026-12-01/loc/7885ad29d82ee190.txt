@@ -1,0 +1,3347 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>1605</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo altRepGroup="02" script="Latn">
+    <title>Ka&#x304;rma&#x304; =</title>
+    <subTitle>Karma</subTitle>
+  </titleInfo>
+  <titleInfo altRepGroup="02" script="Arab">
+    <title>&#x200F;&#x643;&#x627;&#x631;&#x645;&#x627; =&#x200F;</title>
+    <subTitle>&#x200F;&#x643;&#x631;&#x645; /&#x200F;</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary" altRepGroup="01" script="Latn">
+    <namePart>Bu&#x304;hanna&#x304;d, Na&#x304;diya&#x304;.</namePart>
+  </name>
+  <name type="personal" usage="primary" altRepGroup="01" script="Arab">
+    <namePart>&#x200F;&#x628;&#x648;&#x647;&#x646;&#x627;&#x62F;&#x60C; &#x646;&#x627;&#x62F;&#x64A;&#x627;.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo altRepGroup="03" script="Latn">
+    <place>
+      <placeTerm type="code" authority="marccountry">ts</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>al-T&#x323;ab&#x2BB;ah al-u&#x304;la&#x301;.</edition>
+  </originInfo>
+  <originInfo altRepGroup="03" script="Arab">
+    <place>
+      <placeTerm type="code" authority="marccountry">ts</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>&#x200F;&#x627;&#x644;&#x637;&#x628;&#x639;&#x629; &#x627;&#x644;&#x627;&#x654;&#x648;&#x644;&#x649;.</edition>
+  </originInfo>
+  <originInfo eventType="publication" altRepGroup="04" script="Latn">
+    <place>
+      <placeTerm type="text">Dubay :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Da&#x304;r Mada&#x304;rik lil-Nashr,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2012.</dateIssued>
+  </originInfo>
+  <originInfo eventType="publication" altRepGroup="04" script="Arab">
+    <place>
+      <placeTerm type="text">&#x200F;&#x62F;&#x628;&#x64A; :&#x200F;</placeTerm>
+    </place>
+    <agent>
+      <namePart>&#x200F;&#x62F;&#x627;&#x631; &#x645;&#x62F;&#x627;&#x631;&#x643; &#x644;&#x644;&#x646;&#x634;&#x631;&#x60C;&#x200F;</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>&#x200F;2012.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">ara</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>124 pages ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Novel.</abstract>
+  <note type="statement of responsibility" altRepGroup="02" script="Latn">Na&#x304;diya&#x304; Bu&#x304;hanna&#x304;d.</note>
+  <note type="statement of responsibility" altRepGroup="02" script="Arab">&#x200F;&#x646;&#x627;&#x62F;&#x64A;&#x627; &#x628;&#x648;&#x647;&#x646;&#x627;&#x62F;.</note>
+  <classification authority="lcc">MLCSN 2013/00406 (P)</classification>
+  <identifier type="isbn">9789948425021</identifier>
+  <identifier type="lccn">2012508131</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">130517</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607053826.0</recordChangeDate>
+    <recordIdentifier>17741919</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma bloody karma</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Cattle Decapitation (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2006</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Simi Valley, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Metal Blade</namePart>
+    </agent>
+    <dateIssued>p2006</dateIssued>
+    <dateCaptured point="start">200602--</dateCaptured>
+    <dateCaptured point="end">200603--</dateCaptured>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Intro -- Unintelligent design -- Success is--(hanging by the neck) -- One thousand times decapitation -- The carcass Derrick -- Total gore? -- Bereavement -- Suspended in coprolite -- Alone at the landfill -- Karma.bloody.karma. -- The new dawn -- Of human pride &amp; flatulence.</tableOfContents>
+  <note type="statement of responsibility">Cattle Decapitation.</note>
+  <note>Heavy metal.</note>
+  <note>Compact disc.</note>
+  <note>Lyrics on insert.</note>
+  <note type="performers">Cattle Decapitation ; with assisting musicians.</note>
+  <note type="venue">Recorded February-March 2006, at Audio Design Studios and Capricorn Studios, San Diego, CA.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>2001-2010</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Heavy metal (Music)</topic>
+  </subject>
+  <classification authority="lcc">SDC 07228</classification>
+  <identifier type="lccn">2011623670</identifier>
+  <identifier type="issue number">3984-14575-2 Metal Blade</identifier>
+  <identifier type="oclc">70901255</identifier>
+  <identifier type="upc">039841457520</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">CPL</recordContentSource>
+    <recordCreationDate encoding="marc">110927</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607044330.9</recordChangeDate>
+    <recordIdentifier>16979503</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Santa Barbara</placeTerm>
+    </place>
+    <agent>
+      <namePart>Concord Grove Press</namePart>
+    </agent>
+    <dateIssued>1984</dateIssued>
+    <edition>2nd ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>80 p. : ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">The wheel of change -- What is Karma? / H.P. Blavatsky -- Karma-nemesis / H.P. Blavatsky -- Karma and the eye / H.P. Blavatsky -- Aphorisms of Karma / W.Q. Judge -- Karmic energy / W.Q. Judge -- Recognition of law / Robert Crosbie -- Karma and freedom -- Karma and repentance / K.S. Lakshminarayan -- Karmic visions / H.P. Blavatsky -- The momentum of works.</tableOfContents>
+  <subject authority="lcsh">
+    <topic>Karma</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Theosophy</topic>
+  </subject>
+  <classification authority="lcc">BP573.K3 K35 1984</classification>
+  <classification authority="ddc" edition="19">291.2/3</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Theosophical texts</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0886950228</identifier>
+  <identifier type="isbn">9780886950224</identifier>
+  <identifier type="lccn">84239541</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850806</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607131056.9</recordChangeDate>
+    <recordIdentifier>2382062</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Reincarnation and karma</title>
+    <subTitle>How karma works</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>How karma works</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Steiner, Rudolf,</namePart>
+    <namePart type="date">1861-1925</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Anthroposophic Press</namePart>
+    </agent>
+    <dateIssued>1962</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>57 p. 20 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Theosophy</topic>
+  </subject>
+  <classification authority="lcc">BP573.R5 S83</classification>
+  <identifier type="lccn">62005124</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850624</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608004343.5</recordChangeDate>
+    <recordIdentifier>7033221</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gage, Gloria,</namePart>
+    <namePart type="date">active 1916</namePart>
+  </name>
+  <typeOfResource manuscript="yes">notated music</typeOfResource>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateCreated encoding="marc">1916</dateCreated>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">n.p.]</placeTerm>
+    </place>
+    <dateCreated>[c1916]</dateCreated>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <extent>autograph [3] p. fol. cm.</extent>
+  </physicalDescription>
+  <note>Song, piano acc.</note>
+  <subject authority="lcsh">
+    <topic>Songs with piano</topic>
+  </subject>
+  <classification authority="lcc">ML96 .G21</classification>
+  <identifier type="lccn">2012570858</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">841120</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608043957.2</recordChangeDate>
+    <recordIdentifier>9571137</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Bauddha dharma mem&#x323; pu&#x304;rva-janma, karma va&#x304;da, man&#x307;gala karma aura aman&#x307;gala karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Shastri, Raveendra Nath,</namePart>
+    <namePart type="date">1949-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1967</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">hin</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>8, [5]-144 p. port. 18 cm.</extent>
+  </physicalDescription>
+  <note>In Hindi.</note>
+  <subject authority="lcsh">
+    <topic>Karma</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Buddhism</topic>
+    <topic>Relations</topic>
+    <topic>Hinduism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Hinduism</topic>
+    <topic>Relations</topic>
+    <topic>Buddhism</topic>
+  </subject>
+  <classification authority="lcc">BL1475.K3 S5</classification>
+  <identifier type="lccn">sa 68003979</identifier>
+  <identifier type="oclc">20950979</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">900124</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608013156.4</recordChangeDate>
+    <recordIdentifier>7553413</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Rock music.</genre>
+  <genre authority="lcgft">New Age music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ja</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1997</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Japan] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>CE, Cutting Edge,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1997]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="libretto">
+    <languageTerm authority="iso639-2b" type="code">jpn</languageTerm>
+  </language>
+  <language objectPart="accompanying material">
+    <languageTerm authority="iso639-2b" type="code">jpn</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+    <form type="Recording medium">optical</form>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Enchanted  -- Duende  -- Twilight -- Silence -- Forgotten worlds -- Lamentation -- Euphoria (Firefly) -- Remembrance -- Wisdom -- Window to your soul -- 'Til the end of time.</tableOfContents>
+  <note type="statement of responsibility">Delerium.</note>
+  <note>Title from disc label.</note>
+  <note>"All music written by Bill Leeb and Rhys Fulber. Lyrics for "Enchanted", "Wisdom", and "'Til the End of Time" written and performed by Kristy Thirsk. Lyrics for "Duende" written and performed by Camille Henderson. Lyrics for "Silence" written and performed by Sarah McLachlan. Lyrics for "Euphoria" written and performed by Jacqui Hunt. "--Insert.</note>
+  <note>Program notes in Japanese and lyrics in English and Japanese inserted in container.</note>
+  <note type="performers">Delerium (Bill Leeb, Rhys Fulber) ; with additional performers.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Electronic music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ambient music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>New Age music</topic>
+  </subject>
+  <classification authority="lcc">SDD 22423</classification>
+  <identifier type="lccn">2019621039</identifier>
+  <identifier type="issue number">CTCR-13092 CE, Cutting Edge</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190624</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607093831.6</recordChangeDate>
+    <recordIdentifier>21031652</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dhammavati&#x304;, Ana&#x304;ga&#x304;rika&#x304;.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">np</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1973</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Ka&#x304;t&#x323;hama&#x304;d&#x323;aum&#x323;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dharmaki&#x304;rti Bauddha Adhyayana Gosht&#x323;hi&#x304;</namePart>
+    </agent>
+    <dateIssued>2517 [1973]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">new</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>30 p., [1] leaf of plates : col. port. ; 19 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Dhammavati&#x304;.</note>
+  <note>In Newari.</note>
+  <subject authority="lcsh">
+    <topic>Karma</topic>
+  </subject>
+  <classification authority="lcc">BQ4435 .D45</classification>
+  <identifier type="lccn">79906051</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">800310</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607120624.8</recordChangeDate>
+    <recordIdentifier>2296653</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Vidal, Lucas,</namePart>
+    <namePart type="date">1984-</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">audio producer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">instrumentalist</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Ambient music (Electronica)</genre>
+  <genre authority="lcgft">Trance (Electronic dance music)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <copyrightDate encoding="marc">2020</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>UMG ;</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">[Nashville, TN] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Paragon,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2020]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">zxx</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Happiness -- A+B -- Double trouble -- Serendipity -- Run -- Interlude -- Napoleon's dream -- Karmaya -- Mist -- Over and out.</tableOfContents>
+  <note type="statement of responsibility">Lucas Vidal.</note>
+  <note>Title from disc label.</note>
+  <note>All works written by Lucas Vidal.</note>
+  <note>Program notes inserted in container.</note>
+  <note type="creation/production credits">Produced by Lucas Vidal.</note>
+  <note type="performers">Lucas Vidal, piano, synths, programming ; Slava Chestiglazov, violin ; Sara Ferrandez, viola ; Dmitri Tsirin, violoncello ; Ildefonso Moreno, clarinet ; Manuel Blanco, trumpet,</note>
+  <note type="venue">Recorded MG Studios and Metropol Studios, Madrid, Spain.</note>
+  <subject authority="lcsh">
+    <topic>Popular instrumental music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Trance (Electronic dance music)</topic>
+  </subject>
+  <classification authority="lcc">SDD 79777</classification>
+  <identifier type="lccn">2025291620</identifier>
+  <identifier type="issue number">B0032600-02 UMG/Paragon</identifier>
+  <identifier type="oclc">1203368147</identifier>
+  <identifier type="upc">602507468576</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">KNJ</recordContentSource>
+    <recordCreationDate encoding="marc">240807</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607131023.2</recordChangeDate>
+    <recordIdentifier>23813732</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Tarkan.</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">tu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2001</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Unkapan&#x131;, I&#x307;stanbul</placeTerm>
+    </place>
+    <agent>
+      <namePart>I&#x307;stanbul Plak</namePart>
+    </agent>
+    <dateIssued>[2001]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">tur</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[s&#x327;ark&#x131;c&#x131;] Tarkan.</note>
+  <note>Turkish songs.</note>
+  <note>Program notes inserted in container.</note>
+  <note>Production level cataloging.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-tu---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>Turkey</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Songs, Turkish</topic>
+    <geographic>Turkey</geographic>
+  </subject>
+  <classification authority="lcc">SDA 60249</classification>
+  <identifier type="lccn">2002334939</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020730</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606194442.1</recordChangeDate>
+    <recordIdentifier>12932418</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Besant, Annie,</namePart>
+    <namePart type="date">1847-1933</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Benares</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Theosophical publishing society</namePart>
+    </agent>
+    <agent>
+      <namePart>J. Lane; [etc., etc.]</namePart>
+    </agent>
+    <dateIssued>1905</dateIssued>
+    <edition>3d ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>77 p. 16 x 13 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Annie Besant.</note>
+  <subject authority="lcsh">
+    <topic>Karma</topic>
+  </subject>
+  <classification authority="lcc">BP563 .K3 1905</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Theosophical manuals</title>
+      <partNumber>No. 4</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">05037168</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">911105</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607225446.1</recordChangeDate>
+    <recordIdentifier>5864441</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Pavan Prasa&#x304;d, Karan&#x323;am&#x323;,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Bengaluru :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Concave Media Co.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2015.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">kan</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>162 pages ; 22 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Karan&#x323;am&#x323; Pavan Prasa&#x304;d.</note>
+  <note>Originally published in 2014.</note>
+  <note>Novel.</note>
+  <note type="language">In Kannada.</note>
+  <classification authority="lcc">MLCSA 2017/50095 (P)</classification>
+  <identifier type="lccn">2016332403</identifier>
+  <identifier type="stock number">Library of Congress -- New Delhi Overseas Office</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">161020</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607073040.5</recordChangeDate>
+    <recordIdentifier>19341831</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">El  </nonSort>
+    <title>karma</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Camacho, Ariel,</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Plebes del Rancho (Musical group)</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">flu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <copyrightDate encoding="marc">2014</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>Deluxe edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Downey, Calif.] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Del Records,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2014]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">spa</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>2 audio discs (75 min.) : CD audio, digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">El karma (3:15) -- El mentado (2:36) -- Los talibanes del prieto (3:46) -- Te metiste (3:29) -- Reflejos del viejo (3:32) -- El toro encartado (2:41) -- El senor de los cielos (3:35) -- El rey de corazones (3:29) -- Secreto Mexicano (4:00) -- Por no perderte te perdi (3:32) -- La verdad del homre (3:35) -- El corrido de la roca (2:27) -- Arrodillate (3:20) -- Los ranates (3:31) -- El corrido del dorian (5:00) -- El panu (3:19) -- 50 mentadas (3:42) -- El levanton (2:32) -- La bruta (una mula resulto) (3:02) -- Tu sabes que (2:58) -- Sangre se paga con sangre (4:16) -- El corrido del guero (3:25).</tableOfContents>
+  <note type="statement of responsibility">Ariel Camacho y los Plebes del Rancho.</note>
+  <note>Title from disc label.</note>
+  <note>Compact discs.</note>
+  <note type="performers">Ariel Camacho ; Plebes del Rancho.</note>
+  <note type="language">Sung in Spanish.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-mx---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>Mexico</geographic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <classification authority="lcc">SDC 79193</classification>
+  <identifier type="lccn">2017617906</identifier>
+  <identifier type="issue number">0402 321445 5 Del Records</identifier>
+  <identifier type="oclc">891396423</identifier>
+  <identifier type="upc">040232144554</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">TEFMT</recordContentSource>
+    <recordCreationDate encoding="marc">170217</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607074148.1</recordChangeDate>
+    <recordIdentifier>19502322</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Pari&#x304;kha, Priyaka&#x304;nta,</namePart>
+    <namePart type="date">1934-2011</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Mumbai&#x304;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Navabha&#x304;rata Sa&#x304;hitya Mandira</namePart>
+    </agent>
+    <dateIssued>1992</dateIssued>
+    <edition>1. a&#x304;vr&#x325;tti.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">guj</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>422 p. ; 19 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Priyaka&#x304;nta Pari&#x304;kha.</note>
+  <note>Novel.</note>
+  <note>In Gujarati.</note>
+  <classification authority="lcc">PK1859.P2672 K37 1992</classification>
+  <identifier type="lccn">92912412</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">930226</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607173803.7</recordChangeDate>
+    <recordIdentifier>4884950</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Eubanks, Robin.</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ja</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1991</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Tokyo, Japan</placeTerm>
+    </place>
+    <agent>
+      <namePart>JMT</namePart>
+    </agent>
+    <dateIssued>p1991</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Karma -- Mino -- Maybe next time -- Evidently -- Send one you love -- Never give up -- The yearning -- Pentacourse -- Resolution of love -- Remember when.</tableOfContents>
+  <note>Compact disc.</note>
+  <note type="performers">Robin Eubanks ; various accompanying artists.</note>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>1981-1990</temporal>
+  </subject>
+  <classification authority="lcc">SDA 74047</classification>
+  <identifier type="lccn">91762006</identifier>
+  <identifier type="issue number">834 446-2 JMT</identifier>
+  <identifier type="oclc">24842956</identifier>
+  <identifier type="upc">042283444621</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OCl</recordContentSource>
+    <recordCreationDate encoding="marc">911212</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607223318.4</recordChangeDate>
+    <recordIdentifier>5640528</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Guild (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">flu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">199u</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Florida?]</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Guild</namePart>
+    </agent>
+    <dateIssued>[199-?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Masquerade -- The machine -- Karma -- Misanthrope -- Alive -- The masochist -- Nothingness -- Candlemas.</tableOfContents>
+  <note type="statement of responsibility">the Guild.</note>
+  <note>Title from container.</note>
+  <note>Compact disc.</note>
+  <note>Lyrics on container insert.</note>
+  <note type="creation/production credits">Produced at Pro Media Studios, Gainesville, Fla.</note>
+  <note type="performers">The Guild (Rich DeSantis, Shawn Goeglein, Tommy Wosyluk, Jimmy Clark, Dave Halfon).</note>
+  <subject authority="lcsh">
+    <topic>Heavy metal (Music)</topic>
+  </subject>
+  <classification authority="lcc">SDB 05728</classification>
+  <identifier type="lccn">2004598870</identifier>
+  <identifier type="issue number">11915CD The Guild</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">040830</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606211921.9</recordChangeDate>
+    <recordIdentifier>13704566</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hearn, Lafcadio,</namePart>
+    <namePart type="date">1850-1904</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Boni &amp; Liveright.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">pbl</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Boni and Liveright</namePart>
+    </agent>
+    <dateIssued>1918</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <extent>6, 11-163, [1] p. (last p. blank) ; 20 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Karma -- A ghost -- The first Muezzin, Bila&#x302;l -- China and the western world.</tableOfContents>
+  <note type="statement of responsibility">by Lafcadio Hearn.</note>
+  <note>Reprinted in part from various periodicals.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <note type="additional physical form">Also available in digital form.</note>
+  <classification authority="lcc">PS1917 .K3 1918</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://hdl.loc.gov/loc.gdc/scd0001.00002900725</url>
+  </location>
+  <identifier type="lccn">19001645</identifier>
+  <identifier type="oclc">1558411</identifier>
+  <identifier type="hdl">hdl:loc.gdc/scd0001.00002900725</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>bdrb</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">750818</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607234217.6</recordChangeDate>
+    <recordIdentifier>6376052</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Springfield, Rick,</namePart>
+    <namePart type="date">1949-</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ja</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Japan</placeTerm>
+    </place>
+    <agent>
+      <namePart>Victor Entertainment</namePart>
+    </agent>
+    <dateIssued>&#x2117;1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="libretto">
+    <languageTerm authority="iso639-2b" type="code">jpn</languageTerm>
+  </language>
+  <language objectPart="accompanying material">
+    <languageTerm authority="iso639-2b" type="code">jpn</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc (50 min.) : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">His last words -- It's always something -- Religion of the heart -- Beautiful prize -- Karma -- Shock to my system -- Free -- Prayer -- The white room -- In Veronica's head -- Ordinary girl -- Act of faith.</tableOfContents>
+  <note type="statement of responsibility">Rick Springfield.</note>
+  <note>Compact disc.</note>
+  <note>Lyrics in English and Japanese and program notes in Japanese on inserts.</note>
+  <note type="performers">Rock music; performed by Rick Springfield, guitars, vocals ; with additional artists.</note>
+  <note type="venue">Recorded primarily at Sound Image Studios, Los Angeles, California.</note>
+  <subject authority="fast">
+    <temporal>1991-2000</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <subject authority="rvm">
+    <topic>Rock (Musique)</topic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01099204">
+    <topic>Rock music</topic>
+  </subject>
+  <classification authority="lcc">SDD 74377</classification>
+  <classification authority="ddc">781.66</classification>
+  <identifier type="lccn">2024620514</identifier>
+  <identifier type="issue number">VICP-60519 Victor Entertainment</identifier>
+  <identifier type="oclc">818194950</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BGU</recordContentSource>
+    <recordCreationDate encoding="marc">240206</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607125122.1</recordChangeDate>
+    <recordIdentifier>23552329</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Copyright Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1997</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">chi</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">videorecording</form>
+    <extent>2 videocassettes of 2 : sd., col. ; 3/4 in. viewing copy.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">director, Lee Hwang-Lim.</note>
+  <note>Copyright: Yulga Film. DCR 1997; PUB 13Dec97; REG 01Jun99; PA945-291.</note>
+  <note>In Chinese with Chinese and English subtitles.</note>
+  <note>Sources used: copyright data sheet; copyright data base.</note>
+  <note type="acquisition">Received: 08/31/1999; viewing copy ; copyright deposit--no agreement; Copyright Collection.</note>
+  <classification authority="lcc">VBP 5836-5837 (viewing copy)</classification>
+  <identifier type="lccn">00567409</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>amim</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">000517</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606182029.4</recordChangeDate>
+    <recordIdentifier>12011374</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bronkhorst, Johannes,</namePart>
+    <namePart type="date">1946-2025</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">hiu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2011</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Honolulu</placeTerm>
+    </place>
+    <agent>
+      <namePart>University of Hawai&#x2BB;i Press</namePart>
+    </agent>
+    <dateIssued>c2011</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xxi, 129 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Origins and religious use -- Karma in and after Greater Magadha -- Karma in Brahmanism -- Karma and philosophy -- Transfer of merit -- Competitors of karma -- From one life to the next -- Devotion.</tableOfContents>
+  <note type="statement of responsibility">Johannes Bronkhorst.</note>
+  <note type="bibliography">Includes bibliographical references (p. [123]-126) and index.</note>
+  <subject authority="lcsh">
+    <topic>Karma</topic>
+  </subject>
+  <classification authority="lcc">BL2015.K3 B76 2011</classification>
+  <classification authority="ddc" edition="22">202/.20954</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Dimensions of Asian spirituality</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780824835705</identifier>
+  <identifier type="isbn">9780824835910</identifier>
+  <identifier type="lccn">2011005311</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">HU/DLC</recordContentSource>
+    <recordCreationDate encoding="marc">110204</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607041951.0</recordChangeDate>
+    <recordIdentifier>16650494</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Minassian, Laurent.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <genre authority="lcgft">Social issue comics.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">vau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Reston, VA] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Anais Comics,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2016.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">text</form>
+    <form authority="marcsmd">regular print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>74 pages : color illustrations ; 23 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">written and illustrated by Laurent Minassian</note>
+  <note>Has 27 cm variant edition.</note>
+  <note>Title from indicia.</note>
+  <subject authority="lcsh">
+    <topic>Vigilantes</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Violence</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <classification authority="lcc">Comic Book 18102</classification>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210721</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607110359.6</recordChangeDate>
+    <recordIdentifier>22144248</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bourniquel, Camille.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">fr</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1999</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Paris</placeTerm>
+    </place>
+    <agent>
+      <namePart>Fallois</namePart>
+    </agent>
+    <dateIssued>c1999</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>412 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Camille Bourniquel.</note>
+  <classification authority="lcc">PQ2603.O78364 K37 1999</classification>
+  <identifier type="isbn">2877063574</identifier>
+  <identifier type="isbn">9782877063579</identifier>
+  <identifier type="lccn">99459121</identifier>
+  <identifier type="oclc">41529786</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">990608</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606180055.0</recordChangeDate>
+    <recordIdentifier>11780139</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Enchanted</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Duende</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Twilight</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Silence</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Forgotten worlds</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Lamentation</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Euphoria (Firefly)</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Firefly</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Remembrance</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Wisdom</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Window to your soul</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>'Til the end of time</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Until the end of time</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Persian love song</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Desert song</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Heart of the forest</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Leeb, Bill,</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">producer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">instrumentalist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Fulber, Rhys,</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">producer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">instrumentalist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Henderson, Camille,</namePart>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">singer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>McLachlan, Sarah,</namePart>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">singer</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Delerium (Musical group),</namePart>
+    <role>
+      <roleTerm type="text">instrumentalist</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">singer</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Dead Can Dance (Musical group),</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">instrumentalist</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">singer</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Baka Forest People (Musical group),</namePart>
+    <role>
+      <roleTerm type="text">instrumentalist</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">singer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1997</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Nettwerk,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1997.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Enchanted (includes sample: Heart of the Forest performed by Baka Forest Pygmies) (18:31) -- Duende (includes sample: Heart of the Forest performed by Baka Forest Pygmies) (5:23) -- Twilight (includes sample: Heart of the Forest performed by Baka Forest Pygmies) (6:05) -- Silence (6:33) -- Forgotten worlds (includes sample: Persian love song / Dead Can Dance) (7:33) -- Lamentation (8:32) -- Euphoria (Firefly) (includes sample: Heart of the Forest performed by Baka Forest Pygmies) (5:27) -- Remembrance (includes sample: Desert song / Dead Can Dance) (7:28) -- Wisdom (4:48) -- Window to your soul (includes sample: Heart of the Forest performed by Baka Forest Pygmies) (9:25) -- 'Til the end of time (4:36).</tableOfContents>
+  <note type="statement of responsibility">Delerium.</note>
+  <note>Title from disc label.</note>
+  <note>Downbeat and ambient songs.</note>
+  <note>"All music written by Bill Leeb and Rhys Fulber. Lyrics for "Enchanted", "Wisdom", and "'Til the End of Time" written and performed by Kristy Thirsk. Lyrics for "Duende" written and performed by Camille Henderson. Lyrics for "Silence" written and performed by Sarah McLachlan. Lyrics for "Euphoria" written and performed by Jacqui Hunt. "--Insert.</note>
+  <note>Compact disc.</note>
+  <note>Lyrics for tracks 1-2, 4, 7, 9 and 11 inserted in container.</note>
+  <note type="performers">Delerium (Bill Leeb, Rhys Fulber).</note>
+  <note type="venue">Recorded at various studios.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Electronic music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ambient music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>New Age music</topic>
+  </subject>
+  <classification authority="lcc">SDB 08326</classification>
+  <classification authority="ddc" edition="21">781.64</classification>
+  <classification authority="lacc">cci1icc</classification>
+  <classification authority="lacc">coll9</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Enchanted</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Duende</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Twilight</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Silence</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Forgotten worlds</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Lamentation</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Euphoria (Firefly)</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Firefly</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Remembrance</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Wisdom</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Window to your soul</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>'Til the end of time</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Until the end of time</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Persian love song</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Desert song</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Heart of the forest</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2004712724</identifier>
+  <identifier type="issue number">0 6700 30113 2 7 Nettwerk</identifier>
+  <identifier type="issue number">30113 2 Nettwerk</identifier>
+  <identifier type="oclc">37203590</identifier>
+  <identifier type="upc">067003011327</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">OWL</recordContentSource>
+    <recordCreationDate encoding="marc">040927</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606212229.2</recordChangeDate>
+    <recordIdentifier>13730983</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Eubanks, Robin.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">gw</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2003</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Mu&#x308;nchen</placeTerm>
+    </place>
+    <agent>
+      <namePart>Winter &amp; Winter</namePart>
+    </agent>
+    <dateIssued>p2003</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital, stereo. ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Karma -- Mino -- Maybe next time -- Evidently -- Send one you love -- Never give up -- The yearning -- Pentacourse -- Resolution of love -- Remember when.</tableOfContents>
+  <note type="statement of responsibility">Robin Eubanks.</note>
+  <note>Compact disc.</note>
+  <note>Previously released in 1991 on JMT.</note>
+  <note type="performers">Robin Eubanks ; various accompanying artists.</note>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>1981-1990</temporal>
+  </subject>
+  <classification authority="lcc">SDB 25508</classification>
+  <identifier type="lccn">2004400804</identifier>
+  <identifier type="issue number">919 044-2 Winter &amp; Winter</identifier>
+  <identifier type="oclc">60984067</identifier>
+  <identifier type="upc">025091904426</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">N15</recordContentSource>
+    <recordCreationDate encoding="marc">041109</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606212944.3</recordChangeDate>
+    <recordIdentifier>13776408</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Caicedo, Fernando,</namePart>
+    <namePart type="date">1977-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ck</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>Primera edicio&#x301;n.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Bogota&#x301;, D.C., Colombia :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Uniediciones,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2018.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">spa</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>125 pages ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Fernando Caicedo.</note>
+  <classification authority="lcc">PQ8180.413.A385 K37 2018</classification>
+  <classification authority="ddc" edition="23/eng/20220926">863/.7</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Coleccio&#x301;n Textos cautivos. Novela</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9789585451773</identifier>
+  <identifier type="lccn">2020369037</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190220</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260421153517.5</recordChangeDate>
+    <recordIdentifier>22546647</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Besant, Annie,</namePart>
+    <namePart type="date">1847-1933</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Theosophical Pub. Society</namePart>
+    </agent>
+    <dateIssued>1897</dateIssued>
+    <edition>2nd ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">microfilm</form>
+    <form authority="marccategory">microform</form>
+    <form authority="marcsmd">microfilm reel</form>
+    <form authority="gmd">microform</form>
+    <form type="media" authority="rdamedia">microform</form>
+    <form type="carrier" authority="rdacarrier">microfilm reel</form>
+    <extent>77 p. ; 16 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Annie Besant.</note>
+  <note>Master microform held by: ICRL.</note>
+  <note type="reproduction">Microfilm. New Delhi : Library of Congress Office ; Chicago : Available from Center for Research Libraries, 1995. On 1 microfilm reel with other items ; 35 mm. (SAMP early 20th-century Indian books project ; item 06955).</note>
+  <subject authority="lcsh">
+    <topic>Karma</topic>
+  </subject>
+  <classification authority="lcc">Microfilm BUL-ENG-044 (B)</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Theosophical manuals</title>
+      <partNumber>no. 4</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>SAMP early 20th-century Indian books project</title>
+      <partNumber>item 06955</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">96907241</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960418</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607135635.0</recordChangeDate>
+    <recordIdentifier>2594706</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Sanders, Pharoah.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Thomas, Leon,</namePart>
+    <namePart type="date">1937-1999</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1969</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">N[ew] Y[ork]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Impulse</namePart>
+    </agent>
+    <dateIssued>[1969]</dateIssued>
+    <dateCaptured>19690214</dateCaptured>
+    <dateCaptured>19690219</dateCaptured>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : analog, 33 1/3 rpm, stereo. ; 12 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">The Creator has a master plan -- Colors.</tableOfContents>
+  <note>Jazz ensemble.</note>
+  <note>Lyrics by Amosis Leontopolis Thomas on slipcase.</note>
+  <note type="performers">Pharaoh Sanders, tenor saxophone ; with instrumental and vocal acc.</note>
+  <note type="venue">Recorded Feb. 14, 19, 1969.</note>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>1961-1970</temporal>
+  </subject>
+  <classification authority="lcc">Impulse AS-9181</classification>
+  <identifier type="lccn">94753348</identifier>
+  <identifier type="issue number">AS-9181 Impulse</identifier>
+  <identifier type="oclc">3177620</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">NAlU</recordContentSource>
+    <recordCreationDate encoding="marc">770810</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607224011.5</recordChangeDate>
+    <recordIdentifier>5712231</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Besant, Annie,</namePart>
+    <namePart type="date">1847-1933</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Harry Houdini Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Benares</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Madras</placeTerm>
+    </place>
+    <agent>
+      <namePart>Theosophical Publishing Society</namePart>
+    </agent>
+    <agent>
+      <namePart>Theosophist Office</namePart>
+    </agent>
+    <dateIssued>1897</dateIssued>
+    <edition>2nd ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>83, [1] p. ; 17 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Annie Besant.</note>
+  <note>LC copy has the bookseller's label of John Pryse, New York City. DLC</note>
+  <subject authority="lcsh">
+    <topic>Karma</topic>
+  </subject>
+  <classification authority="lcc">BP563 .K3 1897</classification>
+  <classification authority="ddc">212</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Theosophical manuals</title>
+      <partNumber>no. 4</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">32006486</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">801125</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608032334.7</recordChangeDate>
+    <recordIdentifier>8752711</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Sanders, Pharoah.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Thomas, Leon,</namePart>
+    <namePart type="date">1937-1999</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Workman, Reggie.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Watkins, Julius.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Smith, Lonnie Liston.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1995</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Impulse</namePart>
+    </agent>
+    <dateIssued>p1995, c1969</dateIssued>
+    <dateCaptured>19690214</dateCaptured>
+    <dateCaptured>19690219</dateCaptured>
+  </originInfo>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc (38 min.) : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">The Creator has a master plan (32:45) -- Colors (5:37).</tableOfContents>
+  <note type="statement of responsibility">Pharoah Sanders.</note>
+  <note>Jazz ensemble.</note>
+  <note>Lyrics in container.</note>
+  <note>All songs written by Pharoah Sanders and Amos Leon Thomas.</note>
+  <note type="performers">Pharaoh Sanders, tenor saxophone ; Leon Thomas, vocals and percussion ; Richard Davis, Reggie Workman, Ron Carter, basses ; Julius Watkins, French horn ; James Spaulding, flute ; Lonnie L. Smith, Jr., piano ; William Hart, drums ; Nathaniel Bettis, percussion ; Frederick Waits, drums.</note>
+  <note type="venue">Recorded Feb. 14, 19, 1969.</note>
+  <subject authority="lcsh">
+    <topic>Jazz</topic>
+    <temporal>1961-1970</temporal>
+  </subject>
+  <classification authority="lcc">SDA 48610</classification>
+  <identifier type="lccn">2002580157</identifier>
+  <identifier type="issue number">IMPD-153 Impulse</identifier>
+  <identifier type="issue number">IMPD-153 Impulse!</identifier>
+  <identifier type="oclc">34184859</identifier>
+  <identifier type="upc">1110501532</identifier>
+  <identifier type="upc">011105015325</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">CUY</recordContentSource>
+    <recordCreationDate encoding="marc">020618</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606193432.6</recordChangeDate>
+    <recordIdentifier>12821667</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Springfield, Rick,</namePart>
+    <namePart type="date">1949-</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">gau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1999</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Roswell, GA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Platinum</namePart>
+    </agent>
+    <dateIssued>p1999</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">His last words -- It's always something -- Religion of the heart -- Beautiful prize -- Karma -- Shock to my system -- Free -- Prayer -- The white room -- In Veronica's head -- Ordinary girl -- Act of faith.</tableOfContents>
+  <note>Compact disc.</note>
+  <note>Lyrics on container insert.</note>
+  <note type="performers">Rick Springfield ; with acc.</note>
+  <note type="venue">Recorded primarily at Sound Image Studios, Los Angeles, Calif.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <classification authority="lcc">SDC 47736</classification>
+  <classification authority="ddc">781.66</classification>
+  <identifier type="lccn">2014627145</identifier>
+  <identifier type="issue number">15095 9561 2 Platinum</identifier>
+  <identifier type="oclc">41274116</identifier>
+  <identifier type="upc">015095956125</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">CLE</recordContentSource>
+    <recordCreationDate encoding="marc">141125</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260430172618.9</recordChangeDate>
+    <recordIdentifier>18386668</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Smith, Mitchell,</namePart>
+    <namePart type="date">1935-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Detective and mystery stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1994</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dutton</namePart>
+    </agent>
+    <dateIssued>c1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>344 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Mitchell Smith.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ny</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>East Indian Americans</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Architects</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>New York (N.Y.)</geographic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PS3569.M537834 K37 1994</classification>
+  <classification authority="ddc" edition="20">813/.54</classification>
+  <identifier type="isbn">0525937730</identifier>
+  <identifier type="isbn">9780525937739</identifier>
+  <identifier type="lccn">94009440</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">940315</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607160835.1</recordChangeDate>
+    <recordIdentifier>3959194</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Liquid Karma</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Liquid Karma (Musical group),</namePart>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Rock music.</genre>
+  <genre authority="lcgft">Blues-rock music.</genre>
+  <genre authority="lcgft">Songs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1997</dateIssued>
+    <copyrightDate encoding="marc">1997</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Place of publication not identified] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Liquid Karma,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1997]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Configuration of playback channels">stereo</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">It's alright -- Get me -- D-major blues -- Can't stop talkin' -- If I could -- Love game -- Foreign land -- Evil in mind.</tableOfContents>
+  <note>Title from disc label.</note>
+  <note type="performers">Liquid Karma (Scott "Scotty" Geary, lead vocals ; Jimie Whitmore, guitar, vocals ; Greg "Skull" Dickens, drums, percussion ; Jeff Earl, bass guitar).</note>
+  <note type="venue">Recorded at Power Station, Okinawa, Japan.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Blues-rock music</topic>
+  </subject>
+  <classification authority="lcc">SDD 60396</classification>
+  <identifier type="lccn">2022628914</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">221209</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607120144.6</recordChangeDate>
+    <recordIdentifier>22897529</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Pra&#x304;rabdha karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Krishna Murthy Rao, M.,</namePart>
+    <namePart type="date">1932-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1970</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[1970]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">kan</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>83 p. 18 cm.</extent>
+  </physicalDescription>
+  <note>Romanized.</note>
+  <classification authority="lcc">PL4659.K67 P7</classification>
+  <identifier type="lccn">76917360</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">840214</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608043406.7</recordChangeDate>
+    <recordIdentifier>9505533</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma Cowboy</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ture&#x300;ll, Dan,</namePart>
+    <role>
+      <roleTerm type="text">comp</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">K&#xF8;benhavn</placeTerm>
+    </place>
+    <agent>
+      <namePart>Gyldendal</namePart>
+    </agent>
+    <dateIssued>1974</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">dan</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>308 p. 22 x 23 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Poetry, Modern</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <classification authority="lcc">PN6106 .T8</classification>
+  <identifier type="isbn">8700828513</identifier>
+  <identifier type="isbn">9788700828513</identifier>
+  <identifier type="lccn">75576148</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">790907</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607151501.9</recordChangeDate>
+    <recordIdentifier>340765</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Ella namma karma!!</title>
+    <subTitle>'adhyatmika karma'da belakininda 'laukika karma'da vislesane</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Basrur, Pravina Kumar,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Sagara, Sivamogga Jille, Karnataka :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ravindra Pustakalaya,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">kan</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiii, 170 pages ; 23 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">On Spirituality (Hinduism).</abstract>
+  <note type="statement of responsibility">Pravina Kumara Basrur.</note>
+  <note type="language">In Kannada.</note>
+  <identifier type="isbn">9788198441287</identifier>
+  <identifier type="lccn">2026324113</identifier>
+  <identifier type="stock number">Library of Congress -- New Delhi Overseas Office</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260708</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260708042359.7</recordChangeDate>
+    <recordIdentifier>in00024796795</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma cakra</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Mis&#x301;ra, Ra&#x304;mes&#x301;varana&#x304;tha.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1956</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[1956]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">hin</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>85 p. 19 cm.</extent>
+  </physicalDescription>
+  <note>Romanized.</note>
+  <classification authority="lcc">CT1508.M5 A3</classification>
+  <identifier type="lccn">sa 66000699</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">831005</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608012946.4</recordChangeDate>
+    <recordIdentifier>7531148</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma-punarjanma</title>
+    <subTitle>The law of karma and rebirth</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Law of karma and rebirth</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Tiruvenkatacharyulu, Samudrala,</namePart>
+    <namePart type="date">1892-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1971</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>[1971]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">tel</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xii, 4, 124 p. ill. 19 cm.</extent>
+  </physicalDescription>
+  <note>In Telugu.</note>
+  <subject authority="lcsh">
+    <topic>Karma</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Reincarnation</topic>
+  </subject>
+  <classification authority="lcc">BL2015.K3 T57</classification>
+  <identifier type="lccn">72904740</identifier>
+  <identifier type="oclc">30753645</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">940712</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608042953.8</recordChangeDate>
+    <recordIdentifier>9461195</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma-yoga</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Vivekananda,</namePart>
+    <namePart type="termsOfAddress">Swami,</namePart>
+    <namePart type="date">1863-1902</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Herbert, Jean,</namePart>
+    <namePart type="date">1897-1980</namePart>
+    <role>
+      <roleTerm type="text">tr</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">fr</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Paris</placeTerm>
+    </place>
+    <agent>
+      <namePart>Adrien-Maisonneuve</namePart>
+    </agent>
+    <dateIssued>1943</dateIssued>
+    <edition>6. e&#x301;d.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>252 p. (p. [237]-252 advertisements) port. 12 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Vedanta</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Yoga, Karma</topic>
+  </subject>
+  <classification authority="lcc">B132.V3 V572 1943</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Grands mai&#x302;tres spirituels dans l'Inde contemporaine</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">48032048</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">831018</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607230854.8</recordChangeDate>
+    <recordIdentifier>6013415</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma-yoga</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Vivekananda,</namePart>
+    <namePart type="termsOfAddress">Swami,</namePart>
+    <namePart type="date">1863-1902</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Herbert, Jean,</namePart>
+    <namePart type="date">1897-1980</namePart>
+    <role>
+      <roleTerm type="text">tr</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">fr</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Paris</placeTerm>
+    </place>
+    <agent>
+      <namePart>A. Maisonneuve; [etc., etc.]</namePart>
+    </agent>
+    <dateIssued>1936</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>155 p., 1 l. incl. port. 18 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Yoga</topic>
+  </subject>
+  <classification authority="lcc">B132.V3 V572</classification>
+  <identifier type="lccn">41035017</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">831018</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608024323.3</recordChangeDate>
+    <recordIdentifier>8320573</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma-yoga</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Vivekananda,</namePart>
+    <namePart type="termsOfAddress">Swami,</namePart>
+    <namePart type="date">1863-1902</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Pavitrananda,</namePart>
+    <namePart type="termsOfAddress">Swami.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Advaita Ashrama.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1944</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Mayavati</placeTerm>
+    </place>
+    <agent>
+      <namePart>Almora, Himalayas, Advaita Ashrama</namePart>
+    </agent>
+    <dateIssued>[1944]</dateIssued>
+    <edition>[7th ed.]</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>143 p. port. 16 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Vedanta</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Yoga, Karma</topic>
+  </subject>
+  <classification authority="lcc">B132.V3 V57 1944</classification>
+  <identifier type="lccn">48014478</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830825</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607230847.8</recordChangeDate>
+    <recordIdentifier>6011953</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>future is open</title>
+    <subTitle>good karma, bad karma, and beyond karma</subTitle>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Works. Selections</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Trungpa, Cho&#x308;gyam,</namePart>
+    <namePart type="date">1939-1987</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Gimian, Carolyn Rose,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cou</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Boulder :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Shambhala,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2018.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiv, 182 pages ; 22 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Cho&#x308;gyam Trungpa ; edited by Carolyn Rose Gimian.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Karma</topic>
+  </subject>
+  <classification authority="lcc">BQ4435 .T78 2018</classification>
+  <classification authority="ddc" edition="23">294.3/422</classification>
+  <identifier type="isbn">9781590309537</identifier>
+  <identifier type="lccn">2017058849</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">171221</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607084057.9</recordChangeDate>
+    <recordIdentifier>20227735</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma-vijn&#x303;a&#x304;na</title>
+    <subTitle>karma siddha&#x304;nta para sarva&#x304;n&#x307;gi&#x304;n&#x323;a vivecana</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Devendra,</namePart>
+    <namePart type="termsOfAddress">Muni.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Pushkara,</namePart>
+    <namePart type="termsOfAddress">Muni,</namePart>
+    <namePart type="date">1910 or 1911-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">festschrift</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start">1990</dateIssued>
+    <dateIssued encoding="marc" point="end">9999</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Udayapura</placeTerm>
+    </place>
+    <agent>
+      <namePart>S&#x301;ri&#x304; Ta&#x304;raka Guru Jaina Grantha&#x304;laya</namePart>
+    </agent>
+    <dateIssued>1990-&lt;1991   &gt;</dateIssued>
+    <edition>1. a&#x304;vr&#x325;tti.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">hin</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>v. &lt;1, 3   &gt; ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Devendra Muni.</note>
+  <note>In Hindi.</note>
+  <note>On the concept of Karma in Jaina philosophy and religion; festschrift honoring Pushkara Muni, b. 1910 or 11, Jaina saint on his 81st birth anniversary.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <topic>Karma</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Jainism</topic>
+    <topic>Doctrines</topic>
+  </subject>
+  <classification authority="lcc">BL1357.K37 D47 1990</classification>
+  <identifier type="lccn">91909413</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">920320</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607165027.7</recordChangeDate>
+    <recordIdentifier>4392802</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>scales of Karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rutter, Owen,</namePart>
+    <namePart type="date">1889-1944</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>S. Weiser</namePart>
+    </agent>
+    <dateIssued>1971</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>207 p. 20 cm.</extent>
+  </physicalDescription>
+  <note>First published in London in 1940.</note>
+  <subject authority="lcsh">
+    <topic>Karma</topic>
+  </subject>
+  <classification authority="lcc">BL2015.K3 R88 1971</classification>
+  <classification authority="ddc">291.2/3</classification>
+  <identifier type="isbn">0877280274</identifier>
+  <identifier type="isbn">9780877280279</identifier>
+  <identifier type="lccn">78131206</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">711207</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607145621.6</recordChangeDate>
+    <recordIdentifier>3213830</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma generator</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Eldorado (Musical group : Spain)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">sp</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Spain]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Eldorado</namePart>
+    </agent>
+    <dateIssued>[2015]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">spa</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital, stereo ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Hipernova -- Gente diablo -- Lucie&#x301;rnagas -- Puedes decir adio&#x301;s -- No me encontrara&#x301;n -- La flor de la envidia -- Resurreccio&#x301;n ahora -- Queiro verte libre -- Karma generator -- Mutaciones.</tableOfContents>
+  <note type="statement of responsibility">Eldorado.</note>
+  <note>Compact disc.</note>
+  <note type="performers">Performed by Eldorado (Jesu&#x301;s Trijillo, Ce&#x301;sar Sa&#x301;nchez, Andre&#x301;s Duende, Christian Giardino) ; with assisting musicians.</note>
+  <note type="language">Sung in Spanish.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-sp---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <geographic>Spain</geographic>
+    <temporal>2011-2020</temporal>
+  </subject>
+  <classification authority="lcc">SDC 84532</classification>
+  <identifier type="lccn">2017617481</identifier>
+  <identifier type="issue number">ED107 Eldorado</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170525</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607075331.6</recordChangeDate>
+    <recordIdentifier>19662724</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Everyday karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Harra, Carmen.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ballantine Books</namePart>
+    </agent>
+    <dateIssued>2002</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiii, 226 p. ; 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Carmen Harra.</note>
+  <subject authority="lcsh">
+    <topic>Karma</topic>
+  </subject>
+  <classification authority="lcc">BF1045.K37 H37 2002</classification>
+  <classification authority="ddc" edition="21">133.8</classification>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/random054/2002071237.html</url>
+  </location>
+  <location>
+    <url displayLabel="Sample text" usage="primary display">http://www.loc.gov/catdir/samples/random044/2002071237.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/random0411/2002071237.html</url>
+  </location>
+  <identifier type="isbn">0345455118</identifier>
+  <identifier type="isbn">9780345455116</identifier>
+  <identifier type="lccn">2002071237</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/random054/2002071237.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/random0411/2002071237.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020510</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606193007.5</recordChangeDate>
+    <recordIdentifier>12770259</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Stealing karma</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Capur, Aneesha.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">novel</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New Delhi</placeTerm>
+    </place>
+    <agent>
+      <namePart>HarperCollins Publishers India, a joint venture with The India Today Group</namePart>
+    </agent>
+    <dateIssued>2011</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>233 p. ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Aneesha Capur.</note>
+  <note>Novel.</note>
+  <classification authority="lcc">MLCS 2011/01230 (P)</classification>
+  <classification authority="lcc">PR9499.4.C37</classification>
+  <classification authority="ddc" edition="22">823</classification>
+  <identifier type="isbn">9789350290347</identifier>
+  <identifier type="isbn">9350290340</identifier>
+  <identifier type="lccn">2011323360</identifier>
+  <identifier type="oclc">709381521</identifier>
+  <identifier type="stock number">Library of Congress -- New Delhi Overseas Office</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DKAGE</recordContentSource>
+    <recordCreationDate encoding="marc">110307</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607043023.5</recordChangeDate>
+    <recordIdentifier>16801448</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>karma suture</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kendal, Rosamund.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">novel</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">sa</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Auckland Park, South Africa</placeTerm>
+    </place>
+    <agent>
+      <namePart>Jacana Media</namePart>
+    </agent>
+    <dateIssued>2008</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>292 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Rosamund Kendal.</note>
+  <subject>
+    <geographicCode authority="marcgac">f-sa---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women physicians</topic>
+    <geographic>South Africa</geographic>
+    <geographic>Western Cape</geographic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Public hospitals</topic>
+    <topic>Medical staff</topic>
+    <geographic>South Africa</geographic>
+    <geographic>Western Cape</geographic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PR9369.4.K45 K37 2008</classification>
+  <classification authority="ddc" edition="22">823.92</classification>
+  <identifier type="isbn">9781770095434</identifier>
+  <identifier type="isbn">1770095438</identifier>
+  <identifier type="lccn">2009351998</identifier>
+  <identifier type="oclc">225985297</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0907/2009351998-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0907/2009351998-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">OI@</recordContentSource>
+    <recordCreationDate encoding="marc">090327</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607031005.2</recordChangeDate>
+    <recordIdentifier>15676866</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Karma Club</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Brody, Jessica.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Farrar Straus Giroux</namePart>
+    </agent>
+    <dateIssued>2010</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>258 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">When her seemingly perfect boyfriend cheats on her, high school student Maddy Kasparkova and some of her girlfriends form a club to ensure that justice is done.</abstract>
+  <targetAudience authority="marctarget">adolescent</targetAudience>
+  <note type="statement of responsibility">Jessica Brody.</note>
+  <subject authority="lcshac">
+    <topic>Revenge</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Interpersonal relations</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Conduct of life</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Clubs</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>High schools</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Schools</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.B786157 Kar 2010</classification>
+  <classification authority="ddc" edition="22">[Fic]</classification>
+  <identifier type="isbn">9780374339791</identifier>
+  <identifier type="isbn">0374339791</identifier>
+  <identifier type="lccn">2008055560</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1004/2008055560-d.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1005/2008055560-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">090109</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607030307.5</recordChangeDate>
+    <recordIdentifier>15580917</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Karma-Mi&#x304;ma&#x304;m&#x307;sa&#x304;</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Keith, Arthur Berriedale,</namePart>
+    <namePart type="date">1879-1944</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ii</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Calcutta</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">London, New York [etc.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Association Press</namePart>
+    </agent>
+    <agent>
+      <namePart>Oxford University Press</namePart>
+    </agent>
+    <dateIssued>1921</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>112 p. 19 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by A. Berriedale Keith ...</note>
+  <classification authority="lcc">B132.M5 K4</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The Heritage of India series</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">21016529</identifier>
+  <identifier type="oclc">4168527</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">780825</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608010952.8</recordChangeDate>
+    <recordIdentifier>7318482</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Karma club</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Genetic Drugs (Musical group)</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">gw</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Stuttgart, Germany</placeTerm>
+    </place>
+    <agent>
+      <namePart>Blue Flame</namePart>
+    </agent>
+    <dateIssued>&#x2117;1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">und</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Karma club. Kanchipuram ; Puja introduction ; Madurai socialists ; Sakthi -- 2049 -- Monkey Temple -- A hat se -- Jindimahi -- Bhajan -- Vishnu puja -- Seat of cosmic dance. Part 1 -- Karma club. Omsakthi ; Ganga -- Yamuna -- Seat of cosmic dance. Part 2.</tableOfContents>
+  <note type="statement of responsibility">Genetic Drugs.</note>
+  <note>"A music guide of India &amp; Nepal"--Container.</note>
+  <note type="performers">Genetic Drugs.</note>
+  <note type="language">Sung in undetermined languages.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-ii---</geographicCode>
+    <geographicCode authority="marcgac">a-np---</geographicCode>
+  </subject>
+  <subject authority="fast">
+    <temporal>1991-2000</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>India</geographic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <geographic>Nepal</geographic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01071422">
+    <topic>Popular music</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01210276">
+    <geographic>India</geographic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01206102">
+    <geographic>Nepal</geographic>
+  </subject>
+  <classification authority="lcc">SDC 93635</classification>
+  <identifier type="lccn">98707902</identifier>
+  <identifier type="issue number">398 50102 Blue Flame</identifier>
+  <identifier type="oclc">40232691</identifier>
+  <identifier type="upc">789368684526</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">981014</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607224819.1</recordChangeDate>
+    <recordIdentifier>5794908</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Karma"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

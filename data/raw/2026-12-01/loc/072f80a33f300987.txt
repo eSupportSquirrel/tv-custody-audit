@@ -1,0 +1,4219 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>125</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Harper House, built 1780 by Robert Harper, the Founder of Harper's Ferry, Harper's Ferry, W. Va</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Postcards-1900-1910.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1907</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : photomechanical print ; sheet 9 x 14 cm (postcard format)</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title from item.</note>
+  <note>Numbers printed on card: A 49778; 110.</note>
+  <note>Copyright by: W.E. Dittmeyer.</note>
+  <note>Copyright no.: F 57843.</note>
+  <subject authority="lctgm">
+    <topic>Houses</topic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>West Virginia</state>
+      <city>Harpers Ferry</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">PCRD 1 - West Virginia - Harper's Ferry, no. 43</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, front" usage="primary display">https://hdl.loc.gov/loc.pnp/pcrd.1a14937</url>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, back">https://hdl.loc.gov/loc.pnp/pcrd.2a14937</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Postcard filing series (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 2023630087</identifier>
+  </relatedItem>
+  <identifier type="lccn">2025676932</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-1a14937 DLC</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-2a14937 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260423000418.4</recordChangeDate>
+    <recordIdentifier>in00024557317</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>house with the golden door</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Harper, Elodie,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Historical fiction.</genre>
+  <genre authority="lcgft">Novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Union Square &amp; Co.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2022.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>461 pages ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Amara has escaped her life as a slave in Pompeii's most notorious brothel. She now has a house, fine clothes, servants - but all of these are gifts from her patron, hers for as long as she keeps her place in his affections. As she adjusts to this new life, Amara is still haunted by her past. At night she dreams of the wolf den, and the women she left behind. By day, she is pursued by her former slavemaster. In order to be truly free, she will need to be as ruthless as he is. Amara knows she can draw strength from Venus, the goddess of love. Yet falling in love herself may prove to be her downfall.</abstract>
+  <note type="statement of responsibility">Elodie Harper.</note>
+  <note>Originally published in hardcover: London : Head of Zeus, 2022.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-it---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Life change events</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Revenge</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sex workers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Enslaved persons</topic>
+    <geographic>Italy</geographic>
+    <geographic>Pompeii (Extinct city)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Pompeii (Extinct city)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Rome</geographic>
+    <topic>History</topic>
+    <temporal>Vespasian, 69-79</temporal>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PR6108.A7523 H68 2022</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Wolf den trilogy</title>
+      <partNumber>2</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781454952862</identifier>
+  <identifier type="isbn">1454952865</identifier>
+  <identifier type="lccn">2025399294</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250311</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607132756.8</recordChangeDate>
+    <recordIdentifier>24063334</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>house of Harper</title>
+    <subTitle>one hundred and fifty years of publishing</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Exman, Eugene.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1967</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Harper &amp; Row</namePart>
+    </agent>
+    <dateIssued>[1967]</dateIssued>
+    <edition>[1st ed.]</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>x, 326 p. illus., facsims., ports. 24 cm.</extent>
+  </physicalDescription>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ny</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Harper &amp; Brothers.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>J. &amp; J. Harper, Printers.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Publishers and publishing</topic>
+    <geographic>New York (State)</geographic>
+    <geographic>New York</geographic>
+    <topic>History</topic>
+  </subject>
+  <classification authority="lcc">Z473.H29 E92</classification>
+  <classification authority="ddc">655/.47471</classification>
+  <identifier type="lccn">67022498</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">740606</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607141922.9</recordChangeDate>
+    <recordIdentifier>283154</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>House of Harper</title>
+    <subTitle>the making of a modern publisher</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Exman, Eugene.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Harper Perennial</namePart>
+    </agent>
+    <dateIssued>2010</dateIssued>
+    <edition>1st Harper Perennial ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xxiv, 326 p. : ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Eugene Exman.</note>
+  <note type="bibliography">Includes bibliographical references (p. 303-304) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ny</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Harper &amp; Brothers.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>J. &amp; J. Harper, Printers.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Publishers and publishing</topic>
+    <geographic>New York (State)</geographic>
+    <geographic>New York</geographic>
+    <topic>History</topic>
+  </subject>
+  <classification authority="lcc">Z473.H29 E92 2010</classification>
+  <identifier type="isbn">9780061936661</identifier>
+  <identifier type="isbn">0061936669</identifier>
+  <identifier type="lccn">2010292793</identifier>
+  <identifier type="oclc">419852182</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1008/2010292793-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1008/2010292793-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">100420</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607034711.1</recordChangeDate>
+    <recordIdentifier>16195720</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>house of Harper</title>
+    <subTitle>a century of publishing in Franklin square</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Harper, Joseph Henry,</namePart>
+    <namePart type="date">1850-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York and London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Harper &amp; brothers</namePart>
+    </agent>
+    <dateIssued>1912</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <extent>5 p.l., 689, [1] p. 16 port. (incl. front.) 23 cm.</extent>
+  </physicalDescription>
+  <subject>
+    <geographicCode authority="marcgac">e-uk-en</geographicCode>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Harper, firm, publishers, New York.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Authors and publishers</topic>
+    <geographic>New York (State)</geographic>
+    <geographic>New York</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Publishers and publishing</topic>
+    <geographic>New York (State)</geographic>
+    <geographic>New York</geographic>
+  </subject>
+  <classification authority="lcc">Z473.H29 H 1912</classification>
+  <classification authority="lcc">Microfilm 54247 Z</classification>
+  <identifier type="lccn">12003620</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">821001</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608040223.0</recordChangeDate>
+    <recordIdentifier>9166129</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Tell us, Marcellus</title>
+    <subTitle>the Thorntons of Harper House</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Eller, Claudia,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Eller, Richard,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ncu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Hickory :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Redhawk Publications,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2024.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Claudia Eller, Richard Eller.</note>
+  <identifier type="isbn">9781959346265</identifier>
+  <identifier type="lccn">2023947957</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">231006</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607123459.0</recordChangeDate>
+    <recordIdentifier>23343858</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>house that died</title>
+    <subTitle>(La maison morte)</subTitle>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Maison morte. English</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Bordeaux, Henry,</namePart>
+    <namePart type="date">1870-1963</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Harper, Harold,</namePart>
+    <namePart type="date">1890-1953</namePart>
+    <role>
+      <roleTerm type="text">tr</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1922</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Duffield</namePart>
+    </agent>
+    <dateIssued>c1922</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vii, 259 p. 19 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Henry Bordeaux ... tr. by Harold Harper.</note>
+  <classification authority="lcc">PZ3.B6476 Ho</classification>
+  <identifier type="lccn">22020735</identifier>
+  <identifier type="oclc">2124862</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">760419</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607234306.8</recordChangeDate>
+    <recordIdentifier>6384497</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>View down the Potomac River from Club House, Harper's Ferry, W. VA</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Postcards-1900-1910.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1907</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : photomechanical print ; sheet 9 x 14 cm (postcard format)</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title from item.</note>
+  <note>Numbers printed on card: A 49160; 116.</note>
+  <note>Copyright by: W.E. Dittmeyer.</note>
+  <note>Copyright no.: F 58358.</note>
+  <subject authority="lctgm">
+    <topic>Rivers</topic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>West Virginia</state>
+      <city>Harpers Ferry</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">PCRD 1 - West Virginia - Harper's Ferry, no. 38</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, front" usage="primary display">https://hdl.loc.gov/loc.pnp/pcrd.1a14932</url>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, back">https://hdl.loc.gov/loc.pnp/pcrd.2a14932</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Postcard filing series (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 2023630087</identifier>
+  </relatedItem>
+  <identifier type="lccn">2025676927</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-1a14932 DLC</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-2a14932 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260423000418.2</recordChangeDate>
+    <recordIdentifier>in00024557299</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Blue Ridge Road and Gun Club House, Harper's Ferry, W. VA</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Postcards-1900-1910.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1907</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : photomechanical print ; sheet 9 x 14 cm (postcard format)</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title from item.</note>
+  <note>Numbers printed on card: A 49155; 107.</note>
+  <note>Copyright by: W.E. Dittmeyer.</note>
+  <note>Copyright no.: F 57858.</note>
+  <subject authority="lctgm">
+    <topic>Clubhouses</topic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>West Virginia</state>
+      <city>Harpers Ferry</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">PCRD 1 - West Virginia - Harper's Ferry, no. 6</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, front" usage="primary display">https://hdl.loc.gov/loc.pnp/pcrd.1a14900</url>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, back">https://hdl.loc.gov/loc.pnp/pcrd.2a14900</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Postcard filing series (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 2023630087</identifier>
+  </relatedItem>
+  <identifier type="lccn">2025676895</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-1a14900 DLC</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-2a14900 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260423000421.0</recordChangeDate>
+    <recordIdentifier>in00024557693</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>View down the Potomac River from Club House, Harper's Ferry, W. VA</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Postcards-1910.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1910</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : photomechanical print ; sheet 9 x 14 cm (postcard format)</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title from item.</note>
+  <note>Associated names: The Albertype Co.</note>
+  <note>Copyright by: W.E. Dittmeyer.</note>
+  <note>Copyright no.: K 17523.</note>
+  <subject authority="lctgm">
+    <topic>Rivers</topic>
+    <temporal>1910</temporal>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>West Virginia</state>
+      <city>Harpers Ferry</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">PCRD 1 - West Virginia - Harper's Ferry, no. 40</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, front" usage="primary display">https://hdl.loc.gov/loc.pnp/pcrd.1a14934</url>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, back">https://hdl.loc.gov/loc.pnp/pcrd.2a14934</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Postcard filing series (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 2023630087</identifier>
+  </relatedItem>
+  <identifier type="lccn">2025676929</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-1a14934 DLC</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-2a14934 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260423000420.4</recordChangeDate>
+    <recordIdentifier>in00024557604</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>View down the Potomac River from Club House, Harper's Ferry, W. VA</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Postcards-1900-1910.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1907</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : photomechanical print ; sheet 9 x 14 cm (postcard format)</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title from item.</note>
+  <note>Numbers printed on card: 105.</note>
+  <note>Copyright by: W.E. Dittmeyer.</note>
+  <note>Copyright no.: F 57848.</note>
+  <subject authority="lctgm">
+    <topic>Rivers</topic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>West Virginia</state>
+      <city>Harpers Ferry</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">PCRD 1 - West Virginia - Harper's Ferry, no. 85</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, front" usage="primary display">https://hdl.loc.gov/loc.pnp/pcrd.1a14979</url>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, back">https://hdl.loc.gov/loc.pnp/pcrd.2a14979</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Postcard filing series (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 2023630087</identifier>
+  </relatedItem>
+  <identifier type="lccn">2025676974</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-1a14979 DLC</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-2a14979 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260423000426.9</recordChangeDate>
+    <recordIdentifier>in00024558412</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Laura's little house</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Wilder, Laura Ingalls,</namePart>
+    <namePart type="date">1867-1957</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Ettlinger, Doris,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York]</placeTerm>
+    </place>
+    <agent>
+      <namePart>HarperFestival</namePart>
+    </agent>
+    <dateIssued>[1998]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[16] p. : col. ill. ; 21 cm.</extent>
+  </physicalDescription>
+  <targetAudience displayLabel="Interest age level">"Ages 3-6"--P. [4] of cover.</targetAudience>
+  <targetAudience authority="marctarget">preschool</targetAudience>
+  <note type="statement of responsibility">adapted from the little house books by Laura Ingalls Wilder ; illustrated by Doris Ettlinger.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Wilder, Laura Ingalls,</namePart>
+      <namePart type="date">1867-1957</namePart>
+    </name>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <name type="personal">
+      <namePart>Wilder, Laura Ingalls,</namePart>
+      <namePart type="date">1867-1957</namePart>
+    </name>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Toy and movable books</topic>
+    <genre>Specimens</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Frontier and pioneer life</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Family life</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Toy and movable books</topic>
+  </subject>
+  <classification authority="lcc">PZ7 .L372733 1998</classification>
+  <classification authority="ddc" edition="21">[E]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>My first little house books</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Little house</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Lift the flap book (HarperFestival)</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0694007684 :</identifier>
+  <identifier type="isbn">9780694007684</identifier>
+  <identifier type="lccn">98222996</identifier>
+  <identifier type="oclc">40334289</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">IaDa</recordContentSource>
+    <recordCreationDate encoding="marc">981117</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607153100.2</recordChangeDate>
+    <recordIdentifier>3571957</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Haunted houses of Harpers Ferry</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Brown, Stephen Dorman,</namePart>
+    <namePart type="date">1952-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Osmann, Joseph D.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">wvu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Harpers Ferry, West Va</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little Brown House</namePart>
+    </agent>
+    <dateIssued>1976</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>69 p. : ill. ; 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Accounts of ghosts and other supernatural phenomena in and around Harpers Ferry, West Virginia.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Stephen D. Brown ; illustrated by Joseph D. Osmann.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-wv</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ghosts</topic>
+    <geographic>West Virginia</geographic>
+    <geographic>Harpers Ferry</geographic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Ghosts</topic>
+    <geographic>West Virginia</geographic>
+    <geographic>Harpers Ferry</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Haunted houses</topic>
+    <geographic>West Virginia</geographic>
+    <geographic>Harpers Ferry</geographic>
+    <topic>Juvenile literature</topic>
+  </subject>
+  <classification authority="lcc">BF1472.U6 B78 1976</classification>
+  <classification authority="ddc">133.1/29/75499</classification>
+  <identifier type="isbn">0915782049 :</identifier>
+  <identifier type="isbn">9780915782048</identifier>
+  <identifier type="lccn">76000398</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">761109</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607151743.2</recordChangeDate>
+    <recordIdentifier>343532</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>View up the Potomac River from Hill Top House, Harper's Ferry, W. VA</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Postcards-1900-1910.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1907</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : photomechanical print ; sheet 9 x 14 cm (postcard format)</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title from item.</note>
+  <note>Numbers printed on card: A 49777; 106.</note>
+  <note>Copyright by: W.E. Dittmeyer.</note>
+  <note>Copyright no.: F 57847.</note>
+  <subject authority="lctgm">
+    <topic>Rivers</topic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Hotels</topic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>West Virginia</state>
+      <city>Harpers Ferry</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">PCRD 1 - West Virginia - Harper's Ferry, no. 59</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, front" usage="primary display">https://hdl.loc.gov/loc.pnp/pcrd.1a14953</url>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, back">https://hdl.loc.gov/loc.pnp/pcrd.2a14953</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Postcard filing series (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 2023630087</identifier>
+  </relatedItem>
+  <identifier type="lccn">2025676948</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-1a14953 DLC</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-2a14953 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260423000420.3</recordChangeDate>
+    <recordIdentifier>in00024557591</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Harper's Ferry, W. Virginia, looking up the Potomac River from Hill Top House</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Postcards-1900-1910.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1906</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : photomechanical print ; sheet 9 x 14 cm (postcard format)</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title from item.</note>
+  <note>Associated names: The Albertype Co.</note>
+  <note>Copyright by: W.E. Dittmeyer.</note>
+  <note>Copyright no.: F 45671.</note>
+  <note type="acquisition">43025.</note>
+  <subject authority="lctgm">
+    <topic>Rivers</topic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>West Virginia</state>
+      <city>Harpers Ferry</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">PCRD 1 - West Virginia - Harper's Ferry, no. 57</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, front" usage="primary display">https://hdl.loc.gov/loc.pnp/pcrd.1a14951</url>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, back">https://hdl.loc.gov/loc.pnp/pcrd.2a14951</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Postcard filing series (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 2023630087</identifier>
+  </relatedItem>
+  <identifier type="lccn">2025676946</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-1a14951 DLC</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-2a14951 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260423000424.6</recordChangeDate>
+    <recordIdentifier>in00024558176</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Panorama of Davenport, Iowa. As seen from the Harper-House, Rock-Island, Ill</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1872</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>c1872</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 print.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>This record contains unverified data from PGA shelflist card.</note>
+  <note>Associated name on shelflist card: Hageboeck, A.</note>
+  <note xmlns:xlink="http://www.w3.org/1999/xlink" type="action" xlink:href="https://ask.loc.gov/preservation">Conserved; 002667.15 1976 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda DLC</note>
+  <classification authority="lcc">PGA - Hageboek, A.--Panorama of...</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original print" usage="primary display">http://hdl.loc.gov/loc.pnp/pga.01436</url>
+  </location>
+  <location>
+    <url displayLabel="b&amp;w film copy neg.">http://hdl.loc.gov/loc.pnp/cph.3a33810</url>
+  </location>
+  <identifier type="lccn">2003690607</identifier>
+  <identifier type="stock number">LC-DIG-pga-01436 DLC</identifier>
+  <identifier type="stock number">LC-USZ62-33299 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/pga.01436</identifier>
+  <identifier type="hdl">hdl:loc.pnp/cph.3a33810</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>gihc</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">031217</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250723152818.5</recordChangeDate>
+    <recordIdentifier>13436972</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Harper House built 1887 - 1890 in Centreville, Maryland represents the Victorian School of Architecture</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Highsmith, Carol M.,</namePart>
+    <namePart type="date">1946-</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Digital photographs-Color-2010-2020.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>2017-08-06</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">picture</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 photograph : digital, tiff file, color.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>The exterior is distinguished by a fanciful roof turret, elaborate strapwork, stained glass window transom and bracketed hood molds and further decoration is derived form the orginal Eastlake porch and the cast iron fence that encloses the yard. The interior remains virtually untouched aside from the kitchen and baths.</note>
+  <note>Title, date and keywords based on information provided by the photographer.</note>
+  <note type="preferred citation">Credit line: Photographs in the Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division.</note>
+  <note type="acquisition">Purchase; Carol M. Highsmith Photography, Inc.; 2018; (DLC/PP-2018:005)</note>
+  <note>Forms part of Carol M. Highsmith's America Project in the Carol M. Highsmith Archive.</note>
+  <subject>
+    <topic>America</topic>
+    <topic>Harper House</topic>
+    <topic>Victorian house</topic>
+    <topic>Historic houses</topic>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>Maryland</state>
+      <county>Queen Anne's County</county>
+      <city>Centreville</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">LC-DIG-highsm- 49139</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="original digital file" usage="primary display">https://hdl.loc.gov/loc.pnp/highsm.49139</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Carol M. Highsmith Archive</title>
+    </titleInfo>
+    <identifier type="local">(DLC)   00650024</identifier>
+    <name>
+      <namePart>Highsmith, Carol M., 1946-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">2018697908</identifier>
+  <identifier type="stock number">LC-DIG-highsm-49139 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607093837.7</recordChangeDate>
+    <recordIdentifier>21033380</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>politics of loyalty</title>
+    <subTitle>the White House and the Communist issue, 1946-1952</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Harper, Alan D.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ctu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1969</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Westport, Conn</placeTerm>
+    </place>
+    <agent>
+      <namePart>Greenwood Pub. Corp.</namePart>
+    </agent>
+    <dateIssued>[1969]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xii, 318 p. 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[by] Alan D. Harper.</note>
+  <note type="bibliography">Bibliography: p. 303-308.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Communism</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Internal security</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Politics and government</topic>
+    <temporal>1945-1953</temporal>
+  </subject>
+  <classification authority="lcc">E813 .H366</classification>
+  <classification authority="ddc">323</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Contributions in American history</title>
+      <partNumber>no. 2</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0837123437</identifier>
+  <identifier type="isbn">9780837123431</identifier>
+  <identifier type="lccn">73095509</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">701027</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607050315.5</recordChangeDate>
+    <recordIdentifier>1726104</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Looking up and through the gap toward Harper's Ferry, W. VA. from Club House</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Postcards-1910.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1910</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : photomechanical print ; sheet 9 x 14 cm (postcard format)</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title from item.</note>
+  <note>Associated names: The Albertype Co.</note>
+  <note>Copyright by: W.E. Dittmeyer.</note>
+  <note>Copyright no.: K 17524.</note>
+  <subject authority="lctgm">
+    <topic>Rivers</topic>
+    <temporal>1910</temporal>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>West Virginia</state>
+      <city>Harpers Ferry</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">PCRD 1 - West Virginia - Harper's Ferry, no. 39</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, front" usage="primary display">https://hdl.loc.gov/loc.pnp/pcrd.1a14933</url>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, back">https://hdl.loc.gov/loc.pnp/pcrd.2a14933</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Postcard filing series (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 2023630087</identifier>
+  </relatedItem>
+  <identifier type="lccn">2025676928</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-1a14933 DLC</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-2a14933 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260423000423.8</recordChangeDate>
+    <recordIdentifier>in00024558081</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Harper's Ferry, W. Virginia, Lockwood House</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Postcards-1900-1910.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1906</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : photomechanical print ; sheet 9 x 14 cm (postcard format)</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title from item.</note>
+  <note>Associated names: The Albertype Co.</note>
+  <note>Copyright by: W.E. Dittmeyer.</note>
+  <note>Copyright no.: F 45666.</note>
+  <note type="acquisition">43025.</note>
+  <subject authority="lctgm">
+    <topic>Houses</topic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>West Virginia</state>
+      <city>Harpers Ferry</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">PCRD 1 - West Virginia - Harper's Ferry, no. 75</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, front" usage="primary display">https://hdl.loc.gov/loc.pnp/pcrd.1a14969</url>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, back">https://hdl.loc.gov/loc.pnp/pcrd.2a14969</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Postcard filing series (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 2023630087</identifier>
+  </relatedItem>
+  <identifier type="lccn">2025676964</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-1a14969 DLC</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-2a14969 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260423000427.1</recordChangeDate>
+    <recordIdentifier>in00024558442</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>William Harper, Sr. houses in Centreville, Maryland</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Highsmith, Carol M.,</namePart>
+    <namePart type="date">1946-</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Digital photographs-Color-2010-2020.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>2017-08-06</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">picture</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 photograph : digital, tiff file, color.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title, date and keywords based on information provided by the photographer.</note>
+  <note type="preferred citation">Credit line: Photographs in the Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division.</note>
+  <note type="acquisition">Purchase; Carol M. Highsmith Photography, Inc.; 2018; (DLC/PP-2018:005)</note>
+  <note>Forms part of Carol M. Highsmith's America Project in the Carol M. Highsmith Archive.</note>
+  <subject>
+    <topic>America</topic>
+    <topic>William Harper Sr.</topic>
+    <topic>Historic houses</topic>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>Maryland</state>
+      <county>Queen Anne's County</county>
+      <city>Centreville</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">LC-DIG-highsm- 49134</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="original digital file" usage="primary display">https://hdl.loc.gov/loc.pnp/highsm.49134</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Carol M. Highsmith Archive</title>
+    </titleInfo>
+    <identifier type="local">(DLC)   00650024</identifier>
+    <name>
+      <namePart>Highsmith, Carol M., 1946-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">2018697903</identifier>
+  <identifier type="stock number">LC-DIG-highsm-49134 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607093837.5</recordChangeDate>
+    <recordIdentifier>21033375</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Lockwood House, Harper's Ferry, W. VA</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Postcards-1910.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1910</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : photomechanical print ; sheet 9 x 14 cm (postcard format)</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title from item.</note>
+  <note>Associated names: The Albertype Co.</note>
+  <note>Copyright by: W.E. Dittmeyer.</note>
+  <note>Copyright no.: K 17520.</note>
+  <subject authority="lctgm">
+    <topic>Houses</topic>
+    <temporal>1910</temporal>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>West Virginia</state>
+      <city>Harpers Ferry</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">PCRD 1 - West Virginia - Harper's Ferry, no. 77</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, front" usage="primary display">https://hdl.loc.gov/loc.pnp/pcrd.1a14971</url>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, back">https://hdl.loc.gov/loc.pnp/pcrd.2a14971</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Postcard filing series (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 2023630087</identifier>
+  </relatedItem>
+  <identifier type="lccn">2025676966</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-1a14971 DLC</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-2a14971 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260423000420.2</recordChangeDate>
+    <recordIdentifier>in00024557559</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Harper's Ferry, W. Virginia, McDowell House</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Postcards-1900-1910.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1906</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : photomechanical print ; sheet 9 x 14 cm (postcard format)</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title from item.</note>
+  <note>Associated names: The Albertype Co.</note>
+  <note>Copyright by: W.E. Dittmeyer.</note>
+  <note>Copyright no.: F 45669.</note>
+  <note type="acquisition">43025.</note>
+  <subject authority="lctgm">
+    <topic>Houses</topic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>West Virginia</state>
+      <city>Harpers Ferry</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">PCRD 1 - West Virginia - Harper's Ferry, no. 78</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, front" usage="primary display">https://hdl.loc.gov/loc.pnp/pcrd.1a14972</url>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, back">https://hdl.loc.gov/loc.pnp/pcrd.2a14972</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Postcard filing series (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 2023630087</identifier>
+  </relatedItem>
+  <identifier type="lccn">2025676967</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-1a14972 DLC</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-2a14972 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260423000420.0</recordChangeDate>
+    <recordIdentifier>in00024557530</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Lockwood House, Harper's Ferry, W. VA</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Postcards-1900-1910.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1907</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : photomechanical print ; sheet 9 x 14 cm (postcard format)</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title from item.</note>
+  <note>Numbers printed on card: A 49165; 125.</note>
+  <note>Copyright by: W.E. Dittmeyer.</note>
+  <note>Copyright no.: F 58359.</note>
+  <subject authority="lctgm">
+    <topic>Houses</topic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>West Virginia</state>
+      <city>Harpers Ferry</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">PCRD 1 - West Virginia - Harper's Ferry, no. 76</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, front" usage="primary display">https://hdl.loc.gov/loc.pnp/pcrd.1a14970</url>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, back">https://hdl.loc.gov/loc.pnp/pcrd.2a14970</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Postcard filing series (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 2023630087</identifier>
+  </relatedItem>
+  <identifier type="lccn">2025676965</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-1a14970 DLC</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-2a14970 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260423000425.0</recordChangeDate>
+    <recordIdentifier>in00024558220</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mr. Harper's motion. 12th December, 1798</title>
+    <subTitle>Committed to a committee of the whole House</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Documents of the First Fourteen Congresses Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1798</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Philadelphia</placeTerm>
+    </place>
+    <agent>
+      <namePart>Printed by J. Gales.</namePart>
+    </agent>
+    <dateIssued>[1798]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>4 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Published by order of the House of representatives.</note>
+  <note>LC copy: Negative photostat. DLC</note>
+  <classification authority="lcc">5 H 3 D 2.1</classification>
+  <relatedItem type="isReferencedBy">
+    <titleInfo>
+      <title>Evans</title>
+    </titleInfo>
+    <part>
+      <detail type="part">
+        <number>34725</number>
+      </detail>
+    </part>
+  </relatedItem>
+  <identifier type="lccn">2021774056</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220429</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607113302.9</recordChangeDate>
+    <recordIdentifier>22529741</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Arcade games for the Commodore 64</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Chapman, Mary Ann.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Harper, David.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Fanfare House Inc.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Holt, Rinehart and Winston</namePart>
+    </agent>
+    <dateIssued>1985</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xxiii, 194 p. : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Fanfare House, Inc. ; edited by Mary Ann Chapman and David Harper.</note>
+  <subject authority="lcsh">
+    <topic>Video games</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Commodore 64 (Computer)</topic>
+    <topic>Programming</topic>
+  </subject>
+  <classification authority="lcc">GV1469.2 .A73 1985</classification>
+  <classification authority="ddc" edition="19">794.8/2</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>CBS computer books</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0030010497</identifier>
+  <identifier type="isbn">9780030010491</identifier>
+  <identifier type="lccn">84017632</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">840814</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607172322.6</recordChangeDate>
+    <recordIdentifier>4733039</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>James Harper. January 27, 1902. -- Committed to the Committee of the Whole House and ordered to be printed</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Cited as:">
+    <title>H. Rept. 57-156</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United States</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House.</namePart>
+    <namePart>Committee on Invalid Pensions.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Smith, Samuel William</namePart>
+    <namePart type="date">1852-1931</namePart>
+    <affiliation>Republican (MI)</affiliation>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Government Publishing Office,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">distributor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="marcgt">Government publication.</genre>
+  <genre authority="lcgft">Legislative materials.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1902</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Washington, D.C.]:</placeTerm>
+    </place>
+    <agent>
+      <namePart>U.S. Government Printing Office,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1902.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (2 pages).</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Claims</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Legislative amendments</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Military pensions</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Disabled veterans</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>Civil War, 1861-1865</temporal>
+  </subject>
+  <classification authority="lcc">KF12</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.law/llserialsetce.04399_00_00-156-0156-0000</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>United States congressional serial set</title>
+      <partNumber>serial no. 4399</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025885338</identifier>
+  <identifier type="oclc">1064055466</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">WYU</recordContentSource>
+    <recordCreationDate encoding="marc">260324</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260501223011.7</recordChangeDate>
+    <recordIdentifier>in00024578591</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>John Harper. March 6, 1906. -- Committed to the Committee of the Whole House and ordered to be printed</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Cited as:">
+    <title>H. Rept. 59-2059</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United States</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House.</namePart>
+    <namePart>Committee on Invalid Pensions.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Deemer, Elias</namePart>
+    <namePart type="date">1838-1918</namePart>
+    <affiliation>Republican (PA)</affiliation>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Government Publishing Office,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">distributor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="marcgt">Government publication.</genre>
+  <genre authority="marcgt">Legislative report - private bills.</genre>
+  <genre authority="lcgft">Legislative materials.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1906</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Washington, D.C.]:</placeTerm>
+    </place>
+    <agent>
+      <namePart>U.S. Government Printing Office,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1906.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (1 page).</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Harper, John.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Claims</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Military pensions</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>Civil War, 1861-1865</temporal>
+  </subject>
+  <classification authority="lcc">KF12</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.law/llserialsetce.04908_0d_00-040-2059-0000</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>United States congressional serial set</title>
+      <partNumber>serial no. 4908-d</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025889068</identifier>
+  <identifier type="oclc">1065861934</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">WYU</recordContentSource>
+    <recordCreationDate encoding="marc">260324</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260501223341.5</recordChangeDate>
+    <recordIdentifier>in00024582590</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Samuel Harper. March 27, 1880. -- Committed to the Committee of the Whole House and ordered to be printed</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Cited as:">
+    <title>H. Rept. 46-594</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United States</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House.</namePart>
+    <namePart>Committee on Ways and Means.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Conger, Omar Dwight</namePart>
+    <namePart type="date">1818-1898</namePart>
+    <affiliation>Republican (MI)</affiliation>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Government Publishing Office,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">distributor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="marcgt">Government publication.</genre>
+  <genre authority="marcgt">Legislative report - private bills.</genre>
+  <genre authority="lcgft">Legislative materials.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1880</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Washington, D.C.]:</placeTerm>
+    </place>
+    <agent>
+      <namePart>U.S. Government Printing Office,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1880.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (1 page).</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Harper, Samuel.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Department of the Post Office.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Claims</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Post office buildings</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Revenue stamps</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Theft</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Houston, Texas</geographic>
+  </subject>
+  <classification authority="lcc">KF12</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.law/llserialsetce.01936_00_00-022-0594-0000</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>United States congressional serial set</title>
+      <partNumber>serial no. 1936</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025869475</identifier>
+  <identifier type="oclc">1065802440</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">WYU</recordContentSource>
+    <recordCreationDate encoding="marc">260604</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260720225402.2</recordChangeDate>
+    <recordIdentifier>in00024534343</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Albert Harper. February 13, 1885. -- Committed to the Committee of the Whole House and ordered to be printed</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Cited as:">
+    <title>H. Rept. 48-2519</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United States</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House.</namePart>
+    <namePart>Committee on Invalid Pensions.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Bagley, John Holroyd</namePart>
+    <namePart type="termsOfAddress">Jr</namePart>
+    <namePart type="date">1832-1902</namePart>
+    <affiliation>Democrat (NY)</affiliation>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Government Publishing Office,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">distributor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="marcgt">Government publication.</genre>
+  <genre authority="lcgft">Legislative materials.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1885</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Washington, D.C.]:</placeTerm>
+    </place>
+    <agent>
+      <namePart>U.S. Government Printing Office,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1885.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (2 pages).</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Claims</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Military pensions</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Disabled veterans</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>Civil War, 1861-1865</temporal>
+  </subject>
+  <classification authority="lcc">KF12</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.law/llserialsetce.02328_00_00-354-2519-0000</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>United States congressional serial set</title>
+      <partNumber>serial no. 2328</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025842783</identifier>
+  <identifier type="oclc">1064017373</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">WYU</recordContentSource>
+    <recordCreationDate encoding="marc">260320</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260324225528.6</recordChangeDate>
+    <recordIdentifier>in00024511644</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>William Harper. December 12, 1888. -- Committed to the Committee of the Whole House and ordered to be printed</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Cited as:">
+    <title>H. Rept. 50-3552</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United States</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House.</namePart>
+    <namePart>Committee on Invalid Pensions.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Hunter, Whiteside Godfrey.</namePart>
+    <affiliation>1841-1917 Republican (KY)</affiliation>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Government Publishing Office,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">distributor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="marcgt">Government publication.</genre>
+  <genre authority="lcgft">Legislative materials.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1888</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Washington, D.C.]:</placeTerm>
+    </place>
+    <agent>
+      <namePart>U.S. Government Printing Office,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1888.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (1 pages).</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Claims</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Military pensions</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Survivors benefits</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>Civil War, 1861-1865</temporal>
+  </subject>
+  <classification authority="lcc">KF12</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.law/llserialsetce.02673_00_00-021-3552-0000</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>United States congressional serial set</title>
+      <partNumber>serial no. 2673</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025879688</identifier>
+  <identifier type="oclc">1063922678</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">WYU</recordContentSource>
+    <recordCreationDate encoding="marc">260501</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260508224103.1</recordChangeDate>
+    <recordIdentifier>in00024602987</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Elizabeth Harper. January 15, 1889. -- Committed to the Committee of the Whole House and ordered to be printed</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Cited as:">
+    <title>H. Rept. 50-3753</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United States</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House.</namePart>
+    <namePart>Committee on Invalid Pensions.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Hunter, Whiteside Godfrey.</namePart>
+    <affiliation>1841-1917 Republican (KY)</affiliation>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Government Publishing Office,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">distributor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="marcgt">Government publication.</genre>
+  <genre authority="lcgft">Legislative materials.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1889</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Washington, D.C.]:</placeTerm>
+    </place>
+    <agent>
+      <namePart>U.S. Government Printing Office,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1889.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (2 pages).</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Claims</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Military pensions</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Survivors benefits</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Disabled veterans</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>Civil War, 1861-1865</temporal>
+  </subject>
+  <classification authority="lcc">KF12</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.law/llserialsetce.02673_00_00-222-3753-0000</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>United States congressional serial set</title>
+      <partNumber>serial no. 2673</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025879808</identifier>
+  <identifier type="oclc">1064974524</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">WYU</recordContentSource>
+    <recordCreationDate encoding="marc">260501</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260508224105.6</recordChangeDate>
+    <recordIdentifier>in00024603273</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Alexander Harper. January 19, 1886. -- Committed to the Committee of the Whole House and ordered to be printed</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Cited as:">
+    <title>H. Rept. 49-49</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United States</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House.</namePart>
+    <namePart>Committee on Invalid Pensions.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Morrill, E. N. (Edmund Needham)</namePart>
+    <namePart type="date">1834-1909</namePart>
+    <affiliation>Republican (KS)</affiliation>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Government Publishing Office,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">distributor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="marcgt">Government publication.</genre>
+  <genre authority="lcgft">Legislative materials.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1886</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Washington, D.C.]:</placeTerm>
+    </place>
+    <agent>
+      <namePart>U.S. Government Printing Office,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1886.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (2 pages).</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Claims</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Military pensions</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Disabled veterans</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>Civil War, 1861-1865</temporal>
+  </subject>
+  <classification authority="lcc">KF12</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.law/llserialsetce.02435_00_00-049-0049-0000</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>United States congressional serial set</title>
+      <partNumber>serial no. 2435</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025873296</identifier>
+  <identifier type="oclc">1063853968</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">WYU</recordContentSource>
+    <recordCreationDate encoding="marc">260320</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260424231520.1</recordChangeDate>
+    <recordIdentifier>in00024566927</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Hill Top House, Harper's Ferry, W. VA</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Postcards-1900-1910.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1907</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : photomechanical print ; sheet 9 x 14 cm (postcard format)</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title from item.</note>
+  <note>Numbers printed on card: 104.</note>
+  <note>Copyright by: W.E. Dittmeyer.</note>
+  <note>Copyright no.: F 57863.</note>
+  <subject authority="lctgm">
+    <topic>Hotels</topic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>West Virginia</state>
+      <city>Harpers Ferry</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">PCRD 1 - West Virginia - Harper's Ferry, no. 52</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, front" usage="primary display">https://hdl.loc.gov/loc.pnp/pcrd.1a14946</url>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, back">https://hdl.loc.gov/loc.pnp/pcrd.2a14946</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Postcard filing series (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 2023630087</identifier>
+  </relatedItem>
+  <identifier type="lccn">2025676941</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-1a14946 DLC</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-2a14946 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260423000424.6</recordChangeDate>
+    <recordIdentifier>in00024558172</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Harper's Ferry, W. Virginia, Hill Top House</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Postcards-1900-1910.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1906</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : photomechanical print ; sheet 9 x 14 cm (postcard format)</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title from item.</note>
+  <note>Associated names: The Albertype Co.</note>
+  <note>Copyright by: W.E. Dittmeyer.</note>
+  <note>Copyright no.: F 45645.</note>
+  <note type="acquisition">43025.</note>
+  <subject authority="lctgm">
+    <topic>Hotels</topic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>West Virginia</state>
+      <city>Harpers Ferry</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">PCRD 1 - West Virginia - Harper's Ferry, no. 55</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, front" usage="primary display">https://hdl.loc.gov/loc.pnp/pcrd.1a14949</url>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, back">https://hdl.loc.gov/loc.pnp/pcrd.2a14949</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Postcard filing series (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 2023630087</identifier>
+  </relatedItem>
+  <identifier type="lccn">2025676944</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-1a14949 DLC</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-2a14949 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260423000421.8</recordChangeDate>
+    <recordIdentifier>in00024557791</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>The Harper's Ferry insurrection. The U.S. Marines storming the engine house. The insurgents firing through holes in the door]</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1859</dateIssued>
+    <issuance>monographic</issuance>
+    <dateIssued>1859 October 29</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : wood engraving.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>This record contains unverified, old data from caption card.</note>
+  <note>On caption card: wood engraving in Frank Leslie's Illustrated Newspaper, Oct. 29, 1859.</note>
+  <classification authority="lcc">No call number recorded on caption card [item]</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from b&amp;w film copy neg." usage="primary display">http://hdl.loc.gov/loc.pnp/cph.3a15865</url>
+  </location>
+  <identifier type="lccn">2021791706</identifier>
+  <identifier type="stock number">LC-USZ62-13576 DLC</identifier>
+  <identifier type="hdl">hdl:loc.pnp/cph.3a15865</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">211222</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607112008.3</recordChangeDate>
+    <recordIdentifier>22359235</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>View of Harper's Ferry and Hill Top House from C. &amp; O. Canal, Harper's Ferry, W. VA</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <genre authority="marcgt">graphic</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="gmgpc">Postcards-1900-1910.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xxu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <dateIssued>1907</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">nonprojected graphic</form>
+    <form authority="marcsmd">print</form>
+    <form authority="gmd">graphic</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">sheet</form>
+    <extent>1 print : photomechanical print ; sheet 9 x 14 cm (postcard format)</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">No known restrictions on publication.</accessCondition>
+  <note>Title from item.</note>
+  <note>Numbers printed on card: A 49169; 131.</note>
+  <note>Copyright by: W.E. Dittmeyer.</note>
+  <note>Copyright no.: F 57845.</note>
+  <subject authority="lctgm">
+    <topic>Hotels</topic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <subject authority="lctgm">
+    <topic>Rivers</topic>
+    <temporal>1900-1910</temporal>
+  </subject>
+  <subject>
+    <hierarchicalGeographic authority="local">
+      <country>United States</country>
+      <state>West Virginia</state>
+      <city>Harpers Ferry</city>
+    </hierarchicalGeographic>
+  </subject>
+  <classification authority="lcc">PCRD 1 - West Virginia - Harper's Ferry, no. 26</classification>
+  <location>
+    <physicalLocation>Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA</physicalLocation>
+    <physicalLocation xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.loc.gov/loc.pnp/pp.print">https://hdl.loc.gov/loc.pnp/pp.print</physicalLocation>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, front" usage="primary display">https://hdl.loc.gov/loc.pnp/pcrd.1a14920</url>
+  </location>
+  <location>
+    <url displayLabel="digital file from original, back">https://hdl.loc.gov/loc.pnp/pcrd.2a14920</url>
+  </location>
+  <relatedItem type="host">
+    <titleInfo>
+      <title>Postcard filing series (Library of Congress)</title>
+    </titleInfo>
+    <identifier type="local">(DLC) 2023630087</identifier>
+  </relatedItem>
+  <identifier type="lccn">2025676915</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-1a14920 DLC</identifier>
+  <identifier type="stock number">LC-DIG-pcrd-2a14920 DLC</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrmg</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260423000418.4</recordChangeDate>
+    <recordIdentifier>in00024557319</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Martha A. Harper. February 2, 1905. -- Committed to the Committee of the Whole House and ordered to be printed</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Cited as:">
+    <title>H. Rept. 58-4155</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United States</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House.</namePart>
+    <namePart>Committee on Pensions.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Wiley, Ariosto Appling</namePart>
+    <namePart type="date">1848-1908</namePart>
+    <affiliation>Democrat (AL)</affiliation>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Government Publishing Office,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">distributor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="marcgt">Government publication.</genre>
+  <genre authority="lcgft">Legislative materials.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1905</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Washington, D.C.]:</placeTerm>
+    </place>
+    <agent>
+      <namePart>U.S. Government Printing Office,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1905.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (1 page).</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Harper, George W. S.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Harper, Martha A.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Claims</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Legislative amendments</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Military pensions</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Survivors benefits</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>War of 1812</temporal>
+  </subject>
+  <classification authority="lcc">KF12</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.law/llserialsetce.04762_0a_00-310-4155-0000</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>United States congressional serial set</title>
+      <partNumber>serial no. 4762-a</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2024864034</identifier>
+  <identifier type="oclc">1064098330</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">WYU</recordContentSource>
+    <recordCreationDate encoding="marc">250117</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260203191626.8</recordChangeDate>
+    <recordIdentifier>in00024436956</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Avin W. Harper. January 26, 1904. -- Committed to the Committee of the Whole House and ordered to be printed</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Cited as:">
+    <title>H. Rept. 58-521</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United States</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House.</namePart>
+    <namePart>Committee on War Claims.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Haugen, Gilbert Nelson</namePart>
+    <namePart type="date">1859-1933</namePart>
+    <affiliation>Republican (IA)</affiliation>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Government Publishing Office,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">distributor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="marcgt">Government publication.</genre>
+  <genre authority="lcgft">Legislative materials.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1904</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Washington, D.C.]:</placeTerm>
+    </place>
+    <agent>
+      <namePart>U.S. Government Printing Office,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1904.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (1 page).</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Claims</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Horses</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Judicial opinions</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Legislative amendments</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Requisitions, Military</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>Civil War, 1861-1865</temporal>
+  </subject>
+  <classification authority="lcc">KF12</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.law/llserialsetce.04578_00_00-137-0521-0000</url>
+  </location>
+  <identifier type="lccn">2024778310</identifier>
+  <identifier type="oclc">1065088879</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">WYU</recordContentSource>
+    <recordCreationDate encoding="marc">240716</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607132730.1</recordChangeDate>
+    <recordIdentifier>24057283</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>A.W. Harper. February 16, 1894. -- Committed to the Committee of the Whole House and ordered to be printed</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Cited as:">
+    <title>H. Rept. 53-449</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United States</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House.</namePart>
+    <namePart>Committee on War Claims.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Stone, William Johnson</namePart>
+    <namePart type="date">1841-1923</namePart>
+    <affiliation>Democrat (KY)</affiliation>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Government Publishing Office,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">distributor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="marcgt">Government publication.</genre>
+  <genre authority="marcgt">Legislative report - private bills.</genre>
+  <genre authority="lcgft">Legislative materials.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1894</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Washington, D.C.]:</placeTerm>
+    </place>
+    <agent>
+      <namePart>U.S. Government Printing Office,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1894.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (2 pages).</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Burton, William.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Carter, C. L.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Hardin, Timothy.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Harper, A. W.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Hocked, Tilman.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Lane, J. P.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Willoughby, Sarah.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Claims</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Malicious mischief</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Vandalism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Railroad construction workers</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Requisitions, Military</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>War damage compensation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Kentucky</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>Civil War, 1861-1865</temporal>
+  </subject>
+  <classification authority="lcc">KF12</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.law/llserialsetce.03269_00_00-275-0449-0000</url>
+  </location>
+  <identifier type="lccn">2024851809</identifier>
+  <identifier type="oclc">1065831392</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">WYU</recordContentSource>
+    <recordCreationDate encoding="marc">250117</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607133243.6</recordChangeDate>
+    <recordIdentifier>24114914</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>A.W. Harper. August 17, 1888. -- Committed to the Committee of the Whole House and ordered to be printed</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Cited as:">
+    <title>H. Rept. 50-3280</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United States</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House.</namePart>
+    <namePart>Committee on War Claims.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Stone, William Johnson</namePart>
+    <namePart type="date">1841-1923</namePart>
+    <affiliation>Democrat (KY)</affiliation>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Government Publishing Office,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">distributor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="marcgt">Government publication.</genre>
+  <genre authority="lcgft">Legislative materials.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1888</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Washington, D.C.]:</placeTerm>
+    </place>
+    <agent>
+      <namePart>U.S. Government Printing Office,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1888.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (2 pages).</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Claims</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Malicious mischief</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Vandalism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Railroad construction workers</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Requisitions, Military</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>Civil War, 1861-1865</temporal>
+  </subject>
+  <classification authority="lcc">KF12</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.law/llserialsetce.02607_00_00-081-3280-0000</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>United States congressional serial set</title>
+      <partNumber>serial no. 2607</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025879055</identifier>
+  <identifier type="oclc">1062823906</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">WYU</recordContentSource>
+    <recordCreationDate encoding="marc">260501</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260508224100.4</recordChangeDate>
+    <recordIdentifier>in00024602476</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>A.W. Harper. March 24, 1890. -- Committed to the Committee of the Whole House and ordered to be printed</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Cited as:">
+    <title>H. Rept. 51-1016</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United States</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House.</namePart>
+    <namePart>Committee on War Claims.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Stone, William Johnson</namePart>
+    <namePart type="date">1841-1923</namePart>
+    <affiliation>Democrat (KY)</affiliation>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Government Publishing Office,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">distributor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="marcgt">Government publication.</genre>
+  <genre authority="lcgft">Legislative materials.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1890</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Washington, D.C.]:</placeTerm>
+    </place>
+    <agent>
+      <namePart>U.S. Government Printing Office,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1890.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (2 pages).</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Claims</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Malicious mischief</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Vandalism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Construction, Military</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Railroad construction workers</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Requisitions, Military</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>War damage compensation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>Civil War, 1861-1865</temporal>
+  </subject>
+  <classification authority="lcc">KF12</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.law/llserialsetce.02809_00_00-359-1016-0000</url>
+  </location>
+  <identifier type="lccn">2024848158</identifier>
+  <identifier type="oclc">1065016666</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">WYU</recordContentSource>
+    <recordCreationDate encoding="marc">250117</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607133147.3</recordChangeDate>
+    <recordIdentifier>24105145</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>James A. Harper. January 23, 1905. -- Committed to the Committee of the Whole House and ordered to be printed</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Cited as:">
+    <title>H. Rept. 58-3845</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United States</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House.</namePart>
+    <namePart>Committee on Invalid Pensions.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Holliday, Elias Selah</namePart>
+    <namePart type="date">1842-1936</namePart>
+    <affiliation>Republican (IN)</affiliation>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Government Publishing Office,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">distributor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="marcgt">Government publication.</genre>
+  <genre authority="lcgft">Legislative materials.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1905</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Washington, D.C.]:</placeTerm>
+    </place>
+    <agent>
+      <namePart>U.S. Government Printing Office,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1905.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (2 pages).</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Harper, James A.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Claims</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Military pensions</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Disabled veterans</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>Civil War, 1861-1865</temporal>
+  </subject>
+  <classification authority="lcc">KF12</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.law/llserialsetce.04762_0a_00-071-3845-0000</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>United States congressional serial set</title>
+      <partNumber>serial no. 4762-a</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2024863795</identifier>
+  <identifier type="oclc">1062831606</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">WYU</recordContentSource>
+    <recordCreationDate encoding="marc">250117</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260203191429.4</recordChangeDate>
+    <recordIdentifier>in00024436597</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Samuel D. Harper. July 10, 1890. -- Committed to the Committee of the Whole House and ordered to be printed</title>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Cited as:">
+    <title>H. Rept. 51-2659</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United States</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House.</namePart>
+    <namePart>Committee on Military Affairs.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Carey, Joseph Maull</namePart>
+    <namePart type="date">1845-1924</namePart>
+    <affiliation>Republican (WY)</affiliation>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Government Publishing Office,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">distributor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="marcgt">Government publication.</genre>
+  <genre authority="lcgft">Legislative materials.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1890</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Washington, D.C.]:</placeTerm>
+    </place>
+    <agent>
+      <namePart>U.S. Government Printing Office,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1890.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (7 pages).</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Claims</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Desertion, Military</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Desertion, Naval</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Military pensions</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>History</topic>
+    <temporal>Civil War, 1861-1865</temporal>
+  </subject>
+  <classification authority="lcc">KF12</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">https://hdl.loc.gov/loc.law/llserialsetce.02814_00_00-215-2659-0000</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>United States congressional serial set</title>
+      <partNumber>serial no. 2814</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2025880839</identifier>
+  <identifier type="oclc">1064023454</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">WYU</recordContentSource>
+    <recordCreationDate encoding="marc">260324</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260508231051.1</recordChangeDate>
+    <recordIdentifier>in00024604320</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mrs. Caliper's house</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cooke, Muriel.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Cooke, Sherman,</namePart>
+    <role>
+      <roleTerm type="text">illus</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">N[ew] Y[ork]</placeTerm>
+    </place>
+    <agent>
+      <namePart>A.A. Knopf</namePart>
+    </agent>
+    <dateIssued>1943</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[63] p. col. illus. 24 x 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">story by Muriel Cooke and the Headley Harpers; pictures by Sherman Cooke.</note>
+  <note>"First edition."</note>
+  <classification authority="lcc">PZ7.C77475 Mi</classification>
+  <identifier type="lccn">43015174</identifier>
+  <identifier type="oclc">1892458</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">751211</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608003330.0</recordChangeDate>
+    <recordIdentifier>6923227</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Speech of R.G. Harper, Esqr., in the House of Representatives, Monday, the 29th day of May, 1797</title>
+    <subTitle>relative to the unjust, cruel, insolent and perfidious conduct of France towards the United States</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative" displayLabel="Half title:">
+    <title>Mr. Harper's speech, May 29, 1797</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Harper, Robert Goodloe,</namePart>
+    <namePart type="date">1765-1825</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>American Imprint Collection (Library of Congress)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Miscellaneous Pamphlet Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2011026363">Speeches.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1798</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Philadelphia</placeTerm>
+    </place>
+    <agent>
+      <namePart>Published by William Cobbett ...</namePart>
+    </agent>
+    <dateIssued>March, 1798</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>44 p. ; 21 cm. (8vo)</extent>
+  </physicalDescription>
+  <note>Signatures: [A]&#x2074; B-E&#x2074; F&#xB2;.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-fr---</geographicCode>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Foreign relations</topic>
+    <geographic>France</geographic>
+    <genre>Speeches in Congress</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>France</geographic>
+    <topic>Foreign relations</topic>
+    <geographic>United States</geographic>
+    <genre>Speeches in Congress</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Foreign relations</topic>
+    <temporal>1797-1801</temporal>
+    <genre>Speeches in Congress</genre>
+  </subject>
+  <classification authority="lcc">E323 .H329</classification>
+  <relatedItem type="isReferencedBy">
+    <titleInfo>
+      <title>Evans</title>
+    </titleInfo>
+    <part>
+      <detail type="part">
+        <number>33844</number>
+      </detail>
+    </part>
+  </relatedItem>
+  <identifier type="lccn">18018256</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrb</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830608</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608032006.7</recordChangeDate>
+    <recordIdentifier>8716514</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Speech of the Hon. Robert G. Harper</title>
+    <subTitle>in the House of Representatives, of the United States on the reduction of the army</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Harper, Robert Goodloe,</namePart>
+    <namePart type="date">1765-1825</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>American Imprint Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Philadelphia</placeTerm>
+    </place>
+    <agent>
+      <namePart>Printed at the office of "The True American,"</namePart>
+    </agent>
+    <dateIssued>1800</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>44 p. ; 18 cm. (12mo)</extent>
+  </physicalDescription>
+  <note>Signatures: [A]&#x2076; B-C&#x2076; D&#x2076;(-D5,6).</note>
+  <note>LC copy has ms. note on t.p.: Harper was an able man and intended to be honest, but was so much warped by his political prejudices as a federalist, that no reliance can be placed on him for facts. DLC</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Army.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Politics and government</topic>
+    <temporal>1797-1801</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Foreign relations</topic>
+    <temporal>1797-1801</temporal>
+  </subject>
+  <classification authority="lcc">E323 .H33</classification>
+  <relatedItem type="isReferencedBy">
+    <titleInfo>
+      <title>Evans</title>
+    </titleInfo>
+    <part>
+      <detail type="part">
+        <number>37579</number>
+      </detail>
+    </part>
+  </relatedItem>
+  <identifier type="lccn">09006147</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>dcrb</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">000818</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606183225.9</recordChangeDate>
+    <recordIdentifier>12148356</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mr. Harper's motion</title>
+    <subTitle>31st December 1795. Committed to a committee of the Whole House, on Monday next</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Documents of the First Fourteen Congresses Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1796</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Philadelphia</placeTerm>
+    </place>
+    <agent>
+      <namePart>Printed by Francis Childs</namePart>
+    </agent>
+    <dateIssued>1796]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <note>[Negative photostat]. DLC</note>
+  <classification authority="lcc">4 H 1 R 13.2</classification>
+  <relatedItem type="isReferencedBy">
+    <titleInfo>
+      <title>Evans</title>
+    </titleInfo>
+    <part>
+      <detail type="part">
+        <number>31359</number>
+      </detail>
+    </part>
+  </relatedItem>
+  <identifier type="lccn">2021776043</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220513</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607113408.4</recordChangeDate>
+    <recordIdentifier>22545905</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mr. Harper's motion</title>
+    <subTitle>9th February 1797, committed to a committee of the whole House, on Monday next. Published by order of the House of Representatives</subTitle>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Documents of the First Fourteen Congresses Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1797</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Philadelphia</placeTerm>
+    </place>
+    <agent>
+      <namePart>Printed by William Ross</namePart>
+    </agent>
+    <dateIssued>1797]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>4 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">4 H 2 D 28</classification>
+  <identifier type="lccn">2021776100</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220518</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607113430.4</recordChangeDate>
+    <recordIdentifier>22551761</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mr. Harper's motion.  5th June, 1798, ordered to lie on the table</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>United States.</namePart>
+    <namePart>Congress.</namePart>
+    <namePart>House</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Documents of the First Fourteen Congresses Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1798</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Philadelphia</placeTerm>
+    </place>
+    <agent>
+      <namePart>Printed by William Ross</namePart>
+    </agent>
+    <dateIssued>1798]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>2 l., ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">(Published by order of the House of Representatives.)</note>
+  <note>A motion to raise, arm and equip an army of ten thousand men.</note>
+  <classification authority="lcc">5 H 2 D 45.1</classification>
+  <identifier type="lccn">2021776869</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220523</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607113509.0</recordChangeDate>
+    <recordIdentifier>22559869</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="The Harper House"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

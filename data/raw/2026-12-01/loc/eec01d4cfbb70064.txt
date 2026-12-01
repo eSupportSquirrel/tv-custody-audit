@@ -1,0 +1,1523 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>19</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Raised by wolves</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Goldberg, Jim,</namePart>
+    <namePart type="date">1953-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Brookman, Philip.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Corcoran Gallery of Art.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Museum fu&#x308;r Gestaltung Zu&#x308;rich.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Addison Gallery of American Art.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Zurich</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Scalo</namePart>
+    </agent>
+    <dateIssued>1995</dateIssued>
+    <edition>1st Scalo ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>315 p. : ports. (some col.) ; 31 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Jim Goldberg in collaboration with Philip Brookman.</note>
+  <note>"Raised by wolves: photographs and documents of run[a]ways by Jim Goldberg is organized by the Corcoran Gallery of Art and the Addison Gallery of American Art, in collaboration with the Zurich Museum of Design, and is curated by Philip Brookman, curator of photography and media arts, the Corcoran Gallery of Art, and Jock Reynolds, director, Addison Gallery of American Art."</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ca</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Runaway teenagers</topic>
+    <geographic>California</geographic>
+    <geographic>San Francisco</geographic>
+    <topic>Pictorial works</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Homeless youth</topic>
+    <geographic>California</geographic>
+    <geographic>Los Angeles</geographic>
+    <topic>Pictorial works</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Runaway teenagers</topic>
+    <geographic>California</geographic>
+    <geographic>San Francisco</geographic>
+    <topic>Interviews</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Runaway teenagers</topic>
+    <geographic>California</geographic>
+    <geographic>Los Angeles</geographic>
+    <topic>Interviews</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Homeless youth</topic>
+    <geographic>California</geographic>
+    <geographic>San Francisco</geographic>
+    <topic>Interviews</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Homeless youth</topic>
+    <geographic>California</geographic>
+    <geographic>Los Angeles</geographic>
+    <topic>Interviews</topic>
+  </subject>
+  <classification authority="lcc">HV1437.S35 G65 1995</classification>
+  <identifier type="isbn">1881616509 :</identifier>
+  <identifier type="isbn">9781881616504</identifier>
+  <identifier type="lccn">97171477</identifier>
+  <identifier type="oclc">33401730</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">MBT</recordContentSource>
+    <recordCreationDate encoding="marc">970711</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607144327.5</recordChangeDate>
+    <recordIdentifier>3080016</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Raised by wolves</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Young, James,</namePart>
+    <namePart type="date">1949-</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">audio producer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">composer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">lyricist</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>James Young Group (Musical group),</namePart>
+    <role>
+      <roleTerm type="text">performer</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Chassanoff/Elozua Amazing Grace Collection.</namePart>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <genre authority="lcgft">Rock music.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1995</dateIssued>
+    <copyrightDate encoding="marc">1995</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Chicago, Illinois :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Whitehouse-Absolute Records,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[1995]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Type of recording">digital</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Recording medium">optical</form>
+  </physicalDescription>
+  <tableOfContents type="Contents">Faith, love, and hope / Donnie Vie, Chip Z'Nuff (359) -- Don't get mad / Michael Baran, Peter Spero (4:30) -- Into the fire / James Young, Michael Baran, Ken Harck (6:56) -- Heart's not the same / Kit Hain, Tina Shafer (5:17) -- Amazing grace /Donnie Vie, Chip Z'Nuff (2:59) -- Love (and love alone) / Glen Burtnik, Bob Burger (5:18) -- Let's do it everywhere / Michael Baran (3:37) -- Heaven in your heart / Glen Burtnik, Mary Lee Kortes (5:07) -- City of Holy Faith / James Young, Ken Harck, Hank Horton, Lou DePasque (5:37).</tableOfContents>
+  <note type="statement of responsibility">James Young Group.</note>
+  <note>Title from disc label.</note>
+  <note>Lyrics on container insert.</note>
+  <note>Gift of Allan Chassanoff and Raymon Elozua. DLC</note>
+  <note type="creation/production credits">Produced by James Young.</note>
+  <note type="performers">James Young Group (James "JY" Young, Michael Baran, vocals, electric and acoustic guitars ; Lou d' Pasqua, vocals, acoustic guitar, keyboards ; Hank Horton, vocals, fretted and unfretted basses, percussion ; Ken Harck, vocals, drums, percussion).</note>
+  <note type="venue">Recorded DR. CAW Recording, Northbrook, Illinois the Digital Deli, Lake Zurich, Illinois.</note>
+  <subject authority="lcsh">
+    <topic>Rock music</topic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <classification authority="lcc">SDB 35259</classification>
+  <identifier type="lccn">2006656038</identifier>
+  <identifier type="issue number">Whitehouse no. 5 Whitehouse-Absolute Records</identifier>
+  <identifier type="oclc">84664567</identifier>
+  <identifier type="upc">035651000529</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">061101</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260828201106.5</recordChangeDate>
+    <recordIdentifier>14619157</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Raised by wolves</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Cook, Robert.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Duncan, Jenepher.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Bullen, Clotilde.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Harpley, Melissa.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Art Gallery of Western Australia.</namePart>
+  </name>
+  <name type="conference">
+    <namePart>UWA Perth International Arts Festival (2007)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">catalog</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">at</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Perth, W.A</placeTerm>
+    </place>
+    <agent>
+      <namePart>Art Gallery of Western Australia</namePart>
+    </agent>
+    <dateIssued>2007</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>88 p. : col. ill. ; 27 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[Curators: Robert Cook, Jenepher Duncan, Clotilde Bullen, Melissa Harpley].</note>
+  <note>"Published on the occasion of the exhibition 'Raised by Wolves', the UWA Perth International Arts Festival 2007, Art Gallery of Western Australia." - Final page.</note>
+  <subject>
+    <geographicCode authority="marcgac">u-at---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Families in art</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>21st century</temporal>
+    <genre>Exhibitions</genre>
+  </subject>
+  <classification authority="lcc">N8217.F27 R35 2007</classification>
+  <classification authority="ddc" edition="22">779.2</classification>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/toc/fy0903/2008431925.html</url>
+  </location>
+  <identifier type="isbn">9780980326604</identifier>
+  <identifier type="lccn">2008431925</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">CAM</recordContentSource>
+    <recordCreationDate encoding="marc">081020</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607025628.7</recordChangeDate>
+    <recordIdentifier>15490873</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Raised by wolves</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/n78086409">
+    <namePart>Patterson, James,</namePart>
+    <namePart type="date">1947-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n78086409</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2014016545">
+    <namePart>Raymond, Emily,</namePart>
+    <namePart type="date">1972-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2014016545</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026571">Thrillers (Fiction)</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026469">Paranormal fiction</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2015026020">Novels</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026571">Thrillers (Fiction)</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026469">Paranormal fiction</genre>
+  <genre authority="fast" valueURI="http://id.worldcat.org/fast/1423787">Fiction</genre>
+  <genre authority="fast" valueURI="http://id.worldcat.org/fast/1726755">Thrillers (Fiction)</genre>
+  <genre authority="fast" valueURI="http://id.worldcat.org/fast/1921727">Paranormal fiction</genre>
+  <genre authority="gsafd">Paranormal fiction</genre>
+  <genre authority="gsafd">Thrillers (Fiction)</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <copyrightDate encoding="marc">2024</copyrightDate>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown and Company,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2024.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>345 pages 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Two teens appear out of nowhere, ransacking a small-town grocery and attacking the police officers who come to investigate. Their clothes are torn and filthy, their hands and bare feet callused, they have fangs. They're sister and brother, alone against the world. Where did they come from? Raised by wolves, they say. Kai and Holo are taken in by the police chief and his wife, and begin adjusting to life in a small town, attending school and going on dates. But humans, they find, are the most vicious animals. And the mystery of their upbringing brings dark and powerful forces to Kokanee Creek, tearing the town apart and threatening the lives of everyone they love"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">James Patterson and Emily Raymond.</note>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85017225">
+    <topic>Siblings</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85047813">
+    <topic>Feral children</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85147257">
+    <topic>Wolves</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85062839">
+    <topic>Human behavior</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh2007006229">
+    <topic>Small cities</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Fr&#xE8;res et s&#x153;urs</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Enfants sauvages</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Loups</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Petites villes</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Comportement humain</topic>
+    <genre>Romans, nouvelles, etc</genre>
+  </subject>
+  <subject authority="fast">
+    <topic>Siblings</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Feral children</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Wolves</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Human behavior</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Small cities</topic>
+  </subject>
+  <classification authority="lcc">PS3566.A822 R35 2024</classification>
+  <identifier type="isbn">9781538767030</identifier>
+  <identifier type="isbn">1538767031</identifier>
+  <identifier type="isbn" invalid="yes">9781538767016</identifier>
+  <identifier type="isbn" invalid="yes">1538767015</identifier>
+  <identifier type="lccn">2024935721</identifier>
+  <identifier type="oclc">on1463310641</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">IG#</recordContentSource>
+    <recordCreationDate encoding="marc">240401</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260925191530.1</recordChangeDate>
+    <recordIdentifier source="DLC">23626685</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Raised by wolves</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Linden, Colin.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">tnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2000</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Nashville, TN</placeTerm>
+    </place>
+    <agent>
+      <namePart>Compass Records</namePart>
+    </agent>
+    <dateIssued>[2000], p1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form authority="gmd">sound recording</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 sound disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Too late to holler -- Love's like rain -- Anything, anytime, anywhere -- Raging river -- (Easy rider) -- He wasn't fooling -- Before the blues -- Love everyone -- George Chuvalo -- Holy fire -- Ten years -- Ride with me -- Twister -- Do remember me.</tableOfContents>
+  <note type="statement of responsibility">Colin Linden.</note>
+  <note>Compact disc.</note>
+  <note>Lyrics on insert.</note>
+  <note type="performers">Colin Linden, vocals, guitar ; with assisting musicians.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Blues (Music)</topic>
+    <temporal>1991-2000</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Gospel music</topic>
+  </subject>
+  <classification authority="lcc">SDC 07096</classification>
+  <identifier type="lccn">2011623487</identifier>
+  <identifier type="issue number">7 4284 2 Compass Records</identifier>
+  <identifier type="oclc">45155666</identifier>
+  <identifier type="upc">766397428420</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">IMD</recordContentSource>
+    <recordCreationDate encoding="marc">110923</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607044315.4</recordChangeDate>
+    <recordIdentifier>16974832</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Raised by wolves</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Barnes, Jennifer Lynn,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Egmont USA</namePart>
+    </agent>
+    <dateIssued>2010</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>418 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">A girl raised by werewolves must face the horrors of her past to uncover the dark secrets that the pack has worked so hard to hide.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Jennifer Lynn Barnes.</note>
+  <subject authority="lcshac">
+    <topic>Werewolves</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.B26225 Rai 2010</classification>
+  <classification authority="ddc" edition="22">[Fic]</classification>
+  <identifier type="isbn">9781606840597</identifier>
+  <identifier type="isbn">9781606840887</identifier>
+  <identifier type="lccn">2009041157</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">091026</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260707173929.6</recordChangeDate>
+    <recordIdentifier>15961251</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Steve, raised by wolves</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Chapman, Jared,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">illustrator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown and Company,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">Boston :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown and Company,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2015.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 volume (unpaged) : color illustrations ; 23 x 29 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">When Steve, who was raised by wolves, goes to school for the first time, he must find a balance between getting along with others and being himself.</abstract>
+  <targetAudience authority="marctarget">preschool</targetAudience>
+  <note type="statement of responsibility">by Jared Chapman.</note>
+  <subject authority="lcshac">
+    <topic>First day of school</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Schools</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Behavior</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Wolves</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Individuality</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.C3678 Ste 2015</classification>
+  <classification authority="ddc" edition="23">[E]</classification>
+  <identifier type="isbn">9780316253901</identifier>
+  <identifier type="lccn">2014025216</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140722</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607061409.5</recordChangeDate>
+    <recordIdentifier>18236846</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Raised by wolves</title>
+    <subTitle>poems and conversations</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Amang,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Bradbury, Steve,</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Translations.</genre>
+  <genre authority="lcgft">Poetry.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">txu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Dallas, Texas :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Phoneme Media, Deep Vellum,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2020]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">chi</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">chi</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>204 pages : illustrations ; 22 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Amang ; translated by Steve Bradbury.</note>
+  <note type="language">Includes the original Chinese text and English translation.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-ch---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Amang</namePart>
+    </name>
+    <genre>Translations into English</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Chinese poetry</topic>
+    <geographic>Taiwan</geographic>
+    <genre>Translations into English</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00857672">
+    <topic>Chinese poetry</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01207854">
+    <geographic>Taiwan</geographic>
+  </subject>
+  <classification authority="lcc">PL2833.M35 A2 2020</classification>
+  <classification authority="ddc" edition="23/eng/20240807">895.11/52</classification>
+  <identifier type="isbn">1944700919</identifier>
+  <identifier type="isbn">9781944700911</identifier>
+  <identifier type="lccn">2020940567</identifier>
+  <identifier type="oclc">1080275578</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">200615</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607101946.6</recordChangeDate>
+    <recordIdentifier>21564894</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Abandoned by wolves, raised by flowers</title>
+    <subTitle>poetry</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Martins, Nuno M.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cv</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1999</dateIssued>
+    <copyrightDate encoding="marc">1998</copyrightDate>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Cape Verde</placeTerm>
+    </place>
+    <agent>
+      <namePart>s.n.]</namePart>
+    </agent>
+    <dateIssued>1999, c1998</dateIssued>
+    <edition>1. ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">por</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">por</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>289 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Nuno M. Martins ; [traduc&#x327;a&#x303;o: Anto&#x301;nio Firmino, Nuno M. Martins].</note>
+  <note>"Patrocinadores: Shell Cabo Verde, s.a.r.l. ... [et al.]"--T.p. verso.</note>
+  <note type="language">Text in English translation with original Portuguese on facing pages.</note>
+  <classification authority="lcc">PQ9942.9.M36 A63 1999</classification>
+  <identifier type="lccn">2001427782</identifier>
+  <identifier type="oclc">48133713</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">ZCU</recordContentSource>
+    <recordCreationDate encoding="marc">020109</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606191804.0</recordChangeDate>
+    <recordIdentifier>12639342</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>St. Lucy's home for girls raised by wolves</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Saint Lucy's home for girls raised by wolves</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Russell, Karen,</namePart>
+    <namePart type="date">1981-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Knopf</namePart>
+    </agent>
+    <dateIssued>2006</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>246 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Ava wrestles the alligator -- Haunting Olivia -- Z.Z.'s sleep-away camp for disordered dreamers -- The star-gazer's log of summer-time crime -- from Children's reminiscences of the westward migration -- Lady Yeti and the palace of artificial snows -- The city of shells -- Out to sea -- Accident brief, occurrence # 00/442 -- St. Lucy's home for girls raised by wolves.</tableOfContents>
+  <note type="statement of responsibility">by Karen Russell.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-fl</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Everglades (Fla.)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3618.U755 S7 2006</classification>
+  <classification authority="ddc" edition="22">813/.6</classification>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0662/2006045156-b.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0662/2006045156-d.html</url>
+  </location>
+  <location>
+    <url displayLabel="Sample text" usage="primary display">http://www.loc.gov/catdir/enhancements/fy0665/2006045156-s.html</url>
+  </location>
+  <identifier type="isbn">0307263983</identifier>
+  <identifier type="isbn">9780307263988</identifier>
+  <identifier type="lccn">2006045156</identifier>
+  <identifier type="oclc">65644807</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0662/2006045156-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0662/2006045156-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">060327</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607012448.8</recordChangeDate>
+    <recordIdentifier>14317840</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Taken by storm</title>
+    <subTitle>a Raised by wolves novel</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Barnes, Jennifer Lynn,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Egmont USA</namePart>
+    </agent>
+    <dateIssued>2012</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>314 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Alpha Bryn's humanity becomes a bigger problem as she takes her place in the werewolf Senate and tries to address a new threat to the pack.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">Jennifer Lynn Barnes.</note>
+  <subject authority="lcshac">
+    <topic>Werewolves</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PZ7.B26225 Tak 2012</classification>
+  <classification authority="ddc" edition="23">[Fic]</classification>
+  <identifier type="isbn">9781606843192</identifier>
+  <identifier type="isbn">9781606843208</identifier>
+  <identifier type="lccn">2011027155</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">110914</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260707174007.2</recordChangeDate>
+    <recordIdentifier>16961618</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Raised by wolves</title>
+    <subTitle>fifty poets on fifty poems : a Graywolf anthology</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Gime&#x301;nez Smith, Carmen,</namePart>
+    <namePart type="date">1971-</namePart>
+    <role>
+      <roleTerm type="text">writer of introduction</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Graywolf Press,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Graywolf Press,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="aat">poetry.</genre>
+  <genre authority="lcgft">Poetry.</genre>
+  <genre authority="lcgft">Essays.</genre>
+  <genre authority="rvmgf">Poe&#x301;sie.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <copyrightDate encoding="marc">2024</copyrightDate>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Minneapolis, Minnesota :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Graywolf Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2024]</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">chi</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">swe</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xv, 150 pages ; 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Raised by Wolves is a unique and vibrant gathering of poems from Graywolf Press's fifty years. The anthology is conceived as a community document: fifty Graywolf poets have selected fifty poems by Graywolf poets, offering insightful prose reflections on their selections. What arises is a choral arrangement of voices and lineages across decades, languages, styles, and divergences, inspiring a shared vision for the future. Included here are established and emerging poets, international poets and poets in translation, and many of the most significant poets of our time. There are extraordinary pairings: Tracy K. Smith on Linda Gregg; Vijay Seshadri on Tomas Transtro&#x308;mer, translated by Robert Bly; Natalie Diaz on Mary Szybist; Diane Seuss on D. A. Powell; Elizabeth Alexander on Christopher Gilbert; Ilya Kaminsky on Ve&#x301;nus Khoury-Ghata, translated by Marilyn Hacker; Mai Der Vang on Larry Levis; Layli Long Soldier on Solmaz Sharif; Solmaz Sharif on Claudia Rankine. In these poets' championing of others, fascinating threads emerge: Stephanie Burt writes on Monica Youn, who selects Harryette Mullen, who writes on Liu Xiaobo, translated by Jeffrey Yang, who chooses Fanny Howe, who writes on Carl Phillips, who selects Danez Smith, who chooses Donika Kelly, who writes on Natasha Trethewey. With an introduction by Graywolf publisher Carmen Gime&#x301;nez, Raised by Wolves is an echoing outward of poetry's possibilities.</abstract>
+  <tableOfContents type="Contents">Introduction / by Carmen Gime&#x301;nez -- The miracle / by Kaveh Akbar ; selected by Leah Naomi Green -- Stray / by Elizabeth Alexander ; selected by Claire Schwartz -- No more / by Mary Jo Bang ; selected by Nick Flynn -- Accursed questions, iv / by Catherine Barnett ; selected by Saskia Hamilton -- Ceremonial / by Eduardo C. Corral ; selected by D.A. Powell -- Manhattan is a Lenape word / by Natalie Diaz ; selected by Sally Wen Mao -- Because there's still a sky, Junebug / by Tarfia Faizullah ; selected by Threa Almontaser -- Saint Augustine / by Nick Flynn ; selected by Fred Marchant -- Trace, in unison / by Tess Gallagher ; selected by Katie Ford -- Now / by Christopher Gilbert ; selected by Elizabeth Alexander -- Interrogations at noon / by Dana Gioia ; selected by Roy G. Guzma&#x301;n -- Too bright to see / by Linda Gregg ; selected by Tracy K. Smith -- Winter news / by John Haines ; selected by Dana Gioia -- Faring / by Saskia Hamilton ; selected by Claudia Rankine -- The crowds cheered as Gloom galloped away / by Matthea Harvey ; selected by Mary Jo Bang -- Primrose for X / by Fanny Howe ; selected by Jeffrey Yang -- To live / by Ilya Kaminsky ; selected by Catherine Barnett -- The moon rose over the bay. I had a lot of feelings. / by Donika Kelly ; selected by Danez Smith -- Inpatient / by Jane Kenyon ; selected by Tess Gallagher -- In those days, I know now, words declaimed the wind / by Ve&#x301;nus Khoury-Ghata ; translated from the French by Marilyn Hacker ; selected by Ilya Kaminsky -- New Year's Eve at the Santa Fe Hotel, Fresno, California / by Larry Levis ; selected by Mai Der Vang -- For Su Bingxian / by Liu Xiaobo ; translated from the Chinese by Jeffrey Yang ; selected by Harryette Mullen -- Vaporative / by Layli Long Soldier ; selected by Erin Marie Lynch -- Anna May Wong goes viral / by Sally Wen Mao ; selected by Matthea Harvey -- from Trimmings / by Harryette Mullen ; selected by Monica Youn -- Sea sonnet / by Alice Oswald ; selected by Mary Szybist -- The rat / by Don Paterson ; selected by Tom Sleigh -- Parable / by Carl Phillips ; selected by Fanny Howe -- Boonies / by D.A. Powell ; selected by Diane Seuss -- from Don't let me be lonely / by Claudia Rankine ; selected by Solmaz Sharif -- Cemetery / by Rainer Maria Rilke ; translated from the French by A. Poulin Jr. ; selected by Mark Wunderlich -- Blue / by Claire Schwartz ; selected by Kaveh Akbar -- The estuary / by Vijay Seshadri ; selected by Susan Stewart -- I once fought the idea of the body as artifact / by Diane Seuss ; selected by Erika L. Sa&#x301;nchez -- from Personal effects / by Solmaz Sharif ; selected by Layli Long Soldier -- Eternity / by Jason Shinder ; selected by Sophie Cabot Black -- gay cancer / by Danez Smith ; selected by Carl Phillips -- Bee on a sill / by Tracy K. Smith ; selected by Courtney Faye Taylor -- Vita / by William Stafford ; selected by Jim Moore -- The forest / by Susan Stewart ; selected by Jennifer Grotz -- The troubadours etc. / by Mary Szybist ; selected by Natalie Diaz -- So far / by Courtney Faye Taylor ; selected by Malcolm Tariq -- From an African diary (1963) / by Tomas Transtro&#x308;mer ; translated from the Swedish by Robert Bly ; selected by Vijay Seshadri -- January 1911 / by Natasha Trethewey ; selected by Donika Kelly -- After all have gone / by Mai Der Vang ; selected by Tarfia Faizullah -- Making love to myself / by James L. White ; selected by Eduardo C. Corral -- Lent / by Mark Wunderlich ; selected by Gretchen Marquette -- Ongoing / by Jenny Xie ; selected by Kemi Alabi -- Between strangers / by Yi Lei ; translated from the Chinese by Tracy K. Smith and Changtai Bi ; selected by Jenny Xie -- Hangman's tree / by Monica Youn ; selected by Stephanie Burt.</tableOfContents>
+  <note type="language">In English, with several poems translated from Chinese, French, or Swedish.</note>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Graywolf Press</namePart>
+    </name>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Publishers and publishing</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Publishers and publishing</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>American poetry</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>American poetry</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Poetry</topic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Poetry</topic>
+  </subject>
+  <subject authority="aat">
+    <topic>poetry</topic>
+  </subject>
+  <classification authority="lcc">PS3607.I45215 R35 2024</classification>
+  <classification authority="ddc" edition="23/eng/20241028">808.81</classification>
+  <identifier type="isbn">9781644452660</identifier>
+  <identifier type="isbn">1644452669</identifier>
+  <identifier type="isbn">9781644452653</identifier>
+  <identifier type="isbn">1644452650</identifier>
+  <identifier type="isbn" invalid="yes">9781644452677</identifier>
+  <identifier type="isbn" invalid="yes">1644452677</identifier>
+  <identifier type="lccn">2023940129</identifier>
+  <identifier type="oclc">1375546084</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">230605</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20251124160732.5</recordChangeDate>
+    <recordIdentifier>23173425</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Raised by wolves</title>
+    <subTitle>the turbulent art and times of Quentin Tarantino</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Charyn, Jerome.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2006</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Berkeley, CA]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Thunder's Mouth Press</namePart>
+    </agent>
+    <agent>
+      <namePart>Distributed by Publishers Group West</namePart>
+    </agent>
+    <dateIssued>c2006</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xxxviii, 195 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Jerome Charyn.</note>
+  <note type="bibliography">Includes bibliographical references (p. [183]-186).</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Tarantino, Quentin.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Motion picture producers and directors</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">PN1998.3.T358 C43 2006</classification>
+  <classification authority="ddc" edition="22">791.4302/33092</classification>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/toc/fy0708/2006283278.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0712/2006283278-d.html</url>
+  </location>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0830/2006283278-b.html</url>
+  </location>
+  <identifier type="isbn">9781560258582</identifier>
+  <identifier type="isbn">1560258586</identifier>
+  <identifier type="lccn">2006283278</identifier>
+  <identifier type="oclc">69670878</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0712/2006283278-d.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0830/2006283278-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">IKG</recordContentSource>
+    <recordCreationDate encoding="marc">060927</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607014457.5</recordChangeDate>
+    <recordIdentifier>14572852</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Were you raised by wolves?</title>
+    <subTitle>clues to the mysteries of adulthood</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Mellor, Christie.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2008</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Collins</namePart>
+    </agent>
+    <dateIssued>c2008</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xvi, 225 p. : ill. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Christie Mellor.</note>
+  <note type="bibliography">Includes bibliographical references (p. 224-225).</note>
+  <subject authority="lcsh">
+    <topic>Adulthood</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Young adults</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Maturation (Psychology)</topic>
+  </subject>
+  <classification authority="lcc">HQ799.95 .M45 2008</classification>
+  <classification authority="ddc" edition="22">646.70084/2</classification>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/toc/ecip0723/2007029970.html</url>
+  </location>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0911/2007029970-b.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0911/2007029970-d.html</url>
+  </location>
+  <identifier type="isbn">9780061238246</identifier>
+  <identifier type="isbn">0061238244</identifier>
+  <identifier type="lccn">2007029970</identifier>
+  <identifier type="oclc">159822130</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0911/2007029970-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0911/2007029970-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">070720</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607021417.9</recordChangeDate>
+    <recordIdentifier>14935533</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Raised by wolves</title>
+    <subTitle>the story of Christian rock &amp; roll</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Story of Christian rock &amp; roll</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Story of Christian rock and roll</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Thompson, John J. (John Joseph),</namePart>
+    <namePart type="date">1970-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">onc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2000</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Toronto</placeTerm>
+    </place>
+    <agent>
+      <namePart>ECW Press</namePart>
+    </agent>
+    <dateIssued>c2000</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>262 p. : ill. ; 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">John J. Thompson ; with photographs by Dinah K. Kotthoff.</note>
+  <note type="bibliography">Includes bibliographical references (p. [245]-246) and index.</note>
+  <subject authority="lcsh">
+    <topic>Christian rock music</topic>
+    <topic>History and criticism</topic>
+  </subject>
+  <classification authority="lcc">ML3187.5 .T56 2000</classification>
+  <classification authority="ddc" edition="21">782.25/166</classification>
+  <identifier type="isbn">1550224212</identifier>
+  <identifier type="isbn">9781550224214</identifier>
+  <identifier type="lccn">2001334280</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">010116</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606184506.4</recordChangeDate>
+    <recordIdentifier>12291497</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Was your boss raised by wolves?</title>
+    <subTitle>surviving the organizational food chain</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Groe, Gerald M.,</namePart>
+    <namePart type="date">1946-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nju</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2005</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Franklin Lakes, NJ</placeTerm>
+    </place>
+    <agent>
+      <namePart>Career Press</namePart>
+    </agent>
+    <dateIssued>c2005</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>221 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Gerald M. Groe.</note>
+  <note type="bibliography">Includes bibliographical references (p. 211-214) and index.</note>
+  <subject authority="lcsh">
+    <topic>Managing your boss</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Office politics</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Executives</topic>
+    <topic>Psychology</topic>
+  </subject>
+  <classification authority="lcc">HF5548.83 .G757 2005</classification>
+  <classification authority="ddc" edition="22">650.1/3</classification>
+  <identifier type="isbn">1564148149</identifier>
+  <identifier type="isbn">9781564148148</identifier>
+  <identifier type="lccn">2005042169</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">050211</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606214233.1</recordChangeDate>
+    <recordIdentifier>13867819</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Jewish-Japanese sex and cookbook and how to raise wolves</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Douglas, Jack,</namePart>
+    <namePart type="date">1908-1989</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1972</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Putnam</namePart>
+    </agent>
+    <dateIssued>[1972]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>256 p. 22 cm.</extent>
+  </physicalDescription>
+  <classification authority="lcc">PN6162 .D57</classification>
+  <classification authority="ddc">818/.5/407</classification>
+  <identifier type="isbn">0399110437</identifier>
+  <identifier type="isbn">9780399110436</identifier>
+  <identifier type="lccn">72079520</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">721120</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607153419.6</recordChangeDate>
+    <recordIdentifier>3606156</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Were you raised by wolves?</title>
+    <subTitle>and seven other crucial questions to ask the one you just might marry</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Heim, Toben,</namePart>
+    <namePart type="date">1970-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Grand Rapids, MI</placeTerm>
+    </place>
+    <agent>
+      <namePart>Kregel Publications</namePart>
+    </agent>
+    <dateIssued>c2010</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>125 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Were you raised by wolves?: families of origin -- Are you talkin' to me? are you talkin' to ME?: communication -- Do you fight dirty?: conflict resolution -- Do you take plastic?: money and finances -- Why aren't your friends normal?: friendships and community -- What the heck is a yoke?: faith and religion -- Is "barista" a profession?: career and calling -- Minivan or mini cooper?: children and family life -- Conclusion: are you seeing what I'm seeing?</tableOfContents>
+  <note type="statement of responsibility">Toben Heim.</note>
+  <subject authority="lcsh">
+    <topic>Dating (Social customs)</topic>
+    <topic>Religious aspects</topic>
+    <topic>Christianity</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Marriage</topic>
+  </subject>
+  <classification authority="lcc">HQ801 .H429 2010</classification>
+  <classification authority="ddc" edition="22">241/.6765</classification>
+  <identifier type="isbn">9780825427503</identifier>
+  <identifier type="lccn">2010005223</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">100216</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607033956.3</recordChangeDate>
+    <recordIdentifier>16093382</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Raising lambs among wolves</title>
+    <subTitle>how to protect your children from evil</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bubeck, Mark I.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1997</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Chicago</placeTerm>
+    </place>
+    <agent>
+      <namePart>Moody Press</namePart>
+    </agent>
+    <dateIssued>c1997</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>250 p. : ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Mark I. Bubeck.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <topic>Child rearing</topic>
+    <topic>Religious aspects</topic>
+    <topic>Christianity</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Parenting</topic>
+    <topic>Religious aspects</topic>
+    <topic>Christianity</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Families</topic>
+    <topic>Religious aspects</topic>
+    <topic>Christianity</topic>
+  </subject>
+  <classification authority="lcc">BV4529 .B83 1997</classification>
+  <classification authority="ddc" edition="21">248.8/45</classification>
+  <identifier type="isbn">0802471943</identifier>
+  <identifier type="isbn">9780802471949</identifier>
+  <identifier type="lccn">97200788</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">970929</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608005910.7</recordChangeDate>
+    <recordIdentifier>720031</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Raised by Wolves"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

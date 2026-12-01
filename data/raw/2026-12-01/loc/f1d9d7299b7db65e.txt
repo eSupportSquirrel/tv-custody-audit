@@ -1,0 +1,801 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>5</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Star Wars hyperspace stories</title>
+    <subTitle>the bad batch - ghost agents</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Bad batch</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Ghost agents</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/nb2013012939">
+    <namePart>Moreci, Michael</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2025013870">
+    <namePart>Hannigan, Reese</namePart>
+    <role>
+      <roleTerm type="text">penciler</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/pnc</roleTerm>
+    </role>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2021022633">
+    <namePart>D'Amico, Elisabetta</namePart>
+    <namePart type="termsOfAddress">(Illustrator)</namePart>
+    <role>
+      <roleTerm type="text">inker</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ink</roleTerm>
+    </role>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2003039949">
+    <namePart>Atiyeh, Michael</namePart>
+    <role>
+      <roleTerm type="text">colorist</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/clr</roleTerm>
+    </role>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2021026106">
+    <namePart>Smith, Tyler</namePart>
+    <namePart type="termsOfAddress">(Letterer)</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ltr</roleTerm>
+    </role>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2009056724">
+    <namePart>Betancourt, Jimmy</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ltr</roleTerm>
+    </role>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2020036099">
+    <namePart>Carlomagno, French,</namePart>
+    <namePart type="date">1986-</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/art</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Favoccia, Valeria</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/art</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2017153960</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026530">Science fiction comics</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Milwaukie, OR :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dark Horse Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A daring heist strikes at the heart of the Republic war effort! What has been stollen? A list of Republic ghost agents, whose covert actions across the galaxy provide vital information to the Jedi and their allies. The Bad Batch are called upon to recover the missing list and bring the thief to justice. Easier said than done! Their mission takes Hunter, Wrecker, Crosshair, and Tech to the seediest corners of the galaxy"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">written by Michael Moreci ; penciled by Reese Hannigan ; inked by Elisabetta D'Amico ; colored by Michael Atiyeh ; lettered by Comicraft's Tyler Smith and Jimmy Betancourt ; additional art by French Carlomagno ; cover and chapter break art by Valeria Favoccia.</note>
+  <note>"This volume collects issues #1-5 of the Dark Horse comic book series Star Wars: Hyperspace Stories: The Bad Batch--Ghost Agents published February, May, June, and July 2025."--Indicia.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <classification authority="lcc">PN6728.S73</classification>
+  <classification authority="ddc" edition="23/eng/20250327">741.5/973</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Star Wars hyperspace stories</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Milwaukie, OR : Dark Horse Books, 2025</publisher>
+      <edition>First edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9781506742854</identifier>
+    <identifier type="local">(DLC) 2025012874</identifier>
+    <name>
+      <namePart>Moreci, Michael</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781506742885</identifier>
+  <identifier type="isbn" invalid="yes">9781506742854</identifier>
+  <identifier type="lccn">2025012875</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250327</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607133352.8</recordChangeDate>
+    <recordIdentifier>24128598</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Star Wars hyperspace stories</title>
+    <subTitle>the bad batch: rogue agents</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Bad batch</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Rogue agents</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/nb2013012939">
+    <namePart>Moreci, Michael</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/nb2013012939</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2025013870">
+    <namePart>Hannigan, Reese</namePart>
+    <role>
+      <roleTerm type="text">penciller</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/pnc</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2025013870</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2021022633">
+    <namePart>D'Amico, Elisabetta</namePart>
+    <namePart type="termsOfAddress">(Illustrator)</namePart>
+    <role>
+      <roleTerm type="text">inker</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ink</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2021022633</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2003039949">
+    <namePart>Atiyeh, Michael</namePart>
+    <role>
+      <roleTerm type="text">colorist</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/clr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2003039949</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2021026106">
+    <namePart>Smith, Tyler</namePart>
+    <namePart type="termsOfAddress">(Letterer)</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ltr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2021026106</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2026508178">
+    <namePart>Bradford, Bobby</namePart>
+    <namePart type="termsOfAddress">(Letterer)</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ltr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2026508178</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026266">Comics (Graphic works)</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026530">Science fiction comics</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026362">Graphic novels</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Milwaukie, OR :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dark Horse Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"When a renowned scientist and his dangerous invention go missing during the Clone Wars, Clone Force 99 is sent to track him down and prevent the device from falling into the wrong hands. But as Hunter, Wrecker, Crosshair, and Tech arrive at the scientist's abandoned laboratory, they quickly realize that they aren't the only ones on his trail"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">written by Michael Moreci ; penciled by Reese Hannigan ; inked by Elisabetta D'Amico ; colored by Michael Atiyeh, lettered by Comicraft's Tyler Smith and Bobby Bradford.</note>
+  <note>"This volume collects issues #1-#4 of the Dark Horse Comics series Star Wars: Hyperspace Stories: The Bad Batch-Rogue Agents originally published in December 2025 and February, March, and April 2026."--Indicia.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh97006505">
+    <topic>Star Wars fiction</topic>
+  </subject>
+  <classification authority="lcc">PN6728.S73</classification>
+  <classification authority="ddc" edition="23/eng/20260317">741.5/973</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Star Wars hyperspace stories</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Milwaukie, OR : Dark Horse Books, 2026</publisher>
+      <edition>First edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9781506751382</identifier>
+    <identifier type="local">(DLC) 2026005775</identifier>
+  </relatedItem>
+  <identifier type="isbn">9781506751771</identifier>
+  <identifier type="isbn" invalid="yes">9781506751382</identifier>
+  <identifier type="lccn">2026005776</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260317</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260317141659.4</recordChangeDate>
+    <recordIdentifier>in00024498661</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Star Wars hyperspace stories</title>
+    <subTitle>the bad batch: rogue agents</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Bad batch</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Rogue agents</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/nb2013012939">
+    <namePart>Moreci, Michael</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/nb2013012939</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2025013870">
+    <namePart>Hannigan, Reese</namePart>
+    <role>
+      <roleTerm type="text">penciller</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/pnc</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2025013870</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2021022633">
+    <namePart>D'Amico, Elisabetta</namePart>
+    <namePart type="termsOfAddress">(Illustrator)</namePart>
+    <role>
+      <roleTerm type="text">inker</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ink</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2021022633</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2003039949">
+    <namePart>Atiyeh, Michael</namePart>
+    <role>
+      <roleTerm type="text">colorist</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/clr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2003039949</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2021026106">
+    <namePart>Smith, Tyler</namePart>
+    <namePart type="termsOfAddress">(Letterer)</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ltr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2021026106</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2026508178">
+    <namePart>Bradford, Bobby</namePart>
+    <namePart type="termsOfAddress">(Letterer)</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ltr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2026508178</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/sti" authority="rdacontent">still image</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026266">Comics (Graphic works)</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026530">Science fiction comics</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026362">Graphic novels</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Milwaukie, OR :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dark Horse Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"When a renowned scientist and his dangerous invention go missing during the Clone Wars, Clone Force 99 is sent to track him down and prevent the device from falling into the wrong hands. But as Hunter, Wrecker, Crosshair, and Tech arrive at the scientist's abandoned laboratory, they quickly realize that they aren't the only ones on his trail"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">written by Michael Moreci ; penciled by Reese Hannigan ; inked by Elisabetta D'Amico ; colored by Michael Atiyeh, lettered by Comicraft's Tyler Smith and Bobby Bradford.</note>
+  <note>"This volume collects issues #1-#4 of the Dark Horse Comics series Star Wars: Hyperspace Stories: The Bad Batch-Rogue Agents originally published in December 2025 and February, March, and April 2026."--Indicia.</note>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh97006505">
+    <topic>Star Wars fiction</topic>
+  </subject>
+  <classification authority="lcc">PN6728.S73 M68 2026</classification>
+  <classification authority="ddc" edition="23/eng/20260317">741.5/973</classification>
+  <relatedItem type="otherFormat" otherType="Online version" displayLabel="Online version">
+    <titleInfo>
+      <title>Star wars: hyperspace stories: the bad batch--rogue agents</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Milwaukie, OR : Dark Horse Books, 2026</publisher>
+    </originInfo>
+    <identifier type="isbn">9781506751771</identifier>
+    <identifier type="local">(DLC) 2026005776</identifier>
+    <name>
+      <namePart>Moreci, Michael</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781506751382</identifier>
+  <identifier type="isbn" invalid="yes">9781506751771</identifier>
+  <identifier type="lccn">2026005775</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">260317</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260317140420.6</recordChangeDate>
+    <recordIdentifier source="DLC">in00024498598</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Star Wars hyperspace stories</title>
+    <subTitle>the bad batch: ghost agents</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Bad batch</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Ghost agents</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/nb2013012939">
+    <namePart>Moreci, Michael</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/nb2013012939</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2025013870">
+    <namePart>Hannigan, Reese</namePart>
+    <role>
+      <roleTerm type="text">penciller</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/pnc</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2025013870</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2021022633">
+    <namePart>D'Amico, Elisabetta</namePart>
+    <namePart type="termsOfAddress">(Illustrator)</namePart>
+    <role>
+      <roleTerm type="text">inker</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ink</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2021022633</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2003039949">
+    <namePart>Atiyeh, Michael</namePart>
+    <role>
+      <roleTerm type="text">colorist</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/clr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2003039949</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2021026106">
+    <namePart>Smith, Tyler</namePart>
+    <namePart type="termsOfAddress">(Letterer)</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ltr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2021026106</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n2026508178">
+    <namePart>Bradford, Bobby</namePart>
+    <namePart type="termsOfAddress">(Letterer)</namePart>
+    <role>
+      <roleTerm type="text">letterer</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/ltr</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n2026508178</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2020036099">
+    <namePart>Carlomagno, French,</namePart>
+    <namePart type="date">1986-</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/art</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2020036099</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2017153960">
+    <namePart>Favoccia, Valeria</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/art</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2017153960</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/sti" authority="rdacontent">still image</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026266">Comics (Graphic works)</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026530">Science fiction comics</genre>
+  <genre authority="lcgft" valueURI="http://id.loc.gov/authorities/genreForms/gf2014026339">Fiction</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">oru</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Milwaukie, OR :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dark Horse Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>119 pages color illustrations 26 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustrations</form>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Color content">color</form>
+  </physicalDescription>
+  <abstract type="Summary">"A daring heist strikes at the heart of the Republic war effort! What has been stollen? A list of Republic ghost agents, whose covert actions across the galaxy provide vital information to the Jedi and their allies. The Bad Batch are called upon to recover the missing list and bring the thief to justice. Easier said than done! Their mission takes Hunter, Wrecker, Crosshair, and Tech to the seediest corners of the galaxy"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">written by Michael Moreci ; penciled by Reese Hannigan ; inked by Elisabetta D'Amico ; colored by Michael Atiyeh ; lettered by Comicraft's Tyler Smith and Bobby Bradford ; additional art by French Carlomagno ; cover art by Valeria Favoccia.</note>
+  <note>"This volume collects issues #1-5 of the Dark Horse comic book series Star Wars: Hyperspace Stories: The Bad Batch--Ghost Agents published February, May, June, and July 2025."--Indicia.</note>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh97006505">
+    <topic>Star Wars fiction</topic>
+  </subject>
+  <classification authority="lcc">PN6728.S73 M67 2025</classification>
+  <classification authority="ddc" edition="23/eng/20250327">741.5/973</classification>
+  <relatedItem type="otherFormat" otherType="Online version" displayLabel="Online version">
+    <titleInfo>
+      <title>Star Wars hyperspace stories</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Milwaukie, OR: Dark Horse Books, 2025</publisher>
+      <edition>First edition</edition>
+    </originInfo>
+    <identifier type="isbn">9781506742885</identifier>
+    <identifier type="isbn">9781506742854</identifier>
+    <identifier type="local">(DLC)  2025012875</identifier>
+    <identifier type="local">24128478</identifier>
+    <name>
+      <namePart>Moreci, Michael</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781506742854</identifier>
+  <identifier type="isbn" invalid="yes">9781506742885</identifier>
+  <identifier type="lccn">2025012874</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250327</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260303222632.8</recordChangeDate>
+    <recordIdentifier source="DLC">24128478</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Hunted!</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Star Wars. The bad batch: Hunted!</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Bad batch: Hunted!</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Star Wars: The Bad Batch</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Comics (Graphic works)</genre>
+  <genre authority="fast">Fiction.</genre>
+  <genre authority="fast">Graphic novels.</genre>
+  <genre authority="fast">Juvenile works.</genre>
+  <genre authority="fast">Science fiction comics.</genre>
+  <genre authority="lcgft">Science fiction comics.</genre>
+  <genre authority="lcgft">Graphic novels.</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <genre authority="local">Children's graphic novels.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Random House,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2022]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>79 pages : color illustrations ; 23 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"After refusing to follow Order 66 and destroy the Jedi, Clone Force 99 and their new friend Omega are on the run from bounty hunters Fennec Shand and Cad Bane, the Empire--and even their old teammate Crosshair! Will the Bad Batch be able to escape? This 80-page graphic novel-style retelling of Episode 9: Bounty Lost from Star Wars: The Bad Batch features final frames and dialogue from the animated series on Disney+ in vibrant full color. It's perfect for boys and girls ages 8 to 11 and fans of Star Wars: The Bad Batch and Star Wars: The Clone Wars. Star Wars: The Bad Batch follows the elite and experimental troopers of Clone Force 99 (first introduced in Star Wars: The Clone Wars) as they find their way in a rapidly changing galaxy in the immediate aftermath of the Clone Wars. Members of the Bad Batch, as they prefer to be called--a unique squad of clones who vary genetically from their brothers in the Clone Army--each possess a singular exceptional skill, which makes them extraordinarily effective soldiers and a formidable crew. "-- Amazon.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note>"The series in comics!"--Cover.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Clone force 99</namePart>
+      <namePart type="termsOfAddress">(Fictitious character)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Hunter</namePart>
+      <namePart type="termsOfAddress">(Fictitious character)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Omega</namePart>
+      <namePart type="termsOfAddress">(Fictitious character)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Fennec Shand</namePart>
+      <namePart type="termsOfAddress">(Fictitious character)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Cad Bane</namePart>
+      <namePart type="termsOfAddress">(Fictitious character)</namePart>
+    </name>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Life on other planets</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Space warfare</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Star Wars fiction</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Life on other planets</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Space warfare</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Star Wars fiction</topic>
+    <genre>Comic books, strips, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Science fiction comic books, strips, etc</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Vie extraterrestre</topic>
+    <genre>Bandes dessine&#x301;es</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00998301">
+    <topic>Life on other planets</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01108613">
+    <topic>Science fiction comic books, strips, etc</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01128112">
+    <topic>Space warfare</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01131569">
+    <topic>Star Wars fiction</topic>
+  </subject>
+  <classification authority="lcc">MLCM 2023/41441 (P)</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Screen comix</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780736442145</identifier>
+  <identifier type="isbn">9780736442299</identifier>
+  <identifier type="lccn">2022289541</identifier>
+  <identifier type="oclc">1313563886</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">LPU</recordContentSource>
+    <recordCreationDate encoding="marc">220927</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607115454.8</recordChangeDate>
+    <recordIdentifier>22805626</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Star Wars: The Bad Batch"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

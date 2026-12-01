@@ -1,0 +1,168 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>2</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Firefly Lane</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hannah, Kristin.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Bildungsromans.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>St. Martin's Press</namePart>
+    </agent>
+    <dateIssued>2008</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>479 p. ; 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Kristin Hannah.</note>
+  <note>"A novel"--Dust jacket.</note>
+  <subject authority="lcsh">
+    <topic>Best friends</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Friendship in adolescence</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Female friendship</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Nineteen seventies</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3558.A4763 F57 2008</classification>
+  <classification authority="ddc" edition="22">813/.54</classification>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0805/2007040442-d.html</url>
+  </location>
+  <location>
+    <url displayLabel="Sample text" usage="primary display">http://www.loc.gov/catdir/enhancements/fy0828/2007040442-s.html</url>
+  </location>
+  <identifier type="isbn">9780312364083</identifier>
+  <identifier type="isbn">0312364083</identifier>
+  <identifier type="lccn">2007040442</identifier>
+  <identifier type="oclc">156832371</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0805/2007040442-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">070928</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607022132.3</recordChangeDate>
+    <recordIdentifier>15026418</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Ibi's fireflies</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Willow Lane Elementary School (Macungie, Pennsylvania)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Scholastic, Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2016]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>31 pages : color illustrations ; 26 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Ibiyinka Olufemi Alao of Nigeria is the winner of the United Nations International Art Competition. He is the United Nations Ambassador of Art. Ibiyinka was born in Nigeria. We call him "Ibi" for short. His paintings and stories carry a message of peace and hope. This book tells the true story of Ibi and his fireflies-- Source other than Library of Congress.</abstract>
+  <note type="statement of responsibility">written and illustrated by third grade students of Willow Lane Elementary School in Macungie, Pa.</note>
+  <note>"Kids are authors award"--Cover.</note>
+  <note>Meet the authors: Aarya Sevak, Kya Vandersluis, Gloria Klees, Olivia Candy, Conor Fisher, Cassandra Doemling, Vanessa Owusu-Anim, Priya Mancheril, Brighton Yu, Lency Tankwa</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Alao, Ibiyinka Olufemi</namePart>
+    </name>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artists</topic>
+    <geographic>Nigeria</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Fireflies</topic>
+    <genre>Juvenile fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Children's writings</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Children's art</topic>
+  </subject>
+  <classification authority="lcc">N42 .I35 2016</classification>
+  <classification authority="ddc" edition="23">[E]</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Kids are authors</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781338134216</identifier>
+  <identifier type="isbn">1338134213</identifier>
+  <identifier type="lccn">2017385622</identifier>
+  <identifier type="oclc">962184512</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">S#L</recordContentSource>
+    <recordCreationDate encoding="marc">170907</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607082015.4</recordChangeDate>
+    <recordIdentifier>19979280</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Firefly Lane"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

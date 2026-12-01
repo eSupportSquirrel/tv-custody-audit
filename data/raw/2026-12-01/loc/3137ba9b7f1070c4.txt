@@ -1,0 +1,746 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>10</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Puppet X</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ratch, Jerry.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">San Lorenzo, Ca</placeTerm>
+    </place>
+    <agent>
+      <namePart>Shameless Hussy Press</namePart>
+    </agent>
+    <dateIssued>1976</dateIssued>
+    <edition>2d ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[72] p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Jerry Ratch.</note>
+  <classification authority="lcc">PS3568.A715 P8 1976</classification>
+  <classification authority="ddc">811/.5/4</classification>
+  <identifier type="isbn">0915288060 :</identifier>
+  <identifier type="isbn">9780915288069</identifier>
+  <identifier type="lccn">76367674</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">760916</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606194620.9</recordChangeDate>
+    <recordIdentifier>1294697</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Explode</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ratch Osathanugrah,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre valueURI="http://id.loc.gov/vocabulary/contentTypes/txt" authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">th</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Bangkok, Thailand :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Li-Zenn Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>210 pages 36 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Ratch Osathanugrah.</note>
+  <note type="language">In English.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-th---</geographicCode>
+  </subject>
+  <classification authority="lcc">MLCL 2025/80027 (N)</classification>
+  <identifier type="isbn">9786164590854</identifier>
+  <identifier type="lccn">2025339419</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250618</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260903174343.4</recordChangeDate>
+    <recordIdentifier source="DLC">24252417</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Clown birth</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ratch, Jerry.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">San Lorenzo, Ca</placeTerm>
+    </place>
+    <agent>
+      <namePart>Shameless Hussy Press</namePart>
+    </agent>
+    <dateIssued>1975</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[56] p. ; 16 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Jerry Ratch.</note>
+  <classification authority="lcc">PS3568.A715 C55</classification>
+  <classification authority="ddc">811/.5/4</classification>
+  <identifier type="isbn">0915288249 :</identifier>
+  <identifier type="isbn">9780915288243</identifier>
+  <identifier type="lccn">76364937</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">760722</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607140749.3</recordChangeDate>
+    <recordIdentifier>2711681</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Wild dreams of reality</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ratch, Jerry.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Love stories.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2001</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Berkeley, Calif</placeTerm>
+    </place>
+    <agent>
+      <namePart>Creative Arts Book Co.</namePart>
+    </agent>
+    <dateIssued>c2001</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>182 p. : port. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Jerry Ratch.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ca</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Brothers</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Spouses</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Berkeley (Calif.)</geographic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PS3568.A715 W55 2001</classification>
+  <classification authority="ddc" edition="21">813/.54</classification>
+  <identifier type="isbn">0887393632</identifier>
+  <identifier type="isbn">9780887393631</identifier>
+  <identifier type="lccn">2001095284</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">010827</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606190522.3</recordChangeDate>
+    <recordIdentifier>12516043</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Hot weather</title>
+    <subTitle>poems selected and new</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ratch, Jerry.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nju</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Metuchen, N.J</placeTerm>
+    </place>
+    <agent>
+      <namePart>Scarecrow Press</namePart>
+    </agent>
+    <dateIssued>1982</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiii, 185 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Jerry Ratch.</note>
+  <classification authority="lcc">PS3568.A715 H66 1982</classification>
+  <classification authority="ddc" edition="19">811/.54</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Poets now</title>
+      <partNumber>3</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0810815117</identifier>
+  <identifier type="isbn">9780810815117</identifier>
+  <identifier type="lccn">81021473</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">811209</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607163226.2</recordChangeDate>
+    <recordIdentifier>4207038</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Homeowner haiku</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ratch, Jerry.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Karver, Sherry.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026481">Poetry.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2005</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Berkeley, Calif</placeTerm>
+    </place>
+    <agent>
+      <namePart>Frog, Ltd.</namePart>
+    </agent>
+    <dateIssued>c2005</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>118 p. ; 17 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A collection of poems reflecting the whole range of emotions experienced by those hunting for, buying, and owning a home"--Provided by publisher.</abstract>
+  <note type="statement of responsibility">Jerry Ratch and Sherry Karver.</note>
+  <subject authority="lcsh">
+    <topic>Home ownership</topic>
+    <genre>Poetry</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>House buying</topic>
+    <genre>Poetry</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Haiku, American</topic>
+  </subject>
+  <classification authority="lcc">PS3568.A715 H65 2005</classification>
+  <classification authority="ddc" edition="22">811/.54</classification>
+  <location>
+    <url displayLabel="Table of contents" usage="primary display">http://www.loc.gov/catdir/toc/ecip0518/2005025104.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0730/2005025104-d.html</url>
+  </location>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0730/2005025104-b.html</url>
+  </location>
+  <identifier type="isbn">1583941320</identifier>
+  <identifier type="isbn">9781583941324</identifier>
+  <identifier type="lccn">2005025104</identifier>
+  <identifier type="oclc">61448216</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0730/2005025104-d.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0730/2005025104-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">050826</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606221311.3</recordChangeDate>
+    <recordIdentifier>14088650</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>External collaboration in Army science and technology</title>
+    <subTitle>the Army's research alliances</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Army's research alliances</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lyons, John W.,</namePart>
+    <namePart type="date">1930-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Ratches, James A.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>National Defense University.</namePart>
+    <namePart>Center for Technology and National Security Policy,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2013</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">[Washington, District of Columbia] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Center for Technology and National Security Policy, National Defense University,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2013.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>17, [5] pages ; 28 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">In this study, the authors examine the decision for Army Research Laboratories to engage in external, formal collaborations such as collaborative alliances. They go on to assess ARL Collaborative Technology Alliances (CTAs), Collaborative Research Alliances (CRAs), and Information Technology Alliance (ITAs). The report concludes by examining the effectiveness of the examples given above, and a recommendation for formulating a set of assessment questions for Army managers considering collaboration in the future.</abstract>
+  <tableOfContents type="Contents">Introduction -- Deciding on formal collaborations -- Review of the ARL alliances -- Discussion of the CTAs, and the ITA -- Findings and concluding remarks.</tableOfContents>
+  <note type="statement of responsibility">John W. Lyons and James A. Ratches.</note>
+  <note>"September 2013."</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Army</namePart>
+    </name>
+    <topic>Research</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Military research</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Research and development partnership</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Laboratories</topic>
+    <geographic>United States</geographic>
+    <topic>Management</topic>
+  </subject>
+  <classification authority="lcc">U393 .L96 2013</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://ctnsp.dodlive.mil/files/2013/10/DTP-104.pdf</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Defense &amp; technology papers</title>
+      <partNumber>no. 104</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>External collaboration in Army science and technology</title>
+    </titleInfo>
+    <identifier type="local">(OCoLC)862820926</identifier>
+    <name>
+      <namePart>Lyons, John W., 1930-</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Defense &amp; technology papers</title>
+      <partNumber>no. 104</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2014406335</identifier>
+  <identifier type="oclc">902736365</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">AAU</recordContentSource>
+    <recordCreationDate encoding="marc">140917</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607061851.0</recordChangeDate>
+    <recordIdentifier>18305641</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Some recent sensor-related Army critical technology events</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ratches, James A.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Chait, Richard.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Lyons, John W.,</namePart>
+    <namePart type="date">1930-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Chait, Richard,</namePart>
+    <namePart type="date">1937-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Lyons, John W.,</namePart>
+    <namePart type="date">1930-</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>National Defense University.</namePart>
+    <namePart>Center for Technology and National Security Policy.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Washington, D.C</placeTerm>
+    </place>
+    <agent>
+      <namePart>Center for Technology and National Security Policy, National Defense University</namePart>
+    </agent>
+    <dateIssued>2013</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>iii, 35 pages ; 28 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">This paper begins by analyzing Project Hindsight, as well as the previous efforts on the Abrams, Apache, and Stinger and Javelin weapons programs. The paper then describes the critical technology events for the programs selected for this paper, and describes the efforts in databases, models, and simulations that support the selected programs. The last section, provides a set of findings of this report, bids discussion on a variety of topics, and offers concluding remarks.</abstract>
+  <tableOfContents type="Contents">I. Introduction -- II. Additional background -- III. Sensor related critical technology events (CTE) for enhanced warfighting capabilities -- IV. Databases, modeling, and simulations -- V. Findings, discussion and concluding remarks.</tableOfContents>
+  <note type="statement of responsibility">James A. Ratches, Richard Chait, and John W. Lyons.</note>
+  <note>"February 2013."</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Army</namePart>
+    </name>
+    <topic>Research</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Military research</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Technological innovations</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">U390 .R37 2013</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Defense &amp; technology papers</title>
+      <partNumber>no. 100</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2013496902</identifier>
+  <identifier type="oclc">890404942</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">NDU</recordContentSource>
+    <recordCreationDate encoding="marc">140415</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060533.8</recordChangeDate>
+    <recordIdentifier>18115655</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Chairman</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Sequence of poems</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ratch, Jerry.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Press Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Berkeley</placeTerm>
+    </place>
+    <agent>
+      <namePart>Sombre Reptiles</namePart>
+    </agent>
+    <dateIssued>1982</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>[16] p. : ill. ; 18 x 29 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[text--a sequence of poems by Jerry Ratch ; illustrations--from papercuts made at the Yangchow Arts &amp; Crafts Factory, the People's Republic of China].</note>
+  <note>"130 copies; 25 between boards"--Colophon.</note>
+  <note>Printed on double leaves.</note>
+  <subject authority="lcsh">
+    <topic>Country life</topic>
+    <topic>Poetry</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>China</geographic>
+    <topic>Poetry</topic>
+  </subject>
+  <classification authority="lcc">PS3568.A715 C4 1982</classification>
+  <classification authority="ddc" edition="19">811/.54</classification>
+  <identifier type="lccn">86127407</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">860306</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607142426.0</recordChangeDate>
+    <recordIdentifier>2883248</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Critical technology events (CTEs) that support the rationale for Army laboratories based on S&amp;T functions performed</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Critical technology events (CTEs) that support the rationale for Army laboratories based on science and technology  functions performed</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ratches, James A.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Lyons, John W.,</namePart>
+    <namePart type="date">1930-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>National Defense University.</namePart>
+    <namePart>Center for Technology and National Security Policy,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Washington, D.C</placeTerm>
+    </place>
+    <agent>
+      <namePart>Center for Technology and National Security Policy, National Defense University</namePart>
+    </agent>
+    <dateIssued>2013</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>35, [8] p. ; 28 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Provides a retrospective look at 58 Critical Technology Events (CTEs) in DoD R&amp;D investment, logically divided across 10 separate categories. The authors demonstrate the continuing relevance of Army laboratories in the development of critical weapons systems. Using specific examples, the study articulates the importance of maintaining quality staff and managers, ensuring the relevance of S&amp;T program investments, and integrating servicemen and women with the larger scientific community to forecast technology trends.</abstract>
+  <tableOfContents type="Contents">Introduction -- Additional background -- The laboratory functions -- Critical technology events supporting laboratory functions -- Findings, discussion and concluding remarks.</tableOfContents>
+  <note type="statement of responsibility">James A. Ratches and John W. Lyons.</note>
+  <note>"September 2013."</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <note>Description based on online resource; title from PDF title page (CTNSP, viewed November 12, 2013).</note>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>United States.</namePart>
+      <namePart>Army</namePart>
+    </name>
+    <topic>Research</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Military research</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Technological innovations</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Laboratories</topic>
+    <geographic>United States</geographic>
+    <topic>Management</topic>
+  </subject>
+  <classification authority="lcc">U393 .R36 2013</classification>
+  <classification authority="ddc" edition="23">355/.070973</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://ctnsp.dodlive.mil/files/2013/10/DTP-103.pdf</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Defense &amp; technology papers</title>
+      <partNumber>no. 103</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2014406345</identifier>
+  <identifier type="oclc">890397427</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">NDU</recordContentSource>
+    <recordCreationDate encoding="marc">140918</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607061856.1</recordChangeDate>
+    <recordIdentifier>18307241</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record></zs:records><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Ratched"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>

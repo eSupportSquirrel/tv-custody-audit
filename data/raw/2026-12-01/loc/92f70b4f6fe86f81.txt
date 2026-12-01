@@ -1,0 +1,3574 @@
+<?xml version="1.0"?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.1</zs:version><zs:numberOfRecords>113</zs:numberOfRecords><zs:records><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Conversations with friends</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Conversations with friends</title>
+    <subTitle>the scripts</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rooney, Sally,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Birch, Alice,</namePart>
+    <namePart type="date">1986-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <copyrightDate encoding="marc">2022</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Faber and Faber Limited</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2022.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 373 pages, 12 unnumbered pages of plates : illustrations (chiefly color) ; 24 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">based on the novel by Sally Rooney ; Alice Birch [and three others]</note>
+  <note>Subtitle from cover.</note>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Conversations with Friends (Television program)</title>
+    </titleInfo>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Television plays, English</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01146997">
+    <topic>Television plays, English</topic>
+  </subject>
+  <classification authority="lcc">PN1992.77.C655 R66 2022</classification>
+  <classification authority="ddc" edition="23">822/.914</classification>
+  <relatedItem>
+    <titleInfo>
+      <title>Conversations with friends</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Rooney, Sally.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780571380930</identifier>
+  <identifier type="isbn">057138093X</identifier>
+  <identifier type="lccn">2022481186</identifier>
+  <identifier type="oclc">1356623189</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">TOH</recordContentSource>
+    <recordCreationDate encoding="marc">230517</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607121907.3</recordChangeDate>
+    <recordIdentifier>23132437</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>1</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Conversations with friends</title>
+    <subTitle>a novel</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rooney, Sally,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First United States edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hogarth,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hogarth,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2017]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>310 pages ; 22 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Sally Rooney.</note>
+  <subject authority="lcsh">
+    <topic>Female friendship</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PR6118.O59 C66 2017</classification>
+  <classification authority="ddc" edition="23">823/.92</classification>
+  <identifier type="isbn">9780451499059</identifier>
+  <identifier type="lccn">2017032396</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170829</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607081929.8</recordChangeDate>
+    <recordIdentifier>19969203</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>2</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Conversations</title>
+    <subTitle>with Daniel Perantoni, Gail Williams &amp; friends</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Perantoni, Daniel.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Williams, Gail.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Kim, Kay.</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Lenthe, Carl,</namePart>
+    <namePart type="date">1956-</namePart>
+    <role>
+      <roleTerm authority="marcrelator" type="code">prf</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>sound recording-musical</typeOfResource>
+  <genre authority="marcmuscomp" type="musical composition">dv-su</genre>
+  <genre authority="rdacontent">performed music</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">azu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Tempe, AZ</placeTerm>
+    </place>
+    <agent>
+      <namePart>Summit</namePart>
+    </agent>
+    <dateIssued>2012</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">zxx</languageTerm>
+  </language>
+  <language objectPart="accompanying material">
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <form type="media" authority="rdamedia">audio</form>
+    <form type="carrier" authority="rdacarrier">audio disc</form>
+    <extent>1 audio disc : digital ; 4 3/4 in.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Divertimento for Horn, tuba and piano / David R. Gillingham (13:46) -- Dialogues III for horn and tuba / John Stevens (16:00) -- Suite no. 1 for French horn, tuba and piano / Alec Wilder (14:43) -- Dialogue for horn, tuba and piano / Anthony Plog (4:02) -- Triangles for horn, trombone and tuba / John Stevens (10:17).</tableOfContents>
+  <note>Compact disc.</note>
+  <note>Program notes and notes on the performers (7 p.) inserted in container.</note>
+  <note type="performers">Daniel Perantoni, tuba ; Gail Williams, horn ; Kay Kim, piano ; Carl Lenthe, trombone.</note>
+  <note type="venue">Recorded Nov. 2010 in Auer Hall, Jacobs School of Music, Indiana University.</note>
+  <subject authority="lcsh">
+    <topic>Trios (Piano, horn, tuba)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Suites (Piano, horn, tuba)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Horn and tuba music</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Brass trios (Horn, trombone, tuba)</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01185919">
+    <topic>Brass trios (Horn, trombone, tuba)</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00960266">
+    <topic>Horn and tuba music</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01195256">
+    <topic>Suites (Piano, horn, tuba)</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01157038">
+    <topic>Trios (Piano, horn, tuba)</topic>
+  </subject>
+  <classification authority="lcc">SDD 06184</classification>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Divertimento, piano, horn, tuba</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Gillingham, David.</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Dialogues</title>
+      <partNumber>no. 3</partNumber>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Stevens, John,</namePart>
+      <namePart type="date">1951-</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Suites, piano, horn, tuba</title>
+      <partNumber>no. 1</partNumber>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Wilder, Alec.</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Dialogue</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Plog, Anthony.</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Triangles</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Stevens, John,</namePart>
+      <namePart type="date">1951-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="lccn">2018627595</identifier>
+  <identifier type="music publisher">DCD 597 Summit</identifier>
+  <identifier type="oclc">805070591</identifier>
+  <identifier type="upc">099402597928</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">180918</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607091408.3</recordChangeDate>
+    <recordIdentifier>20674070</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>3</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Patrick Tuohy</title>
+    <subTitle>from conversations with his friends</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Murphy, Patrick J.,</namePart>
+    <namePart type="date">1939-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Tuohy, Patrick,</namePart>
+    <namePart type="date">1894-1930</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ie</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Dublin</placeTerm>
+    </place>
+    <agent>
+      <namePart>Town House</namePart>
+    </agent>
+    <dateIssued>2004</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>206 p. : ill. (some col.) ; 26 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Patrick J. Murphy.</note>
+  <note type="bibliography">Includes bibliographical references (p. 196-197) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-ie---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Tuohy, Patrick,</namePart>
+      <namePart type="date">1894-1930</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Tuohy, Patrick,</namePart>
+      <namePart type="date">1894-1930</namePart>
+    </name>
+    <genre>Catalogues raisonne&#x301;s</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Painters</topic>
+    <geographic>Ireland</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">ND497.T793 M87 2004</classification>
+  <identifier type="isbn">1860592287</identifier>
+  <identifier type="isbn">9781860592287</identifier>
+  <identifier type="lccn">2004380952</identifier>
+  <identifier type="oclc">56778771</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">IEKBA</recordContentSource>
+    <recordCreationDate encoding="marc">041020</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606213616.7</recordChangeDate>
+    <recordIdentifier>13822797</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>4</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Conversations with remarkable children on friendship</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>On friendship</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Barbas, Kerren.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1999</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">White Plains, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Peter Pauper Press</namePart>
+    </agent>
+    <dateIssued>c1999</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>48 p. : col. ill. ; 16 cm.</extent>
+  </physicalDescription>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">compiled with the help of our friends ; illustrations by Kerren Barbas.</note>
+  <classification authority="lcc">MLCS 2001/07239 (B)</classification>
+  <identifier type="isbn">0880889004</identifier>
+  <identifier type="isbn">9780880889001</identifier>
+  <identifier type="lccn">2001617138</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">010820</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606190426.8</recordChangeDate>
+    <recordIdentifier>12507877</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>5</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Talking with the tarot</title>
+    <subTitle>conversations with your 78 new best friends</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hicks, Samantha Rose,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <copyrightDate encoding="marc">2025</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Woodbury, Minnesota :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Llewellyn,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2025]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xvi, 221 pages : illustrations ; 23 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A conversation once changed Samantha Rose Hicks's life-now she passes that experience on to you. She presents the conversational approach to tarot, which starts with getting to know the cards as real individuals. Once you relate to them, you create personal bonds with them. No longer will you have to rely on standard, impersonal meanings. You'll know each card like an old friend"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Samantha Rose Hicks.</note>
+  <note type="bibliography">Includes bibliographical references (page 219).</note>
+  <subject authority="lcsh">
+    <topic>Tarot</topic>
+  </subject>
+  <classification authority="lcc">BF1879.T2 H53 2025</classification>
+  <classification authority="ddc" edition="23/eng/20250205">133.3/2424</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Talking with the tarot</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Woodbury, Minnesota : Llewellyn, [2025]</publisher>
+      <edition>First edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9780738778495</identifier>
+    <identifier type="local">(DLC) 2024060452</identifier>
+    <name>
+      <namePart>Hicks, Samantha Rose.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780738778433</identifier>
+  <identifier type="isbn" invalid="yes">9780738778495</identifier>
+  <identifier type="lccn">2024060451</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">241219</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250811142432.9</recordChangeDate>
+    <recordIdentifier>23958023</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>6</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Seven holy women</title>
+    <subTitle>conversations with saints and friends</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Johnson, Melinda,</namePart>
+    <namePart type="date">1972-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">inu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Chesterton, Indiana :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ancient Faith Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2020]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>191 pages ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Seven Holy Women is a one-of-a-kind journey into the lives of seven women saints. Each section of the book includes a story from one saint's life, told vividly and imaginatively in the second person; additional information about the saint to give her context; a reflection on ways the writer, reader, and saint intersect on their journeys; personal surveys for the reader and a friend to complete; and a journal prompt that encourages the reader to explore and document her encounter with themes from the saint's life"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Melinda Johnson, Georgia Briggs, Katherine Bolger Hyde, Laura S. Jansson, Summer Kinard, Melissa Elizabeth Naasko, Anna Neill, Molly Sabourin.</note>
+  <note>Minimal Level Cataloging Plus. DLC</note>
+  <subject authority="lcsh">
+    <topic>Christian women saints</topic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">MLCS 2022/41104 (B)</classification>
+  <identifier type="isbn">9781944967857</identifier>
+  <identifier type="lccn">2020944834</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">200824</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607102940.5</recordChangeDate>
+    <recordIdentifier>21689455</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>7</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>My friends and myself</title>
+    <subTitle>conversations [with] Francis Poulenc</subTitle>
+  </titleInfo>
+  <titleInfo type="uniform" nameTitleGroup="1">
+    <title>Moi et mes amis. English</title>
+  </titleInfo>
+  <name type="personal" usage="primary" nameTitleGroup="1">
+    <namePart>Poulenc, Francis,</namePart>
+    <namePart type="date">1899-1963</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Audel, Ste&#x301;phane.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>D. Dobson</namePart>
+    </agent>
+    <dateIssued>1978</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>152 p., leaf of plate, [8] p. of plates : ill., ports. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">assembled by Stephane Audel ; translated [from the French] by James Harding.</note>
+  <note>Translation of Moi et mes amis.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Poulenc, Francis,</namePart>
+      <namePart type="date">1899-1963</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Composers</topic>
+    <geographic>France</geographic>
+    <topic>Biography</topic>
+  </subject>
+  <classification authority="lcc">ML410.P787 A33</classification>
+  <classification authority="ddc">780/.92/4 B</classification>
+  <identifier type="isbn">0234772514 :</identifier>
+  <identifier type="isbn">9780234772515</identifier>
+  <identifier type="lccn">79348638</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">790518</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607161322.0</recordChangeDate>
+    <recordIdentifier>400948</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>8</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Talking with the tarot</title>
+    <subTitle>conversations with your 78 new best friends</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hicks, Samantha Rose,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <copyrightDate encoding="marc">2025</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Woodbury, Minnesota :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Llewellyn,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2025]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A conversation once changed Samantha Rose Hicks's life-now she passes that experience on to you. She presents the conversational approach to tarot, which starts with getting to know the cards as real individuals. Once you relate to them, you create personal bonds with them. No longer will you have to rely on standard, impersonal meanings. You'll know each card like an old friend"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Samantha Rose Hicks.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject authority="lcsh">
+    <topic>Tarot</topic>
+  </subject>
+  <classification authority="lcc">BF1879.T2</classification>
+  <classification authority="ddc" edition="23/eng/20250205">133.3/2424</classification>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>Talking with the tarot</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Woodbury, Minnesota : Llewellyn, [2025]</publisher>
+      <edition>First edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9780738778433</identifier>
+    <identifier type="local">(DLC) 2024060451</identifier>
+    <name>
+      <namePart>Hicks, Samantha Rose.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780738778495</identifier>
+  <identifier type="isbn" invalid="yes">9780738778433</identifier>
+  <identifier type="lccn">2024060452</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">241219</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607132533.3</recordChangeDate>
+    <recordIdentifier>24028323</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>9</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Friends in a field: conversations with raoul de keyser</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Fogle, Douglas,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Roosens, Ilse,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Skerath, Hanneke,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>De Keyser, Raoul,</namePart>
+    <role>
+      <roleTerm type="text">other</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Gregory R. Miller &amp; Co.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Over the course of his nearly five-decade career, Belgian artist Raoul De Keyser (1930-2012) created paintings that bridge the mysteries of the everyday and the intangible world of abstraction. Friends in a Field: Conversations with Raoul De Keyser takes the artist's radical painterly practice as the beginning of a conversation with a diverse group of artists -- both living and dead -- whose works share a sensibility and attentiveness to the fragile intangibility of the world. In their paintings, sculptures and works on paper, these artists join De Keyser in presenting the world back to us as a kind of abstract visual poetry. Friends in a Field presents works by Richard Aldrich, Forrest Bess, Matt Connors, Rene&#x301; Danie&#x308;ls, Raoul De Keyser, Vincent Fecteau, Maysha Mohamedi, Rebecca Morris, Betty Parsons, Amy Sillman, Ricky Swallow, Patricia Treib, Luc Tuymans and Lesley Vance. Co-published with Mu.ZEE, Ostend"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Douglas Fogle, Ilse Roosens, Hanneke Skerath, Raoul De Keyser.</note>
+  <identifier type="isbn">9781941366561</identifier>
+  <identifier type="lccn">2023938053</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230502</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607121733.0</recordChangeDate>
+    <recordIdentifier>23111489</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>10</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>We knew Paul</title>
+    <subTitle>conversations with friends and students of Paul Rosenfels</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Hannotte, Dean.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1990</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ninth Street Center</namePart>
+    </agent>
+    <dateIssued>c1990</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xvi, 257 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">edited with an introduction by Dean Hannotte.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Rosenfels, Paul.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Rosenfels, Paul</namePart>
+    </name>
+    <topic>Friends and associates</topic>
+    <topic>Interviews</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Psychiatrists</topic>
+    <geographic>United States</geographic>
+    <topic>Biography</topic>
+  </subject>
+  <classification authority="lcc">RC438.6.R67 W4 1991</classification>
+  <classification authority="ddc" edition="20">616.89/0092 B</classification>
+  <identifier type="isbn">0932961096 :</identifier>
+  <identifier type="isbn">9780932961099</identifier>
+  <identifier type="lccn">90035815</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">900403</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606162823.9</recordChangeDate>
+    <recordIdentifier>1053807</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>11</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Building bioethics</title>
+    <subTitle>conversations with Clouser and friends on medical ethics</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Kopelman, Loretta M.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Clouser, K. Danner.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">festschrift</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="mesh">Festschrift.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026201">Trivia and miscellanea.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ne</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1999</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Dordrecht</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Kluwer Academic Publishers</namePart>
+    </agent>
+    <dateIssued>c1999</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 250 p. ; 9 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">edited by Loretta M. Kopelman.</note>
+  <note>Contains a portrait of K. Danner Clouser facing t. p.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Clouser, K. Danner.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Medical ethics</topic>
+    <genre>Miscellanea</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Bioethics</topic>
+    <genre>Miscellanea</genre>
+  </subject>
+  <subject authority="mesh">
+    <topic>Ethics, Medical</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Bioethics</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Morals</topic>
+  </subject>
+  <classification authority="lcc">R725.5 .B85 1999</classification>
+  <classification authority="nlm">W3 PH609 v.62 1999</classification>
+  <classification authority="ddc" edition="21">174/.2</classification>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0823/99033415-d.html</url>
+  </location>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/enhancements/fy0823/99033415-t.html</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Philosophy and medicine</title>
+      <partNumber>v. 62</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0792358538</identifier>
+  <identifier type="isbn">9780792358534</identifier>
+  <identifier type="lccn">99033415</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0823/99033415-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DNLM/DLC</recordContentSource>
+    <recordCreationDate encoding="marc">990609</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606183159.8</recordChangeDate>
+    <recordIdentifier>1214205</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>12</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>life in music</title>
+    <subTitle>conversations with Sir David Willcocks and friends</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Willcocks, David,</namePart>
+    <namePart type="date">1919-2015</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Owen, William,</namePart>
+    <namePart type="date">1954-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Oxford University Press</namePart>
+    </agent>
+    <dateIssued>2008</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xv, 288 p. : ill. ; 24 cm. + 1 sound disc (digital ; 4 3/4 in.)</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Childhood and Westminster Abbey (1919-1934) : reflections on childhood -- From Clifton College to King&#x2B9;s College (1934-1940) : reflections on Clifton -- David&#x2B9;s war (1940-1945) : reflections on David&#x2B9;s war -- Return to King&#x2B9;s College and Salisbury Cathedral (1945-1950) : reflections on Salisbury -- Worcester Cathedral and the City of Birmingham Choir (1950-1957) : reflections on Worcester -- Director of music, King&#x2B9;s College (1957-1974) : Cambridge voices -- The Bach Choir (1960-1998) : reflections on the Bach Choir -- Director, Royal College of Music (1974-1984) : reflections on the Royal College -- A musical 'retirement' : reflections on retirement.</tableOfContents>
+  <note type="statement of responsibility">edited by William Owen.</note>
+  <note>Includes indexes.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-uk-en</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Willcocks, David,</namePart>
+      <namePart type="date">1919-2015</namePart>
+    </name>
+    <genre>Interviews</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Conductors (Music)</topic>
+    <geographic>England</geographic>
+    <genre>Interviews</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Musicians</topic>
+    <geographic>England</geographic>
+    <genre>Interviews</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Conductors (Music)</topic>
+    <geographic>England</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">ML422.W56 A5 2008</classification>
+  <classification authority="ddc" edition="22">780.92 B</classification>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/toc/ecip0824/2008031666.html</url>
+  </location>
+  <identifier type="isbn">9780193360631</identifier>
+  <identifier type="lccn">2008031666</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">080716</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607024702.8</recordChangeDate>
+    <recordIdentifier>15369371</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>13</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Conversations with Bun&#x303;uel</title>
+    <subTitle>interviews with the filmmaker, family members, friends and collaborators</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Aub, Max,</namePart>
+    <namePart type="date">1903-1972</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Jones, Julie,</namePart>
+    <namePart type="date">1943-</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Bun&#x303;uel, Luis,</namePart>
+    <namePart type="date">1900-1983</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ncu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Jefferson, North Carolina :</placeTerm>
+    </place>
+    <agent>
+      <namePart>McFarland &amp; Company, Inc., Publishers,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2017]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">spa</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vii, 292 pages ; 26 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"This book features extended conversations with Luis Bun&#x303;uel (1900-1983) and interviews with the filmmaker's family, friends and colleagues (an earlier edition was published in Spain in 1984). Bun&#x303;uel was notorious for inventing fanciful versions of his life and his creative process. In this translated and expanded edition, the interviews provide a detailed picture of Bun&#x303;uel's life and art"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Max Aub ; translated and edited by Julie Jones.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <note type="bibliography">Includes filmography.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-sp---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Bun&#x303;uel, Luis,</namePart>
+      <namePart type="date">1900-1983</namePart>
+    </name>
+    <genre>Interviews</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Bun&#x303;uel, Luis,</namePart>
+      <namePart type="date">1900-1983</namePart>
+    </name>
+    <topic>Friends and associates</topic>
+    <genre>Interviews</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Motion picture producers and directors</topic>
+    <geographic>Spain</geographic>
+    <genre>Interviews</genre>
+  </subject>
+  <classification authority="lcc">PN1998.3.B86 A5 2017</classification>
+  <classification authority="ddc" edition="23">791.4302/33092</classification>
+  <identifier type="isbn">9781476668222</identifier>
+  <identifier type="lccn">2017007067</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170216</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607074126.6</recordChangeDate>
+    <recordIdentifier>19497729</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>14</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>conversion of an Indian, in a letter to a friend</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Harlow, Lawrence.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1774</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>[s.n.]</namePart>
+    </agent>
+    <dateIssued>Printed in the year 1774</dateIssued>
+    <edition>2nd ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>23 p.</extent>
+  </physicalDescription>
+  <classification authority="lcc">BV4935.Z9 H3 1774</classification>
+  <identifier type="lccn">2021657743</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">211004</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607111246.8</recordChangeDate>
+    <recordIdentifier>22261676</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>15</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Friends &amp; friendship</title>
+    <subTitle>conversations and reflections</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dick, Kay.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1974</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Sidgwick &amp; Jackson</namePart>
+    </agent>
+    <dateIssued>[1974]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>183 p. ports. 23 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Dick, Kay</namePart>
+    </name>
+    <topic>Friends and associates</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Authors, English</topic>
+    <temporal>20th century</temporal>
+    <topic>Interviews</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>English literature</topic>
+    <temporal>20th century</temporal>
+    <topic>History and criticism</topic>
+    <topic>Theory, etc</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Friendship</topic>
+  </subject>
+  <classification authority="lcc">PR107 .D5</classification>
+  <classification authority="ddc">820/.9/00914 B</classification>
+  <identifier type="isbn">0283979356</identifier>
+  <identifier type="isbn">9780283979354</identifier>
+  <identifier type="lccn">74179369</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">740913</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607051214.7</recordChangeDate>
+    <recordIdentifier>1738561</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>16</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Conversations with a dying friend</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Carmody, John,</namePart>
+    <namePart type="date">1939-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1992</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Paulist Press</namePart>
+    </agent>
+    <dateIssued>c1992</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vi, 89 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">John Carmody.</note>
+  <subject authority="lcsh">
+    <topic>Death</topic>
+    <topic>Religious aspects</topic>
+    <topic>Christianity</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Friendship</topic>
+    <topic>Religious aspects</topic>
+    <topic>Christianity</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Terminal care</topic>
+    <topic>Religious aspects</topic>
+    <topic>Christianity</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Terminally ill</topic>
+    <topic>Religious life</topic>
+  </subject>
+  <classification authority="lcc">BT825 .C385 1992</classification>
+  <classification authority="ddc" edition="20">236/.1</classification>
+  <identifier type="isbn">0809131730 :</identifier>
+  <identifier type="isbn">9780809131730</identifier>
+  <identifier type="lccn">92019560</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">920513</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607160504.2</recordChangeDate>
+    <recordIdentifier>3923025</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>17</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Conversations with an unbelieving friend</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Carmody, John,</namePart>
+    <namePart type="date">1939-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1991</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Paulist Press</namePart>
+    </agent>
+    <dateIssued>c1991</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>vi, 86 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">John Carmody.</note>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Catholic Church</namePart>
+    </name>
+    <topic>Apologetic works</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Apologetics</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Imaginary conversations</topic>
+  </subject>
+  <classification authority="lcc">BX1752 .C28 1990</classification>
+  <classification authority="ddc" edition="20">239</classification>
+  <identifier type="isbn">0809132109 :</identifier>
+  <identifier type="isbn">9780809132102</identifier>
+  <identifier type="lccn">90047787</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">900905</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607143019.0</recordChangeDate>
+    <recordIdentifier>2944879</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>18</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Philosophy of religion and the African American experience</title>
+    <subTitle>conversations with my Christian friends</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>McClendon, John H.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ne</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Leiden ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Brill-Rodopi,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">Boston :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Brill-Rodopi,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2017]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>viii, 403 pages ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by John H. McClendon III ; with the assistance of Brittany L. O'Neal.</note>
+  <note type="bibliography">Includes bibliographical references (pages 377-400) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Christian philosophy</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Black theology</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>African American philosophy</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Religion</topic>
+    <topic>Philosophy</topic>
+  </subject>
+  <classification authority="lcc">BR100 .M333 2017</classification>
+  <classification authority="ddc" edition="23">230.089/96073</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Value inquiry book series, African American philosophy</title>
+      <partNumber>VOLUME 300</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Philosophy of religion and the African American experience</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Leiden ; Boston : Brill-Rodopi, 2017</publisher>
+    </originInfo>
+    <identifier type="isbn">9789004332218</identifier>
+    <identifier type="local">(DLC) 2017028874</identifier>
+    <name>
+      <namePart>McClendon, John H., author.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9789004308381</identifier>
+  <identifier type="lccn">2017018335</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170516</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607075230.1</recordChangeDate>
+    <recordIdentifier>19647713</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>19</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Our Friend of Galilee</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Rosser, Gladys.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1962</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Mountain View, Calif</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pacific Press Pub. Association</namePart>
+    </agent>
+    <dateIssued>[1962]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>138 p. : ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Illustrated by James Converse.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Jesus Christ</namePart>
+    </name>
+    <genre>Biography</genre>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <classification authority="lcc">BT302 .R7</classification>
+  <classification authority="ddc">232.9</classification>
+  <identifier type="lccn">62013530</identifier>
+  <identifier type="oclc">5130331</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">790702</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608042157.2</recordChangeDate>
+    <recordIdentifier>9375492</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>20</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>As their friends saw them</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dobre&#x301;e, Bonamy,</namePart>
+    <namePart type="date">1891-1974</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1967</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Freeport, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Books for Libraries Press</namePart>
+    </agent>
+    <dateIssued>[1967]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>154 p. 22 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Sir John Denham, by Bishop Henry King and Edmund Waller. --Lord Rochester, by Sir George Etherege and Mr. FitzJames.--Young Voltaire, by William Congreve and Alexander Pope.--William Congreve, by Jonathan Swift and John Gay.--The Duchess of Marlborough, by Alexander Pope and William Pulteney.--The Duke of Newcastle, by Lord Chesterfield and General Irwine.--Lord Chesterfield, by Horace Walpole and Dr. Matthew Maty.</tableOfContents>
+  <note type="statement of responsibility">biographical conversations by Bonamy Dobre&#x301;e.</note>
+  <subject authority="lcsh">
+    <topic>Imaginary conversations</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Biography</topic>
+  </subject>
+  <classification authority="lcc">PR6007.O354 A9 1967</classification>
+  <classification authority="ddc">820.9</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Essay index reprint series</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">67030183</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">731207</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607161835.2</recordChangeDate>
+    <recordIdentifier>4063365</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>21</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Jesus and Buddha</title>
+    <subTitle>friends in conversation</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Knitter, Paul F.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Maryknoll, New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Orbis Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2015]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xvii, 253 pages ; 21 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Paul Knitter, Roger Haight.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Christianity and other religions</topic>
+    <topic>Buddhism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Buddhism</topic>
+    <topic>Relations</topic>
+    <topic>Christianity</topic>
+  </subject>
+  <classification authority="lcc">BR128.B8 K55 2015</classification>
+  <classification authority="ddc" edition="23">261.2/43</classification>
+  <identifier type="isbn">9781626981515</identifier>
+  <identifier type="lccn">2015018005</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">150511</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607064045.7</recordChangeDate>
+    <recordIdentifier>18613542</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>22</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>How to converse with spirit friends</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Verner, Alexr. (Alexander)</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Harry Houdini Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">1900</dateIssued>
+    <dateIssued encoding="marc" point="end" qualifier="questionable">1927</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Chicago, Ill</placeTerm>
+    </place>
+    <agent>
+      <namePart>Marlowe Company</namePart>
+    </agent>
+    <dateIssued>[between 1900 and 1927]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>36 p. : ill. ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Alexr. Verner.</note>
+  <note>With: Remarks with reference to certain phenomena. Edinburgh, 1865.  Bound together subsequent to publication. DLC</note>
+  <subject authority="lcsh">
+    <topic>Spirits</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mediums</topic>
+  </subject>
+  <classification authority="lcc">BF1023 .H6 vol. 10</classification>
+  <identifier type="lccn">2007577638</identifier>
+  <identifier type="lccn" invalid="yes">unk82044135</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">070521</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607020815.8</recordChangeDate>
+    <recordIdentifier>14858232</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>23</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Conversations on war and general culture</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>War and culture</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Helps, Arthur,</namePart>
+    <namePart type="termsOfAddress">Sir,</namePart>
+    <namePart type="date">1813-1875</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Roberts brothers</namePart>
+    </agent>
+    <dateIssued>1871</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <extent>2 p. l., 306 p., 1 l. 19 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">By the author of "Friends in council."</note>
+  <note>Printed in Great Britain.</note>
+  <note type="additional physical form">A digital reproduction made from a copy held by the University of Michigan is available from the University of Michigan's Making of America Web site.</note>
+  <classification authority="lcc">PR4779.H9 C7 1871a</classification>
+  <location>
+    <url displayLabel="electronic resource" usage="primary display">http://name.umdl.umich.edu/ABX8524</url>
+  </location>
+  <identifier type="lccn">17016590</identifier>
+  <identifier type="oclc">3728051</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">780318</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608040347.4</recordChangeDate>
+    <recordIdentifier>9181693</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>24</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Margaret and her friends</title>
+    <subTitle>or, Ten conversations with Margaret Fuller upon the mythology of the Greeks and its expression in art</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Ten conversations with Margaret Fuller</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dall, Caroline Wells Healey,</namePart>
+    <namePart type="date">1822-1912</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Fuller, Margaret,</namePart>
+    <namePart type="date">1810-1850</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1972</dateIssued>
+    <copyrightDate encoding="marc">1895</copyrightDate>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Arno Press</namePart>
+    </agent>
+    <dateIssued>1972 [c1895]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>162 p. 22 cm.</extent>
+  </physicalDescription>
+  <subject>
+    <geographicCode authority="marcgac">e-gr---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mythology, Greek</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mythology, Classical, in art</topic>
+  </subject>
+  <classification authority="lcc">BL785 .D3 1972</classification>
+  <classification authority="ddc">398.2/0938</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The Romantic tradition in American literature</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0405046332</identifier>
+  <identifier type="isbn">9780405046339</identifier>
+  <identifier type="lccn">72004961</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">720803</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607104321.3</recordChangeDate>
+    <recordIdentifier>2186826</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>25</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>Conversational Oral History Between Friends, Part 2</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Library of Congress.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Library of Congress.</namePart>
+    <namePart>Music Division,</namePart>
+    <role>
+      <roleTerm type="text">sponsoring body</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Washington, D.C. :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Library of Congress,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2015-03-23.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">In a series of wide-ranging interviews and discussions, Roger Reynolds discusses various threads woven through his life and music. They include the use of text, thoughts on sound spatialization, site-specifics works, intermedia, technology in music, his compositional methods, and relationships with other composers (including Iannis Xenakis, Toru Takemitsu, John Cage, and Elliott Carter). Composer, author and educator Roger Reynolds is University Professor at the University of California, San Diego. The Roger Reynolds Collection is held at the Library of Congress, and contains manuscripts, sketches, correspondence, recordings and other primary source materials related to Reynolds' life and work. In Parts 5 and 6, Reynolds discusses his life and work with his wife Karen and DC-based friends Kathy Malfa and Thomas DeLio. Topics in Part 6 include collegiality, family life (in Japan and elsewhere), the teaching philosophies of Roberto Gerhard and Ross Lee Finney, apprenticeships and teaching, interactions with composer-colleagues (including Xenakis, Varese, Takemitsu, Nancarrow and Cage), Xenakis' designs of a Desert House for the Reynolds, and other anecdotal recollections.</abstract>
+  <targetAudience displayLabel="Audience">Researchers.</targetAudience>
+  <note>Group name: The Roger Reynolds Collection. 6</note>
+  <note>Classification: Music and Books on Music.</note>
+  <note type="performers">Roger Reynolds, Thomas DeLio, Karen Reynolds, Katherine Malfa.</note>
+  <note type="venue">Recorded on 2015-03-23.</note>
+  <subject>
+    <topic>Culture, Performing Arts.</topic>
+  </subject>
+  <subject>
+    <topic>Performing Arts, Music (PERF).</topic>
+  </subject>
+  <location>
+    <url displayLabel="Event video" usage="primary display">https://hdl.loc.gov/loc.gdc/gdcwebcasts.150323mus1006</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Talking About Music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2024697262</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240507</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607130128.3</recordChangeDate>
+    <recordIdentifier>23692125</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>26</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>Conversational Oral History Between Friends, Part 1</title>
+  </titleInfo>
+  <name type="corporate">
+    <namePart>Library of Congress.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Library of Congress.</namePart>
+    <namePart>Music Division,</namePart>
+    <role>
+      <roleTerm type="text">sponsoring body</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>moving image</typeOfResource>
+  <genre authority="marcgt">videorecording</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">two-dimensional moving image</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Washington, D.C. :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Library of Congress,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2015-03-23.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">In a series of wide-ranging interviews and discussions, Roger Reynolds discusses various threads woven through his life and music. They include the use of text, thoughts on sound spatialization, site-specifics works, intermedia, technology in music, his compositional methods, and relationships with other composers (including Iannis Xenakis, Toru Takemitsu, John Cage, and Elliott Carter). Composer, author and educator Roger Reynolds is University Professor at the University of California, San Diego. The Roger Reynolds Collection is held at the Library of Congress, and contains manuscripts, sketches, correspondence, recordings and other primary source materials related to Reynolds life and work. In Parts 5 and , Reynolds discusses his life and work with his wife Karen and DC-based friends Kathy Malfa and Thomas DeLio. Topics in Part 5 include biographical details of the participants' lives, Reynolds' work with an American Music Festival at the National Gallery of Art, the collaborative organization of festivals in general, experiencing new music, relationships between engineering/mathematics/music, the beginnings of both the Reynolds' careers, facility with technology in electronic music creation, shared experiences in France and Japan, the impact of different cultural perspectives on one's outlook, and the creation of the 1969 Cross Talk festival in Tokyo.</abstract>
+  <targetAudience displayLabel="Audience">Researchers.</targetAudience>
+  <note>Group name: The Roger Reynolds Collection. 5</note>
+  <note>Classification: Music and Books on Music.</note>
+  <note type="performers">Roger Reynolds, Thomas DeLio, Karen Reynolds, Katherine Malfa.</note>
+  <note type="venue">Recorded on 2015-03-23.</note>
+  <subject>
+    <topic>Culture, Performing Arts.</topic>
+  </subject>
+  <subject>
+    <topic>Performing Arts, Music (PERF).</topic>
+  </subject>
+  <location>
+    <url displayLabel="Event video" usage="primary display">https://hdl.loc.gov/loc.gdc/gdcwebcasts.150323mus1005</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Talking About Music</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">2024697263</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240507</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607130128.2</recordChangeDate>
+    <recordIdentifier>23692124</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>27</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Lawrence Carroll, Steve Riedell</title>
+    <subTitle>a conversation between friends--</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Carroll, Lawrence,</namePart>
+    <namePart type="date">1954-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Riedell, Steve,</namePart>
+    <namePart type="date">1954-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">it</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Naples</placeTerm>
+    </place>
+    <agent>
+      <namePart>Studio Trisorio</namePart>
+    </agent>
+    <dateIssued>2007</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">ita</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>1 v. (unpaged) : col. ill. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="language">Text in English and Italian.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Carroll, Lawrence,</namePart>
+      <namePart type="date">1954-</namePart>
+    </name>
+    <topic>Themes, motives</topic>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Riedell, Steve,</namePart>
+      <namePart type="date">1954-</namePart>
+    </name>
+    <topic>Themes, motives</topic>
+  </subject>
+  <classification authority="lcc">N6537.C447 A4 2007</classification>
+  <classification authority="ddc" edition="22">759.13</classification>
+  <identifier type="lccn">2008410413</identifier>
+  <identifier type="oclc">213458172</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">080325</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607023707.5</recordChangeDate>
+    <recordIdentifier>15238131</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>28</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Conversations of friends</title>
+    <subTitle>speculations on affective development</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Gottman, John Mordechai.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Parker, Jeffrey G.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Cambridge [Cambridgeshire]</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Paris</placeTerm>
+    </place>
+    <agent>
+      <namePart>Cambridge University Press</namePart>
+    </agent>
+    <agent>
+      <namePart>Editions de la Maison des sciences de l'homme</namePart>
+    </agent>
+    <dateIssued>1986</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xvi, 429 p. : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">edited by John M. Gottman and Jeffrey G. Parker.</note>
+  <note>Includes indexes.</note>
+  <note type="bibliography">Bibliography: p. 377-402.</note>
+  <subject authority="lcsh">
+    <topic>Friendship in children</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Social interaction in children</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Interpersonal communication in children</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Friendship</topic>
+  </subject>
+  <classification authority="lcc">HQ784.F7 C66 1986</classification>
+  <classification authority="ddc" edition="19">155.4/18</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Studies in emotion and social interaction</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0521263212</identifier>
+  <identifier type="isbn">9780521263214</identifier>
+  <identifier type="lccn">86020778</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/cam032/86020778.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">860801</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607180558.8</recordChangeDate>
+    <recordIdentifier>517002</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>29</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>How to start a conversation and make friends</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gabor, Don.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon &amp; Schuster</namePart>
+    </agent>
+    <dateIssued>2011</dateIssued>
+    <edition>1st Touchstone trade paperback ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xvii, 205 p. : ill. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Don Gabor ; illustrated by Mary Power.</note>
+  <note>"A Touchstone book."</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Conversation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Friendship</topic>
+  </subject>
+  <classification authority="lcc">BJ2121 .G3 2011</classification>
+  <classification authority="ddc" edition="22">153.6</classification>
+  <identifier type="isbn">9781451610994</identifier>
+  <identifier type="isbn">1451610998</identifier>
+  <identifier type="isbn">9781451611007</identifier>
+  <identifier type="isbn">1451611005</identifier>
+  <identifier type="lccn">2011008739</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">110307</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607042200.3</recordChangeDate>
+    <recordIdentifier>16681571</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>30</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>How to start a conversation and make friends</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gabor, Don.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1983</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon and Schuster</namePart>
+    </agent>
+    <dateIssued>c1983</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>127 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Don Gabor ; illustrated by Mary Power.</note>
+  <note>"A Fireside book."</note>
+  <subject authority="lcsh">
+    <topic>Conversation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Friendship</topic>
+  </subject>
+  <classification authority="lcc">BJ2121 .G3 1983</classification>
+  <classification authority="ddc" edition="19">153.6</classification>
+  <identifier type="isbn">0671474219 (pbk.) :</identifier>
+  <identifier type="isbn">9780671474218</identifier>
+  <identifier type="lccn">83012038</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830608</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607171140.6</recordChangeDate>
+    <recordIdentifier>461298</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>31</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>How to start a conversation and make friends</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gabor, Don.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2001</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon &amp; Schuster</namePart>
+    </agent>
+    <dateIssued>c2001</dateIssued>
+    <edition>Rev. and updated.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>208 p. : ill. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Don Gabor ; illustrated by Mary Power.</note>
+  <note>"A Fireside book."</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Conversation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Friendship</topic>
+  </subject>
+  <classification authority="lcc">BJ2121 .G3 2001</classification>
+  <classification authority="ddc" edition="21">153.6</classification>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/simon052/2001266510.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon032/2001266510.html</url>
+  </location>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/enhancements/fy0630/2001266510-t.html</url>
+  </location>
+  <location>
+    <url displayLabel="Sample text">http://www.loc.gov/catdir/enhancements/fy0640/2001266510-s.html</url>
+  </location>
+  <identifier type="isbn">0684868016</identifier>
+  <identifier type="isbn">9780684868011</identifier>
+  <identifier type="lccn">2001266510</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/simon052/2001266510.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon032/2001266510.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">010215</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606184648.7</recordChangeDate>
+    <recordIdentifier>12311454</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>32</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>What a friend</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Converse, Charles C. (Charles Crozat),</namePart>
+    <namePart type="date">1832-1918</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Hodson, Carle,</namePart>
+    <namePart type="date">1918-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">xx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">n.p</placeTerm>
+    </place>
+    <dateIssued>n.d.]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>12 p. cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[by] C. C. Converse [arr. by Karl Olson, pseud. (In Hodson, Carle, arr. Hymns for accordion.)</note>
+  <classification authority="lcc">M175.A4 H58</classification>
+  <identifier type="lccn">unk84100212</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">841115</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606162501.5</recordChangeDate>
+    <recordIdentifier>10499812</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>33</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>new friend</title>
+    <subTitle>the story of Paul's conversion</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Nederveld, Patricia L.,</namePart>
+    <namePart type="date">1944-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Stoub, Paul,</namePart>
+    <role>
+      <roleTerm type="text">ill</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026415">Literature.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Grand Rapids, Mich</placeTerm>
+    </place>
+    <agent>
+      <namePart>CRC Publications</namePart>
+    </agent>
+    <dateIssued>c1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>24 p. : col. ill. ; 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Retells the Bible story in which Paul, on his way to arrest the followers of Jesus, sees a blinding light and is converted. Includes art projects and related activities.</abstract>
+  <targetAudience authority="marctarget">preschool</targetAudience>
+  <note type="statement of responsibility">Patricia L. Nederveld ; illustrations by Paul Stoub.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Paul,</namePart>
+      <namePart type="termsOfAddress">the Apostle, Saint</namePart>
+    </name>
+    <topic>Conversion</topic>
+    <genre>Juvenile literature</genre>
+  </subject>
+  <subject authority="lcshac">
+    <name type="personal">
+      <namePart>Paul,</namePart>
+      <namePart type="termsOfAddress">the Apostle, Saint.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Bible stories</topic>
+    <topic>New Testament</topic>
+  </subject>
+  <classification authority="lcc">BS2506.5 .N43 1998</classification>
+  <classification authority="ddc" edition="21">226.6/09505</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>God loves me</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Nederveld, Patricia L.,</namePart>
+      <namePart type="date">1944-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">1562123173</identifier>
+  <identifier type="isbn">9781562123178</identifier>
+  <identifier type="lccn">98016962</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">980323</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607174712.2</recordChangeDate>
+    <recordIdentifier>4979370</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>34</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>My friend, my brother</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Swartley, David Warren,</namePart>
+    <namePart type="date">1950-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Converse, James.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">pau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Scottdale, Pa</placeTerm>
+    </place>
+    <agent>
+      <namePart>Herald Press</namePart>
+    </agent>
+    <dateIssued>1980</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>102 p. : ill. ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Twelve-year-old Eric Miller, a Mennonite, and Jon Simon become friends and then, through adoption, brothers.</abstract>
+  <targetAudience authority="marctarget">juvenile</targetAudience>
+  <note type="statement of responsibility">David Warren Swartley ; illustrated by James Converse.</note>
+  <subject authority="lcshac">
+    <topic>Family life</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Christian life</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Adoption</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <subject authority="lcshac">
+    <topic>Mennonites</topic>
+    <topic>Fiction</topic>
+  </subject>
+  <classification authority="lcc">PZ7.S9733 My</classification>
+  <classification authority="ddc">[Fic]</classification>
+  <identifier type="isbn">0836119150 :</identifier>
+  <identifier type="isbn">0836119169 (pbk.) :</identifier>
+  <identifier type="isbn">9780836119152</identifier>
+  <identifier type="isbn">9780836119169</identifier>
+  <identifier type="lccn">79026273</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">791019</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607162908.0</recordChangeDate>
+    <recordIdentifier>4173025</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>35</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Liber amicorum</title>
+    <subTitle>a philosophical conversation among friends</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>La&#x306;za&#x306;roiu, George</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Addleton Academic Publishers,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2014]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>249 pages ; 23 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">George Lazaroiu.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <classification authority="lcc">MLCL 2021/40002 (L)</classification>
+  <identifier type="isbn">9781935494997</identifier>
+  <identifier type="lccn">2014947561</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140804</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607061520.0</recordChangeDate>
+    <recordIdentifier>18252999</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>36</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Conversational style</title>
+    <subTitle>analyzing talk among friends</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Tannen, Deborah.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Oxford University Press</namePart>
+    </agent>
+    <dateIssued>2005</dateIssued>
+    <edition>New ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xix, 244 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Deborah Tannen.</note>
+  <note>Originally published: New York : Ablex Publishing. 1984.</note>
+  <note type="bibliography">Includes bibliographical references (p. 223-232) and index.</note>
+  <subject authority="lcsh">
+    <topic>Conversation analysis</topic>
+  </subject>
+  <classification authority="lcc">P95.45 .T36 2005</classification>
+  <classification authority="ddc" edition="22">302.3/46</classification>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0636/2004053189-d.html</url>
+  </location>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/enhancements/fy0636/2004053189-t.html</url>
+  </location>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0723/2004053189-b.html</url>
+  </location>
+  <identifier type="isbn">0195221818</identifier>
+  <identifier type="isbn">9780195221817</identifier>
+  <identifier type="lccn">2004053189</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0636/2004053189-d.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0723/2004053189-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">040527</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606210534.9</recordChangeDate>
+    <recordIdentifier>13608167</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>37</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Conversational style</title>
+    <subTitle>analyzing talk among friends</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Tannen, Deborah.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nju</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1984</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Norwood, N.J</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ablex Pub. Corp.</namePart>
+    </agent>
+    <dateIssued>c1984</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xix, 188 p. : ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Deborah Tannen.</note>
+  <note>Includes indexes.</note>
+  <note type="bibliography">Bibliography: p. 171-182.</note>
+  <subject authority="lcsh">
+    <topic>Conversation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Discourse analysis</topic>
+  </subject>
+  <classification authority="lcc">P95.45 .T36 1984</classification>
+  <classification authority="ddc" edition="19">001.54/2/019</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Language and learning for human service professions</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0893911887</identifier>
+  <identifier type="isbn">089391200X</identifier>
+  <identifier type="isbn">9780893911881</identifier>
+  <identifier type="lccn">83025697</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1511/83025697-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">831209</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607141841.4</recordChangeDate>
+    <recordIdentifier>2824671</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>38</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Music leadership in the church</title>
+    <subTitle>a conversation chiefly with my American friends</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Routley, Erik.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">tnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1967</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Nashville [Tenn.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Abingdon Press</namePart>
+    </agent>
+    <dateIssued>[1967]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>127p. music. 19cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Church music</topic>
+  </subject>
+  <classification authority="lcc">ML3000 .R69</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>A Basic music book</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">67014992</identifier>
+  <identifier type="oclc">757198</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">731210</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606161113.1</recordChangeDate>
+    <recordIdentifier>10353585</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>39</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Women talk</title>
+    <subTitle>conversation between women friends</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Coates, Jennifer.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Oxford [England]</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Cambridge, Mass</placeTerm>
+    </place>
+    <agent>
+      <namePart>Blackwell Publishers</namePart>
+    </agent>
+    <dateIssued>1996</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xiv, 324 p. : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <accessCondition type="use and reproduction">Conversation analysis.</accessCondition>
+  <note type="statement of responsibility">Jennifer Coates.</note>
+  <note type="bibliography">Includes bibliographical references (p. [311]-319) and index.</note>
+  <subject authority="lcsh">
+    <topic>Women</topic>
+    <topic>Language</topic>
+  </subject>
+  <classification authority="lcc">P120.W66 C6 1996</classification>
+  <classification authority="ddc" edition="20">302.3/46/082</classification>
+  <identifier type="isbn">0631182527</identifier>
+  <identifier type="isbn">0631182535</identifier>
+  <identifier type="isbn">9780631182528</identifier>
+  <identifier type="isbn">9780631182535</identifier>
+  <identifier type="lccn">95049251</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">951031</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607135326.8</recordChangeDate>
+    <recordIdentifier>2562790</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>40</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>nature lovers conversion</title>
+    <subTitle>and other poems</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>McMillan, Albert M.,</namePart>
+    <namePart type="date">1869-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">dcu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Washington, D.C</placeTerm>
+    </place>
+    <agent>
+      <namePart>Columbian Printing Company</namePart>
+    </agent>
+    <dateIssued>1931</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>27, [1] p. 16 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by your old friend "Mister Mack".</note>
+  <subject authority="lcsh">
+    <topic>Nature in literature</topic>
+  </subject>
+  <classification authority="lcc">PS3525.A276 N3 1931</classification>
+  <classification authority="ddc">811.5</classification>
+  <identifier type="lccn">31004267</identifier>
+  <identifier type="oclc">18732686</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">881110</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608023938.2</recordChangeDate>
+    <recordIdentifier>8281123</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>41</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Television dialogue</title>
+    <subTitle>the sitcom Friends vs. natural conversation</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Quaglio, Paulo.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">ne</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2009</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Amsterdam</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Philadelphia</placeTerm>
+    </place>
+    <agent>
+      <namePart>John Benjamins Pub. Co.</namePart>
+    </agent>
+    <dateIssued>c2009</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xii, 161 p. : ill. ; 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Paulo Quaglio.</note>
+  <note type="bibliography">Includes bibliographical references (p. [151]-155) and indexes.</note>
+  <subject authority="lcsh">
+    <titleInfo>
+      <title>Friends (Television program)</title>
+    </titleInfo>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Dialogue in television programs</topic>
+    <topic>Translating</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Dialogue analysis</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Conversation analysis</topic>
+  </subject>
+  <classification authority="lcc">P95.455 .Q34 2009</classification>
+  <classification authority="ddc" edition="22">302.3/46</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Studies in corpus linguistics</title>
+      <partNumber>v. 36</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9789027223104</identifier>
+  <identifier type="isbn">9027223106</identifier>
+  <identifier type="lccn">2008048558</identifier>
+  <identifier type="oclc">271812208</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">081113</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607025841.5</recordChangeDate>
+    <recordIdentifier>15520290</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>42</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Oneida man</title>
+    <subTitle>conversations with my native American friend</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Namou, Weam,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Sterling Heights :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hermiz Publishing, Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">""The Oneida Man" is a book that captures thought-provoking conversations between the author, a Chaldean woman, and her Native American friend of over three decades. The discussions touch upon unconventional subjects, inspiring the author to write poems about nature, including one about turtle soup, and prompting a reevaluation of history. By exploring the intertwined histories of the Chaldean and Native American cultures, the friend transforms ordinary ideas into extraordinary and invaluable treasures. Initially appearing as an unassuming individual leading a modest life, he gradually unveils his profound nature. Through these dialogues, readers witness his wisdom, humility, humor, and unique perspective on human nature. The shared indigenous roots between them reveal a significant commonality"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Weam Namou.</note>
+  <identifier type="isbn">9781945371035</identifier>
+  <identifier type="isbn" invalid="yes">9781945371042</identifier>
+  <identifier type="lccn">2023916458</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230828</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260623151732.1</recordChangeDate>
+    <recordIdentifier>23299484</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>43</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Footprints and friends</title>
+    <subTitle>conversations from Hat Creek to Nirvana</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Morton, Jerry.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1988</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Kalamazoo, MI</placeTerm>
+    </place>
+    <agent>
+      <namePart>Jerry Lee Press</namePart>
+    </agent>
+    <dateIssued>c1988</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>110 p. : ill., ports. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Jerry Morton.</note>
+  <note>"The first section ... is a reprint of the stories that appeared in the Battle Creek enquirer in June 1987, a chronicle of my 60-mile jaunt from Hodunk to Podunk"--Introd.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-mi</geographicCode>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Michigan</geographic>
+    <topic>History, Local</topic>
+    <topic>Anecdotes</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Michigan</geographic>
+    <topic>Social life and customs</topic>
+    <topic>Anecdotes</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Michigan</geographic>
+    <topic>Biography</topic>
+    <topic>Anecdotes</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>History, Local</topic>
+    <topic>Anecdotes</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Social life and customs</topic>
+    <topic>Anecdotes</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>United States</geographic>
+    <topic>Biography</topic>
+    <topic>Anecdotes</topic>
+  </subject>
+  <classification authority="lcc">F566.6 .M67 1988</classification>
+  <classification authority="ddc" edition="21">977.4</classification>
+  <identifier type="lccn">96204848</identifier>
+  <identifier type="oclc">25978584</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">EHL</recordContentSource>
+    <recordCreationDate encoding="marc">920609</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608004256.2</recordChangeDate>
+    <recordIdentifier>702484</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>44</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Conversations among friends</title>
+    <subTitle>proceedings of an interdisciplinary conference on women and constitutional reform = Conversations entre amies</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Conversations entre amies</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Schneiderman, David,</namePart>
+    <namePart type="date">1958-</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>University of Alberta.</namePart>
+    <namePart>Centre for Constitutional Studies.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">conference publication</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">abc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1991</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Edmonton, AB</placeTerm>
+    </place>
+    <agent>
+      <namePart>Centre for Constitutional Studies</namePart>
+    </agent>
+    <dateIssued>[1991]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>108 p. ; 28 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[edited by David Schneiderman].</note>
+  <note>Chiefly in English; one contribution in French.</note>
+  <note>Conference held Oct. 25-26, 1991 in Edmonton.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-cn---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women</topic>
+    <topic>Legal status, laws, etc</topic>
+    <geographic>Canada</geographic>
+    <topic>Congresses</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Constitutional law</topic>
+    <geographic>Canada</geographic>
+    <topic>Congresses</topic>
+  </subject>
+  <classification authority="lcc">KE509 .A66 1991</classification>
+  <classification authority="ddc" edition="20">342.71/0878 347.102878</classification>
+  <identifier type="isbn">0969590601</identifier>
+  <identifier type="isbn">9780969590606</identifier>
+  <identifier type="lccn">93117643</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">930219</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607165305.5</recordChangeDate>
+    <recordIdentifier>4419807</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>45</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Conversion of Dr. Capadose</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Capadose, Abraham,</namePart>
+    <namePart type="date">1795-1874</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Joseph Meredith Toner Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1848</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New-York</placeTerm>
+    </place>
+    <agent>
+      <namePart>American tract society</namePart>
+    </agent>
+    <dateIssued>[1848?]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>cover-title, 28 p. ; 19 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Written by himself at the request of Rev. Prof. Pettavel and others, Neuchatel, Switzerland. Abridged from the French of the Societies of the Friends of Israel at Toulouse and Neuchatel.</note>
+  <note>Text on p. 2-[4] of cover.</note>
+  <subject authority="lcsh">
+    <topic>Christian converts from Judaism</topic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">BV2623.C3 A5</classification>
+  <identifier type="lccn">41036246</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820120</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608032704.5</recordChangeDate>
+    <recordIdentifier>8788585</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>46</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Conversations on love</title>
+    <subTitle>lovers, strangers, parents, friends, endings, beginnings</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lunn, Natasha,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Viking,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2021]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>xvii, 297 pages ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"An investigation of love in all its forms, featuring conversations with Lisa Taddeo, Esther Perel, Emily Nagoski, Kate Bowler, Alain de Botton, Stephen Grosz, Roxane Gay and others Journalist Natasha Lunn was almost 30 when she realized that there was no map for understanding love. While she was used to watching friends fall in and out of love, the older she got the more she had to acknowledge: her friends' relationship struggles could no longer be chalked up to youth, and the more she learned about her parents, grandparents, work colleagues, and mentors the clearer it became that age had not brought any of them any closer to understanding this elusive, transformative, consuming emotion. One night during the months she found this realization settling over her, she sat up in bed and jotted three words in a notebook: conversations on love. In that moment, Lunn understood that she didn't want advice about love, she wasn't looking for the answers, or evergreen wisdom but she craved candid, wide-ranging, sometimes uncomfortable conversations about the parts of love that often don't make it into our everyday discussions of marriage, sibling relationships, friendships, or mother/daughter bonds. Conversations on Love started as an experiment aimed at interviewing experts about what love meant to them, in all of it's messiness, and quickly blossomed into a newsletter that attracted thousands of subscribers and a prestigious range of interviewees. It turns out that Lunn wasn't the only person ready to talk more openly and expansively about love. Interweaving personal essays and revealing interviews with some of the most sough-after experts on love, journalist Natasha Lunn guides us through the paradoxical heart of three key questions about love--How do we find love? How do we sustain it? And how do we survive when we lose it?--to deliver a book that is a solace, a beacon, a call to arms, a tool-kit. The real-life love stories in these pages will leave you hopeful and validated, while the insights from experts will transform the way you think about your relationships. Above all, Conversations on Love will remind you what love is: fragile, sturdy, mundane, beautiful, always worth fighting for"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Natasha Lunn.</note>
+  <note>"First published in hardcover in Great Britain by Viking, an imprint of Penguin Random House Ltd, London, in 2021"</note>
+  <subject authority="lcsh">
+    <topic>Love</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Interpersonal relations</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Intimacy (Psychology)</topic>
+  </subject>
+  <classification authority="lcc">BF575.L8 L866 2022</classification>
+  <classification authority="ddc" edition="23/eng/20211217">152.4/1</classification>
+  <relatedItem type="otherFormat" otherType="Online version:" displayLabel="Online version:">
+    <titleInfo>
+      <title>Conversations on love</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>[New York] : Viking, 2022</publisher>
+    </originInfo>
+    <identifier type="isbn">9780593296592</identifier>
+    <identifier type="local">(DLC) 2021054882</identifier>
+    <name>
+      <namePart>Lunn, Natasha.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780593296585</identifier>
+  <identifier type="isbn" invalid="yes">9780593296592</identifier>
+  <identifier type="lccn">2021054881</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">211217</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607111952.0</recordChangeDate>
+    <recordIdentifier>22354764</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>47</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>wisdom of each other</title>
+    <subTitle>a conversation between spiritual friends</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Peterson, Eugene H.,</namePart>
+    <namePart type="date">1932-2018</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Grand Rapids, Mich</placeTerm>
+    </place>
+    <agent>
+      <namePart>Zondervan Pub. House</namePart>
+    </agent>
+    <dateIssued>c1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>110 p. : ill. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Eugene H. Peterson.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <topic>Spiritual life</topic>
+    <topic>Christianity</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Christian life</topic>
+  </subject>
+  <classification authority="lcc">BV4501.2 .P4275 1998</classification>
+  <classification authority="ddc" edition="20">248.4</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Growing deeper</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0310201985</identifier>
+  <identifier type="isbn">9780310201984</identifier>
+  <identifier type="lccn">96038906</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960916</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607152632.5</recordChangeDate>
+    <recordIdentifier>3526275</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>48</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>wisdom of each other</title>
+    <subTitle>a conversation between spiritual friends</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Peterson, Eugene H.,</namePart>
+    <namePart type="date">1932-2018</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">miu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Grand Rapids, Mich</placeTerm>
+    </place>
+    <agent>
+      <namePart>Zondervan Pub. House</namePart>
+    </agent>
+    <dateIssued>c1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form type="media" authority="rdamedia">computer</form>
+    <form type="carrier" authority="rdacarrier">online resource</form>
+    <extent>1 online resource (110 p.)</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Eugene H. Peterson.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject authority="lcsh">
+    <topic>Spiritual life</topic>
+    <topic>Christianity</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Christian life</topic>
+  </subject>
+  <classification authority="lcc">BV4501.2</classification>
+  <classification authority="ddc" edition="20">248.4</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Growing deeper</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="otherFormat" otherType="Print version:" displayLabel="Print version:">
+    <titleInfo>
+      <title>The wisdom of each other</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Grand Rapids, Mich. : Zondervan Pub. House, c1998</publisher>
+    </originInfo>
+    <identifier type="isbn">0310201985 (hardcover : alk. paper)</identifier>
+    <identifier type="local">(DLC)   96038906 </identifier>
+  </relatedItem>
+  <identifier type="isbn">9780310363781</identifier>
+  <identifier type="isbn" invalid="yes">0310201985 (hardcover : alk. paper)</identifier>
+  <identifier type="lccn">2020758424</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <descriptionStandard>pn</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960916</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607111908.3</recordChangeDate>
+    <recordIdentifier>22347089</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>49</zs:recordPosition></zs:record><zs:record><zs:recordSchema>mods</zs:recordSchema><zs:recordPacking>xml</zs:recordPacking><zs:recordData><mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Second friends</title>
+    <subTitle>C.S Lewis and Ronald Knox in conversation</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Walsh, Milton T.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm type="code" authority="marccountry">cau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">San Francisco, CA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Ignatius Press</namePart>
+    </agent>
+    <dateIssued>2008</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form type="media" authority="rdamedia">unmediated</form>
+    <form type="carrier" authority="rdacarrier">volume</form>
+    <extent>360p. ; 21 cm.p. cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Milton T. Walsh.</note>
+  <note type="bibliography">Includes bibliographical references (p. 337-347) and index.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Lewis, C. S. (Clive Staples),</namePart>
+      <namePart type="date">1898-1963</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Knox, Ronald Arbuthnott,</namePart>
+      <namePart type="date">1888-1957</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Apologetics</topic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <classification authority="lcc">BT1103 W35 2008</classification>
+  <identifier type="isbn">9781586172404</identifier>
+  <identifier type="lccn">2007938142</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">070924</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607022101.3</recordChangeDate>
+    <recordIdentifier>15020693</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods></zs:recordData><zs:recordPosition>50</zs:recordPosition></zs:record></zs:records><zs:nextRecordPosition>51</zs:nextRecordPosition><zs:echoedSearchRetrieveRequest><zs:version>1.1</zs:version><zs:query>dc.title="Conversations with Friends"</zs:query><zs:maximumRecords>50</zs:maximumRecords><zs:recordPacking>xml</zs:recordPacking><zs:recordSchema>mods</zs:recordSchema></zs:echoedSearchRetrieveRequest></zs:searchRetrieveResponse>
