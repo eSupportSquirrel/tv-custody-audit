@@ -38,13 +38,13 @@ Automated LoC values are **candidates**. A title search can match unrelated work
 | `physical_release` | yes / no | yes if any season was released on DVD or Blu-ray in any region |
 | `physical_format` | DVD / Blu-ray / both | |
 | `library_holding` | yes / no | yes if a confirmed LoC catalog record for this series exists |
-| `archive_holding` | yes / no | yes if held by the LoC, the Paley Center, or the UCLA Film & Television Archive |
+| `archive_holding` | yes / no | yes if held by the Paley Center or the UCLA Film & Television Archive. LoC holdings count only under `library_holding`, so one LoC record never scores twice |
 | `archive_name` | text | |
 | `library_streaming` | yes / no | available on Kanopy or Hoopla |
 | `copyright_registered` | yes / no | registration found in the Copyright Public Records System |
 | `deposit_noted` | yes / no / unclear | record indicates a deposit copy |
 | `evidence_urls` | URLs | one per check, Wayback captures preferred |
-| `coded_by`, `coded_on` | initials, date | |
+| `coded_by`, `coded_on` | initials, date | `prefill` marks a value generated from the raw LoC response and not yet confirmed; replace with your initials once checked |
 
 ## Custody score
 
