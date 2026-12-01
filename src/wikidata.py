@@ -4,8 +4,9 @@ The frame is every item that is an instance of "television series" (Q5398426,
 or a subclass), whose original broadcaster (P449) is one of the configured
 services and whose start date (P580) falls in the configured years. Series
 with a genre (P136) whose English label matches an unscripted pattern are
-excluded (the genre filter is applied in Python so the excluded labels
-are easy to audit).
+excluded, as are series whose country of origin (P495) does not include
+the configured country. Both filters are applied in Python so what they
+exclude is easy to audit; a series with no P495 statement is excluded.
 """
 
 import csv
@@ -17,7 +18,8 @@ SPARQL_URL = "https://query.wikidata.org/sparql"
 
 QUERY = """
 SELECT ?series ?seriesLabel ?service (MIN(?start) AS ?premiere) (SAMPLE(?tmdb) AS ?tmdbId)
-       (GROUP_CONCAT(DISTINCT ?genreLabel; separator="|") AS ?genres) WHERE {{
+       (GROUP_CONCAT(DISTINCT ?genreLabel; separator="|") AS ?genres)
+       (GROUP_CONCAT(DISTINCT ?country; separator="|") AS ?countries) WHERE {{
   hint:Query hint:optimizer "None".
   VALUES ?service {{ {services} }}
   ?series wdt:P449 ?service;
@@ -25,6 +27,7 @@ SELECT ?series ?seriesLabel ?service (MIN(?start) AS ?premiere) (SAMPLE(?tmdb) A
   FILTER(YEAR(?start) >= {y0} && YEAR(?start) <= {y1})
   ?series wdt:P31/wdt:P279* wd:Q5398426.
   OPTIONAL {{ ?series wdt:P4983 ?tmdb. }}
+  OPTIONAL {{ ?series wdt:P495 ?country. }}
   OPTIONAL {{ ?series wdt:P136 ?genre. ?genre rdfs:label ?genreLabel. FILTER(LANG(?genreLabel) = "en") }}
   SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en". }}
 }}
@@ -47,7 +50,10 @@ def fetch_frame(client, cfg):
     rows = []
     for b in resp.json()["results"]["bindings"]:
         genres = b.get("genres", {}).get("value", "")
+        countries = {c.rsplit("/", 1)[1] for c in b.get("countries", {}).get("value", "").split("|") if c}
         if unscripted.search(genres):
+            continue
+        if cfg.get("country_of_origin") and cfg["country_of_origin"] not in countries:
             continue
         series_qid = b["series"]["value"].rsplit("/", 1)[1]
         service_qid = b["service"]["value"].rsplit("/", 1)[1]
@@ -58,6 +64,7 @@ def fetch_frame(client, cfg):
             "premiere": b["premiere"]["value"][:10],
             "tmdb_id": b.get("tmdbId", {}).get("value", ""),
             "genres": genres,
+            "countries": "|".join(sorted(countries)),
         })
     # A series can list two services; keep one row per (series, service).
     rows.sort(key=lambda r: (r["service"], r["wikidata_id"]))

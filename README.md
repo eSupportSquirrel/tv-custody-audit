@@ -12,13 +12,11 @@ The audit asks one question about streaming television: **does any copy of a ser
 | --- | --- | --- | --- |
 | On home service | yes / no / moved | TMDB watch providers (JustWatch data) | Automated |
 | Digital purchase | yes / no; stores | TMDB watch providers | Automated |
-| Physical release | none / DVD / Blu-ray | Library of Congress catalog; WorldCat* | Automated, then checked |
-| Library holdings | count | WorldCat*; Library of Congress | Automated |
+| Physical release | none / DVD / Blu-ray | Library of Congress catalog | Automated candidates, confirmed by hand |
+| Library holdings | yes / no | Library of Congress catalog | Automated candidates, confirmed by hand |
 | Library streaming | yes / no | Kanopy, Hoopla | Manual |
 | Copyright record | registered; deposit noted | U.S. Copyright Office Public Records System | Manual |
 | Archive holding | yes / no | Library of Congress; Paley Center; UCLA Film & Television Archive | Manual |
-
-\* WorldCat lookups run only if an API key is available.
 
 **Custody score (0 to 3):** one point each for a physical release, any library holding, and an archive holding. A score of 0 means the series exists only on its rights holder's terms.
 
@@ -29,7 +27,7 @@ Every check is dated, and each source page is saved to the Internet Archive's Wa
 Two groups, frozen on one snapshot date:
 
 - **Removed series.** Scripted series documented as removed from their home service (for example, the HBO Max removals of 2022 and the Disney+/Hulu removals of 2023). Each removal is supported by a cited source.
-- **Comparison series.** A random sample of scripted original series that premiered 2019 to 2023 on major U.S. streaming services. It is drawn from Wikidata with a fixed, recorded random seed.
+- **Comparison series.** A random sample of scripted, U.S.-origin original series that premiered 2019 to 2023 on major U.S. streaming services. It is drawn from Wikidata with a fixed, recorded random seed.
 
 ## Repository layout (planned)
 
@@ -44,23 +42,28 @@ docs/          codebook and methods notes
 
 ## Reproducing the audit
 
-Requirements: Python 3.11 or later.
+The audit runs from an ordinary computer with Python 3.11 or later. Full
+steps for macOS, Linux and Windows are in
+[docs/running-locally.md](docs/running-locally.md). In short:
 
 ```bash
 pip install -r requirements.txt
-export TMDB_API_KEY=...        # free key from themoviedb.org
-export WORLDCAT_KEY=...        # optional
+export TMDB_API_KEY=...                # free key from themoviedb.org
+python -m src.check_connectivity       # all sources should read OK
 python -m src.run --snapshot YYYY-MM-DD
 ```
 
-Rerunning on a later date produces a new snapshot rather than overwriting the original. Streaming catalogs change constantly, so the published results always refer to the snapshot date recorded in `data/final/`.
+The Library of Congress step uses LoC's SRU interface on port 210, which
+some cloud environments block, so run it from a home or office network.
+Rerunning on a later date produces a new snapshot rather than overwriting the
+original. Streaming catalogs change constantly, so the published results
+always refer to the snapshot date recorded in `data/final/`.
 
 ## Data sources and terms
 
 - **Wikidata** (sample frame): CC0.
 - **TMDB** (availability): this product uses the TMDB API but is not endorsed or certified by TMDB. Streaming availability data is provided to TMDB by JustWatch.
 - **Library of Congress** catalog data: public domain.
-- **WorldCat**: used under OCLC's API terms; holdings counts only.
 
 ## Licenses
 

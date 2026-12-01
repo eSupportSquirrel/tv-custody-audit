@@ -33,10 +33,15 @@ def providers(client, tv_id, region):
             for kind in ("flatrate", "buy", "rent", "ads", "free")}
 
 
-def code_availability(row, provider_map):
+def code_availability(row, provider_map, aliases):
     """Fill the availability fields of the codebook from one provider lookup."""
     streaming = provider_map["flatrate"] + provider_map["ads"] + provider_map["free"]
-    if row["service"] in streaming:
+    names = [a.lower() for a in aliases.get(row["service"], [row["service"]])]
+    # "max" must match the whole provider name, not e.g. "Cinemax".
+    def is_home(provider):
+        p = provider.lower()
+        return any(p == n or (len(n) > 3 and n in p) for n in names)
+    if any(is_home(p) for p in streaming):
         on_home = "yes"
     elif streaming:
         on_home = "moved"

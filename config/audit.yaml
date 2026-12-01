@@ -28,9 +28,23 @@ unscripted_genre_patterns:
   - variety
   - news
 
+# Keep only series whose country of origin (Wikidata P495) includes this
+# country. Q30 = United States. Series with no P495 statement are excluded.
+country_of_origin: Q30
+
 # Comparison sample: equal allocation per service, capped at what exists.
 sample_per_service: 15
 
 region: US   # for streaming and purchase availability
+
+# How each home service appears in TMDB's provider names (case-insensitive
+# substring match). Used to tell "still on home service" from "moved".
+provider_aliases:
+  Netflix: [netflix]
+  Amazon Prime Video: [amazon prime video]
+  Disney+: [disney plus]
+  Hulu: [hulu]
+  HBO Max: [hbo max, max]
+  Paramount+: [paramount plus, paramount+]
 
 user_agent: "tv-custody-audit/0.1 (research; https://github.com/eSupportSquirrel/tv-custody-audit)"
