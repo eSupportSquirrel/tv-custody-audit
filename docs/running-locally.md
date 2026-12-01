@@ -65,9 +65,18 @@ between requests on purpose.
 
 ## 4. Hand-code and merge
 
-1. Review the LoC candidates in `data/raw/<snapshot>/loc.csv` and the fields
-   that have no API (Kanopy/Hoopla, Copyright Office, archives). Record the
-   results in `data/manual/coding.csv`, following `docs/codebook.md`.
+1. Build the coding worksheet and open it in your browser:
+
+   ```bash
+   python -m src.worksheet --snapshot 2027-01-15
+   ```
+
+   Open `data/manual/worksheet_<snapshot>.html`. Each series has one-click
+   searches (Blu-ray.com, Kanopy, Hoopla, Paley, UCLA, Copyright Office) and
+   yes/no fields, with pre-filled values marked for you to confirm. Answers
+   are kept in the browser as you go. When done, click "Download coding.csv",
+   save it over `data/manual/coding.csv`, and follow `docs/codebook.md` for
+   the rules. Don't open `coding.csv` in Excel: it can change the encoding.
 2. Merge:
 
    ```bash
