@@ -48,8 +48,8 @@ steps for macOS, Linux and Windows are in
 
 ```bash
 pip install -r requirements.txt
-export TMDB_API_KEY=...                # free key from themoviedb.org
-python -m src.check_connectivity       # all sources should read OK
+python -m src.check_connectivity       # asks for a free TMDB key if needed;
+                                       # all sources should read OK
 python -m src.run --snapshot YYYY-MM-DD
 ```
 

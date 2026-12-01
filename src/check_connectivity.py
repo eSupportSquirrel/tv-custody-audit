@@ -3,12 +3,13 @@
     python -m src.check_connectivity
 """
 
-import os
 import socket
 
 import requests
 import yaml
 from pathlib import Path
+
+from .credentials import tmdb_key
 
 UA = yaml.safe_load(open(Path(__file__).resolve().parent.parent / "config" / "audit.yaml"))["user_agent"]
 
@@ -20,10 +21,11 @@ CHECKS = [
 
 
 def main():
+    key = tmdb_key()
     ok = True
     for name, url in CHECKS:
         try:
-            status = requests.get(url, timeout=20, headers={"User-Agent": UA}, params={"api_key": os.environ.get("TMDB_API_KEY", "")}
+            status = requests.get(url, timeout=20, headers={"User-Agent": UA}, params={"api_key": key}
                                   if "themoviedb" in url else None).status_code
             good = status == 200
             note = " (reachable, but TMDB_API_KEY is missing or invalid)" if status == 401 else ""
