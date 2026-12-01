@@ -1,0 +1,36 @@
+# Parameters for one audit run. Changing anything here changes the sample,
+# so commit this file alongside every published snapshot.
+
+random_seed: 20261201
+
+premiere_years: [2019, 2023]   # inclusive
+
+# Streaming services in the comparison frame, by Wikidata item
+# ("original broadcaster", P449).
+services:
+  Netflix: Q907311
+  Amazon Prime Video: Q4740856
+  Disney+: Q54958752
+  Hulu: Q1630304
+  HBO Max: Q65359104
+  Paramount+: Q27903045
+  # Apple TV+ and Peacock: Wikidata IDs still to be confirmed.
+
+# Series whose genre label matches any of these patterns are treated as
+# unscripted and excluded from the frame (case-insensitive regex).
+unscripted_genre_patterns:
+  - reality
+  - documentary
+  - docuseries
+  - talk show
+  - game show
+  - stand-up
+  - variety
+  - news
+
+# Comparison sample: equal allocation per service, capped at what exists.
+sample_per_service: 15
+
+region: US   # for streaming and purchase availability
+
+user_agent: "tv-custody-audit/0.1 (research; https://github.com/eSupportSquirrel/tv-custody-audit)"
