@@ -73,10 +73,17 @@ between requests on purpose.
 
    Open `data/manual/worksheet_<snapshot>.html`. Each series has one-click
    searches (Blu-ray.com, Kanopy, Hoopla, Paley, UCLA, Copyright Office) and
-   yes/no fields, with pre-filled values marked for you to confirm. Answers
-   are kept in the browser as you go. When done, click "Download coding.csv",
-   save it over `data/manual/coding.csv`, and follow `docs/codebook.md` for
-   the rules. Don't open `coding.csv` in Excel: it can change the encoding.
+   yes/no fields, with pre-filled values marked for you to confirm. At the
+   start of each session click "Open coding.csv" and pick
+   `data/manual/coding.csv`; click "Save" (or Ctrl+S) as you go. In Chrome
+   and Edge, Save writes straight to that file. Other browsers download a
+   copy that you save over `data/manual/coding.csv`. The page warns you
+   before you close it with unsaved changes, and it keeps a backup copy in
+   the browser, but that copy is lost if browser data is cleared. A file
+   saved from an older worksheet still opens: rows are matched by
+   `wikidata_id`, and series from other snapshots are kept. Follow
+   `docs/codebook.md` for the coding rules. Don't open `coding.csv` in
+   Excel: it can change the encoding.
 2. Merge:
 
    ```bash
